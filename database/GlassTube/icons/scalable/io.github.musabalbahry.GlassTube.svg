@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <!-- SPDX-FileCopyrightText: 2026 Musab and the GlassTube contributors -->
+  <!-- SPDX-License-Identifier: MIT -->
+  <defs>
+    <linearGradient id="body" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3b4a52"/>
+      <stop offset="1" stop-color="#1c2328"/>
+    </linearGradient>
+    <linearGradient id="sheen" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity=".34"/>
+      <stop offset=".45" stop-color="#ffffff" stop-opacity=".06"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="play" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#d4ecec"/>
+      <stop offset="1" stop-color="#8fb8b8"/>
+    </linearGradient>
+    <linearGradient id="rim" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity=".08"/>
+    </linearGradient>
+  </defs>
+  <rect x="8" y="16" width="112" height="96" rx="26" fill="url(#body)"/>
+  <rect x="8" y="16" width="112" height="96" rx="26" fill="url(#sheen)"/>
+  <rect x="8.75" y="16.75" width="110.5" height="94.5" rx="25.25" fill="none" stroke="url(#rim)" stroke-width="1.5"/>
+  <path d="M53 44.5c0-3.4 3.7-5.5 6.6-3.8l26.2 15.6c2.9 1.7 2.9 5.9 0 7.6L59.6 79.5c-2.9 1.7-6.6-.4-6.6-3.8z" fill="url(#play)"/>
+  <rect x="24" y="96" width="80" height="4" rx="2" fill="#ffffff" fill-opacity=".14"/>
+  <rect x="24" y="96" width="34" height="4" rx="2" fill="#9bbfbf"/>
+</svg>

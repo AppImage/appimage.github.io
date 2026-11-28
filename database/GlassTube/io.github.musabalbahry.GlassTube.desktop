@@ -1,0 +1,24 @@
+[Desktop Entry]
+Type=Application
+Name=GlassTube
+GenericName=YouTube Player
+Comment=Watch YouTube in a native KDE app
+Exec=glasstube %U
+Icon=io.github.musabalbahry.GlassTube
+Terminal=false
+Categories=AudioVideo;Video;Player;Qt;KDE;
+MimeType=x-scheme-handler/glasstube;
+StartupNotify=true
+StartupWMClass=glasstube
+Keywords=YouTube;Video;Shorts;Music;
+
+[AppImageHub]
+X-AppImage-UpdateInformation=gh-releases-zsync|musabalbahry|glasstube|latest|GlassTube-*-x86_64.AppImage.zsync
+X-AppImage-Signature=directory '/home/runner/.gnupg' created keybox '/home/runner/.gnupg/pubring.kbx' created [don't know]: invalid packet (ctb=0a) no signature found the signature could not be verified. Please remember that the signature file (.sig or .asc) should be the first file given on the command line. 
+X-AppImage-Type=2
+X-AppImage-Architecture=x86_64
+X-AppImage-Libc=host
+X-AppImage-Runtime=static
+X-AppImage-Self-Contained=false
+X-AppImage-Glibc-Required=GLIBC_2.35
+X-AppImage-Payload-License=MIT

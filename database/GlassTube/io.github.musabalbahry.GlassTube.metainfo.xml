@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- SPDX-FileCopyrightText: 2026 Musab and the GlassTube contributors -->
+<!-- SPDX-License-Identifier: MIT -->
+<component type="desktop-application">
+  <id>io.github.musabalbahry.GlassTube</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>MIT</project_license>
+  <name>GlassTube</name>
+  <summary>Watch YouTube in a native KDE app</summary>
+  <developer id="io.github.musabalbahry">
+    <name>Musab</name>
+  </developer>
+  <description>
+    <p>
+      GlassTube is a desktop YouTube client for KDE Plasma, written in C++ with Qt Widgets. It plays video
+      with mpv, follows your Qt style, colour scheme and icons (including Kvantum's translucent themes), and gets
+      YouTube's data through SmartTube's engine instead of a web page.
+    </p>
+    <ul>
+      <li>Home, Subscriptions, Shorts, channels, playlists and search, signed in or not</li>
+      <li>Video tabs that keep playing, theater mode, full screen and picture in picture</li>
+      <li>Transcripts you can search: click a line and the video jumps there</li>
+      <li>Notes pinned to a moment, shown as marks on the seek bar</li>
+      <li>SponsorBlock, Return YouTube Dislike counts and the most replayed line</li>
+      <li>Downloads through yt-dlp, with sponsor segments cut out if you like</li>
+      <li>Media keys and the Plasma media widget, through MPRIS</li>
+    </ul>
+    <p>GlassTube is an independent project, not made by or affiliated with YouTube or Google.</p>
+  </description>
+  <launchable type="desktop-id">io.github.musabalbahry.GlassTube.desktop</launchable>
+  <url type="homepage">https://github.com/musabalbahry/glasstube</url>
+  <url type="bugtracker">https://github.com/musabalbahry/glasstube/issues</url>
+  <url type="vcs-browser">https://github.com/musabalbahry/glasstube</url>
+  <content_rating type="oars-1.1">
+    <content_attribute id="social-chat">intense</content_attribute>
+    <content_attribute id="social-info">mild</content_attribute>
+  </content_rating>
+  <supports>
+    <control>pointing</control>
+    <control>keyboard</control>
+  </supports>
+  <releases>
+    <release version="0.2.3" date="2026-11-28">
+      <description>
+        <p>Videos no longer fail with "unrecognized file format" when YouTube refuses a stream: GlassTube asks again and switches to another format.</p>
+        <p>The last-resort player gets the YouTube cookies chosen in Settings too.</p>
+      </description>
+    </release>
+    <release version="0.2.2" date="2026-11-28">
+      <description>
+        <p>The AppImage can update itself with AppImageUpdate and similar tools.</p>
+      </description>
+    </release>
+    <release version="0.2.1" date="2026-11-28">
+      <description>
+        <p>The AppImage runs on Ubuntu 22.04, Debian 12, Fedora 35 and newer, and needs no Python of its own.</p>
+        <p>YouTube cookies from a browser or a cookies.txt file, in Settings, for when YouTube asks to confirm you are not a bot.</p>
+        <p>Videos play again with older yt-dlp versions, which failed on YouTube's newest player script.</p>
+      </description>
+    </release>
+    <release version="0.2.0" date="2026-11-28">
+      <description>
+        <p>Local profiles: each one keeps its own history, playlists, subscriptions, queue and progress, with no Google account. Subscribing without an account is kept on this computer, and the Subscriptions page shows the newest videos of those channels.</p>
+        <p>Configure GlassTube (Ctrl+Shift+,) is a dialog now. Menus and buttons use title case, as KDE applications do.</p>
+        <p>Smooth scrolling with the mouse wheel and animations can be turned off in the settings.</p>
+      </description>
+    </release>
+    <release version="0.1.0" date="2026-11-27">
+      <description><p>The first release.</p></description>
+    </release>
+  </releases>
+</component>
