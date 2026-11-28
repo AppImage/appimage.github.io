@@ -1,0 +1,19 @@
+{
+  "name": "limpet",
+  "productName": "limpet",
+  "version": "0.1.6",
+  "description": "limpet - a tabbed terminal with resilient SSH, inline images, drag-and-drop upload and any number of coding-agent accounts (Windows, macOS, Linux)",
+  "author": "samuelwbarber",
+  "main": "src/main.js",
+  "license": "MIT",
+  "dependencies": {
+    "@xterm/addon-fit": "^0.10.0",
+    "@xterm/addon-image": "^0.9.0",
+    "@xterm/addon-search": "^0.15.0",
+    "@xterm/addon-web-links": "^0.11.0",
+    "@xterm/xterm": "^5.5.0",
+    "electron-updater": "^6.8.9",
+    "node-pty": "^1.1.0",
+    "ssh2": "^1.17.0"
+  }
+}
