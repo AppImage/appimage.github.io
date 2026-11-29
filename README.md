@@ -129,6 +129,7 @@ The following projects use [`feed.json`](https://appimage.github.io/feed.json) a
 * [Linuxy](https://github.com/swadhinbiswas/linuxy) - Tauri app to browse, install, sandbox and update AppImages
 * [LliureX Store](https://github.com/lliurex/lliurex-store) - software store of the LliureX distribution (repositories, snap, AppImage)
 * [OmniStore](https://github.com/QwQdoge/OmniStore) - Material Design software store for Arch Linux (pacman, AUR, Flatpak, AppImage)
+* [portablr](https://github.com/balthier82/portablr) - GNOME app for the appimage.github.io catalog written in Rust with GTK 4 and libadwaita (correctly bundled)
 * [Sabas](https://github.com/trixon/sabas) - Java/NetBeans package manager with an AppImage bridge
 * [smpl-apps](https://github.com/smpl-os/smpl-apps) - GUI applications for smplOS, including an app center that lists AppImages
 * [xPackageManager](https://github.com/xerolinux/xPackageManager) - Rust/Slint package manager GUI for XeroLinux (pacman, Flatpak, AppImage)

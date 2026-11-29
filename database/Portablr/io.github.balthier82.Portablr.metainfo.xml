@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>io.github.balthier82.Portablr</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-3.0-or-later</project_license>
+  <name>Portablr</name>
+  <summary>Browse, download and manage AppImages</summary>
+  <description>
+    <p>
+      Portablr is a GNOME app for the AppImageHub catalog. Discover thousands of
+      portable Linux apps, download the right AppImage for your device and keep
+      your collection tidy.
+    </p>
+    <ul>
+      <li>Browse the catalog by category or search it</li>
+      <li>Pick a release and the AppImage that matches your architecture</li>
+      <li>Run AppImages, optionally with portable home and configuration folders</li>
+      <li>Add AppImages to the app menu and remove them again</li>
+    </ul>
+  </description>
+  <screenshots>
+    <screenshot type="default">
+      <image>https://raw.githubusercontent.com/balthier82/portablr/main/docs/screenshots/explore.png</image>
+      <caption>Explore the AppImageHub catalog</caption>
+    </screenshot>
+    <screenshot>
+      <image>https://raw.githubusercontent.com/balthier82/portablr/main/docs/screenshots/category.png</image>
+      <caption>Browse apps by category</caption>
+    </screenshot>
+    <screenshot>
+      <image>https://raw.githubusercontent.com/balthier82/portablr/main/docs/screenshots/details.png</image>
+      <caption>App details with screenshots and information</caption>
+    </screenshot>
+    <screenshot>
+      <image>https://raw.githubusercontent.com/balthier82/portablr/main/docs/screenshots/download.png</image>
+      <caption>Pick the AppImage for your device</caption>
+    </screenshot>
+  </screenshots>
+  <launchable type="desktop-id">io.github.balthier82.Portablr.desktop</launchable>
+  <url type="homepage">https://github.com/balthier82/portablr</url>
+  <url type="bugtracker">https://github.com/balthier82/portablr/issues</url>
+  <developer id="io.github.balthier82">
+    <name>balthier82</name>
+  </developer>
+  <content_rating type="oars-1.1"/>
+  <requires>
+    <display_length compare="ge">360</display_length>
+  </requires>
+  <releases>
+    <release version="0.2.2" date="2026-11-29"/>
+    <release version="0.2.1" date="2026-11-29"/>
+    <release version="0.2.0" date="2026-11-29"/>
+    <release version="0.1.4" date="2026-11-29"/>
+    <release version="0.1.3" date="2026-11-29"/>
+    <release version="0.1.2" date="2026-11-29"/>
+    <release version="0.1.1" date="2026-11-29"/>
+    <release version="0.1.0" date="2026-11-29"/>
+  </releases>
+</component>
