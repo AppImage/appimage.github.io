@@ -1,0 +1,20 @@
+[Desktop Entry]
+Type=Application
+Name=Benben
+Exec=benben
+Comment=Console Music Player
+Icon=benben
+Categories=AudioVideo;Player;
+Terminal=true
+
+
+[AppImageHub]
+# Dear upstream developer, please include update information in your AppImage
+# (e.g., with appimagetool -u) so that users can easily update the AppImage
+X-AppImage-Signature=directory '/home/runner/.gnupg' created keybox '/home/runner/.gnupg/pubring.kbx' created Signature made Thu Nov  6 07:19:57 2025 UTC                using RSA key F46E5A27380463C3 Can't check signature: No public key 
+X-AppImage-Type=2
+X-AppImage-Architecture=x86_64
+X-AppImage-Libc=host
+X-AppImage-Runtime=static
+X-AppImage-Self-Contained=false
+X-AppImage-Glibc-Required=GLIBC_2.18

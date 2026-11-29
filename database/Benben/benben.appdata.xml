@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+        <id>benben</id>
+        <metadata_license>CC-BY-NC-SA-4.0</metadata_license>
+        <project_license>AGPL-3.0</project_license>
+        <name>Benben</name>
+        <summary>Play music files on the console</summary>
+        <description>
+                <p>A command line music player and converter.</p>
+        </description>
+        <launchable type="desktop-id">benben.desktop</launchable>
+        <url type="homepage">https://chiselapp.com/user/MistressRemilia/repository/benben/</url>
+        <screenshots>
+                <screenshot type="default">
+                        <image>https://chiselapp.com/user/MistressRemilia/repository/benben/uv/benben-0.5.0-dev.png</image>
+                </screenshot>
+        </screenshots>
+        <provides>
+                <id>benben.desktop</id>
+        </provides>
+</component>
+
