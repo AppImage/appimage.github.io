@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>io.pulseoffice.PulseOffice</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-3.0-only</project_license>
+  <name>PulseOffice</name>
+  <summary>Documents, spreadsheets and presentations</summary>
+  <developer id="io.pulseoffice">
+    <name>The PulseOffice developers</name>
+  </developer>
+  <description>
+    <p>PulseOffice is a free and open-source office suite for Linux, Windows and macOS.</p>
+    <p>It brings three applications together in one window: Folio for documents, Ledger for spreadsheets and Deck for presentations.</p>
+    <p>OpenDocument is the default format, and Microsoft Office documents, workbooks and presentations are read and written as well.</p>
+  </description>
+  <launchable type="desktop-id">io.pulseoffice.PulseOffice.desktop</launchable>
+  <url type="homepage">https://pulseoffice.github.io/</url>
+  <url type="bugtracker">https://github.com/pulseoffice/pulseoffice/issues</url>
+  <categories>
+    <category>Office</category>
+  </categories>
+  <content_rating type="oars-1.1"/>
+  <screenshots>
+    <screenshot type="default">
+      <caption>Ledger, the spreadsheet</caption>
+      <image>https://pulseoffice.github.io/assets/ledger.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>Folio, the word processor</caption>
+      <image>https://pulseoffice.github.io/assets/folio.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>Deck, the presentation program</caption>
+      <image>https://pulseoffice.github.io/assets/deck.png</image>
+    </screenshot>
+  </screenshots>
+  <releases>
+    <release version="0.14.2" date="2026-11-29"/>
+  </releases>
+</component>
