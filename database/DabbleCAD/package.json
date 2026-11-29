@@ -1,0 +1,21 @@
+{
+  "name": "dabblecad",
+  "productName": "DabbleCAD",
+  "version": "1.5.10",
+  "description": "One offline, open-source app for 3D design, laser projects, and depth maps. Tinkercad-style modeling; runs locally, no account needed.",
+  "main": "electron/main.js",
+  "author": "DJMcNewgent",
+  "license": "Apache-2.0",
+  "homepage": "https://github.com/DJMcNewgent/DabbleCAD",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/DJMcNewgent/DabbleCAD.git"
+  },
+  "bugs": {
+    "url": "https://github.com/DJMcNewgent/DabbleCAD/issues"
+  },
+  "engines": {
+    "node": ">=24 <25"
+  },
+  "private": true
+}
