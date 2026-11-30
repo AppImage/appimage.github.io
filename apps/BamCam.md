@@ -7,9 +7,8 @@ license: "MIT"
 
 icons:
   - BamCam/icons/256x256/bamcam.png
-
 screenshots:
-  - BamCam/screenshot.png
+- https://raw.githubusercontent.com/mottobug/BamCam/main/docs/screenshots/sketch-toolpaths.png
 
 authors:
   - name: "mottobug"
