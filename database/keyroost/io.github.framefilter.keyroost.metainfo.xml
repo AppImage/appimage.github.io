@@ -22,8 +22,9 @@
     <p>It speaks to devices over PC/SC (smart-card readers) and USB HID (FIDO), and supports:</p>
     <ul>
       <li>Token2 Molto2 / Molto2v2 TOTP slot programming</li>
-      <li>Token2 single-profile programmable TOTP tokens, and on-device OTP on Token2 FIDO keys</li>
+      <li>Token2 single-profile programmable TOTP tokens, and on-device OTP on Token2 and Feitian FIDO keys</li>
       <li>FIDO2 / CTAP credential management and PIN handling</li>
+      <li>An experimental password vault stored on a FIDO2 key, unlocked with its PIN or a fingerprint</li>
       <li>OATH (TOTP/HOTP) on Yubico/Trussed-style applets</li>
       <li>OpenPGP Card v3.4 management</li>
       <li>PIV (NIST SP 800-73-4) management: keys (generated on the key or imported from a .p12/.pfx file), certificates (stored compressed when they don't fit), PIN/PUK/management-key, with controls matched to the detected applet</li>
@@ -70,6 +71,7 @@
        the hand-maintained copy of the changelog drifted three releases behind
        and shipped stale AppStream versions (#80). -->
   <releases>
+    <release version="0.17.0" date="2026-11-29"/>
     <release version="0.16.0" date="2026-11-11"/>
     <release version="0.15.0" date="2026-10-28"/>
     <release version="0.14.0" date="2026-10-19"/>
