@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>com.hannessoftware.jamloom</id>
+  <name>JamLoom</name>
+  <summary>Practice with an editable bass, drums and guitar band</summary>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>LicenseRef-Proprietary</project_license>
+  <developer id="com.hannessoftware">
+    <name>Hannes Software</name>
+  </developer>
+  <description>
+    <p>
+      JamLoom is a native accompaniment workbench for practicing chord progressions.
+      Choose a progression from the library or edit your own chord chart, then
+      play bass, drums and guitar with style-specific patterns and effects.
+    </p>
+    <ul>
+      <li>Browse progressions by style and transpose them to your key</li>
+      <li>Edit chords and sections, choose guitar strumming or arpeggios, and shape instrument tones</li>
+      <li>Practice with playback, looping and per-instrument mixing; export MIDI, WAV and PDF</li>
+      <li>Professional adds saving and opening portable JamLoom projects</li>
+    </ul>
+  </description>
+  <launchable type="desktop-id">com.hannessoftware.jamloom.desktop</launchable>
+  <url type="homepage">https://hannes-software.com/</url>
+  <categories>
+    <category>Audio</category>
+    <category>Music</category>
+  </categories>
+  <provides>
+    <binary>jamloom</binary>
+  </provides>
+  <releases>
+    <release version="0.1.8" date="2026-12-01"/>
+    <release version="0.1.7" date="2026-12-01"/>
+    <release version="0.1.6" date="2026-11-30"/>
+    <release version="0.1.5" date="2026-11-30"/>
+    <release version="0.1.4" date="2026-11-28"/>
+    <release version="0.1.3" date="2026-11-27"/>
+    <release version="0.1.2" date="2026-11-24"/>
+    <release version="0.1.1" date="2026-11-22"/>
+    <release version="0.1.0" date="2026-09-03">
+      <description>
+        <p>Native practice-band candidate with an editable chord chart, style-specific bass, drums and guitar, instrument effects, portable projects, and MIDI, WAV and PDF export.</p>
+      </description>
+    </release>
+  </releases>
+  <content_rating type="oars-1.1" />
+</component>

@@ -1,0 +1,23 @@
+[Desktop Entry]
+Type=Application
+Name=JamLoom
+Comment=Edit chord charts and practice with bass, drums and guitar
+Comment[zh_CN]=编辑和弦乐谱，使用贝斯、鼓和吉他伴奏练习
+Exec=jamloom
+Icon=jamloom
+Categories=AudioVideo;Audio;Music;
+Keywords=Backing Band;Chords;Practice;Bass;Drums;Guitar;Effects;Score;
+Keywords[zh_CN]=伴奏;和弦;练习;贝斯;鼓;吉他;效果器;乐谱;
+StartupWMClass=com.hannessoftware.jamloom
+Terminal=false
+
+[AppImageHub]
+# Dear upstream developer, please include update information in your AppImage
+# (e.g., with appimagetool -u) so that users can easily update the AppImage
+X-AppImage-Signature=directory '/home/runner/.gnupg' created keybox '/home/runner/.gnupg/pubring.kbx' created [don't know]: invalid packet (ctb=0a) no signature found the signature could not be verified. Please remember that the signature file (.sig or .asc) should be the first file given on the command line. 
+X-AppImage-Type=2
+X-AppImage-Architecture=x86_64
+X-AppImage-Libc=host
+X-AppImage-Runtime=static
+X-AppImage-Self-Contained=false
+X-AppImage-Glibc-Required=GLIBC_2.35
