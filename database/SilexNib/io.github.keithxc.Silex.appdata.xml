@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>io.github.keithxc.Silex</id>
+  <name>Silex</name>
+  <summary>Pure-native Markdown notes, daily journal, EPUB/PDF &amp; handwriting notebook</summary>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>LicenseRef-proprietary</project_license>
+  <developer id="io.github.keithxc">
+    <name>Keith (keithxc)</name>
+  </developer>
+  <description>
+    <p>
+      Silex (SilexNib) is a 100% pure-native, offline-first personal knowledge base,
+      e-book reader, PDF annotator, and physical page-by-page handwriting notebook
+      across Linux, macOS, iPad, and iPhone — built with a shared C++20 core, zero
+      Electron, zero WebView, 5.1x lower RAM than Electron, zero accounts, zero
+      telemetry, and completely free forever.
+    </p>
+    <p>Core capabilities in one clean local vault (zero hidden .silex config folders):</p>
+    <ul>
+      <li>Pure-Native Markdown Live Preview and Daily Notes: GFM tables, callouts, [[wikilinks]] with automatic link updates on file and folder renames, Tasks Rollup, syntax highlighting for 26+ languages, portable ./&lt;note&gt;.assets/ bundles, year-archived Daily Notes (00_journal/YYYY/YYYY-MM-DD.md), and borderless companion .snb handwriting sketches rendered directly below notes.</li>
+      <li>Built-In Books Library and Pure-Native EPUB 2/3 + PDF Editor: Browse books by All, Reading, Folders, Authors, Format, or Language with 2-tier cover caching; open EPUB 2/3 books in 0.31 ms without WebView with 5 paper themes (including Soft Dark), collapsible TOC, #fragment bookmarks, and one-click Quote-to-Note; annotate ISO 32000-1 PDFs natively via PDFium (highlights, sticky notes, FreeText, vector /Ink, page organizer) with zero sidecars.</li>
+      <li>Physical Page-by-Page Handwriting Notebooks (*.snb/ + ILP1): Fixed A5, B5, A4, and iPad 3:4 paper presets with mouse/keyboard editing on desktop and Metal Apple Pencil ink on iPad, one-click export to multi-page vector PDF and Xournal++ (.xopp), and an open CC0 1.0 Public Domain binary specification with C99 single-header SDKs and Python CLI.</li>
+      <li>Headless SSH Terminal Mode (silex -cli): Strictly read-only terminal vault browser with zero X11/Wayland dependency, GUI-style mouse clicks and drag-to-copy (OSC 52 + local clipboard), retro D-Pad navigation, Books folder picker and EPUB TOC, SSH-probed two-layer graphics (Kitty native pixels and pure UTF-8 Sextant/Quadrant/Braille), and a built-in 5-language collapsible Manual.</li>
+      <li>Zero-Server mTLS 1.3 LAN and Tailscale Sync: Pair Linux, macOS, iPad, and iPhone directly via one-time QR codes with SHA-256 certificate pinning, sub-400 ms QuickPush, monotonic CRDT handwriting merging, black-hole deletion protection, and optional systemd background sync daemon (silex-syncd).</li>
+      <li>Multilingual UI: Strictly available in English, Taiwan Traditional Chinese (zh-TW), Japanese, Korean, and German, with full UTF-8 note content support and native CJK IME (Fcitx5) compatibility.</li>
+    </ul>
+  </description>
+  <launchable type="desktop-id">io.github.keithxc.Silex.desktop</launchable>
+  <screenshots>
+    <screenshot type="default">
+      <caption>SilexNib across Linux and macOS Desktop, iPad Pro Metal handwriting, and iPhone offline Books</caption>
+      <image type="source" width="1848" height="916">https://keithxc.github.io/silexnib/assets/hero-ecosystem.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>Pure-native Markdown Live Preview with Daily Notes, GFM tables, tasks, and wikilinks</caption>
+      <image type="source" width="1600" height="994">https://keithxc.github.io/silexnib/assets/desktop-daily-note.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>Borderless sibling .snb handwriting sketch rendered directly below a Daily Note</caption>
+      <image type="source" width="1600" height="994">https://keithxc.github.io/silexnib/assets/desktop-daily-sketch.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>Built-in 6-dimension offline Books Library for EPUB and PDF with cover caching</caption>
+      <image type="source" width="1600" height="994">https://keithxc.github.io/silexnib/assets/desktop-books-library.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>Zero-WebView pure-native EPUB 3 reader with warm paper themes and Quote-to-Note</caption>
+      <image type="source" width="1600" height="994">https://keithxc.github.io/silexnib/assets/desktop-epub-reader.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>Physical page-by-page .snb handwriting notebook editor with vector PDF and Xournal++ export</caption>
+      <image type="source" width="1600" height="994">https://keithxc.github.io/silexnib/assets/desktop-notebook.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>Zero-server mTLS 1.3 LAN and Tailscale Sync Circle with SHA-256 QR pairing</caption>
+      <image type="source" width="1400" height="1161">https://keithxc.github.io/silexnib/assets/desktop-sync-circle.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>Headless SSH terminal viewer (silex -cli) with Kitty Graphics native pixels and drag-to-copy</caption>
+      <image type="source" width="1600" height="959">https://keithxc.github.io/silexnib/assets/cli-kitty-native.png</image>
+    </screenshot>
+  </screenshots>
+  <url type="homepage">https://keithxc.github.io/silexnib/</url>
+  <url type="bugtracker">https://github.com/keithxc/silexnib/issues</url>
+  <url type="help">https://keithxc.github.io/silexnib/support.html</url>
+  <provides>
+    <binary>silex</binary>
+    <binary>silex-syncd</binary>
+  </provides>
+  <categories>
+    <category>Office</category>
+  </categories>
+  <content_rating type="oars-1.1" />
+  <releases>
+    <release version="1.0.2" date="2026-12-01">
+      <description>
+        <p>Adds headless SSH terminal mode (silex -cli) with GUI mouse drag-to-copy (OSC 52), retro D-Pad navigation, Books folder picker and EPUB TOC, two-layer adaptive graphics, self-contained private-glibc AppImage runtime via sharun, and X11 initial WM_NAME and Linux font sizing polish.</p>
+      </description>
+    </release>
+    <release version="1.0.1" date="2026-11-30" />
+    <release version="1.0.0" date="2026-11-28" />
+  </releases>
+</component>
