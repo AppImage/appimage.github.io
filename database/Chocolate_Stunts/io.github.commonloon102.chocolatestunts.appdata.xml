@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>io.github.commonloon102.chocolatestunts</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <name>Chocolate Stunts</name>
+  <summary>Play and build tracks in the classic Stunts racing game</summary>
+  <developer id="io.github.commonloon102">
+    <name>CommonLoon102</name>
+  </developer>
+  <description>
+    <p>
+      Chocolate Stunts is a modern port of Stunts 1.1, the 1991 racing game.
+      Drive custom cars, build stunt tracks and race against replays.
+      Optional enhancements include widescreen graphics, a higher frame rate
+      and an extended track editor.
+    </p>
+    <p>
+      To play, choose a folder containing your own original Broderbund
+      Stunts 1.1 game files in the launcher.
+    </p>
+  </description>
+  <launchable type="desktop-id">restunts.desktop</launchable>
+  <url type="homepage">https://commonloon102.github.io/restunts-bb11/</url>
+  <url type="bugtracker">https://github.com/CommonLoon102/restunts-bb11/issues</url>
+  <screenshots>
+    <screenshot type="default">
+      <caption>Racing on the default track</caption>
+      <image>https://raw.githubusercontent.com/CommonLoon102/restunts-bb11/main/screenshot.png</image>
+    </screenshot>
+  </screenshots>
+  <content_rating type="oars-1.1"/>
+</component>
