@@ -1,0 +1,20 @@
+{
+  "name": "zumibot",
+  "productName": "ZumiBot",
+  "version": "0.2.1",
+  "private": true,
+  "license": "SEE LICENSE IN ../LICENSE",
+  "description": "Manage Claude Code agents and chat with them",
+  "author": {
+    "name": "Mohammed Al-Juboori",
+    "email": "mohammed.aljuboori@workiom.com"
+  },
+  "homepage": "https://github.com/MhdAljuboori/ZumiBot",
+  "main": "out/main/index.js",
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "sherpa-onnx": "2.0.3"
+  }
+}
