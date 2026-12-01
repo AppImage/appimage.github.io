@@ -1,0 +1,15 @@
+{
+  "name": "zeta-desktop",
+  "version": "1.5.14",
+  "private": true,
+  "packageManager": "npm@12.0.1",
+  "author": "Zeta Contributors",
+  "description": "Zeta desktop shell: Electron 45 hosting the Work Studio and Stats UI from the standalone Zeta kernel, with SSH execution targets (no system browser)",
+  "homepage": "https://linxira-os.github.io/zeta/",
+  "main": "dist/main.js",
+  "allowScripts": {
+    "electron@45.3.0": true,
+    "electron-winstaller@5.4.0": true
+  },
+  "workspaces": []
+}
