@@ -1,0 +1,17 @@
+{
+  "name": "harnesst-desktop",
+  "productName": "Harnesst",
+  "version": "2026.12.6",
+  "description": "Harnesst for macOS, Windows and Linux",
+  "license": "AGPL-3.0-or-later",
+  "private": true,
+  "author": {
+    "name": "Harnesst",
+    "email": "hello@harnesst.app"
+  },
+  "homepage": "https://github.com/jr-k/harnesst",
+  "main": "out/main.js",
+  "dependencies": {
+    "electron-updater": "^6.8.11"
+  }
+}
