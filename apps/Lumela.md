@@ -13,13 +13,13 @@ screenshots:
 
 authors:
   - name: "tw4"
-    url: "https://github.com/tw4"
+    url: "https://github.com/mert-turkoglu"
 
 links:
   - type: GitHub
     url: tw4/lumela
   - type: Download
-    url: https://github.com/tw4/lumela/releases
+    url: https://github.com/mert-turkoglu/lumela/releases
 
 desktop:
   Desktop Entry:
