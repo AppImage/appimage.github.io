@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+    <id>uk.co.connectina.Picondo</id>
+    <name>Picondo</name>
+    <summary>Modern Ham Radio Logging Application</summary>
+    <metadata_license>CC0-1.0</metadata_license>
+    <project_license>LicenseRef-proprietary</project_license>
+
+    <developer id="uk.co.connectina">
+        <name>Connectina</name>
+    </developer>
+
+    <description>
+        <p>
+            Picondo is a modern ham radio logging application designed for amateur radio operators.
+            It supports contest logging, POTA/SOTA activations, DX operations, and digital modes like FT8.
+        </p>
+        <p>Features:</p>
+        <ul>
+            <li>Comprehensive QSO logging with SQLite database</li>
+            <li>Contest support with Cabrillo export</li>
+            <li>POTA and SOTA activation tracking</li>
+            <li>DX cluster integration</li>
+            <li>Digital mode support (FT8, WSJT-X integration)</li>
+            <li>Radio control via hamlib (CAT interface)</li>
+            <li>Modern JavaFX user interface</li>
+        </ul>
+    </description>
+
+    <!-- EULA Reference -->
+    <agreement type="eula" version_id="1.0">
+        <agreement_section>
+            <name>End User Licence Agreement</name>
+            <description>
+                <p>
+                    Picondo is licensed for personal, non-commercial use only.
+                </p>
+                <p>
+                    By installing or using this software, you agree to the terms of the
+                    End User Licence Agreement. See EULA.txt in the installation directory
+                    for full terms.
+                </p>
+            </description>
+        </agreement_section>
+    </agreement>
+
+    <screenshots>
+        <screenshot type="default">
+            <caption>Picondo main QSO logging window</caption>
+            <image>https://www.connectina.co.uk/picondo/screenshots/main-window.png</image>
+        </screenshot>
+        <screenshot>
+            <caption>Live DX Cluster activity</caption>
+            <image>https://www.connectina.co.uk/picondo/screenshots/dx-spots.png</image>
+        </screenshot>
+        <screenshot>
+            <caption>Contest information and setup</caption>
+            <image>https://www.connectina.co.uk/picondo/screenshots/contest-info.png</image>
+        </screenshot>
+        <screenshot>
+            <caption>QSL card settings</caption>
+            <image>https://www.connectina.co.uk/picondo/screenshots/qsl-card.png</image>
+        </screenshot>
+    </screenshots>
+
+    <url type="homepage">https://www.connectina.co.uk/picondo</url>
+
+    <provides>
+        <binary>picondo</binary>
+    </provides>
+
+    <releases>
+        <release version="1.0.13" date="2026-11-28">
+            <description>
+                <p>Updates release</p>
+            </description>
+        </release>
+    </releases>
+
+    <launchable type="desktop-id">uk.co.connectina.Picondo.desktop</launchable>
+
+    <content_rating type="oars-1.1" />
+
+    <categories>
+        <category>Network</category>
+        <category>Utility</category>
+    </categories>
+
+    <keywords>
+        <keyword>ham radio</keyword>
+        <keyword>amateur radio</keyword>
+        <keyword>logging</keyword>
+        <keyword>QSO</keyword>
+        <keyword>contest</keyword>
+        <keyword>POTA</keyword>
+        <keyword>SOTA</keyword>
+        <keyword>FT8</keyword>
+    </keywords>
+</component>
