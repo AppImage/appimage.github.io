@@ -1,0 +1,23 @@
+{
+  "name": "open-game-master-client",
+  "version": "0.33.3",
+  "private": true,
+  "description": "Desktop client for Open Game Master: connect to any server, or play fully offline",
+  "license": "MIT",
+  "author": {
+    "name": "Kaleb Lutterman",
+    "email": "kaleblutterman@gmail.com"
+  },
+  "homepage": "https://opengamemaster.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Lebbitheplow/open-game-master-client.git"
+  },
+  "main": "dist/main/index.js",
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "electron-updater": "^6.8.9"
+  }
+}
