@@ -32,7 +32,7 @@ desktop:
     Terminal: true
     Categories: Utility
     Keywords: qr
-    X-AppImage-Version: 0.12.2
+    X-AppImage-Version: 0.12.3
   AppImageHub:
     X-AppImage-Signature: 'directory ''/home/runner/.gnupg'' created keybox ''/home/runner/.gnupg/pubring.kbx''
       created [don''t know]: invalid packet (ctb=0a) no signature found the signature
@@ -67,7 +67,7 @@ appdata:
   Url:
     homepage: https://qrcode-ai.com/en-US/qr-code-scanner/cli
     bugtracker: https://github.com/qrcode-ai-com/qrcode-barcode-scanner/issues
-    help: https://github.com/qrcode-ai-com/qrcode-barcode-scanner/blob/v0.12.2/docs/api/cli.mdx
+    help: https://github.com/qrcode-ai-com/qrcode-barcode-scanner/blob/v0.12.3/docs/api/cli.mdx
   Launchable:
     desktop-id:
     - qrcode-barcode-scanner.desktop
@@ -75,8 +75,8 @@ appdata:
     binaries:
     - qrscan
   Releases:
-  - version: 0.12.2
-    unix-timestamp: 1795737600
+  - version: 0.12.3
+    unix-timestamp: 1796169600
   ContentRating:
     oars-1.1: {}
 ---
