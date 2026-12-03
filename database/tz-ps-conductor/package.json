@@ -1,0 +1,23 @@
+{
+  "name": "tz-ps-composer-desktop",
+  "productName": "Conductor",
+  "version": "1.0.0-rc.2",
+  "private": true,
+  "license": "Apache-2.0",
+  "type": "module",
+  "main": "dist/main.js",
+  "engines": {
+    "node": ">=22.18 <23 || >=23.6"
+  },
+  "devEngines": {
+    "runtime": {
+      "name": "node",
+      "version": ">=22.18 <23 || >=23.6",
+      "onFail": "error"
+    }
+  },
+  "dependencies": {
+    "electron-updater": "6.8.11"
+  },
+  "userpilotToken": "STG-NX-ae1d0fdc"
+}
