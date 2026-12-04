@@ -23,7 +23,7 @@ links:
 
 desktop:
   Desktop Entry:
-    Categories: 
+    Categories: Development
     Comment: CHAMP - Caddy + HTTP(S) + Adminer + MySQL + PHP
     Exec: champ
     StartupWMClass: champ
@@ -33,9 +33,8 @@ desktop:
     Type: Application
   AppImageHub:
     X-AppImage-Signature: 'directory ''/home/runner/.gnupg'' created keybox ''/home/runner/.gnupg/pubring.kbx''
-      created [don''t know]: invalid packet (ctb=0a) no signature found the signature
-      could not be verified. Please remember that the signature file (.sig or .asc)
-      should be the first file given on the command line.'
+      created Signature made Fri Dec  4 03:32:22 2026 UTC                using RSA key
+      9F0CD464A6855B5763B9618E5DAC2570978125CF Can''t check signature: No public key'
     X-AppImage-Type: 2
     X-AppImage-Architecture: x86_64
     X-AppImage-Libc: host
