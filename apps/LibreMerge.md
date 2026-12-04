@@ -48,7 +48,7 @@ desktop:
     Keywords[fr]: diff
     Keywords[pt_BR]: diff
     StartupWMClass: libremerge
-    X-AppImage-Version: 1.6.0
+    X-AppImage-Version: 1.7.0
   AppImageHub:
     X-AppImage-Signature: 'directory ''/home/runner/.gnupg'' created keybox ''/home/runner/.gnupg/pubring.kbx''
       created [don''t know]: invalid packet (ctb=0a) no signature found the signature
@@ -85,7 +85,7 @@ appdata:
         <li>Folder comparison, 2-way and 3-way, with WinMerge&apos;s compare methods, file filters, View filters, copy and delete</li>
         <li>Archive comparison: zip, 7z and tar archives open as folders</li>
         <li>CSV and TSV tables compared cell by cell, and images compared pixel by pixel</li>
-        <li>Syntax highlighting for 47 languages, light and dark themes</li>
+        <li>Syntax highlighting for 48 languages, light and dark themes</li>
         <li>Works as git&apos;s merge and diff tool</li>
       </ul>
   ProjectLicense: GPL-3.0-or-later
@@ -129,6 +129,8 @@ appdata:
       url: https://raw.githubusercontent.com/iagodpassos/libremerge/main/docs/screenshots/linux-debian.png
       lang: C
   Releases:
+  - version: 1.7.0
+    unix-timestamp: 1796342400
   - version: 1.6.0
     unix-timestamp: 1795737600
   - version: 1.5.0

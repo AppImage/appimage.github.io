@@ -31,7 +31,7 @@
       <li>Folder comparison, 2-way and 3-way, with WinMerge's compare methods, file filters, View filters, copy and delete</li>
       <li>Archive comparison: zip, 7z and tar archives open as folders</li>
       <li>CSV and TSV tables compared cell by cell, and images compared pixel by pixel</li>
-      <li>Syntax highlighting for 47 languages, light and dark themes</li>
+      <li>Syntax highlighting for 48 languages, light and dark themes</li>
       <li>Works as git's merge and diff tool</li>
     </ul>
   </description>
@@ -72,6 +72,9 @@
   <content_rating type="oars-1.1"/>
 
   <releases>
+    <release version="1.7.0" date="2026-12-04">
+      <url type="details">https://github.com/iagodpassos/libremerge/releases/tag/v1.7.0</url>
+    </release>
     <release version="1.6.0" date="2026-11-27">
       <url type="details">https://github.com/iagodpassos/libremerge/releases/tag/v1.6.0</url>
     </release>
