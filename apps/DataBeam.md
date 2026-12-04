@@ -23,8 +23,8 @@ links:
 
 desktop:
   Desktop Entry:
-    Categories: Office
-    Comment: GUI wrapper for croc and sendme
+    Categories: Utility
+    Comment: GUI wrapper for croc and sendme: File transfer app, resume interrupted transfers
     Exec: databeam
     Icon: databeam
     Name: DataBeam
