@@ -1,0 +1,25 @@
+[Desktop Entry]
+Name=Zalos
+Comment=Lightweight native Qt6 (C++/QML) client for Zalo on Linux
+Comment[vi]=Ứng dụng Zalo Desktop native hiệu năng cao, siêu nhẹ (C++/Qt6) cho Linux
+Exec=zalos %u
+Icon=zalos
+Terminal=false
+Type=Application
+Categories=Network;InstantMessaging;Chat;
+Keywords=zalo;chat;messaging;e2ee;linux;
+StartupWMClass=zalos
+MimeType=x-scheme-handler/zalo;
+X-GNOME-UsesNotifications=true
+
+
+[AppImageHub]
+X-AppImage-UpdateInformation=gh-releases-zsync|cpfriend1721994|zalos|latest|Zalos-*-x86_64.AppImage.zsync
+X-AppImage-Signature=directory '/home/runner/.gnupg' created keybox '/home/runner/.gnupg/pubring.kbx' created [don't know]: invalid packet (ctb=0a) no signature found the signature could not be verified. Please remember that the signature file (.sig or .asc) should be the first file given on the command line. 
+X-AppImage-Type=2
+X-AppImage-Architecture=x86_64
+X-AppImage-Libc=host
+X-AppImage-Runtime=static
+X-AppImage-Self-Contained=false
+X-AppImage-Glibc-Required=GLIBC_2.35
+X-AppImage-Payload-License=MIT
