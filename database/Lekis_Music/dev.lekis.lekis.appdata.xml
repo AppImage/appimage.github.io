@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>dev.lekis.lekis</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>MPL-2.0</project_license>
+  <name>Lekis Music</name>
+  <name xml:lang="zh-CN">月兔音乐</name>
+  <summary>Hi-Fi music player for local libraries and media servers</summary>
+  <summary xml:lang="zh-CN">本地与媒体服务器高解析音乐播放器</summary>
+  <description>
+    <p>Lekis Music is a cross-platform music player with a Rust audio core for local libraries, SMB/WebDAV/SFTP/NFS shares, and OpenSubsonic/Jellyfin/Emby/Plex media servers.</p>
+  </description>
+  <launchable type="desktop-id">dev.lekis.lekis.desktop</launchable>
+  <url type="homepage">https://github.com/aoxzh/lekis-music</url>
+  <developer_name>aoxzh</developer_name>
+  <provides>
+    <binary>lekis</binary>
+  </provides>
+  <releases>
+    <release version="0.8.12" date="2026-12-04"/>
+  </releases>
+  <content_rating type="oars-1.1"/>
+</component>
