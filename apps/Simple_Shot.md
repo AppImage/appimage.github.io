@@ -7,9 +7,8 @@ license: "MIT"
 
 icons:
   - Simple_Shot/icons/128x128/simple-shot.png
-
 screenshots:
-  - Simple_Shot/screenshot.png
+- https://raw.githubusercontent.com/prybytkow/simple-shot/main/screenshots/annotate.png
 
 authors:
   - name: "prybytkow"
@@ -29,7 +28,7 @@ desktop:
     Type: Application
     Icon: simple-shot
     StartupWMClass: simple-shot
-    X-AppImage-Version: 1.0.8
+    X-AppImage-Version: 1.0.11
     Comment: Simple Shot — screen capture, upload, and product photos for PrestaShop,
       OpenCart, and WooCommerce
     Categories: Graphics
@@ -47,5 +46,5 @@ desktop:
     X-AppImage-Glibc-Required: GLIBC_2.34
     X-AppImage-Payload-License: MIT
 
-electron: {"name":"simple-shot","version":"1.0.8","main":"dist/main/main.js","desktopName":"simple-shot","dependencies":{"@aws-sdk/client-s3":"^3.1143.0","@aws-sdk/s3-request-presigner":"^3.1143.0","basic-ftp":"^6.2.1","electron-updater":"^6.8.11","koffi":"^3.3.2","sharp":"^0.35.5","ssh2-sftp-client":"^12.1.1"},"author":{"name":"Aliaksei Prybytkou","email":"prybytkow@gmail.com","url":"https://prybytkow.ru"},"license":"MIT","description":"Simple Shot — screen capture, upload, and product photos for PrestaShop, OpenCart, and WooCommerce"}
+electron: {"name":"simple-shot","version":"1.0.11","main":"dist/main/main.js","desktopName":"simple-shot","dependencies":{"@aws-sdk/client-s3":"^3.1143.0","@aws-sdk/s3-request-presigner":"^3.1143.0","basic-ftp":"^6.2.1","electron-updater":"^6.8.11","koffi":"^3.3.2","sharp":"^0.35.5","ssh2-sftp-client":"^12.1.1"},"author":{"name":"Aliaksei Prybytkou","email":"prybytkow@gmail.com","url":"https://prybytkow.ru"},"license":"MIT","description":"Simple Shot — screen capture, upload, and product photos for PrestaShop, OpenCart, and WooCommerce"}
 ---
