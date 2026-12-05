@@ -3,12 +3,12 @@ layout: app
 
 permalink: /Fugue/
 description: "Node-based workflows for local AI"
+license: "MIT"
 
 icons:
   - Fugue/icons/scalable/fugue.svg
-
 screenshots:
-  - Fugue/screenshot.png
+- https://raw.githubusercontent.com/bmaltais/fugue/main/docs/images/hero.png
 
 authors:
   - name: "bmaltais"
@@ -43,4 +43,38 @@ desktop:
     X-AppImage-Runtime: static
     X-AppImage-Self-Contained: false
     X-AppImage-Glibc-Required: GLIBC_2.35
+
+appdata:
+  Type: desktop-application
+  ID: io.github.bmaltais.fugue
+  Name:
+    C: Fugue
+  Summary:
+    C: Node-based workflows for local AI
+  Description:
+    C: >-
+      <p>Fugue is a node-based app for AI workflows on Linux. You wire steps together (a prompt, a picture, an edit, a clip,
+      a song) into a graph and run it.</p>
+  
+      <p>It runs on your own computer by default, and nothing leaves it unless you say yes, once per service. When a model needs
+      more than your GPU, the same workflow can run some or all of its nodes on another machine of yours or on a GPU you rent.</p>
+  DeveloperName:
+    C: Bernard Maltais
+  ProjectLicense: MIT
+  Url:
+    homepage: https://github.com/bmaltais/fugue
+    bugtracker: https://github.com/bmaltais/fugue/issues
+  Launchable:
+    desktop-id:
+    - fugue.desktop
+  Screenshots:
+  - default: true
+    caption:
+      C: A text-to-image workflow on the canvas
+    thumbnails: []
+    source-image:
+      url: https://raw.githubusercontent.com/bmaltais/fugue/main/docs/images/hero.png
+      lang: C
+  ContentRating:
+    oars-1.1: {}
 ---
