@@ -1,0 +1,11 @@
+{
+  "name": "git-city",
+  "version": "0.9.2",
+  "description": "Watch your git repository come alive as a 3D city",
+  "main": "./out/main/index.js",
+  "author": "maximalcode",
+  "license": "MIT",
+  "dependencies": {
+    "simple-git": "^3.27.0"
+  }
+}
