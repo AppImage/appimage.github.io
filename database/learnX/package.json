@@ -1,0 +1,21 @@
+{
+  "name": "learnx-electron",
+  "productName": "learnX",
+  "version": "19.1.0",
+  "private": true,
+  "description": "learnX",
+  "author": {
+    "name": "Rui Ying",
+    "email": "learnX@ruiying.io"
+  },
+  "license": "MIT",
+  "type": "module",
+  "main": "main.ts",
+  "dependencies": {
+    "electron-updater": "6.8.11"
+  },
+  "buildNumber": "4564",
+  "updateUrl": "https://mirrors.tuna.tsinghua.edu.cn/github-release/robertying/learnX/LatestRelease/",
+  "desktopName": "learnx.desktop",
+  "homepage": "https://github.com/robertying/learnX"
+}
