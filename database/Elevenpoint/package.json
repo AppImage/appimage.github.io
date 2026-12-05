@@ -1,0 +1,14 @@
+{
+  "name": "@elevenpoint/desktop",
+  "productName": "Elevenpoint",
+  "desktopName": "elevenpoint.desktop",
+  "homepage": "https://elevenpoint.app",
+  "version": "0.1.10",
+  "private": true,
+  "description": "Elevenpoint desktop app",
+  "main": "./out/main/index.js",
+  "author": "portseif",
+  "dependencies": {
+    "@elevenpoint/engine": "workspace:*"
+  }
+}
