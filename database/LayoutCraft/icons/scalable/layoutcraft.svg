@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="512" height="512" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="linear-gradient-1" x1="52" y1="256" x2="460" y2="256" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#286cb3"/>
+      <stop offset="0.3333" stop-color="#2e64ae"/>
+      <stop offset="0.6667" stop-color="#335da8"/>
+      <stop offset="1" stop-color="#3955a3"/>
+    </linearGradient>
+  </defs>
+  <title>layoutcraft-v2.svg</title>
+  <g id="Layer_1" data-name="Layer 1">
+    <path d="M275.116 31.057 L440.938 126.974 C452.735 133.798 460 146.393 460 160.021 L460 351.979 C460 365.607 452.735 378.202 440.938 385.026 L275.116 480.943 C263.29 487.783 248.71 487.783 236.884 480.943 L71.062 385.026 C59.265 378.202 52 365.607 52 351.979 L52 160.021 C52 146.393 59.265 133.798 71.062 126.974 L236.884 31.057 C248.71 24.217 263.29 24.217 275.116 31.057 Z" fill="url(#linear-gradient-1)"/>
+  </g>
+  <g id="Items">
+    <path d="M202 340.358 L376 340.358 L376 252.358 M202 340.358 L202 164.358 L240 164.358" fill="none" stroke="#afc0f0" stroke-width="28" stroke-linejoin="round"/>
+    <path d="M162 398.358 L242 398.358 C251.941 398.358 260 390.299 260 380.358 L260 300.358 C260 290.417 251.941 282.358 242 282.358 L162 282.358 C152.059 282.358 144 290.417 144 300.358 L144 380.358 C144 390.299 152.059 398.358 162 398.358 Z" fill="#ffffff"/>
+    <circle cx="376" cy="238.358" r="58" fill="#ffffff"/>
+    <polygon points="203,248 277,174 203,100 129,174" fill="#ffffff"/>
+  </g>
+</svg>
