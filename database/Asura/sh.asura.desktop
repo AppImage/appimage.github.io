@@ -1,12 +1,17 @@
 [Desktop Entry]
 Type=Application
 Name=Asura
-X-AppImage-Version=0.1.114
-Comment=Asura 0.1.114
+GenericName=Terminal workspace
+X-AppImage-Version=0.1.115
+Comment=Terminal workspace with an AI agent, browser, and developer tools
 Icon=sh.asura
 Exec=Asura
-StartupWMClass=sh.asura
+Terminal=false
 Categories=Development;TerminalEmulator;
+Keywords=terminal;ssh;docker;kubernetes;database;git;files;agent;
+StartupNotify=true
+StartupWMClass=Asura
+
 [AppImageHub]
 # Dear upstream developer, please include update information in your AppImage
 # (e.g., with appimagetool -u) so that users can easily update the AppImage
@@ -16,5 +21,5 @@ X-AppImage-Architecture=x86_64
 X-AppImage-Libc=host
 X-AppImage-Runtime=static
 X-AppImage-Self-Contained=false
-X-AppImage-Glibc-Required=GLIBC_2.38
+X-AppImage-Glibc-Required=GLIBC_2.35
 X-AppImage-Payload-License=MIT
