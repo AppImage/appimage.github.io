@@ -405,6 +405,21 @@ export WEBKIT_DISABLE_DMABUF_RENDERER=1 # WebKitGTK 2.40+ (the DMABUF/EGL render
 export WEBKIT_DISABLE_COMPOSITING_MODE=1 # older WebKitGTK (accelerated compositing)
 sudo sysctl kernel.unprivileged_userns_clone=1 # https://github.com/AppImage/appimage.github.io/pull/1564#issuecomment-491591127 https://github.com/electron/electron/issues/17972
 
+# Is there a visible window with a name? xdotool's --name reads only WM_NAME. Qt
+# writes a window's raw title there, which is empty if the application does not
+# set one (Tiled with nothing open: "No Open Files", only the application's
+# display name "Tiled" is shown, which is _NET_WM_NAME), so such a window is found
+# by its _NET_WM_NAME. (xwininfo, used below, shows _NET_WM_NAME already.)
+# GTK tray icons and WebKit create unmapped helper windows: not counted.
+has_window() {
+  local W
+  timeout 5 xdotool search --onlyvisible --name '.' >/dev/null 2>&1 && return 0
+  for W in $(timeout 5 xdotool search --onlyvisible --class '.' 2>/dev/null) ; do
+    timeout 5 xprop -id "$W" _NET_WM_NAME 2>/dev/null | grep -q '= "[^"]' && return 0
+  done
+  return 1
+}
+
 # reset does not work here
 if [ x"$TERMINAL" == xfalse ] ; then
   firejail --quiet --noprofile --net=none --appimage ./"$FILENAME" &
@@ -418,7 +433,7 @@ sleep 10
 for WAIT in $(seq 1 20) ; do
   kill -0 $APID 2>/dev/null || break
   # GTK tray icons and WebKit create unmapped helper windows; those are not content.
-  timeout 5 xdotool search --onlyvisible --name '.' >/dev/null 2>&1 && break
+  has_window && break
   sleep 1
 done
 [ "$WAIT" -gt 1 ] && sleep 2 # A window just appeared; let it finish drawing
@@ -426,7 +441,7 @@ done
 NO_WINDOW=""
 if ! kill -0 $APID 2>/dev/null ; then
   NO_WINDOW="ERROR: The application exited within $((10 + WAIT)) seconds instead of showing a window"
-elif ! timeout 5 xdotool search --onlyvisible --name '.' >/dev/null 2>&1 ; then
+elif ! has_window ; then
   NO_WINDOW="ERROR: Could not find a single window on screen :-("
 fi
 

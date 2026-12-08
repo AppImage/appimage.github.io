@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- AppStream metadata shipped in the AppImage. Catalogs such as AppImageHub
+     show the screenshot below instead of photographing the window themselves.
+     Check with: appstreamcli validate src-tauri/linux/com.smooveemaan.ftpeach.appdata.xml -->
+<component type="desktop-application">
+  <id>com.smooveemaan.ftpeach</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>Apache-2.0</project_license>
+  <name>FTPeach</name>
+  <summary>FTP, FTPS, SFTP and WebDAV file transfer client</summary>
+  <description>
+    <p>FTPeach is a lightweight desktop file transfer client supporting FTP, FTPS, SFTP, and WebDAV across Windows, macOS, and Linux.</p>
+  </description>
+  <developer_name>Leonid Lozovskii</developer_name>
+  <launchable type="desktop-id">FTPeach.desktop</launchable>
+  <url type="homepage">https://ftpeach.com</url>
+  <url type="bugtracker">https://github.com/Smooveemaan/FTPeach/issues</url>
+  <screenshots>
+    <screenshot type="default">
+      <caption>Local and remote file panes, connection tabs and the transfer queue</caption>
+      <image>https://ftpeach.com/ftpeach-dark.png</image>
+    </screenshot>
+  </screenshots>
+  <content_rating type="oars-1.1"/>
+</component>

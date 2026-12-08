@@ -15,8 +15,8 @@
   <description>
     <p>
       schneidi is a fast, light video editor. It starts in under a second, plays a demanding 1080p60 project smoothly
-      on four CPU cores and runs even on a Raspberry Pi. It has four pages for the steps of an edit – Media, Edit,
-      Color and Deliver – and an AI assistant can edit together with you, live in the project you have open.
+      on four CPU cores and runs even on a Raspberry Pi. It has pages for the steps of an edit – Media, Edit,
+      Compositing, Color, Studio, Direct and Deliver – and an AI assistant can edit together with you, live in the project you have open.
     </p>
     <p>
       Tell the AI chat next to the timeline what you want (Claude, an OpenAI-compatible service or a local model
@@ -103,15 +103,69 @@
   <supports>
     <control>pointing</control>
     <control>keyboard</control>
+    <control>touch</control>
   </supports>
   <requires>
     <display_length compare="ge">1024</display_length>
   </requires>
 
   <releases>
+    <release version="0.28.0" date="2026-12-08">
+      <description>
+        <p>Export: every audio track as a stream of its own next to the mix, HDR footage stays HDR in a 10-bit export,
+        a size limit that fits on the first try with the graphics card too, proxies made by the graphics card, and an
+        export check that fixes gaps, subtitles past the end and loud music with one click; speak to the AI chat instead
+        of typing; copy and paste subtitles with a style per cue; automation Latch; the mouse side buttons go back and
+        forward; optional downloads (face detection, person cutout) install again.</p>
+      </description>
+      <url type="details">https://github.com/OnkelTheorie/schneidi/releases/tag/v0.28.0</url>
+    </release>
+    <release version="0.27.0" date="2026-12-01">
+      <description>
+        <p>Essentials: group clips, detect scenes with one click, chapter marks in the export, collect a project with
+        its media, a slideshow from photos, smart bins and a credits roll; Ctrl+K searches every command and setting;
+        a multicam conversation cut to whoever speaks; subtitles translated and dubbed; a whole AI chat with a local
+        model; green screen spill only near the edge, outline and light wrap nodes; voice-over on Windows takes every
+        microphone.</p>
+      </description>
+      <url type="details">https://github.com/OnkelTheorie/schneidi/releases/tag/v0.27.0</url>
+    </release>
+    <release version="0.26.1" date="2026-11-26">
+      <description>
+        <p>The hardware encoder check at start no longer keeps a processor core busy on computers without an Intel
+        graphics chip; the play button stays in the middle of the phone layout with every font.</p>
+      </description>
+      <url type="details">https://github.com/OnkelTheorie/schneidi/releases/tag/v0.26.1</url>
+    </release>
+    <release version="0.26.0" date="2026-11-26">
+      <description>
+        <p>Touch Update: finger input on touch screens and tablets (pinch to zoom the timeline, long press for the
+        context menu, drag and drop by finger) and phone and tablet layouts, with an Android app as a prototype built
+        from source; shorts without dead footage, where laughter and loud voices in the voice chat count as moments and
+        are mixed in; a caption track per speaker, checked by a second speech model; a word list for speech
+        recognition; render to a file size; a much smaller MCP tool list for AI clients; sound while scrubbing; an
+        optional magnetic main track; a Timeline settings tab with the wheel, zoom, scrolling, playhead and snapping
+        behaviours known from other editors; speech recognition with an accurate, a fast and an optional very fast
+        model; shorter subtitles for vertical videos; Find Missing Media at any time; search in Media Storage and the
+        Media Pool; language and design change without a restart; interlaced footage deinterlaced the same way in
+        preview and export; about 145 defects fixed after a review of the whole source code.</p>
+      </description>
+      <url type="details">https://github.com/OnkelTheorie/schneidi/releases/tag/v0.26.0</url>
+    </release>
+    <release version="0.25.0" date="2026-11-21">
+      <description>
+        <p>Direct Update: a Direct page that turns clips into a cut by recipe – a short (up to three variants), a
+        highlight video, a talk without pauses, a filled template or a rough cut from a script – with suggestions and a
+        reason for each, applied as one undo step and without any chat AI; background music of its own (hype, lo-fi,
+        epic, funk) with a known beat grid that sits under the program sound; pauses cut where every microphone is
+        quiet; a timeline overview strip; background analyses that can be canceled; a faster s264; a start page
+        setting.</p>
+      </description>
+      <url type="details">https://github.com/OnkelTheorie/schneidi/releases/tag/v0.25.0</url>
+    </release>
     <release version="0.24.0" date="2026-11-18">
       <description>
-        <p>Color: curves (master, RGB, hue and luma curves), a qualifier that grades only the colors it picks,
+        <p>Color Update 2: curves (master, RGB, hue and luma curves), a qualifier that grades only the colors it picks,
         master wheels and a stills gallery with a before/after wipe; HDR phone footage (HLG/PQ) is shown and exported as
         SDR without a setting; 10-bit export for H.265 and AV1; s264, an own experimental H.264 encoder (x264 stays the default);
         fixes for AI editing.</p>
@@ -120,7 +174,7 @@
     </release>
     <release version="0.23.0" date="2026-11-15">
       <description>
-        <p>Studio: a page for sound with large waveforms, a mixer column with EQ and compressor curves per track and
+        <p>Studio Update: a page for sound with large waveforms, a mixer column with EQ and compressor curves per track and
         one-click tools (clean a voice, duck the music, loudness to a target, recording, effect sounds); track volume
         and pan automation with a write mode; 5.1/7.1 surround with channel routing, a surround panner, meters per
         speaker and AC-3 export; markers, notes and story sections follow ripple edits.</p>

@@ -9,7 +9,7 @@ Categories=Utility;
 StartupWMClass=FTPeach
 StartupNotify=false
 X-GNOME-UsesNotifications=true
-X-AppImage-Version=0.8.0
+X-AppImage-Version=0.8.1
 
 [AppImageHub]
 # Dear upstream developer, please include update information in your AppImage
