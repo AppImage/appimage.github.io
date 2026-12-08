@@ -150,7 +150,11 @@ GitHub Pages (Jekyll) from this repository.
    (`code/repo-url-for-entry.sh --shortens`: `https://github.com/o/r/releases` or
    `.../releases/download/...` to `https://github.com/o/r`); even a change within
    the same owner may be a different project that shares the file name (#8569).
-   `merge-labeled.yml` applies the same rule. A merge with the
+   `merge-labeled.yml` (nightly, see "Nightly run") merges every open PR with `screenshot-ok` and
+   no `error-*` label and none of `needs-maintainer`, `manual-check-needed`,
+   `do-not-merge`, `opt-out`, `not-upstream`, `repackaged`, `suspicious-stars`,
+   `invalid`, `wontfix` (other labels such as `auto-discovered` do not matter),
+   with the first-line rule above. A merge with the
    workflow's token does not trigger push workflows, so it starts `test.yml`
    by `workflow_dispatch` with the merge commit (input `commit`), which writes
    `database/` as a push would. Re-test PRs (branch `retest/*` in this
@@ -224,7 +228,12 @@ GitHub Pages (Jekyll) from this repository.
    release, `entry-unavailable` issues), and the automation (whether
    `SCREENSHOT_UPLOAD_TOKEN` works and when it expires, last runs). It sets the
    `needs-maintainer` label exactly on the PRs blocked on a maintainer (and removes
-   it elsewhere), so that they can be found among the thousands handled by bots.
+   it elsewhere), so that they can be found among the thousands handled by bots:
+   `manual-check-needed` ones, auto-discovered ones that passed but carry `not-upstream`,
+   `repackaged` or `suspicious-stars`, and contributors' PRs that passed more than a day
+   ago and are still open (the nightly merge left them). `needs-maintainer` keeps
+   `merge-labeled.yml` from merging a PR, so it must not be set on PRs that the nightly
+   run would merge.
 
 4. `.github/workflows/ping-authors.yml` (monthly `schedule`, a real run, and
    `workflow_dispatch` with `dry_run` (default true), `max_issues`
