@@ -1,0 +1,18 @@
+{
+  "name": "stow-desktop",
+  "productName": "Stow",
+  "version": "1.1.1",
+  "description": "Stow USB-C desktop companion for offline, zero-staging smart-compressed Android phone backup and restore.",
+  "homepage": "https://github.com/the-geeky-couldron/stow",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/the-geeky-couldron/stow.git"
+  },
+  "main": "src/main.js",
+  "author": "The Geeky Couldron <noreply@github.com>",
+  "license": "MIT",
+  "dependencies": {
+    "yauzl": "^3.2.0",
+    "yazl": "^3.3.1"
+  }
+}
