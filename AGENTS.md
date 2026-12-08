@@ -508,6 +508,10 @@ GitHub Pages (Jekyll) from this repository.
   without a label (warnings, remarks) never start it.
 - The test runs **without network** (`firejail --net=none`); many applications
   show "update check failed" and similar. That is why soft error words only warn.
+- A window counts as shown if `xdotool search --onlyvisible --name '.'` finds it (that reads
+  `WM_NAME`, which Qt leaves empty when the application sets no title: Tiled with nothing
+  open) or a visible window with a class has a `_NET_WM_NAME` (`has_window()` in
+  `worker.sh`); unmapped helper windows (GTK tray icons, WebKit) never count.
 - Terminal applications (`Terminal=true`) run with `--help` in xterm; screenshot
   checks only warn for them.
 - Thresholds in `code/check-screenshot.sh` were calibrated on the ~1500
