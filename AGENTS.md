@@ -58,7 +58,9 @@ GitHub Pages (Jekyll) from this repository.
      firejail directly (`firejail --appimage` would mount the sidecar's stub);
      runs `code/appdir-lint.sh` (vendored from
      AppImage/AppImages with fixes: errors are reported instead of ending the
-     script under `set -e`, the excludelist check works with several matches; the
+     script under `set -e`, the excludelist check works with several matches, a
+     key that the runner's older `desktop-file-validate` does not know, such as
+     `SingleMainWindow` of the Desktop Entry Specification 1.5, only warns; the
      `excludelist` itself is still downloaded from there), finds the icon;
    - `code/check-libc.sh`: does it need a compatible C library on the host?
      (`X-AppImage-Libc=none|bundled|host`, `X-AppImage-Runtime`,
