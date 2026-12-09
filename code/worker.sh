@@ -239,7 +239,7 @@ if [ x"$TYPE" == x2 ] ; then
   PAYLOAD_KIND=$(bash "$(dirname "$0")/payload-kind.sh" "$FILENAME" "$(TARGET_APPIMAGE="$FILENAME" ./runtime-fuse2-x86_64 --appimage-offset 2>/dev/null)")
   echo "File system: $PAYLOAD_KIND"
   if [ x"$PAYLOAD_KIND" == xdwarfs ] ; then
-    echo "ERROR: Could not mount the AppImage: it has a DwarFS file system without a SquashFS metadata sidecar, so its desktop file and icon cannot be read by tools that only know SquashFS. Build it with appimagetool 0.6.0 or later and SQUASHFS_METADATA_SIDECAR=1 (the default of quick-sharun), which puts the desktop file and the icon in front of the DwarFS image"
+    echo "ERROR: Could not mount the AppImage: it has a DwarFS file system without a SquashFS metadata sidecar, so its desktop file and icon cannot be read by tools that only know SquashFS."
     exit 1
   fi
   [ x"$PAYLOAD_KIND" == xdwarfs-sidecar ] && DWARFS=true
