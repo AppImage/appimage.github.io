@@ -53,8 +53,10 @@ GitHub Pages (Jekyll) from this repository.
      `.DirIcon`, the desktop file and a stub `AppRun`, then a DwarFS part with the
      application. The SquashFS part must hold the desktop file and the icon; the
      separate runtime mounts it, and a pinned uruntime
-     (`uruntime-appimage-lite-x86_64`, by checksum, `code/fetch-deps.sh`) extracts
-     the DwarFS part to `dwarfs/AppDir` with `TARGET_APPIMAGE`, which then serves
+     (`uruntime-appimage-lite-x86_64` v0.8.5, from this repository's `deps` release,
+     by checksum, `code/fetch-deps.sh`) extracts the DwarFS part to `dwarfs/AppDir`
+     with `TARGET_APPIMAGE`, inside firejail (no network, only `dwarfs/` writable;
+     so firejail is installed before the AppImage is mounted), which then serves
      as the AppDir and is started in firejail directly (`firejail --appimage`
      would mount the SquashFS part with its stub);
      runs `code/appdir-lint.sh` (vendored from

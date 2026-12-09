@@ -224,6 +224,26 @@ export EXCLUDELIST=$PWD/excludelist
 
 set -x
 
+# "Install" Firejail (here already: it also sandboxes the extraction of hybrid AppImages)
+# The simplest and most straightforward way to get the most recent version
+# of Firejail running on a less than recent OS; don't do this at home kids
+mkdir -p firejail
+# The downloads are normally provided by code/fetch-deps.sh
+if ! ls musl-1*.apk >/dev/null 2>&1 ; then
+  FILE=$(wget -q "http://dl-cdn.alpinelinux.org/alpine/v3.13/main/x86_64/" -O - | grep musl-1 | head -n 1 | cut -d '"' -f 2)
+  wget -c -q "http://dl-cdn.alpinelinux.org/alpine/v3.13/main/x86_64/$FILE"
+fi
+# https://github.com/AppImage/appimage.github.io/issues/3229#issuecomment-1694325639
+[ -s alpine-firejail-git20230825.tar.gz ] || wget -c -q "https://github.com/AppImage/appimage.github.io/releases/download/deps/alpine-firejail-git20230825.tar.gz"
+sudo tar xf alpine-firejail-git20230825.tar.gz
+sudo tar xf musl-*.apk -C ./firejail/ 2>/dev/null
+sudo tar xf firejail-0*.apk -C ./firejail/ 2>/dev/null
+sudo cp -Rf ./firejail/etc/* /etc/
+sudo cp -Rf ./firejail/lib/* /lib/
+sudo cp -Rf ./firejail/usr/* /usr/
+echo "Setting firejail permissions"
+sudo chown root:root /usr/bin/firejail ; sudo chmod u+s /usr/bin/firejail # suid
+
 # If we have a type 2 AppImage, then mount it using appimagetool (not using itself for security reasons)
 HYBRID=false
 SQUASHFS_PART=""
@@ -270,14 +290,19 @@ if [ x"$TYPE" == x2 ] ; then
       exit 1
     fi
     if [ ! -e uruntime-appimage-lite-x86_64 ] ; then # Normally provided by code/fetch-deps.sh
-      wget -c -q https://github.com/VHSgunzo/uruntime/releases/download/v0.8.5/uruntime-appimage-lite-x86_64
+      wget -c -q https://github.com/AppImage/appimage.github.io/releases/download/deps/uruntime-appimage-lite-x86_64
       echo "42c3cbfd74312fc3958968c2a87800f1ff6350fbb771802988227fd844d8fe2e  uruntime-appimage-lite-x86_64" | sha256sum -c -
       chmod +x uruntime-appimage-lite-x86_64
     fi
     # The whole application: extract the DwarFS part (uruntime skips the SquashFS
-    # part) into dwarfs/AppDir; the SquashFS part stays mounted until the end
+    # part) into dwarfs/AppDir; the SquashFS part stays mounted until the end.
+    # In firejail: no network, no token, only dwarfs/ writable, a private /tmp
+    WORKDIR="$PWD"
     rm -rf dwarfs ; mkdir dwarfs
-    if ! ( cd dwarfs && TARGET_APPIMAGE="$(readlink -f "../$FILENAME")" timeout 300 ../uruntime-appimage-lite-x86_64 --appimage-extract > ../uruntime-extract.log 2>&1 ) || [ ! -e dwarfs/AppDir/AppRun ] ; then
+    if ! ( cd dwarfs && timeout 300 firejail --quiet --noprofile --net=none --rmenv=GH_TOKEN --private-tmp \
+        --read-only="$HOME" --read-only="$WORKDIR" --read-write="$WORKDIR/dwarfs" \
+        --env=TARGET_APPIMAGE="$WORKDIR/$FILENAME" "$WORKDIR/uruntime-appimage-lite-x86_64" --appimage-extract > ../uruntime-extract.log 2>&1 ) \
+        || [ ! -e dwarfs/AppDir/AppRun ] ; then
       tail -n 20 uruntime-extract.log
       echo "ERROR: Could not mount the AppImage: extracting the DwarFS part of this hybrid SquashFS/DwarFS AppImage failed"
       exit 1
@@ -397,25 +422,6 @@ TERMINAL=false
 grep -r Terminal=true "${APPDIR}"/*.desktop && TERMINAL=true
 echo "TERMINAL: $TERMINAL"
 
-# "Install" Firejail
-# The simplest and most straightforward way to get the most recent version
-# of Firejail running on a less than recent OS; don't do this at home kids
-mkdir -p firejail
-# The downloads are normally provided by code/fetch-deps.sh
-if ! ls musl-1*.apk >/dev/null 2>&1 ; then
-  FILE=$(wget -q "http://dl-cdn.alpinelinux.org/alpine/v3.13/main/x86_64/" -O - | grep musl-1 | head -n 1 | cut -d '"' -f 2)
-  wget -c -q "http://dl-cdn.alpinelinux.org/alpine/v3.13/main/x86_64/$FILE"
-fi
-# https://github.com/AppImage/appimage.github.io/issues/3229#issuecomment-1694325639
-[ -s alpine-firejail-git20230825.tar.gz ] || wget -c -q "https://github.com/AppImage/appimage.github.io/releases/download/deps/alpine-firejail-git20230825.tar.gz"
-sudo tar xf alpine-firejail-git20230825.tar.gz
-sudo tar xf musl-*.apk -C ./firejail/ 2>/dev/null
-sudo tar xf firejail-0*.apk -C ./firejail/ 2>/dev/null
-sudo cp -Rf ./firejail/etc/* /etc/
-sudo cp -Rf ./firejail/lib/* /lib/
-sudo cp -Rf ./firejail/usr/* /usr/
-echo "Setting firejail permissions"
-sudo chown root:root /usr/bin/firejail ; sudo chmod u+s /usr/bin/firejail # suid
 
 echo ""
 echo "==========================================="

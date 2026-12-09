@@ -16,9 +16,9 @@ get() { # get URL [FILENAME]
 
 get https://raw.githubusercontent.com/AppImage/AppImages/master/excludelist
 get https://github.com/AppImage/appimage.github.io/releases/download/deps/runtime-fuse2-x86_64
-# uruntime (https://github.com/VHSgunzo/uruntime), mount/extract-only variant: extracts
-# the DwarFS part of hybrid SquashFS/DwarFS AppImages; pinned, also by its checksum (it is not from this repository)
-get https://github.com/VHSgunzo/uruntime/releases/download/v0.8.5/uruntime-appimage-lite-x86_64
+# uruntime v0.8.5 (https://github.com/VHSgunzo/uruntime), mount/extract-only variant:
+# extracts the DwarFS part of hybrid SquashFS/DwarFS AppImages; also pinned by its checksum
+get https://github.com/AppImage/appimage.github.io/releases/download/deps/uruntime-appimage-lite-x86_64
 echo "42c3cbfd74312fc3958968c2a87800f1ff6350fbb771802988227fd844d8fe2e  uruntime-appimage-lite-x86_64" | sha256sum -c -
 get https://github.com/AppImage/appimage.github.io/releases/download/deps/alpine-firejail-git20230825.tar.gz
 get https://github.com/AppImage/appimage.github.io/releases/download/deps/appstreamcli-x86_64.AppImage
