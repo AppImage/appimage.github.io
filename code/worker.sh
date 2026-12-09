@@ -27,6 +27,7 @@ cleanup() {
   kill -9 $PIDS 2>/dev/null
   killall -9 icewm 2>/dev/null
   if [ -n "$APPDIR" ] ; then fusermount -u -z "$APPDIR" 2>/dev/null ; fi
+  if [ -n "$SIDECAR" ] ; then fusermount -u -z "$SIDECAR" 2>/dev/null ; fi
   [ x"$TYPE" == x1 ] && sudo umount -l /mnt 2>/dev/null
   exit $RC
 }
@@ -224,11 +225,24 @@ export EXCLUDELIST=$PWD/excludelist
 set -x
 
 # If we have a type 2 AppImage, then mount it using appimagetool (not using itself for security reasons)
+DWARFS=false
+SIDECAR=""
 if [ x"$TYPE" == x2 ] ; then
   if [ ! -e runtime-fuse2-x86_64 ] ; then # Normally provided by code/fetch-deps.sh
     wget -c -q https://github.com/AppImage/appimage.github.io/releases/download/deps/runtime-fuse2-x86_64
     chmod +x runtime*
   fi
+  # DwarFS AppImages (uruntime, quick-sharun): the test reads their desktop file and
+  # icon from the SquashFS metadata sidecar in front of the DwarFS image, which tools
+  # that only know SquashFS (thumbnailers, desktop integration) read as well, and
+  # extracts the application with a pinned uruntime (code/fetch-deps.sh)
+  PAYLOAD_KIND=$(bash "$(dirname "$0")/payload-kind.sh" "$FILENAME" "$(TARGET_APPIMAGE="$FILENAME" ./runtime-fuse2-x86_64 --appimage-offset 2>/dev/null)")
+  echo "File system: $PAYLOAD_KIND"
+  if [ x"$PAYLOAD_KIND" == xdwarfs ] ; then
+    echo "ERROR: Could not mount the AppImage: it has a DwarFS file system without a SquashFS metadata sidecar, so its desktop file and icon cannot be read by tools that only know SquashFS. Build it with appimagetool 0.6.0 or later and SQUASHFS_METADATA_SIDECAR=1 (the default of quick-sharun), which puts the desktop file and the icon in front of the DwarFS image"
+    exit 1
+  fi
+  [ x"$PAYLOAD_KIND" == xdwarfs-sidecar ] && DWARFS=true
   # if [ -d squashfs-root ] ; then rm -rf squashfs-root/ ; fi
   # Output to a file: in the background it must not hold on to our stdout
   TARGET_APPIMAGE="$FILENAME" ./runtime* --appimage-mount > runtime-mount.log 2>&1 &
@@ -247,6 +261,31 @@ if [ x"$TYPE" == x2 ] ; then
     exit 1
   fi
   echo $APPDIR
+  if [ x"$DWARFS" == xtrue ] ; then
+    # What was mounted is the metadata sidecar: it must have the desktop file and the icon
+    echo "Contents of the SquashFS metadata sidecar:"
+    ls -la "$APPDIR"
+    if ! ls "$APPDIR"/*.desktop >/dev/null 2>&1 || [ ! -s "$APPDIR/.DirIcon" ] || ! file -L "$APPDIR/.DirIcon" | grep -qiE 'image|SVG' ; then
+      echo "ERROR: Could not mount the AppImage: the SquashFS metadata sidecar of this DwarFS AppImage must contain the desktop file and the icon (.DirIcon)"
+      exit 1
+    fi
+    if [ ! -e uruntime-appimage-lite-x86_64 ] ; then # Normally provided by code/fetch-deps.sh
+      wget -c -q https://github.com/VHSgunzo/uruntime/releases/download/v0.8.5/uruntime-appimage-lite-x86_64
+      echo "42c3cbfd74312fc3958968c2a87800f1ff6350fbb771802988227fd844d8fe2e  uruntime-appimage-lite-x86_64" | sha256sum -c -
+      chmod +x uruntime-appimage-lite-x86_64
+    fi
+    # The whole application: extract the DwarFS image (uruntime skips the sidecar)
+    # into dwarfs/AppDir; the sidecar stays mounted until the end
+    rm -rf dwarfs ; mkdir dwarfs
+    if ! ( cd dwarfs && TARGET_APPIMAGE="$(readlink -f "../$FILENAME")" timeout 300 ../uruntime-appimage-lite-x86_64 --appimage-extract > ../uruntime-extract.log 2>&1 ) || [ ! -e dwarfs/AppDir/AppRun ] ; then
+      tail -n 20 uruntime-extract.log
+      echo "ERROR: Could not mount the AppImage: extracting its DwarFS file system failed"
+      exit 1
+    fi
+    SIDECAR="$APPDIR"
+    APPDIR=$(readlink -f dwarfs/AppDir)
+    echo "Extracted the DwarFS file system to $APPDIR"
+  fi
   bash "$(dirname "$0")/appdir-lint.sh" "$APPDIR"
   # later # kill $PID # fuse
   # https://github.com/AppImage/AppImageSpec/blob/master/draft.md#updateinformation
@@ -420,11 +459,21 @@ has_window() {
   return 1
 }
 
+# The sandbox: no network, no token, the working directory read-only
+SANDBOX=(firejail --quiet --noprofile --net=none --rmenv=GH_TOKEN --read-only="$PWD")
+if [ x"$DWARFS" == xtrue ] ; then
+  # firejail --appimage would mount the metadata sidecar (only a stub AppRun):
+  # start the extracted application with the variables an AppImage runtime sets
+  APP_CMD=(--env=APPDIR="$APPDIR" --env=APPIMAGE="$PWD/$FILENAME" --env=ARGV0="$FILENAME" "$APPDIR/AppRun")
+else
+  APP_CMD=(--appimage ./"$FILENAME")
+fi
+
 # reset does not work here
 if [ x"$TERMINAL" == xfalse ] ; then
-  firejail --quiet --noprofile --net=none --appimage ./"$FILENAME" &
+  "${SANDBOX[@]}" "${APP_CMD[@]}" &
 else
-  xterm -hold -e firejail --quiet --noprofile --net=none --appimage ./"$FILENAME" --help &
+  xterm -hold -e "${SANDBOX[@]}" "${APP_CMD[@]}" --help &
 fi
 APID=$!
 # Give the application at least 10 seconds (some take long to start), then
@@ -466,7 +515,7 @@ if [ -n "$NO_WINDOW" ] && [ x"$TERMINAL" == xfalse ] ; then
       [ -n "$TRAYWIN" ] && break
     done
     if [ -n "$TRAYWIN" ] ; then
-      firejail --quiet --noprofile --net=none --appimage ./"$FILENAME" &
+      "${SANDBOX[@]}" "${APP_CMD[@]}" &
       APID=$!
       # Docked icons are windows inside the tray's window (it always has a 1x1 one)
       TRAYICON=""
@@ -946,54 +995,14 @@ set +x
 
 echo ""
 echo "==========================================="
-echo "============== PUSHING DATA ==============="
+echo "============= CHECKING RESULT ============="
 echo "==========================================="
 
-# If this a PR, then just check whether the files have generated
-# See https://github.com/AppImage/appimage.github.io/issues/476 for more information
-if [ "$IS_PULLREQUEST" = true ]; then
-  cat "apps/${INPUTBASENAME}.md" || exit 1
-  cat "database/${INPUTBASENAME}/"*.desktop || exit 1 # Asterisk must not be inside quotes, https://travis-ci.org/AppImage/appimage.github.io/builds/360847207#L782
-  ls -lh "database/${INPUTBASENAME}/screenshot.png" || exit 1
-  echo ""
-  echo "We will assume the test is OK (a pull request event was triggered and the required files exist)."
-  exit 0
-fi
-
-# Only the upstream repository commits the result; in a fork, the commit would
-# end up in pull requests made from the fork's branch (#3948)
-if [ x"$GITHUB_REPOSITORY" != x"AppImage/appimage.github.io" ] ; then
-  echo "Not committing the result: this is $GITHUB_REPOSITORY, not AppImage/appimage.github.io"
-  exit 0
-fi
-
-# If this is not a PR, then git add the "database file" and git commit with "[ci skip]" and git push
-# https://gist.github.com/willprice/e07efd73fb7f13f917ea
-
-git pull # To prevent from: error: failed to push some refs to 'https://[secure]@github.com/AppImage/AppImageHub.git'
-git config --global user.email "actions@users.noreply.github.com"
-git config --global user.name "GitHub Actions"
-set -x
-# Only this entry: when a run tests several files, one that failed may have left a partial entry behind
-git add -A "database/$INPUTBASENAME" "apps/$INPUTBASENAME.md" || true
-git rm --cached -q "database/$INPUTBASENAME/*.yaml" 2>/dev/null || true
-git commit -F- <<EOF || true # Always succeeed (even if there was nothing to add)
-Add automatically parsed data ($GITHUB_JOB)
-[ci skip]
-EOF
-set +x
-# The remote exists already from the previous file when a run tests several (set -e would end the script here)
-git remote remove deploy > /dev/null 2>&1 || true
-git remote add deploy https://${GH_TOKEN}@github.com/$GITHUB_REPOSITORY.git > /dev/null 2>&1
-# wrong logic? # if [ x"$TRAVIS_PULL_REQUEST" == x"false" ] ; then
-    set -x
-    # Several runs on master (one per merged PR) may push at the same time
-    for TRY in 1 2 3 4 5 ; do
-      git push --set-upstream deploy HEAD:master && break
-      sleep $((TRY * 5))
-      git pull --rebase deploy master
-    done
-    set +x
-# wrong logic? # else
-# wrong logic? #     echo "Not runing 'git push --set-upstream deploy' because this build does NOT have TRAVIS_PULL_REQUEST=false"
-# wrong logic? # fi
+# Check whether the files have been generated. On master (and in manual runs), the
+# commit job of the Test workflow commits database/ and apps/ of this entry
+cat "apps/${INPUTBASENAME}.md" || exit 1
+cat "database/${INPUTBASENAME}/"*.desktop || exit 1 # Asterisk must not be inside quotes, https://travis-ci.org/AppImage/appimage.github.io/builds/360847207#L782
+ls -lh "database/${INPUTBASENAME}/screenshot.png" || exit 1
+echo ""
+echo "We will assume the test is OK (the required files exist)."
+exit 0

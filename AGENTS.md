@@ -46,7 +46,17 @@ GitHub Pages (Jekyll) from this repository.
      collide) and fails rather than guesses when several fit; a URL
      ending with `/` that is no listing is downloaded as it is),
      checks its type, mounts it with a separate runtime (never executes the
-     AppImage's own runtime), runs `code/appdir-lint.sh` (vendored from
+     AppImage's own runtime); a DwarFS AppImage (uruntime, quick-sharun;
+     `code/payload-kind.sh` tells by the bytes behind the runtime) is accepted
+     only with the SquashFS metadata sidecar of appimagetool 0.6.0+
+     (`SQUASHFS_METADATA_SIDECAR=1`: a 128 KiB SquashFS with `.DirIcon`, the
+     desktop file and a stub `AppRun` in front of the DwarFS image), which must
+     hold the desktop file and the icon; the separate runtime mounts that
+     sidecar, and a pinned uruntime (`uruntime-appimage-lite-x86_64`, by
+     checksum, `code/fetch-deps.sh`) extracts the DwarFS image to `dwarfs/AppDir`
+     with `TARGET_APPIMAGE`, which then serves as the AppDir and is started in
+     firejail directly (`firejail --appimage` would mount the sidecar's stub);
+     runs `code/appdir-lint.sh` (vendored from
      AppImage/AppImages with fixes: errors are reported instead of ending the
      script under `set -e`, the excludelist check works with several matches; the
      `excludelist` itself is still downloaded from there), finds the icon;
@@ -109,8 +119,14 @@ GitHub Pages (Jekyll) from this repository.
      the page and in `feed.json`) gets the repository and its releases for
      GitHub, Codeberg and GitLab entries, and otherwise a `Download` link to
      the URL in `data/` if it stays valid for new versions (a download
-     directory or a "latest" link: no version number in its path). On PRs it
-     stops there; on `master` it commits the result (`[ci skip]`).
+     directory or a "latest" link: no version number in its path). It never
+     commits: on `master` (and in manual runs) the test job (read-only
+     permissions, no stored git credentials) uploads `database/NAME/` and
+     `apps/NAME.md` of each entry that passed as the `catalog-result` artifact,
+     and the separate `commit` job checks it (only files and directories, only
+     names in `data/`, nothing else) and commits it (`[ci skip]`, retrying when
+     another run pushed first). The application runs in firejail without
+     network, without `GH_TOKEN` and with the working directory read-only.
    Afterwards the workflow collects a `pr-result` artifact: PR number,
    screenshot (or screen capture on failure), `code/diagnose.sh` hints and the
    excerpt of the log around the first error, and the libc flags.
