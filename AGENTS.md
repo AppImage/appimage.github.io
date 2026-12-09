@@ -46,16 +46,19 @@ GitHub Pages (Jekyll) from this repository.
      collide) and fails rather than guesses when several fit; a URL
      ending with `/` that is no listing is downloaded as it is),
      checks its type, mounts it with a separate runtime (never executes the
-     AppImage's own runtime); a DwarFS AppImage (uruntime, quick-sharun;
-     `code/payload-kind.sh` tells by the bytes behind the runtime) is accepted
-     only with the SquashFS metadata sidecar of appimagetool 0.6.0+
-     (`SQUASHFS_METADATA_SIDECAR=1`: a 128 KiB SquashFS with `.DirIcon`, the
-     desktop file and a stub `AppRun` in front of the DwarFS image), which must
-     hold the desktop file and the icon; the separate runtime mounts that
-     sidecar, and a pinned uruntime (`uruntime-appimage-lite-x86_64`, by
-     checksum, `code/fetch-deps.sh`) extracts the DwarFS image to `dwarfs/AppDir`
-     with `TARGET_APPIMAGE`, which then serves as the AppDir and is started in
-     firejail directly (`firejail --appimage` would mount the sidecar's stub);
+     AppImage's own runtime); DwarFS (uruntime, quick-sharun) is accepted only
+     in a hybrid SquashFS/DwarFS AppImage (`code/payload-kind.sh` tells by the
+     bytes behind the runtime): appimagetool 0.6.0+ with
+     `SQUASHFS_METADATA_SIDECAR=1` writes a SquashFS part of 128 KiB with
+     `.DirIcon`, the desktop file and a stub `AppRun`, then a DwarFS part with the
+     application. The SquashFS part must hold the desktop file and the icon; the
+     separate runtime mounts it, and a pinned uruntime
+     (`uruntime-appimage-lite-x86_64` v0.8.5, from this repository's `deps` release,
+     by checksum, `code/fetch-deps.sh`) extracts the DwarFS part to `dwarfs/AppDir`
+     with `TARGET_APPIMAGE`, inside firejail (no network, only `dwarfs/` writable;
+     so firejail is installed before the AppImage is mounted), which then serves
+     as the AppDir and is started in firejail directly (`firejail --appimage`
+     would mount the SquashFS part with its stub);
      runs `code/appdir-lint.sh` (vendored from
      AppImage/AppImages with fixes: errors are reported instead of ending the
      script under `set -e`, the excludelist check works with several matches, a
