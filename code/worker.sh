@@ -239,7 +239,7 @@ if [ x"$TYPE" == x2 ] ; then
   PAYLOAD_KIND=$(bash "$(dirname "$0")/payload-kind.sh" "$FILENAME" "$(TARGET_APPIMAGE="$FILENAME" ./runtime-fuse2-x86_64 --appimage-offset 2>/dev/null)")
   echo "File system: $PAYLOAD_KIND"
   if [ x"$PAYLOAD_KIND" == xdwarfs ] ; then
-    echo "ERROR: Could not mount the AppImage: it has only a DwarFS file system, so its desktop file and icon cannot be read by tools that only know SquashFS. DwarFS AppImages are supported as hybrid SquashFS/DwarFS AppImages, whose SquashFS part holds the desktop file and the icon."
+    echo "ERROR: Cannot read metadata from DwarFS. See https://github.com/pkgforge-dev/Anylinux-AppImages/pull/1066 on how to create a hybrid SquashFS/DwarFS AppImage."
     exit 1
   fi
   [ x"$PAYLOAD_KIND" == xhybrid ] && HYBRID=true
