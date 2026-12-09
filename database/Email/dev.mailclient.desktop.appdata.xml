@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- AppStream metadata: what GNOME Software, KDE Discover and the like show for the app
-     (installed as /usr/share/metainfo/dev.mailclient.desktop.metainfo.xml by the deb, rpm and AppImage). -->
+     (installed as /usr/share/metainfo/dev.mailclient.desktop.metainfo.xml by the deb and rpm; in the AppImage
+     as dev.mailclient.desktop.appdata.xml, the older name, which the AppImage catalog's check looks for). -->
 <component type="desktop-application">
   <id>dev.mailclient.desktop</id>
   <metadata_license>CC0-1.0</metadata_license>
