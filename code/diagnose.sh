@@ -76,7 +76,7 @@ HINTS=(
 
   "^ERROR: Could not mount the AppImage"
   "error-not-squashfs"
-  "The AppImage could not be mounted. appimage.github.io supports AppImages with a SquashFS file system, and DwarFS AppImages (uruntime, quick-sharun) that carry the SquashFS metadata sidecar with the desktop file and the icon (appimagetool 0.6.0 or later with SQUASHFS_METADATA_SIDECAR=1, the default of quick-sharun)."
+  "The AppImage could not be mounted. appimage.github.io supports AppImages with a SquashFS file system, and hybrid SquashFS/DwarFS AppImages (uruntime, quick-sharun), whose SquashFS part holds the desktop file and the icon (appimagetool 0.6.0 or later with SQUASHFS_METADATA_SIDECAR=1, the default of quick-sharun); AppImages with only a DwarFS file system are not supported."
 
   "^ERROR: File name "
   "error-filename"

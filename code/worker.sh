@@ -27,7 +27,7 @@ cleanup() {
   kill -9 $PIDS 2>/dev/null
   killall -9 icewm 2>/dev/null
   if [ -n "$APPDIR" ] ; then fusermount -u -z "$APPDIR" 2>/dev/null ; fi
-  if [ -n "$SIDECAR" ] ; then fusermount -u -z "$SIDECAR" 2>/dev/null ; fi
+  if [ -n "$SQUASHFS_PART" ] ; then fusermount -u -z "$SQUASHFS_PART" 2>/dev/null ; fi
   [ x"$TYPE" == x1 ] && sudo umount -l /mnt 2>/dev/null
   exit $RC
 }
@@ -225,24 +225,24 @@ export EXCLUDELIST=$PWD/excludelist
 set -x
 
 # If we have a type 2 AppImage, then mount it using appimagetool (not using itself for security reasons)
-DWARFS=false
-SIDECAR=""
+HYBRID=false
+SQUASHFS_PART=""
 if [ x"$TYPE" == x2 ] ; then
   if [ ! -e runtime-fuse2-x86_64 ] ; then # Normally provided by code/fetch-deps.sh
     wget -c -q https://github.com/AppImage/appimage.github.io/releases/download/deps/runtime-fuse2-x86_64
     chmod +x runtime*
   fi
-  # DwarFS AppImages (uruntime, quick-sharun): the test reads their desktop file and
-  # icon from the SquashFS metadata sidecar in front of the DwarFS image, which tools
-  # that only know SquashFS (thumbnailers, desktop integration) read as well, and
-  # extracts the application with a pinned uruntime (code/fetch-deps.sh)
+  # Hybrid SquashFS/DwarFS AppImages (uruntime, quick-sharun): the test reads their
+  # desktop file and icon from the SquashFS part, which tools that only know SquashFS
+  # (thumbnailers, desktop integration) read as well, and extracts the application
+  # from the DwarFS part with a pinned uruntime (code/fetch-deps.sh)
   PAYLOAD_KIND=$(bash "$(dirname "$0")/payload-kind.sh" "$FILENAME" "$(TARGET_APPIMAGE="$FILENAME" ./runtime-fuse2-x86_64 --appimage-offset 2>/dev/null)")
   echo "File system: $PAYLOAD_KIND"
   if [ x"$PAYLOAD_KIND" == xdwarfs ] ; then
-    echo "ERROR: Could not mount the AppImage: it has a DwarFS file system without a SquashFS metadata sidecar, so its desktop file and icon cannot be read by tools that only know SquashFS."
+    echo "ERROR: Could not mount the AppImage: it has only a DwarFS file system, so its desktop file and icon cannot be read by tools that only know SquashFS. DwarFS AppImages are supported as hybrid SquashFS/DwarFS AppImages, whose SquashFS part holds the desktop file and the icon."
     exit 1
   fi
-  [ x"$PAYLOAD_KIND" == xdwarfs-sidecar ] && DWARFS=true
+  [ x"$PAYLOAD_KIND" == xhybrid ] && HYBRID=true
   # if [ -d squashfs-root ] ; then rm -rf squashfs-root/ ; fi
   # Output to a file: in the background it must not hold on to our stdout
   TARGET_APPIMAGE="$FILENAME" ./runtime* --appimage-mount > runtime-mount.log 2>&1 &
@@ -261,12 +261,12 @@ if [ x"$TYPE" == x2 ] ; then
     exit 1
   fi
   echo $APPDIR
-  if [ x"$DWARFS" == xtrue ] ; then
-    # What was mounted is the metadata sidecar: it must have the desktop file and the icon
-    echo "Contents of the SquashFS metadata sidecar:"
+  if [ x"$HYBRID" == xtrue ] ; then
+    # What was mounted is the SquashFS part: it must have the desktop file and the icon
+    echo "Contents of the SquashFS part:"
     ls -la "$APPDIR"
     if ! ls "$APPDIR"/*.desktop >/dev/null 2>&1 || [ ! -s "$APPDIR/.DirIcon" ] || ! file -L "$APPDIR/.DirIcon" | grep -qiE 'image|SVG' ; then
-      echo "ERROR: Could not mount the AppImage: the SquashFS metadata sidecar of this DwarFS AppImage must contain the desktop file and the icon (.DirIcon)"
+      echo "ERROR: Could not mount the AppImage: the SquashFS part of this hybrid SquashFS/DwarFS AppImage must contain the desktop file and the icon (.DirIcon)"
       exit 1
     fi
     if [ ! -e uruntime-appimage-lite-x86_64 ] ; then # Normally provided by code/fetch-deps.sh
@@ -274,17 +274,17 @@ if [ x"$TYPE" == x2 ] ; then
       echo "42c3cbfd74312fc3958968c2a87800f1ff6350fbb771802988227fd844d8fe2e  uruntime-appimage-lite-x86_64" | sha256sum -c -
       chmod +x uruntime-appimage-lite-x86_64
     fi
-    # The whole application: extract the DwarFS image (uruntime skips the sidecar)
-    # into dwarfs/AppDir; the sidecar stays mounted until the end
+    # The whole application: extract the DwarFS part (uruntime skips the SquashFS
+    # part) into dwarfs/AppDir; the SquashFS part stays mounted until the end
     rm -rf dwarfs ; mkdir dwarfs
     if ! ( cd dwarfs && TARGET_APPIMAGE="$(readlink -f "../$FILENAME")" timeout 300 ../uruntime-appimage-lite-x86_64 --appimage-extract > ../uruntime-extract.log 2>&1 ) || [ ! -e dwarfs/AppDir/AppRun ] ; then
       tail -n 20 uruntime-extract.log
-      echo "ERROR: Could not mount the AppImage: extracting its DwarFS file system failed"
+      echo "ERROR: Could not mount the AppImage: extracting the DwarFS part of this hybrid SquashFS/DwarFS AppImage failed"
       exit 1
     fi
-    SIDECAR="$APPDIR"
+    SQUASHFS_PART="$APPDIR"
     APPDIR=$(readlink -f dwarfs/AppDir)
-    echo "Extracted the DwarFS file system to $APPDIR"
+    echo "Extracted the DwarFS part to $APPDIR"
   fi
   bash "$(dirname "$0")/appdir-lint.sh" "$APPDIR"
   # later # kill $PID # fuse
@@ -461,8 +461,8 @@ has_window() {
 
 # The sandbox: no network, no token, the working directory read-only
 SANDBOX=(firejail --quiet --noprofile --net=none --rmenv=GH_TOKEN --read-only="$PWD")
-if [ x"$DWARFS" == xtrue ] ; then
-  # firejail --appimage would mount the metadata sidecar (only a stub AppRun):
+if [ x"$HYBRID" == xtrue ] ; then
+  # firejail --appimage would mount the SquashFS part (only a stub AppRun):
   # start the extracted application with the variables an AppImage runtime sets
   APP_CMD=(--env=APPDIR="$APPDIR" --env=APPIMAGE="$PWD/$FILENAME" --env=ARGV0="$FILENAME" "$APPDIR/AppRun")
 else

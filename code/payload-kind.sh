@@ -6,12 +6,13 @@
 #   OFFSET: where the runtime ends (runtime --appimage-offset)
 # Prints one of:
 #   squashfs         a SquashFS image
-#   dwarfs-sidecar   a SquashFS metadata sidecar (.DirIcon, the desktop file and a
-#                    stub AppRun) in a slot of 128 KiB, followed by a DwarFS image:
-#                    what appimagetool 0.6.0 and later writes with
-#                    SQUASHFS_METADATA_SIDECAR=1 (quick-sharun's default since
+#   hybrid           a hybrid SquashFS/DwarFS AppImage: a small SquashFS image
+#                    (.DirIcon, the desktop file and a stub AppRun) in a slot of
+#                    128 KiB, followed by a DwarFS image with the application; what
+#                    appimagetool 0.6.0 and later writes with SQUASHFS_METADATA_SIDECAR=1
+#                    (quick-sharun's default since
 #                    https://github.com/pkgforge-dev/Anylinux-AppImages/pull/1066)
-#   dwarfs           a DwarFS image without a sidecar
+#   dwarfs           only a DwarFS image
 #   unknown          anything else
 
 FILE="$1"
@@ -26,7 +27,7 @@ if ! [[ "$OFFSET" =~ ^[0-9]+$ ]] || [ ! -f "$FILE" ] ; then
   echo unknown
 elif [ x"$(hexbytes "$FILE" "$OFFSET" 4)" == x"$SQUASHFS" ] ; then
   if [ x"$(hexbytes "$FILE" $((OFFSET + SLOT)) 6)" == x"$DWARFS" ] ; then
-    echo dwarfs-sidecar
+    echo hybrid
   else
     echo squashfs
   fi
