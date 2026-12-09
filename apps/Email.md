@@ -7,9 +7,8 @@ license: "MIT"
 
 icons:
   - Email/icons/128x128/mail-app.png
-
 screenshots:
-  - Email/screenshot.png
+- https://raw.githubusercontent.com/rickhall/email/main/docs/screenshots/inbox.png
 
 authors:
   - name: "rickhall"
