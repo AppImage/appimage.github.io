@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>app.foveonic.Foveonic</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>AGPL-3.0-or-later</project_license>
+  <name>Foveonic</name>
+  <summary>Edit and export Sigma X3F photographs</summary>
+  <developer id="app.foveonic">
+    <name>Foveonic</name>
+  </developer>
+  <description>
+    <p>A photo editor for Sigma X3F files, focused on speed, flexibility and attractive results. Edit individual photographs or process a whole batch.</p>
+    <ul>
+      <li>Work with Sigma's older SD and DP cameras, Merrill, Quattro and Quattro H.</li>
+      <li>Adjust exposure, colour, highlights, noise and detail while keeping your original files untouched. Edits save automatically alongside your photographs.</li>
+      <li>Rate, search and compare photographs, save editing presets, and adjust a subject's colour by dragging directly on the image.</li>
+      <li>Create black-and-white images by mixing the original sensor layers.</li>
+      <li>Export TIFF, JPEG, PNG and JPEG XL, or an experimental DNG for further editing in a raw editor.</li>
+    </ul>
+  </description>
+  <launchable type="desktop-id">app.foveonic.Foveonic.desktop</launchable>
+  <screenshots>
+    <screenshot type="default">
+      <caption>Editing a photograph with the navigator and tools beside it</caption>
+      <image>https://foveonic.app/screenshots/workspace.png</image>
+    </screenshot>
+  </screenshots>
+  <branding>
+    <color type="primary" scheme_preference="light">#dfe4ea</color>
+    <color type="primary" scheme_preference="dark">#202630</color>
+  </branding>
+  <requires>
+    <display_length compare="ge">768</display_length>
+  </requires>
+  <supports>
+    <control>pointing</control>
+    <control>keyboard</control>
+  </supports>
+  <url type="homepage">https://foveonic.app</url>
+  <url type="bugtracker">https://github.com/hank-bond/foveonic/issues</url>
+  <url type="vcs-browser">https://github.com/hank-bond/foveonic</url>
+  <provides>
+    <binary>foveonic-gui</binary>
+    <mediatype>image/x-sigma-x3f</mediatype>
+  </provides>
+  <content_rating type="oars-1.1"/>
+  <releases>
+    <release version="0.11.1" date="2026-12-09">
+      <url type="details">https://github.com/hank-bond/foveonic/releases/tag/v0.11.1</url>
+    </release>
+    <release version="0.11.0" date="2026-12-08">
+      <url type="details">https://github.com/hank-bond/foveonic/releases/tag/v0.11.0</url>
+    </release>
+    <release version="0.10.0" date="2026-12-03">
+      <url type="details">https://github.com/hank-bond/foveonic/releases/tag/v0.10.0</url>
+    </release>
+    <release version="0.9.3" date="2026-11-27">
+      <url type="details">https://github.com/hank-bond/foveonic/releases/tag/v0.9.3</url>
+    </release>
+  </releases>
+</component>

@@ -1,0 +1,23 @@
+[Desktop Entry]
+Type=Application
+Name=Foveonic
+GenericName=Photo Editor
+Comment=Edit and export Sigma X3F photographs
+Exec=foveonic-gui %f
+Icon=app.foveonic.Foveonic
+Terminal=false
+Categories=Graphics;Photography;
+MimeType=image/x-sigma-x3f;
+Keywords=raw;x3f;sigma;foveon;photo;
+StartupWMClass=app.foveonic.Foveonic
+
+[AppImageHub]
+X-AppImage-UpdateInformation=gh-releases-zsync|hank-bond|foveonic|latest|Foveonic-*-x86_64.AppImage.zsync
+X-AppImage-Signature=directory '/home/runner/.gnupg' created keybox '/home/runner/.gnupg/pubring.kbx' created [don't know]: invalid packet (ctb=0a) no signature found the signature could not be verified. Please remember that the signature file (.sig or .asc) should be the first file given on the command line. 
+X-AppImage-Type=2
+X-AppImage-Architecture=x86_64
+X-AppImage-Libc=host
+X-AppImage-Runtime=static
+X-AppImage-Self-Contained=false
+X-AppImage-Glibc-Required=GLIBC_2.35
+X-AppImage-Payload-License=AGPL-3.0
