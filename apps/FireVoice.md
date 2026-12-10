@@ -7,9 +7,8 @@ license: "MIT"
 
 icons:
   - FireVoice/icons/128x128/firevoice.png
-
 screenshots:
-  - FireVoice/screenshot.png
+- https://raw.githubusercontent.com/fabwaseem/firevoice/main/docs/screenshots/appstream/speak.png
 
 authors:
   - name: "fabwaseem"
@@ -31,8 +30,9 @@ desktop:
     Name: FireVoice
     Terminal: false
     Type: Application
-    X-AppImage-Version: 2.0.2
+    X-AppImage-Version: 2.0.3
   AppImageHub:
+    X-AppImage-UpdateInformation: gh-releases-zsync|fabwaseem|firevoice|latest|FireVoice_*_amd64.AppImage.zsync
     X-AppImage-Signature: 'directory ''/home/runner/.gnupg'' created keybox ''/home/runner/.gnupg/pubring.kbx''
       created [don''t know]: invalid packet (ctb=0a) no signature found the signature
       could not be verified. Please remember that the signature file (.sig or .asc)
