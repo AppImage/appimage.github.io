@@ -389,11 +389,30 @@ fi
 ICONFILE=$(readlink -f "$ICONFILE")
 echo "$ICONFILE"
 
+# A hidden icon without an extension (.DirIcon, the last fallback above) is neither
+# recognized as an SVG by its name nor published by Jekyll (which skips files whose
+# name starts with a dot): copy it under the name of the icon, with the extension its
+# content says (Stoat: .DirIcon is an SVG)
+case "$(basename "$ICONFILE")" in
+  .*)
+    case "$(file -L -b "$ICONFILE")" in
+      *SVG*) ICONEXT=svg ;;
+      *PNG*) ICONEXT=png ;;
+      *) ICONEXT="" ;;
+    esac
+    if [ -n "$ICONEXT" ] ; then
+      mkdir -p icon-tmp
+      cp "$ICONFILE" "icon-tmp/$(basename "$ICON_NAME").$ICONEXT"
+      ICONFILE="$PWD/icon-tmp/$(basename "$ICON_NAME").$ICONEXT"
+      echo "$ICONFILE"
+    fi ;;
+esac
+
 if ([[ "$ICONFILE" == *svg ]] || [[ "$ICONFILE" == *svgz ]]) ; then
   ICONSIZE="scalable"
 else
-  # Get icon size
-  ICONSIZE=$(file "$ICONFILE" | grep -oe ", [0-9]* x [0-9]*," | sed -e 's|,||g' | sed -e 's| ||g')
+  # Get icon size (no match must not end the script here: set -e and pipefail; it is reported below)
+  ICONSIZE=$(file "$ICONFILE" | grep -oe ", [0-9]* x [0-9]*," | sed -e 's|,||g' | sed -e 's| ||g' || true)
 fi
 
 if [ -z "$ICONSIZE" ] ; then
