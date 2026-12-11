@@ -289,10 +289,10 @@ if [ x"$TYPE" == x2 ] ; then
       echo "ERROR: Could not mount the AppImage: the SquashFS part of this hybrid SquashFS/DwarFS AppImage must contain the desktop file and the icon (.DirIcon)"
       exit 1
     fi
-    if [ ! -e uruntime-appimage-lite-x86_64 ] ; then # Normally provided by code/fetch-deps.sh
-      wget -c -q https://github.com/AppImage/appimage.github.io/releases/download/deps/uruntime-appimage-lite-x86_64
-      echo "42c3cbfd74312fc3958968c2a87800f1ff6350fbb771802988227fd844d8fe2e  uruntime-appimage-lite-x86_64" | sha256sum -c -
-      chmod +x uruntime-appimage-lite-x86_64
+    if [ ! -e uruntime-appimage-dwarfs-lite-x86_64 ] ; then # Normally provided by code/fetch-deps.sh
+      wget -c -q https://github.com/AppImage/appimage.github.io/releases/download/deps/uruntime-appimage-dwarfs-lite-x86_64
+      echo "57ae5846262a1d1063f758d9a7ade463e62ad37d5996a67a8a95172572257678  uruntime-appimage-dwarfs-lite-x86_64" | sha256sum -c -
+      chmod +x uruntime-appimage-dwarfs-lite-x86_64
     fi
     # The whole application: extract the DwarFS part (uruntime skips the SquashFS
     # part) into dwarfs/AppDir; the SquashFS part stays mounted until the end.
@@ -301,7 +301,7 @@ if [ x"$TYPE" == x2 ] ; then
     rm -rf dwarfs ; mkdir dwarfs
     if ! ( cd dwarfs && timeout 300 firejail --quiet --noprofile --net=none --rmenv=GH_TOKEN --private-tmp \
         --read-only="$HOME" --read-only="$WORKDIR" --read-write="$WORKDIR/dwarfs" \
-        --env=TARGET_APPIMAGE="$WORKDIR/$FILENAME" "$WORKDIR/uruntime-appimage-lite-x86_64" --appimage-extract > ../uruntime-extract.log 2>&1 ) \
+        --env=TARGET_APPIMAGE="$WORKDIR/$FILENAME" "$WORKDIR/uruntime-appimage-dwarfs-lite-x86_64" --appimage-extract > ../uruntime-extract.log 2>&1 ) \
         || [ ! -e dwarfs/AppDir/AppRun ] ; then
       tail -n 20 uruntime-extract.log
       echo "ERROR: Could not mount the AppImage: extracting the DwarFS part of this hybrid SquashFS/DwarFS AppImage failed"
