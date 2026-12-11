@@ -1,0 +1,42 @@
+name: zz-analyze (throwaway)
+on:
+  pull_request:
+    paths: ['.github/workflows/zz-analyze.yml']
+permissions:
+  contents: read
+jobs:
+  analyze:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Analyze
+        run: |
+          set +e
+          wget -q -O runtime https://github.com/AppImage/appimage.github.io/releases/download/deps/runtime-fuse2-x86_64 && chmod +x runtime
+          REPOS="Shikakiben/AM-GUI kem-a/AppManager Link4Electronics/Carpocalypse2 trevorbayless/cli-chess Faster3ck/Converseen TheTumultuousUnicornOfDarkness/CPU-X Faugus/faugus-launcher benjamimgois/goverlay lseurttyuu/GPU-T interstellar-app/interstellar LBALab/lba2-classic-community LibreSplit/LibreSplit radiolamp/mangojuice OpenTubeX/OpenTubeX hrydgard/PPSSPP martinrotter/rssguard scarletnx/ScarletNX stoatchat/for-desktop vita3k/vita3k VSCodium/vscodium rafatosta/zapzap pkgforge-apps/blue-dove eden-emulator/Eden"
+          # citron-neo is an organization: its repositories with AppImage releases
+          for R in $(gh api "orgs/citron-neo/repos?per_page=100" --jq '.[].full_name' 2>/dev/null) ; do REPOS="$REPOS $R" ; done
+          kind() { # kind URL -> hybrid|squashfs|dwarfs|unknown|error
+            rm -f part.bin
+            curl -sL --max-time 120 -r 0-5242879 -o part.bin "$1" || { echo error; return ; }
+            OFF=$(TARGET_APPIMAGE="$PWD/part.bin" ./runtime --appimage-offset 2>/dev/null | head -1)
+            bash code/payload-kind.sh part.bin "$OFF"
+          }
+          for R in $REPOS ; do
+            echo "=== $R"
+            gh api "repos/$R" --jq '"owner=\(.owner.login) type=\(.owner.type) fork=\(.fork) archived=\(.archived) desc=\(.description // "")"' 2>&1 | head -1 | cut -c1-200
+            gh api "repos/$R/releases?per_page=4" --jq '.[] | "release \(.tag_name) \(.published_at[0:10]) by \(.author.login) pre=\(.prerelease) :: " + ([.assets[] | select(.name|test("appimage";"i")) | select(.name|test("zsync|sha|sig|asc";"i")|not) | "\(.name) [\(.size/1048576|floor)MB uploader=\(.uploader.login)]"] | join(" | "))' 2>&1 | cut -c1-600
+            # newest x86_64-looking AppImage: its file system
+            URL=$(gh api "repos/$R/releases?per_page=4" --jq '[.[] | select(.draft|not) | .assets[] | select(.name|test("appimage$";"i")) | select(.name|test("aarch64|arm64|armv7|i386|i686";"i")|not)] | .[0].browser_download_url' 2>/dev/null)
+            [ -n "$URL" ] && [ "$URL" != null ] && echo "newest: $URL -> $(kind "$URL")" || echo "no AppImage in the newest 4 releases"
+          done
+          # Forgejo instances
+          for P in git.eden-emu.dev/api/v1/repos/eden-emu/eden git.crueter.xyz/api/v1/repos/QFRC/QDash ; do
+            echo "=== forgejo $P"
+            curl -s --max-time 60 "https://$P/releases?limit=3" | jq -r '.[] | "release \(.tag_name) \(.published_at[0:10]) by \(.author.login // "?") :: " + ([.assets[] | select(.name|test("appimage";"i")) | .name] | join(" | "))' 2>&1 | cut -c1-500
+            URL=$(curl -s --max-time 60 "https://$P/releases?limit=3" | jq -r '[.[].assets[] | select(.name|test("appimage$";"i")) | select(.name|test("aarch64|arm64|armv7";"i")|not)] | .[0].browser_download_url')
+            [ -n "$URL" ] && [ "$URL" != null ] && echo "newest: $URL -> $(kind "$URL")"
+          done
