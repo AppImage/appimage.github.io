@@ -42,9 +42,9 @@ jobs:
     runs-on: ubuntu-22.04
     timeout-minutes: 20
     permissions:
-      actions: write
-      contents: write
-      pull-requests: write
+      contents: read
+    outputs:
+      tested: ${{ steps.catalog.outputs.tested }}
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -53,6 +53,7 @@ jobs:
         # providing a fetch-depth of 0 should fetch all history.
         with:
           fetch-depth: 0
+          persist-credentials: false # The commit job commits the result
       - name: Check that the pull request changes exactly one file in data/
         # Not for branches in this repository, so that maintainers can test
         # changes to the test together with a change in data/
@@ -163,12 +164,35 @@ jobs:
               fi
               exit $EXIT_CODE
             fi
+            basename "$FILE" >> .tested-ok # For the commit job
           done
           killall Xvfb
           if [ -n "${FAILED:-}" ] ; then
             echo "Failed:$FAILED"
             exit 1
           fi
+      - name: Collect the result for the commit job
+        id: catalog
+        # Also when a later entry of the run failed: the entries tested before it passed
+        if: always() && github.event_name != 'pull_request' && hashFiles('.tested-ok') != ''
+        run: |
+          mkdir -p catalog-result/database catalog-result/apps
+          sort -u .tested-ok > catalog-result/names
+          while IFS= read -r NAME ; do
+            [ -d "database/$NAME" ] && [ -f "apps/$NAME.md" ] || continue
+            cp -r "database/$NAME" catalog-result/database/
+            cp "apps/$NAME.md" catalog-result/apps/
+          done < catalog-result/names
+          find catalog-result -name '*.yaml' -delete # Intermediate files, not part of the catalog
+          find catalog-result -type f | sort
+          echo "tested=true" >> "$GITHUB_OUTPUT"
+      - name: Upload the result for the commit job
+        if: always() && steps.catalog.outputs.tested == 'true'
+        uses: actions/upload-artifact@v4
+        with:
+          name: catalog-result
+          path: catalog-result/
+          retention-days: 1
       - name: Collect result for the PR comment
         if: always() && github.event_name == 'pull_request'
         run: |
@@ -216,3 +240,72 @@ jobs:
           name: pr-result
           path: pr-result/
           retention-days: 7
+
+  # Commits database/ and apps/ of the entries that the test job tested successfully
+  commit:
+    needs: test
+    if: always() && github.event_name != 'pull_request' && github.repository == 'AppImage/appimage.github.io' && needs.test.outputs.tested == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          ref: master
+      - name: Download the result
+        uses: actions/download-artifact@v4
+        with:
+          name: catalog-result
+          path: ${{ runner.temp }}/catalog-result
+      - name: Commit the result
+        run: |
+          R="$RUNNER_TEMP/catalog-result"
+          # Only directories and regular files, and only database/NAME/ and apps/NAME.md
+          # of entries in data/
+          if find "$R" ! -type f ! -type d | grep . ; then
+            echo "ERROR: The result contains something other than files and directories" ; exit 1
+          fi
+          NAMES=""
+          while IFS= read -r NAME ; do
+            if ! [[ "$NAME" =~ ^[A-Za-z0-9_+-][A-Za-z0-9._+-]*$ ]] || [ ! -f "data/$NAME" ] ; then
+              echo "ERROR: Not an entry in data/: $NAME" ; exit 1
+            fi
+            NAMES="$NAMES $NAME"
+          done < "$R/names"
+          UNEXPECTED=$(cd "$R" && find . -mindepth 1 | sed 's|^\./||' | while IFS= read -r P ; do
+            OK=false
+            [ "$P" == names ] || [ "$P" == database ] || [ "$P" == apps ] && OK=true
+            for NAME in $NAMES ; do
+              case "$P" in
+                "database/$NAME"|"database/$NAME/"*|"apps/$NAME.md") OK=true ;;
+              esac
+            done
+            [ $OK == true ] || echo "$P"
+          done)
+          if [ -n "$UNEXPECTED" ] ; then
+            echo "ERROR: The result contains files of no tested entry:" ; echo "$UNEXPECTED" ; exit 1
+          fi
+          git config user.email "actions@users.noreply.github.com"
+          git config user.name "GitHub Actions"
+          apply() {
+            for NAME in $NAMES ; do
+              [ -d "$R/database/$NAME" ] && [ -f "$R/apps/$NAME.md" ] || continue
+              rm -rf "database/$NAME"
+              cp -r "$R/database/$NAME" database/
+              cp "$R/apps/$NAME.md" apps/
+              git add -A "database/$NAME" "apps/$NAME.md"
+            done
+            git commit -q -m "Add automatically parsed data (test)" -m "[ci skip]" || true # Nothing to commit is fine
+          }
+          apply
+          # Several runs on master (one per merged PR) may push at the same time
+          for TRY in 1 2 3 4 5 ; do
+            git push origin HEAD:master && exit 0
+            sleep $((TRY * 5))
+            git fetch -q origin master
+            git reset -q --hard origin/master
+            apply
+          done
+          exit 1
