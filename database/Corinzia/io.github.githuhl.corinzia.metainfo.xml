@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>io.github.githuhl.corinzia</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>AGPL-3.0-or-later</project_license>
+  <name>Corinzia</name>
+  <summary>Music notation with its own orchestra and choir</summary>
+  <developer id="io.github.githuhl">
+    <name>Corinzia contributors</name>
+  </developer>
+  <description>
+    <p>
+      Corinzia is a music notation program with its own orchestra and choir
+      inside. Write your music on beautifully engraved pages, press Space,
+      and hear it played back like a finished recording: phrased, balanced
+      and alive, with singers who sing the words you typed. There is nothing
+      to download, set up or route.
+    </p>
+    <ul>
+      <li>Engraved scores and parts, from a solo song to full orchestra</li>
+      <li>Realistic playback of every instrument, in real time</li>
+      <li>A choir that sings your lyrics, in English, Turkish or Finnish</li>
+      <li>Byzantine chant alongside Western music, sung in the true intervals of each mode</li>
+      <li>A full mixer and DAW for your own CLAP and VST3 instruments, effects and recordings</li>
+      <li>Opens MusicXML; exports PDF, MIDI, MusicXML and audio (WAV, WavPack, MP3)</li>
+    </ul>
+  </description>
+  <launchable type="desktop-id">io.github.githuhl.corinzia.desktop</launchable>
+  <icon type="remote">https://raw.githubusercontent.com/GitHuhl/Corinzia/main/packaging/corinzia.svg</icon>
+  <url type="homepage">https://github.com/GitHuhl/Corinzia</url>
+  <url type="bugtracker">https://github.com/GitHuhl/Corinzia/issues</url>
+  <url type="vcs-browser">https://github.com/GitHuhl/Corinzia</url>
+  <screenshots>
+    <screenshot type="default">
+      <caption>A festival prelude for full orchestra</caption>
+      <image>https://raw.githubusercontent.com/GitHuhl/Corinzia/main/docs/screenshots/orchestra.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>A hymn for choir, sung with its words</caption>
+      <image>https://raw.githubusercontent.com/GitHuhl/Corinzia/main/docs/screenshots/choir.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>The mixer and arrange view</caption>
+      <image>https://raw.githubusercontent.com/GitHuhl/Corinzia/main/docs/screenshots/mix.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>An orchestra seated in a concert hall</caption>
+      <image>https://raw.githubusercontent.com/GitHuhl/Corinzia/main/docs/screenshots/room.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>Byzantine chant</caption>
+      <image>https://raw.githubusercontent.com/GitHuhl/Corinzia/main/docs/screenshots/byzantine.png</image>
+    </screenshot>
+  </screenshots>
+  <categories>
+    <category>AudioVideo</category>
+    <category>Audio</category>
+    <category>Music</category>
+  </categories>
+  <keywords>
+    <keyword>notation</keyword>
+    <keyword>score</keyword>
+    <keyword>sheet music</keyword>
+    <keyword>orchestra</keyword>
+    <keyword>choir</keyword>
+    <keyword>DAW</keyword>
+    <keyword>MusicXML</keyword>
+  </keywords>
+  <provides>
+    <binary>corinzia</binary>
+  </provides>
+  <content_rating type="oars-1.1"/>
+</component>

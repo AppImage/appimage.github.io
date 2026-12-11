@@ -32,7 +32,7 @@ desktop:
     StartupWMClass: FTPeach
     StartupNotify: false
     X-GNOME-UsesNotifications: true
-    X-AppImage-Version: 0.8.1
+    X-AppImage-Version: 0.8.2
   AppImageHub:
     X-AppImage-Signature: 'directory ''/home/runner/.gnupg'' created keybox ''/home/runner/.gnupg/pubring.kbx''
       created [don''t know]: invalid packet (ctb=0a) no signature found the signature

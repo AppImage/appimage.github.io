@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>io.github.covai_labs.jobfoundry</id>
+  <name>JobFoundry</name>
+  <summary>Job search pipeline with fit scoring, resume tailoring and PDF export</summary>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>AGPL-3.0-only</project_license>
+  <description>
+    <p>
+      JobFoundry is a local-first job search pipeline that scores job descriptions
+      against your master resume, tailors resumes using LLMs, exports ATS-friendly
+      PDFs, and provides a web dashboard paired with a browser extension.
+    </p>
+  </description>
+  <launchable type="desktop-id">jobfoundry.desktop</launchable>
+  <url type="homepage">https://github.com/Covai-Labs/JobFoundry</url>
+  <url type="bugtracker">https://github.com/Covai-Labs/JobFoundry/issues</url>
+  <provides>
+    <binary>jobfoundry</binary>
+  </provides>
+  <screenshots>
+    <screenshot type="default">
+      <caption>JobFoundry job feed and fit scoring</caption>
+      <image>https://raw.githubusercontent.com/Covai-Labs/JobFoundry/main/site/assets/screenshots/feed%201.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>Application pipeline Kanban board</caption>
+      <image>https://raw.githubusercontent.com/Covai-Labs/JobFoundry/main/site/assets/screenshots/pipeline%201.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>Pipeline job detail and fit analysis</caption>
+      <image>https://raw.githubusercontent.com/Covai-Labs/JobFoundry/main/site/assets/screenshots/pipeline%202.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>Truthful AI resume tailoring (Ghostwriter)</caption>
+      <image>https://raw.githubusercontent.com/Covai-Labs/JobFoundry/main/site/assets/screenshots/ghostwriter%201.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>Provider and scoring settings</caption>
+      <image>https://raw.githubusercontent.com/Covai-Labs/JobFoundry/main/site/assets/screenshots/settings%201.png</image>
+    </screenshot>
+  </screenshots>
+  <content_rating type="oars-1.1" />
+</component>

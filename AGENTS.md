@@ -46,9 +46,24 @@ GitHub Pages (Jekyll) from this repository.
      collide) and fails rather than guesses when several fit; a URL
      ending with `/` that is no listing is downloaded as it is),
      checks its type, mounts it with a separate runtime (never executes the
-     AppImage's own runtime), runs `code/appdir-lint.sh` (vendored from
+     AppImage's own runtime); DwarFS (uruntime, quick-sharun) is accepted only
+     in a hybrid SquashFS/DwarFS AppImage (`code/payload-kind.sh` tells by the
+     bytes behind the runtime): appimagetool 0.6.0+ with
+     `SQUASHFS_METADATA_SIDECAR=1` writes a SquashFS part of 128 KiB with
+     `.DirIcon`, the desktop file and a stub `AppRun`, then a DwarFS part with the
+     application. The SquashFS part must hold the desktop file and the icon; the
+     separate runtime mounts it, and a pinned uruntime
+     (`uruntime-appimage-dwarfs-lite-x86_64` v0.8.5, from this repository's `deps` release,
+     by checksum, `code/fetch-deps.sh`) extracts the DwarFS part to `dwarfs/AppDir`
+     with `TARGET_APPIMAGE`, inside firejail (no network, only `dwarfs/` writable;
+     so firejail is installed before the AppImage is mounted), which then serves
+     as the AppDir and is started in firejail directly (`firejail --appimage`
+     would mount the SquashFS part with its stub);
+     runs `code/appdir-lint.sh` (vendored from
      AppImage/AppImages with fixes: errors are reported instead of ending the
-     script under `set -e`, the excludelist check works with several matches; the
+     script under `set -e`, the excludelist check works with several matches, a
+     key that the runner's older `desktop-file-validate` does not know, such as
+     `SingleMainWindow` of the Desktop Entry Specification 1.5, only warns; the
      `excludelist` itself is still downloaded from there), finds the icon;
    - `code/check-libc.sh`: does it need a compatible C library on the host?
      (`X-AppImage-Libc=none|bundled|host`, `X-AppImage-Runtime`,
@@ -109,8 +124,14 @@ GitHub Pages (Jekyll) from this repository.
      the page and in `feed.json`) gets the repository and its releases for
      GitHub, Codeberg and GitLab entries, and otherwise a `Download` link to
      the URL in `data/` if it stays valid for new versions (a download
-     directory or a "latest" link: no version number in its path). On PRs it
-     stops there; on `master` it commits the result (`[ci skip]`).
+     directory or a "latest" link: no version number in its path). It never
+     commits: on `master` (and in manual runs) the test job (read-only
+     permissions, no stored git credentials) uploads `database/NAME/` and
+     `apps/NAME.md` of each entry that passed as the `catalog-result` artifact,
+     and the separate `commit` job checks it (only files and directories, only
+     names in `data/`, nothing else) and commits it (`[ci skip]`, retrying when
+     another run pushed first). The application runs in firejail without
+     network, without `GH_TOKEN` and with the working directory read-only.
    Afterwards the workflow collects a `pr-result` artifact: PR number,
    screenshot (or screen capture on failure), `code/diagnose.sh` hints and the
    excerpt of the log around the first error, and the libc flags.

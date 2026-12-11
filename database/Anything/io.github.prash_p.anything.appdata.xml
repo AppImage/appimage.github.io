@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- What the catalogues of applications show about Anything. It goes into
+     the AppImage (packaging/linux/appimage.sh), which puts the version and
+     the day of the build where they are marked.
+
+     Only what AppStream 0.15 knows, or passes over with a remark: that is
+     the one of Ubuntu 22.04, where releases are built and where the
+     catalogue of AppImages looks at them, and what it does not know of a
+     link (vcs-browser, for one) it refuses. -->
+<component type="desktop-application">
+  <id>io.github.prash_p.anything</id>
+  <metadata_license>MIT</metadata_license>
+  <project_license>MIT</project_license>
+  <name>Anything</name>
+  <summary>Find files by name and by content, instantly</summary>
+  <description>
+    <p>
+      Anything lists your files as fast as you can type, and it looks inside
+      them as well: PDF, Word, Excel, PowerPoint, OpenDocument, RTF, e-books,
+      web pages, plain text and source code. Scanned documents and pictures
+      are read with text recognition when Tesseract is installed.
+    </p>
+    <ul>
+      <li>One box searches file names, folder paths and the text in documents</li>
+      <li>Results on every keystroke, also over tens of thousands of files</li>
+      <li>A preview shows the page with every match marked</li>
+      <li>Phrases, wildcards, regular expressions, and filters for type, size and date</li>
+      <li>The index follows changes on disk while the program runs</li>
+      <li>Everything stays on your computer</li>
+    </ul>
+  </description>
+  <launchable type="desktop-id">anything.desktop</launchable>
+  <icon type="stock">anything</icon>
+  <url type="homepage">https://github.com/prash-p/anything</url>
+  <url type="bugtracker">https://github.com/prash-p/anything/issues</url>
+  <developer id="io.github.prash_p">
+    <name>prash-p</name>
+  </developer>
+  <screenshots>
+    <screenshot type="default">
+      <caption>Searching a folder of documents</caption>
+      <image>https://raw.githubusercontent.com/prash-p/anything/main/docs/screenshot-light.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>The dark theme</caption>
+      <image>https://raw.githubusercontent.com/prash-p/anything/main/docs/screenshot-dark.png</image>
+    </screenshot>
+  </screenshots>
+  <categories>
+    <category>Utility</category>
+    <category>FileTools</category>
+    <category>System</category>
+  </categories>
+  <keywords>
+    <keyword>search</keyword>
+    <keyword>find</keyword>
+    <keyword>files</keyword>
+    <keyword>documents</keyword>
+  </keywords>
+  <provides>
+    <binary>anything</binary>
+    <binary>anything-cli</binary>
+  </provides>
+  <content_rating type="oars-1.1"/>
+  <releases>
+    <release version="0.5.1" date="2026-12-11">
+      <url type="details">https://github.com/prash-p/anything/releases/tag/v0.5.1</url>
+    </release>
+  </releases>
+</component>
