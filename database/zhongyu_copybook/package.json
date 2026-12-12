@@ -1,0 +1,12 @@
+{
+  "name": "zhy-en-copybook-electron",
+  "version": "3.0.1",
+  "description": "钟毓字帖生成器（中英文字帖）",
+  "main": "out/main/index.js",
+  "author": "泰州姜堰钟毓信息技术有限公司",
+  "license": "Apache-2.0",
+  "dependencies": {
+    "tesseract.js": "^7.0.0",
+    "electron-updater": "^6.8.9"
+  }
+}
