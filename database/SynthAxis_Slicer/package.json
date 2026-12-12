@@ -1,0 +1,17 @@
+{
+  "name": "synthaxis-slicer-beta",
+  "version": "0.27.0-beta.109",
+  "private": true,
+  "description": "SynthAxis Slicer Beta - 3D printing slicer by SynthAxis Solutions.",
+  "author": {
+    "name": "SynthAxis Solutions"
+  },
+  "homepage": "https://synthaxissolutions.com",
+  "main": "ap01-live-dev/packaged_entry.cjs",
+  "dependencies": {
+    "@serialport/parser-readline": "^12.0.0",
+    "serialport": "^12.0.0"
+  },
+  "desktop": "electron .",
+  "license": "SEE LICENSE IN LICENSE.txt"
+}
