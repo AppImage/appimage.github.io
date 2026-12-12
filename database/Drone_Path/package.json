@@ -1,0 +1,33 @@
+{
+  "name": "drone-path",
+  "version": "2.4.0",
+  "private": true,
+  "type": "module",
+  "main": "app/main.mjs",
+  "imports": {
+    "#shared/*": "./dist/shared/*"
+  },
+  "exports": {
+    "./shared/*": {
+      "types": "./dist/shared/*.d.ts",
+      "default": "./dist/shared/*.js"
+    }
+  },
+  "description": "Desktop flight-path viewer and overlay renderer for DJI drone recordings.",
+  "author": "Manuel Warum",
+  "license": "MIT",
+  "engines": {
+    "node": ">=24"
+  },
+  "dependencies": {
+    "drone-path-archive": "~2.4.0",
+    "drone-path-core": "~2.4.0",
+    "drone-path-engine": "~2.4.0",
+    "electron-updater": "~6.8.11",
+    "polyclip-ts": "~0.16.8",
+    "zod": "~4.6.7"
+  },
+  "optionalDependencies": {
+    "ffmpeg-ffprobe-static": "~7.1.0-rc.1"
+  }
+}
