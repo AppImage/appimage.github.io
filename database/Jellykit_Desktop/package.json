@@ -1,0 +1,26 @@
+{
+  "name": "jellykit-desktop",
+  "productName": "Jellykit Desktop",
+  "version": "1.5.0",
+  "description": "Desktop app for the jellykit.site tools, with an offline copy. For Windows, macOS and Linux.",
+  "private": true,
+  "type": "module",
+  "main": "out/main/index.cjs",
+  "author": {
+    "name": "gopalinternship-unibasel",
+    "email": "237401192+gopalinternship-unibasel@users.noreply.github.com"
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/gopalinternship-unibasel/jellykit-desktop",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/gopalinternship-unibasel/jellykit-desktop.git"
+  },
+  "bugs": {
+    "url": "https://github.com/gopalinternship-unibasel/jellykit-desktop/issues"
+  },
+  "desktopName": "jellykit-desktop.desktop",
+  "engines": {
+    "node": ">=24"
+  }
+}
