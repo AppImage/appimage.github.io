@@ -2,7 +2,7 @@
 layout: app
 
 permalink: /DataBeam/
-description: "GUI wrapper for croc and sendme"
+description: "GUI wrapper for croc and sendme: File transfer app, resume interrupted transfers"
 license: "AGPL-3.0"
 
 icons:
@@ -23,14 +23,15 @@ links:
 
 desktop:
   Desktop Entry:
-    Categories: Office
-    Comment: GUI wrapper for croc and sendme
+    Categories: Utility
+    Comment: 'GUI wrapper for croc and sendme: File transfer app, resume interrupted
+      transfers'
     Exec: databeam
     Icon: databeam
     Name: DataBeam
     Terminal: false
     Type: Application
-    X-AppImage-Version: 0.9.8
+    X-AppImage-Version: 1.0.3
   AppImageHub:
     X-AppImage-UpdateInformation: gh-releases-zsync|vinay-winai|DataBeam|latest|DataBeam-x86_64.AppImage.zsync
     X-AppImage-Signature: 'directory ''/home/runner/.gnupg'' created keybox ''/home/runner/.gnupg/pubring.kbx''
