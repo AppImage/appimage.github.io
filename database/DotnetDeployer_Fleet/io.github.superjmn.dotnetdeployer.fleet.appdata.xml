@@ -1,13 +1,14 @@
 <component type="desktop-application">
-  <id>DotnetDeployer.Fleet.Desktop</id>
+  <id>io.github.superjmn.dotnetdeployer.fleet</id>
   <metadata_license>CC0-1.0</metadata_license>
   <name>DotnetDeployer Fleet</name>
   <summary>Coordinate DotnetDeployer builds and deployments across remote workers</summary>
   <description>
     <p>Coordinate DotnetDeployer builds and deployments across remote workers</p>
   </description>
-  <launchable type="desktop-id">dotnetdeployer-fleet.desktop</launchable>
+  <launchable type="desktop-id">io.github.superjmn.dotnetdeployer.fleet.desktop</launchable>
+  <url type="homepage">https://github.com/SuperJMN/DotnetDeployer.Fleet</url>
   <provides>
-    <id>dotnetdeployer-fleet.desktop</id>
+    <id>io.github.superjmn.dotnetdeployer.fleet.desktop</id>
   </provides>
 </component>

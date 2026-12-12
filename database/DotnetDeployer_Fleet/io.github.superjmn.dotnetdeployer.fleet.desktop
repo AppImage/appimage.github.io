@@ -6,9 +6,9 @@ Terminal=false
 StartupWMClass=DotnetDeployer.Fleet.Desktop
 Icon=dotnetdeployer-fleet
 Comment=Coordinate DotnetDeployer builds and deployments across remote workers
+Categories=Utility;
 
-
-X-AppImage-Version=0.1.38
+X-AppImage-Version=0.1.74
 
 [AppImageHub]
 # Dear upstream developer, please include update information in your AppImage
