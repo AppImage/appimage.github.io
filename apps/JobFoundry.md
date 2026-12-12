@@ -8,7 +8,7 @@ license: "AGPL-3.0-only"
 icons:
   - JobFoundry/icons/128x128/jobfoundry.png
 screenshots:
-- https://raw.githubusercontent.com/Covai-Labs/JobFoundry/main/site/assets/screenshots/feed%201.png
+- https://jobfoundry.covai.org/images/assets/screenshots/extension%20popup.png
 
 authors:
   - name: "Covai-Labs"
@@ -32,6 +32,7 @@ desktop:
     Terminal: true
     StartupNotify: false
   AppImageHub:
+    X-AppImage-UpdateInformation: gh-releases-zsync|Covai-Labs|JobFoundry|latest|JobFoundry-*-x86_64.AppImage.zsync
     X-AppImage-Signature: 'directory ''/home/runner/.gnupg'' created keybox ''/home/runner/.gnupg/pubring.kbx''
       created [don''t know]: invalid packet (ctb=0a) no signature found the signature
       could not be verified. Please remember that the signature file (.sig or .asc)
