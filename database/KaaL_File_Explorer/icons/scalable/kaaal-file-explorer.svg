@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="bgPlate" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f2537"/>
+      <stop offset="55%" stop-color="#143a56"/>
+      <stop offset="100%" stop-color="#0b1d2e"/>
+    </linearGradient>
+    <linearGradient id="foldBack" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#229ed9"/>
+      <stop offset="100%" stop-color="#1266a8"/>
+    </linearGradient>
+    <linearGradient id="foldFront" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#6ce5ff"/>
+      <stop offset="48%" stop-color="#2eb5f0"/>
+      <stop offset="100%" stop-color="#1474cc"/>
+    </linearGradient>
+    <linearGradient id="accentRing" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#7ef2ff"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+  </defs>
+  <!-- Adaptive squircle badge with subtle luminous stroke for both light & dark launchers -->
+  <rect x="6" y="6" width="116" height="116" rx="28" fill="url(#bgPlate)" stroke="#48c4f6" stroke-opacity="0.45" stroke-width="2.5"/>
+  <!-- Soft inner glow ring -->
+  <circle cx="64" cy="66" r="44" fill="#38bdf8" opacity="0.08"/>
+  <!-- Folder back tab -->
+  <path d="M24 38c0-5.5 4.5-10 10-10h19c3.2 0 6.2 1.5 8.1 4.1l4.1 5.4c1.3 1.7 3.3 2.7 5.5 2.7H94c5.5 0 10 4.5 10 10v38c0 5.5-4.5 10-10 10H34c-5.5 0-10-4.5-10-10V38z" fill="url(#foldBack)"/>
+  <!-- Translucent paper sheet peeking out -->
+  <rect x="33" y="42" width="62" height="16" rx="4" fill="#e0f7ff" opacity="0.92"/>
+  <!-- Main sculpted glass folder body -->
+  <path d="M24 51c0-4.4 3.6-8 8-8h64c4.4 0 8 3.6 8 8v37c0 5.5-4.5 10-10 10H34c-5.5 0-10-4.5-10-10V51z" fill="url(#foldFront)"/>
+  <!-- Top bevel highlight -->
+  <path d="M32 44h64c3.9 0 7.1 2.7 7.8 6.4-.8-4.2-4.4-7.4-8.8-7.4H33c-4.4 0-8 3.2-8.8 7.4.7-3.7 3.9-6.4 7.8-6.4z" fill="#ffffff" opacity="0.55"/>
+  <!-- Modern Airdrop / Studio prism emblem -->
+  <path fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round" opacity="0.92" d="M51 75a16 16 0 0126 0"/>
+  <path fill="none" stroke="url(#accentRing)" stroke-width="3.5" stroke-linecap="round" d="M56.5 81a9.5 9.5 0 0115 0"/>
+  <circle cx="64" cy="86.5" r="3.6" fill="#ffffff"/>
+</svg>
