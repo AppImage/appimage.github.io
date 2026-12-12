@@ -1,0 +1,25 @@
+[Desktop Entry]
+Type=Application
+Name=jsBudbrainsDJMixer
+GenericName=DJ Mixer
+GenericName[de]=DJ-Mischpult
+Comment=Two decks, a mixer and beat sync for your own music
+Comment[de]=Zwei Decks, ein Mischpult und Beat-Sync für deine eigene Musik
+Exec=jsBudbrainsDJMixer %F
+Icon=jsbudbrainsdjmixer
+Terminal=false
+Categories=AudioVideo;Audio;Mixer;
+MimeType=audio/mpeg;audio/mp3;audio/x-mp3;audio/x-wav;audio/wav;audio/vnd.wave;audio/flac;audio/x-flac;audio/x-aiff;audio/aiff;
+Keywords=dj;mixer;turntable;deck;crossfader;bpm;tempo;beat;sync;loop;mix;mp3;music;party;
+StartupWMClass=jsbudbrainsdjmixer
+X-AppImage-Version=1.0.3
+
+[AppImageHub]
+X-AppImage-UpdateInformation=zsync|https://www.budbrain.de/appimage/jsbudbrainsdjmixer-x86_64.AppImage.zsync
+X-AppImage-Signature=directory '/home/runner/.gnupg' created keybox '/home/runner/.gnupg/pubring.kbx' created [don't know]: invalid packet (ctb=0a) no signature found the signature could not be verified. Please remember that the signature file (.sig or .asc) should be the first file given on the command line. 
+X-AppImage-Type=2
+X-AppImage-Architecture=x86_64
+X-AppImage-Libc=host
+X-AppImage-Runtime=static
+X-AppImage-Self-Contained=false
+X-AppImage-Glibc-Required=GLIBC_2.34

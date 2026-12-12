@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>de.budbrain.jsBudbrainsDJMixer</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>LicenseRef-proprietary</project_license>
+
+  <name>jsBudbrainsDJMixer</name>
+  <summary>Two decks, a mixer and beat sync for your own music</summary>
+
+  <developer id="de.budbrain">
+    <name>Josef Sejrek / Budbrain Software</name>
+  </developer>
+
+  <!-- Derselbe Text wie im Snap Store (snap/snapcraft.yaml, dist/snap.txt). -->
+  <description>
+    <p>
+      A DJ mixer for your own music: two turntables, a mixer in the middle and the crossfader at the bottom. Pick your tracks in the browser next to each deck, watch the waveform scroll by and mix one track into the next.
+    </p>
+    <p>
+      The tempo of every track is found automatically, and Sync brings both decks to the same tempo and beat.
+    </p>
+    <p>
+      Preview the next track in your headphones while the dance floor hears the main output. Demo songs by Budbrain are included, so you can start mixing right away.
+    </p>
+    <ul>
+      <li>Two decks with turntables, pitch and a zoomable waveform</li>
+      <li>Automatic tempo detection and beat sync</li>
+      <li>Highs, mids and lows with kill, filter and balance per channel</li>
+      <li>Headphone preview on its own output, or one ear each</li>
+      <li>Eight loop pads per track and one-shot sounds</li>
+      <li>Auto gain brings the next track to the same loudness</li>
+      <li>Browser with length, tempo and star ratings</li>
+      <li>Your last session comes back on the next start</li>
+      <li>Available in 83 languages</li>
+    </ul>
+  </description>
+
+  <launchable type="desktop-id">jsbudbrainsdjmixer.desktop</launchable>
+
+  <provides>
+    <binary>jsBudbrainsDJMixer</binary>
+    <mediatype>audio/mpeg</mediatype>
+    <mediatype>audio/x-wav</mediatype>
+    <mediatype>audio/flac</mediatype>
+    <mediatype>audio/x-aiff</mediatype>
+  </provides>
+
+  <categories>
+    <category>AudioVideo</category>
+    <category>Audio</category>
+    <category>Mixer</category>
+  </categories>
+
+  <url type="homepage">https://www.budbrain.de</url>
+  <url type="contact">https://www.budbrain.de</url>
+
+  <content_rating type="oars-1.1"/>
+
+  <!-- Die Aufnahmen aus dist/screenshots/, auf der Website unter images/linux/
+       mit dem Praefix jsbudbrainsdjmixer_ (website-software/generate-site.sh). -->
+  <screenshots>
+    <screenshot type="default">
+      <caption>Two decks in the mix, beat sync on</caption>
+      <image>https://www.budbrain.de/budbrain-software/images/linux/jsbudbrainsdjmixer_01-dark-mixing.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>Editing a loop in the light design</caption>
+      <image>https://www.budbrain.de/budbrain-software/images/linux/jsbudbrainsdjmixer_02-light-loop.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>Zoomed waveform and headphone preview</caption>
+      <image>https://www.budbrain.de/budbrain-software/images/linux/jsbudbrainsdjmixer_03-dark-zoom.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>Browser sorted by tempo and rating</caption>
+      <image>https://www.budbrain.de/budbrain-software/images/linux/jsbudbrainsdjmixer_04-light-browser.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>A track close to its end</caption>
+      <image>https://www.budbrain.de/budbrain-software/images/linux/jsbudbrainsdjmixer_05-dark-end-warning.png</image>
+    </screenshot>
+  </screenshots>
+
+  <releases>
+    <release version="1.0.3" date="2026-12-12">
+      <description>
+        <ul>
+          <li>A playing deck no longer follows a stopped deck</li>
+          <li>Small improvements and bug fixes</li>
+        </ul>
+      </description>
+    </release>
+    <release version="1.0.2" date="2026-12-12">
+      <description>
+        <ul>
+          <li>More precise beat sync between different tracks</li>
+          <li>New system check shows what to install for sound</li>
+          <li>Small improvements and bug fixes</li>
+        </ul>
+      </description>
+    </release>
+    <release version="1.0.1" date="2026-12-12">
+      <description>
+        <ul>
+          <li>Edit loops in a still waveform with the new lock button</li>
+          <li>Split headphones with its own volume fader</li>
+          <li>Small improvements and bug fixes</li>
+        </ul>
+      </description>
+    </release>
+    <release version="1.0.0" date="2026-12-12">
+      <description>
+        <p>First release.</p>
+      </description>
+    </release>
+  </releases>
+</component>
