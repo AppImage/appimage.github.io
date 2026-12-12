@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>io.github.ronnypro1.NocheBeat</id>
+  <name>NocheBeat</name>
+  <summary>Local music player with a neon look</summary>
+  <summary xml:lang="es">Reproductor de música local con diseño neón</summary>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-3.0-only</project_license>
+  <developer id="io.github.ronnypro1">
+    <name>ronnypro1</name>
+  </developer>
+  <description>
+    <p>NocheBeat plays the music in a folder with the cover as background, a visualizer that follows the audio, synced lyrics, an equalizer, favorites, playlists and a queue.</p>
+    <p xml:lang="es">NocheBeat reproduce la música de una carpeta con la carátula de fondo, un visualizador que sigue el audio, letras sincronizadas, ecualizador, favoritos, listas de reproducción y cola.</p>
+    <ul>
+      <li>Albums and folders views, search and sorting</li>
+      <li>Synced lyrics from the file, from .lrc files or from LRCLIB (optional)</li>
+      <li>Three visualizer shapes, four color modes and neon, black or light themes</li>
+      <li>Spanish and English</li>
+    </ul>
+  </description>
+  <launchable type="desktop-id">io.github.ronnypro1.NocheBeat.desktop</launchable>
+  <url type="homepage">https://darkangelbots.dev/nochebeat/</url>
+  <url type="vcs-browser">https://github.com/ronnypro1/nochebeat</url>
+  <url type="bugtracker">https://github.com/ronnypro1/nochebeat/issues</url>
+  <keywords>
+    <keyword>music</keyword>
+    <keyword>player</keyword>
+    <keyword>lyrics</keyword>
+    <keyword>visualizer</keyword>
+    <keyword>equalizer</keyword>
+  </keywords>
+  <branding>
+    <color type="primary" scheme_preference="dark">#ff4fd8</color>
+  </branding>
+  <categories>
+    <category>AudioVideo</category>
+    <category>Audio</category>
+    <category>Player</category>
+  </categories>
+  <provides>
+    <binary>nochebeat</binary>
+  </provides>
+  <supports>
+    <control>pointing</control>
+    <control>keyboard</control>
+  </supports>
+  <screenshots>
+    <screenshot type="default">
+      <image>https://raw.githubusercontent.com/ronnypro1/nochebeat/main/docs/canciones.png</image>
+      <caption>Your library with covers, search and sorting</caption>
+      <caption xml:lang="es">Tu biblioteca con carátulas, buscador y orden</caption>
+    </screenshot>
+    <screenshot>
+      <image>https://raw.githubusercontent.com/ronnypro1/nochebeat/main/docs/listas.png</image>
+      <caption>Favorites, playlists and queue</caption>
+      <caption xml:lang="es">Favoritos, listas de reproducción y cola</caption>
+    </screenshot>
+    <screenshot>
+      <image>https://raw.githubusercontent.com/ronnypro1/nochebeat/main/docs/ajustes.png</image>
+      <caption>Visualizer shape and color, theme and sleep timer</caption>
+      <caption xml:lang="es">Forma y color del visualizador, tema y temporizador</caption>
+    </screenshot>
+  </screenshots>
+  <content_rating type="oars-1.1"/>
+  <releases>
+    <release version="0.9.1" date="2026-12-11">
+      <description>
+        <p>Store listing improvements. No changes to the app itself.</p>
+      </description>
+    </release>
+    <release version="0.9.0" date="2026-12-11"/>
+    <release version="0.8.0" date="2026-12-10"/>
+    <release version="0.7.0" date="2026-12-09"/>
+  </releases>
+</component>
