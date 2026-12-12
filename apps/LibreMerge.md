@@ -48,7 +48,7 @@ desktop:
     Keywords[fr]: diff
     Keywords[pt_BR]: diff
     StartupWMClass: libremerge
-    X-AppImage-Version: 1.7.0
+    X-AppImage-Version: 1.8.0
   AppImageHub:
     X-AppImage-Signature: 'directory ''/home/runner/.gnupg'' created keybox ''/home/runner/.gnupg/pubring.kbx''
       created [don''t know]: invalid packet (ctb=0a) no signature found the signature
@@ -129,6 +129,8 @@ appdata:
       url: https://raw.githubusercontent.com/iagodpassos/libremerge/main/docs/screenshots/linux-debian.png
       lang: C
   Releases:
+  - version: 1.8.0
+    unix-timestamp: 1796947200
   - version: 1.7.0
     unix-timestamp: 1796342400
   - version: 1.6.0
