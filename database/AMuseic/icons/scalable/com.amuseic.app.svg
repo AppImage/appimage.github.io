@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <defs>
+    <linearGradient id="amuseicBgGrad" x1="0.5" y1="0" x2="0.5" y2="1">
+      <stop offset="0%" stop-color="#DCF4FF" />
+      <stop offset="100%" stop-color="#FBFFFA" />
+    </linearGradient>
+  </defs>
+  <!-- macOS squircle background (824x824 centered in 1024x1024) -->
+  <rect x="100" y="100" width="824" height="824" rx="185" ry="185" fill="url(#amuseicBgGrad)" stroke="#D0E8F2" stroke-width="2" />
+  <!-- Amuseic glyph from Amuseic.icon/Assets/amuseic.svg -->
+  <g transform="translate(100, 100) scale(0.8046875)">
+    <path d="M624 148C663.2 148 695 179.8 695 219V682C695 706.6 682.3 729.4 661.4 742.1L401.9 853C350 875 291.7 836.9 291.7 780.5V665.2C291.7 638.3 306.3 613.7 329.8 600.6L553 477.4V219C553 179.8 584.8 148 624 148Z" fill="#000000" />
+  </g>
+</svg>
