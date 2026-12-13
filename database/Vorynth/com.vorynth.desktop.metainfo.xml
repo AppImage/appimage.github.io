@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>com.vorynth.desktop</id>
+  <name>Vorynth</name>
+  <summary>Local-first personal intelligence engine for technical reading</summary>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>MIT</project_license>
+  <description>
+    <p>
+      Vorynth turns the flood of global technical information into a short,
+      ranked intelligence brief. Articles, releases and security announcements
+      are collected locally, ranked for relevance and explained with
+      AI-generated context.
+    </p>
+    <p>
+      Your data stays on your device: the engine, the SQLite database and the
+      reading history are all local, and no account is required.
+    </p>
+  </description>
+  <launchable type="desktop-id">Vorynth.desktop</launchable>
+  <url type="homepage">https://github.com/omidnw/vorynth</url>
+  <url type="bugtracker">https://github.com/omidnw/vorynth/issues</url>
+  <categories>
+    <category>Utility</category>
+  </categories>
+  <screenshots>
+    <screenshot type="default">
+      <caption>Today's Brief — Vorynth's main window</caption>
+      <image>https://raw.githubusercontent.com/omidnw/vorynth/v1.8.5/apps/landing/public/screenshots/todays-brief.png</image>
+    </screenshot>
+  </screenshots>
+</component>
