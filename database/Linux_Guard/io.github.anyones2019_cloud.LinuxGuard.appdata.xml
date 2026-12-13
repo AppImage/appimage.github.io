@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- SPDX-License-Identifier: CC0-1.0 -->
+<component type="desktop-application">
+  <id>io.github.anyones2019_cloud.LinuxGuard</id>
+  <name>Linux Guard</name>
+  <summary>Virus scanner, Downloads watch and firewall helper built on ClamAV</summary>
+  <developer id="io.github.anyones2019-cloud">
+    <name>David Watters</name>
+  </developer>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-2.0-only</project_license>
+  <description>
+    <p>
+      Linux Guard is a desktop front end for the ClamAV virus scanner. It scans files and folders on request,
+      watches your Downloads folder and scans new files, and checks attachments in mail stored by Thunderbird,
+      KMail and Evolution.
+    </p>
+    <p>
+      Detected files are moved to a locked quarantine. Zip and tar archives and emails are cleaned where possible.
+      Clean files are only ever read, never changed.
+    </p>
+    <p>
+      It can run scheduled scans, and it scans USB drives, memory cards and CDs or DVDs when they are opened.
+      An optional master password stops other people switching the protection off.
+    </p>
+    <p>
+      It also uses the Linux Malware Detect signatures and the YARA Forge rules, and it can switch the firewalld
+      default zone to a stricter one if you ask it to (this asks for your password and can be undone).
+    </p>
+    <p>
+      Linux Guard is not an official ClamAV, Cisco Talos, Linux Malware Detect or YARA product. No scanner finds
+      everything, and this program cannot stop a flood of traffic from reaching your internet connection.
+    </p>
+  </description>
+  <launchable type="desktop-id">io.github.anyones2019_cloud.LinuxGuard.desktop</launchable>
+  <url type="homepage">https://github.com/anyones2019-cloud/linux-guard</url>
+  <url type="bugtracker">https://github.com/anyones2019-cloud/linux-guard/issues</url>
+  <categories>
+    <category>System</category>
+    <category>Security</category>
+  </categories>
+  <keywords>
+    <keyword>antivirus</keyword>
+    <keyword>malware</keyword>
+    <keyword>clamav</keyword>
+    <keyword>firewall</keyword>
+  </keywords>
+  <provides>
+    <binary>linux-guard</binary>
+  </provides>
+  <content_rating type="oars-1.1"/>
+  <releases>
+    <release version="1.0.9" date="2026-12-12">
+      <description>
+        <p>On stock GNOME (Fedora Workstation) the tray icon can now be switched on without a terminal: Linux Guard
+        turns the AppIndicator extension on if it is installed, or shows an "Enable top-bar tray icon" button that
+        installs it through the normal password window.</p>
+      </description>
+    </release>
+    <release version="1.0.8" date="2026-12-11">
+      <description>
+        <p>The window no longer shakes during a full scan. Follows the desktop's light or dark mode and accent
+        colour, with status colours readable in both. Settings is split into one page per group. Scheduled scans
+        are visible on the main page, with separate quick and full schedules set in plain English. The installer
+        can fall back to the download parts.</p>
+      </description>
+    </release>
+    <release version="1.0.7" date="2026-12-10">
+      <description>
+        <p>One-line installer (install.sh). A tray icon (i3, Sway, Hyprland, KDE, XFCE, Cinnamon, GNOME with AppIndicator)
+        and a once-a-day notice with a checked one-click update when a newer release is out (can be turned off). The bundled YARA module is now built on Ubuntu 22.04, so
+        the AppImage starts on systems with glibc 2.35 (Ubuntu 22.04, Linux Mint 21) and the build refuses
+        any file that needs a newer glibc. Includes everything since 1.0.4: scheduled scans, USB and disc
+        scans, a master password, ufw support, no password windows just to look, and the new icon.</p>
+      </description>
+    </release>
+    <release version="1.0.6" date="2026-12-10">
+      <description>
+        <p>Firewall support for ufw (Ubuntu, Debian, Arch, CachyOS) next to firewalld. Reading the firewall
+        status never asks for a password any more; Harden and Undo ask once. The window icon, notification
+        icon and small-window layout are fixed, a disc is announced only once, and install adds a
+        linux-guard command for app launchers.</p>
+      </description>
+    </release>
+    <release version="1.0.5" date="2026-12-09">
+      <description>
+        <p>Scheduled scans (daily, weekly, monthly or yearly, quick or full), automatic scans of USB drives,
+        memory cards and CDs/DVDs when they are opened, an optional master password that protects the settings,
+        a new icon, and a "Report a bug" button. The window now also starts on minimal systems that lack
+        libxkbcommon-x11 or libxcb-cursor.</p>
+      </description>
+    </release>
+    <release version="1.0.4" date="2026-12-07">
+      <description>
+        <p>The app ID is now io.github.anyones2019_cloud.LinuxGuard, so the AppStream metadata passes
+        validation for AppImageHub. Menu entries and icons left by older versions are moved to the new ID.</p>
+      </description>
+    </release>
+    <release version="1.0.3" date="2026-12-07">
+      <description>
+        <p>The YARA module is built with OpenSSL 3.5.10 instead of OpenSSL 1.1.1w. System-private
+        folders in /tmp are reported on one line.</p>
+      </description>
+    </release>
+    <release version="1.0.2" date="2026-12-07">
+      <description>
+        <p>Virus signatures are refreshed before scans, scans no longer report a blank error for unreadable files,
+        uninstall now restores the firewall, and many smaller fixes.</p>
+      </description>
+    </release>
+    <release version="1.0.1" date="2026-12-06"/>
+    <release version="1.0.0" date="2026-12-06"/>
+  </releases>
+</component>
