@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>io.github.nt7s.open_hf_2800</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>MIT</project_license>
+  <name>Open-HF-2800</name>
+  <summary>Open-source 2.8 kHz high-throughput HF digital radio modem</summary>
+  <description>
+    <p>
+      Open-HF-2800 is an open-source, FCC Part 97-compliant high-throughput HF
+      digital data modem and desktop transceiver client. It pairs a native Rust
+      UW-SC-FDE + APSK + QC-LDPC + IR-HARQ modem daemon (ohf-modemd) with a
+      desktop GUI (ohf-gui) featuring a live waterfall, constellation and channel
+      health coaching, 4-slot Rapid QSO, Winlink/Pat VARA-compatible TNC bridge,
+      and KISS-over-TCP.
+    </p>
+  </description>
+  <launchable type="desktop-id">open-hf-2800.desktop</launchable>
+  <url type="homepage">https://github.com/NT7S/open-hf-2800</url>
+  <url type="bugtracker">https://github.com/NT7S/open-hf-2800/issues</url>
+  <developer id="io.github.nt7s">
+    <name>Jason Milldrum (NT7S)</name>
+  </developer>
+  <categories>
+    <category>Network</category>
+    <category>HamRadio</category>
+    <category>Utility</category>
+  </categories>
+  <content_rating type="oars-1.1" />
+</component>
