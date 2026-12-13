@@ -1,0 +1,15 @@
+{
+  "name": "@rigbox/desktop",
+  "productName": "Rigbox",
+  "version": "0.1.12",
+  "license": "MIT",
+  "private": true,
+  "type": "module",
+  "main": "out/main/index.js",
+  "description": "Manage the skills and plugins of Claude Code and Codex.",
+  "author": "Hieu Nguyen Trung",
+  "homepage": "https://github.com/necessarius03/rigbox",
+  "dependencies": {
+    "jsonc-parser": "^3.3.1"
+  }
+}
