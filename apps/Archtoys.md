@@ -33,6 +33,7 @@ desktop:
     StartupWMClass: archtoys
     Categories: Graphics
     Keywords: color
+    X-KDE-DBUS-Restricted-Interfaces: org.kde.KWin.ScreenShot2
   AppImageHub:
     X-AppImage-Signature: 'directory ''/home/runner/.gnupg'' created keybox ''/home/runner/.gnupg/pubring.kbx''
       created [don''t know]: invalid packet (ctb=0a) no signature found the signature
