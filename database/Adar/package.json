@@ -1,0 +1,19 @@
+{
+  "name": "adar",
+  "productName": "Adar",
+  "version": "0.34.1",
+  "description": "Adar — a fast, visual Git client for any repository (public or private)",
+  "author": "Mikel García",
+  "license": "MIT",
+  "homepage": "https://github.com/mikelgarciaurbina/adar",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/mikelgarciaurbina/adar.git"
+  },
+  "main": "./out/main/index.js",
+  "private": true,
+  "type": "commonjs",
+  "dependencies": {
+    "node-pty": "^1.1.0"
+  }
+}
