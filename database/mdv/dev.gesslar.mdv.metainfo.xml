@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>dev.gesslar.mdv</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>0BSD</project_license>
+  <name>mdv</name>
+  <summary>A fast, minimal desktop Markdown viewer</summary>
+
+  <description>
+    <p>
+      mdv is a fast, offline desktop viewer for Markdown files, built with Qt 6.
+      It renders CommonMark and GitHub-flavored Markdown with syntax-highlighted
+      code blocks and themeable, swappable styling.
+    </p>
+    <ul>
+      <li>CommonMark + GitHub-flavored Markdown (tables, task lists, strikethrough)</li>
+      <li>Automatic syntax highlighting for fenced code blocks</li>
+      <li>Swappable content themes for colors and spacing</li>
+      <li>Tabs and split views; drag tabs between groups</li>
+      <li>Drag-and-drop to open; live reload when a file changes on disk</li>
+      <li>Recent files and reopen-closed</li>
+      <li>Zoom with Ctrl+scroll, Ctrl+plus and minus, or the status-bar buttons</li>
+    </ul>
+  </description>
+
+  <launchable type="desktop-id">dev.gesslar.mdv.desktop</launchable>
+
+  <url type="homepage">https://github.com/gesslar/mdv</url>
+  <url type="bugtracker">https://github.com/gesslar/mdv/issues</url>
+
+  <developer id="dev.gesslar">
+    <name>gesslar</name>
+  </developer>
+
+  <content_rating type="oars-1.1"/>
+
+  <categories>
+    <category>Office</category>
+  </categories>
+
+  <releases>
+    <release version="2.9.0" date="2026-12-13"/>
+  </releases>
+
+  <!-- Pinned to this release's tag, so each release's catalog shows the
+       screenshots as they were at that release. -->
+  <screenshots>
+    <screenshot type="default">
+      <image>https://raw.githubusercontent.com/gesslar/mdv/v2.9.0/screenshots/syntax-highlighting.png</image>
+      <caption>Syntax-highlighted code blocks, colored from the active theme</caption>
+    </screenshot>
+    <screenshot>
+      <image>https://raw.githubusercontent.com/gesslar/mdv/v2.9.0/screenshots/elements.png</image>
+      <caption>Tables, blockquotes, and inline versus block code</caption>
+    </screenshot>
+    <screenshot>
+      <image>https://raw.githubusercontent.com/gesslar/mdv/v2.9.0/screenshots/preferences.png</image>
+      <caption>Choosing the content theme and prose/monospace fonts</caption>
+    </screenshot>
+  </screenshots>
+</component>
