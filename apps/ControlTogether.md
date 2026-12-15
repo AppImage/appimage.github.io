@@ -1,0 +1,526 @@
+---
+layout: app
+
+permalink: /ControlTogether/
+description: "Free and Open Source Client for PlayStation Remote Play"
+license: "AGPL-3.0-only"
+
+icons:
+  - ControlTogether/icons/512x512/chiaking.png
+screenshots:
+- https://raw.githubusercontent.com/chiaki-ng/chiaki-ng/main/assets/screenshot.png
+
+authors:
+  - name: "Crypto90"
+    url: "https://github.com/Crypto90"
+
+links:
+  - type: GitHub
+    url: Crypto90/ControlTogether
+  - type: Download
+    url: https://github.com/Crypto90/ControlTogether/releases
+
+desktop:
+  Desktop Entry:
+    Type: Application
+    Name: ControlTogether
+    Comment: 'Play together on one PlayStation: shared Remote Play'
+    Exec: PSRemotePlayTogether
+    Icon: chiaking
+    Categories: Game
+    StartupWMClass: PSRemotePlayTogether
+  AppImageHub:
+    X-AppImage-Signature: 'directory ''/home/runner/.gnupg'' created keybox ''/home/runner/.gnupg/pubring.kbx''
+      created [don''t know]: invalid packet (ctb=0a) no signature found the signature
+      could not be verified. Please remember that the signature file (.sig or .asc)
+      should be the first file given on the command line.'
+    X-AppImage-Type: 2
+    X-AppImage-Architecture: x86_64
+    X-AppImage-Libc: host
+    X-AppImage-Runtime: static
+    X-AppImage-Self-Contained: false
+    X-AppImage-Glibc-Required: GLIBC_2.31
+    X-AppImage-Payload-License: AGPL-3.0
+
+appdata:
+  Type: desktop-application
+  ID: io.github.streetpea.Chiaki4deck
+  Name:
+    C: chiaki-ng
+  Summary:
+    C: Free and Open Source Client for PlayStation Remote Play
+  Description:
+    C: >-
+      <p>chiaki-ng is the next-generation of Chiaki, adding new features and ongoing support as the original project (Chiaki)
+      is in maintenance mode. It is a free and Open Source Client for PlayStation 4 and PlayStation 5 Remote Play. It can be
+      used to play in real time on a PlayStation as long as there is a network connection.</p>
+  DeveloperName:
+    C: Street Pea
+  ProjectLicense: AGPL-3.0-only
+  Url:
+    homepage: https://chiaki-ng.github.io/chiaki-ng/
+    bugtracker: https://github.com/chiaki-ng/chiaki-ng/issues
+    help: https://chiaki-ng.github.io/chiaki-ng/setup/
+    donation: https://buymeacoffee.com/streetpea
+  Launchable:
+    desktop-id:
+    - chiaking.desktop
+  Screenshots:
+  - default: true
+    thumbnails: []
+    source-image:
+      url: https://raw.githubusercontent.com/chiaki-ng/chiaki-ng/main/assets/screenshot.png
+      lang: C
+  Releases:
+  - version: 1.10.1
+    unix-timestamp: 1793664000
+    description:
+      C: >-
+        <p>This release provides the following improvements:</p>
+  
+        <ul>
+          <li>fix controller buttons that could stop working or stay held mid-stream, and get adaptive trigger effects from
+        more PS5 games</li>
+          <li>improve stream stability: recover from a lost keyframe instead of freezing, keep PSN connections open through
+        bad packets, resend more lost packets, and fix dropped frames after packet loss</li>
+          <li>add direct frame mapping (on by default) along with frame pacing and renderer fixes, and fix crashes when a session
+        ends or the video queue resets and a VRAM leak while the session is locked</li>
+          <li>keep DualSense rumble working after switching between Bluetooth and USB, start wired haptics as soon as the controller&apos;s
+        audio device appears, and keep haptics in step after network stalls</li>
+          <li>fix the microphone cutting out, mostly with quieter mics, and resend each mic frame in the next two packets</li>
+          <li>fix the AppImage crashing at PSN login on distros with a different NSS version and make it use its own SDL3</li>
+          <li>resend the wakeup while the console wakes, fix UPnP discovery, connecting by ports and renaming consoles, and
+        recover incomplete certificate chains for PSN</li>
+          <li>stop writing the login PIN to the session log</li>
+          <li>update libplacebo, SDL, curl and other libraries, move every package to FFmpeg 9.0.2, and move the Flatpak to
+        KDE runtime 6.11 and the AppImages to Qt 6.9.3</li>
+        </ul>
+  - version: 1.10.0
+    unix-timestamp: 1775088000
+    description:
+      C: >-
+        <p>This release provides the following improvements:</p>
+  
+        <ul>
+          <li>improve streaming quality and stability with better queueing, reset handling, congestion control, and streaming
+        metrics</li>
+          <li>add an OpenGL renderer backend plus major renderer and libplacebo fixes, adaptive queue depth, and custom upscalers</li>
+          <li>add VSync support plus spatial upscaler presets under settings-&gt;video-&gt;Render</li>
+          <li>improve PSN remote play reliability with configurable NAT port guessing and holepunching fixes</li>
+          <li>rework audio, microphone, and haptics paths for better recovery and fewer failure cases</li>
+          <li>fix macOS ARM rendering, crash-on-exit, and controller input issues, and add iOS/tvOS compilation support</li>
+        </ul>
+  - version: 1.9.9
+    unix-timestamp: 1754784000
+    description:
+      C: >-
+        <p>This release provides the following improvements:</p>
+  
+        <ul>
+          <li>allow using custom path for Steam when creating Steam shortcut</li>
+          <li>allow disabling keyboard and mouse touch</li>
+        </ul>
+  - version: 1.9.7
+    unix-timestamp: 1746835200
+    description:
+      C: >-
+        <p>This release provides the following improvements:</p>
+  
+        <ul>
+          <li>add streamer option for people sharing their screen (hiding sensitive info from UI)</li>
+          <li>limit filesystem access for flatpak to least necessary privileges</li>
+          <li>fix potential freeze when switching between workspaces</li>
+          <li>set player index based on data coming from console</li>
+          <li>disable fragmentation after senkusha to opfix potenttimize performance</li>
+          <li>fix issue where console could fail to start a session when waiting for login pin</li>
+          <li>enable psn hosts to appear immediately after registering a console (instead of only after restarting the program
+        after registration)</li>
+          <li>increase max slots as the current slot limit could cause problems at high bitrates</li>
+        </ul>
+  - version: 1.9.6
+    unix-timestamp: 1740441600
+    description:
+      C: >-
+        <p>This release provides the following improvements:</p>
+  
+        <ul>
+          <li>improve controller mapping by adding support for many more controllers and improving support of existing controllers</li>
+          <li>greatly improve success rate for generating remote connection via PSN tokens via in-app browser</li>
+          <li>fix issue where console that becomes available right after clicking on it is never recognized as available, causing
+        you to have to relaunch to begin a session</li>
+          <li>add option to disable audio and/or video</li>
+          <li>add ability to disable or alter stream shortcut</li>
+          <li>fix issue where remote connection via PSN fails if UPNP gateway is discovered but mapping fails</li>
+          <li>prevent Linux guests from sleeping/turning on screensaver if there is active controller movement</li>
+          <li>remove dependency on hidapi-hidraw from appimage</li>
+          <li>add native wayland support for flatpak and appimage</li>
+          <li>fix delay in adaptive triggers when using DualSense in bluetooth mode</li>
+          <li>tweak haptic rumble code for higher accuracy</li>
+          <li>add option to set stream stats to always on in audio/wifi</li>
+          <li>adjust rumble intensity based off of console setting</li>
+          <li>fix address not automatically being filled in for regular registration</li>
+          <li>improve DualSense controller rumble</li>
+          <li>fix issue where DualSense could lose its haptics/rumble after connecting while low on battery</li>
+          <li>allow configuring true haptic intensity manually</li>
+          <li>small improvements to settings UI</li>
+          <li>change audio size buffer to slider in 10ms increments</li>
+          <li>change bitrate to slider in 1 Mbps increments</li>
+          <li>change bitrate to default for its resolution when changing resolution</li>
+          <li>disable Steam on-screen keyboard in desktop mode on Steam Deck as it performs erratically</li>
+        </ul>
+  - version: 1.9.5
+    unix-timestamp: 1737244800
+    description:
+      C: >-
+        <p>This release provides the following improvements:</p>
+  
+        <ul>
+          <li>add automatic (pinless) registration for locally discovered consoles</li>
+          <li>Make sure popup dialogs don&apos;t appear during autoconnect</li>
+          <li>Improve motion controller reset detection</li>
+          <li>Allow adjusting volume in-app</li>
+          <li>Resize gui to last set size upon opening + add stream option for adjustable stream window</li>
+          <li>Change default bitrate from 30,000 to 15,000 to match the official remote play app&apos;s default</li>
+        </ul>
+  - version: 1.9.4
+    unix-timestamp: 1736640000
+    description:
+      C: >-
+        <p>This release provides the following improvements:</p>
+  
+        <ul>
+          <li>add automatic (pinless) registration for locally discovered consoles</li>
+          <li>Set led (lightbar) colors during gameplay for applicable controllers in games that support this feature</li>
+          <li>adjust adaptive trigger and haptic intensity based on the PS5 settings</li>
+          <li>patch bug causing stream session to fail connecting in certain instances</li>
+          <li>reduce app load time</li>
+          <li>add controller navigation icons to GUI</li>
+          <li>patch bug causing remote connection via PSN to fail in an edge case</li>
+          <li>change cancelling button for auto-connect and remote connection via psn to back button / escape instead of any
+        button</li>
+          <li>add configurable display options</li>
+          <li>enable adjusting libplacebo custom renderer preset + display options via stream menu (so you can see the effects
+        while adjusting them)</li>
+          <li>add reminder for create steam shortcut on platforms where it&apos;s enabled + add remind me option to remote play
+        setup popup</li>
+          <li>fix controller shortcut not adding when using the create steam shortcut button and the non-Steam game already
+        exists</li>
+          <li>fix unstreamable content message not appearing in some instances</li>
+          <li>fix issue causing L2 adaptive trigger to lock in certain games</li>
+          <li>fix controller mapping appearing for Steam Virtual controllers</li>
+          <li>fix Steam Deck desktop mode controller mode (activated by holding options button) not working with chiaki-ng</li>
+          <li>fix Google Stadia controller mapping</li>
+          <li>fix controller navigation temporarily losing focus in certain edge cases</li>
+        </ul>
+  - version: 1.9.3
+    unix-timestamp: 1733961600
+    description:
+      C: >-
+        <p>This release provides the following improvements:</p>
+  
+        <ul>
+          <li>fix bug that can cause chiaki-ng to fail to start after new PlayStation firmware update if user has a login pin
+        adn some other edge cases</li>
+        </ul>
+  - version: 1.9.2
+    unix-timestamp: 1733184000
+    description:
+      C: >-
+        <p>This release provides the following improvements:</p>
+  
+        <ul>
+          <li>Add native webview for obtaining PSN tokens, making it possible to obtain the token easily in Steam OS game mode</li>
+          <li>Increase stability of motion controls</li>
+          <li>Add ability to set custom window resolution</li>
+          <li>Fix import/export dialogs to work with appimage and Steam OS game mode</li>
+          <li>enable switching between dpad mode and dpad touch emulation mode with any chosen combo up to 4 keys set in settings</li>
+          <li>expand motion control reset to work with more games beyond the Resident Evil 4 Remake demo</li>
+          <li>Fix issue where session wouldn&apos;t close if canceled after waking the console but before connecting</li>
+          <li>Fix issue where session may fail to connect if it receives invalid frames initially</li>
+          <li>Show settings maximized at start instead of 720p</li>
+        </ul>
+  - version: 1.9.1
+    unix-timestamp: 1730505600
+    description:
+      C: >-
+        <p>This release provides the following improvements:</p>
+  
+        <ul>
+          <li>Adds dpad touch emulation to use the dpad for touchscreen touches and swipes see dpad touch emulation</li>
+          <li>Adds --exit-app-on-stream-exit option to exit chiaki-ng immediately after closing a streaming session</li>
+          <li>Fix registration issues related to broadcast settings by automatically detecting when broadcast should be used</li>
+          <li>Reset motion controls when necessary to prevent jumping to position when using motion controls to aim in games
+        that activate motion controls via a trigger press such as Resident Evil 4 Remake</li>
+          <li>Fix bug where upnp discovery could take too long, causing the remote connection via PSN to fail</li>
+          <li>Notify users of the possibility of remote connection via PSN as many users aren&apos;t aware of this option still</li>
+          <li>Add mapping for Share button on Xbox Series and Xbox One Controllers</li>
+          <li>Display current profile name with colon after application name as Application Display Name</li>
+          <li>Update controller mappings to be portable across all platforms (Linux, Mac/OS, and Windows)</li>
+          <li>Adds controller name for controller mapping for controllers that don&apos;t have a name configured in the mapping
+        itself</li>
+          <li>Allow entering controller mapping and reset mapping using the back button</li>
+          <li>Make log dialogs, registered consoles, and hidden consoles scrollable with a controller</li>
+          <li>Make key mapping dialog navigable with controller</li>
+          <li>Increase STUN timeouts to 5 seconds + add timeouts for curl of 10 seconds</li>
+          <li>Disable zero-copy for hw cards that don&apos;t support it</li>
+          <li>Increase wait time for DualSense haptics of DualSense edge to come online to 15 seconds</li>
+          <li>Fix an error causing a crash when random stun allocation was used for remote connection via PSN</li>
+          <li>Fix a memory leak in remote connection via PSN</li>
+        </ul>
+  - version: 1.9.0
+    unix-timestamp: 1726704000
+    description:
+      C: >-
+        <p>This release provides the following improvements:</p>
+  
+        <ul>
+          <li>adds Controllers section to chiaki-ng settings which allows you to configure the mapping for your controller (especially
+        nice for mapping Xbox and Switch controllers to PlayStation inputs)</li>
+          <li>adds Custom renderer option which allows you to configure your renderer options very granularly with the options
+        at https://libplacebo.org/options/</li>
+          <li>add defaults to all settings so users are aware of the defaults/which settings they&apos;ve changed</li>
+          <li>add different haptic rumble intensity settings for users to configure if the default is not to their liking</li>
+          <li>for manual connection show 1 pane with all relevant information instead of 2 panes when console is discovered
+        + allow user to choose between registered consoles (regardless of whether or not they are currently discovered) + make
+        PS5 default console type</li>
+          <li>disable double click by default and allow re-enabling via the Video section of the Settings</li>
+          <li>fix crash when user has more than 1 PS5 registered with PSN</li>
+          <li>fix crash that could happen when a user uses the wake from sleep feature</li>
+          <li>fix corrupt stream that could occur after several hours of streaming</li>
+          <li>fix decimal points turning into scientific notation numbers in QSliders</li>
+          <li>properly terminate ipv6 discovery service</li>
+          <li>ping all network interfaces allowing discovery of previously undiscoverable consoles</li>
+        </ul>
+  - version: 1.8.1
+    unix-timestamp: 1723420800
+    description:
+      C: >-
+        <p>This release provides the following improvements:</p>
+  
+        <ul>
+          <li>fix issue where sleeping your client device on Linux would cause chiaki-ng to crash</li>
+          <li>give user link to use in a browser when using psn login in game mode on Steam Deck</li>
+          <li>creating Steam shortcut improvements (i.e., add a timestamp to the backup file so multiple can be saved and not
+        allowing creating another shortcut while currently creating one)</li>
+          <li>scale the official Steam icons for chiaki-ng used in the create a Steam shortcut button to the appropriate sizes
+        to fix pause will scrolling through Steam menu with chiaki-ng added as a non-steam game in Steam big-picture mode</li>
+        </ul>
+  - version: 1.8.0
+    unix-timestamp: 1722211200
+    description:
+      C: >-
+        <p>This release provides the following improvements:</p>
+  
+        <ul>
+          <li>changes name and artwork for chiaki-ng</li>
+          <li>changes current profile when using --profile option</li>
+        </ul>
+  - version: 1.7.4
+    unix-timestamp: 1721606400
+    description:
+      C: >-
+        <p>This release provides the following improvements:</p>
+  
+        <ul>
+          <li>adds notification when psn creds expire</li>
+          <li>use ipv4 for hostnames as ps5/4 don&apos;t support using IPv6 for remote play</li>
+          <li>allow entering pin using enter key as alternative to selecting ok</li>
+        </ul>
+  - version: 1.7.3
+    unix-timestamp: 1719273600
+    description:
+      C: >-
+        <p>This release provides the following improvements:</p>
+  
+        <ul>
+          <li>Switch, create and delete profiles via Settings (Gear icon):Config:Manage Profiles.</li>
+        </ul>
+  - version: 1.7.2
+    unix-timestamp: 1717891200
+    description:
+      C: >-
+        <p>This release provides the following improvements:</p>
+  
+        <ul>
+          <li>Separate Local and Remote and PS4/PS5 settings so you can set appropriate settings for each type of connection</li>
+          <li>Enable more network types to work with remote connection via PSN (Note: some can only be made to work a % of the
+        time due to limitations with remote play imposed by Sony)</li>
+          <li>Export/import option for settings to transfer across devices/platforms</li>
+          <li>Adds auto hw decoder option which is now the default. It chooses the best decoder for your platform from the available
+        decoders</li>
+          <li>Make chiaki-ng ipv6 compatible (ipv6 not yet supported by remote play on the console [i.e., in Sony&apos;s PlayStation
+        firmware] so can&apos;t be used yet)</li>
+        </ul>
+  - version: 1.7.1
+    unix-timestamp: 1716681600
+    description:
+      C: >-
+        <p>This release provides the following improvements:</p>
+  
+        <ul>
+          <li>Remote connection via PSN now supports PS4 consoles</li>
+          <li>Remote connection via PSN now supports more network types</li>
+        </ul>
+  - version: 1.7.0
+    unix-timestamp: 1715472000
+    description:
+      C: >-
+        <p>This release provides the following improvements:</p>
+  
+        <ul>
+          <li>Remote connection via PSN now available without the need for port forwarding</li>
+          <li>Allow zooming out from resolution for users targeting a resolution beyond their screen resolution (i.e., 1080p
+        on Steam Deck)</li>
+          <li>Create a fallback session id when session id isn&apos;t received instead of erroring out</li>
+          <li>Workaround patch for vulkan ffmpeg hw decoder bug affecting Nvidia 30 series graphics card users</li>
+          <li>Fix issues with address when registering manual consoles</li>
+          <li>Update steam shortcut creation to cover additional edge cases</li>
+          <li>Add additional option for obtaining the PSN AccountId via logging in with your psn username and password (in addition
+        to the public lookup)</li>
+        </ul>
+  - version: 1.6.6
+    unix-timestamp: 1712361600
+    description:
+      C: >-
+        <p>This release provides the following improvements:</p>
+  
+        <ul>
+          <li>Enable using mtu as low as 576</li>
+          <li>Enable gyro on Steam Deck automatically (can now set gyro to none in Steam Settings and still use native gyro)</li>
+          <li>Adjust haptic rumble to work better with rumble motors</li>
+          <li>Add variable zoom (accessible via Stream Menu)</li>
+          <li>Fix issues with address when registering manual consoles</li>
+          <li>Update steam shortcut creation to cover additional edge cases</li>
+          <li>Add option to reset key mappings to default in Settings</li>
+        </ul>
+  - version: 1.6.5
+    unix-timestamp: 1710892800
+    description:
+      C: >-
+        <p>This release provides the following improvements:</p>
+  
+        <ul>
+          <li>Provides quiet haptic rumble for Steam Deck (default) in addition to optional noisy haptics</li>
+          <li>Allow escape key to be selected for key mappings in Settings</li>
+          <li>Add option to start the stream with the mic unmuted</li>
+        </ul>
+  - version: 1.6.4
+    unix-timestamp: 1710460800
+    description:
+      C: >-
+        <p>This release provides the following improvements:</p>
+  
+        <ul>
+          <li>Adds create Steam Shortcut option for Linux and Mac</li>
+          <li>Allow setting console pin for console in settings</li>
+          <li>Add window type option in settings (fullscreen, stretch, zoom)</li>
+          <li>Fix issue causing extra blank ip manual console added when registering non-manual console</li>
+          <li>Add option to adjust when Wifi connection symbol appears based on % of dropped packets in 200ms interval</li>
+        </ul>
+  - version: 1.6.3
+    unix-timestamp: 1706832000
+    description:
+      C: >-
+        <p>This release provides the following bug fixes:</p>
+  
+        <ul>
+          <li>Trade-off minor image artifacts for smoother stream</li>
+          <li>Fix race condition causing remote play on console has crashed</li>
+          <li>Fix issue where dropped packets results in losing mic connection</li>
+          <li>Correctly set render preset</li>
+          <li>Set Dualsense microphone and LED to match microphone mute status</li>
+          <li>Add alternate option of using flipscreen.games to query PSN Login</li>
+          <li>Correctly replace old reference frames and update bitstream parsing</li>
+        </ul>
+  - version: 1.6.2
+    unix-timestamp: 1705795200
+    description:
+      C: >-
+        <p>This release provides the following bug fixes:</p>
+  
+        <ul>
+          <li>Fixes framepacing regression introduced in 1.6.0</li>
+          <li>Dualsense haptics now work again</li>
+          <li>Corrects stretch and zoom when using stream command</li>
+          <li>Report corrupted frames earlier resulting in less frames dropped when a corrupted frame occurs</li>
+        </ul>
+  - version: 1.6.1
+    unix-timestamp: 1705449600
+    description:
+      C: >-
+        <p>This release provides the following bug fixes:</p>
+  
+        <ul>
+          <li>Fixes console registration</li>
+          <li>Fixes fullscreen double-click and F11 shortcuts</li>
+          <li>Adds option to sleep PlayStation when sleeping Steam Deck</li>
+        </ul>
+  - version: 1.6.0
+    unix-timestamp: 1705276800
+    description:
+      C: >-
+        <p>This release brings a new user interface to chiaki-ng including:</p>
+  
+        <ul>
+          <li>New touch-friendly and controller navigable GUI</li>
+          <li>Resume connection from sleep mode on Steam Deck.</li>
+          <li>Ability to login to PlayStation for account ID via GUI.</li>
+          <li>Fix Senkusha, lowering time for console connection and properly setting MTU</li>
+          <li>Audio Switch to SDL including fixing audio lag building over session</li>
+          <li>New Logo</li>
+          <li>Qt6 support</li>
+        </ul>
+  - version: 1.5.1
+    unix-timestamp: 1702598400
+    description:
+      C: >-
+        <p>This release provides a workaround for the following gamescope bug:</p>
+  
+        <ul>
+          <li>Swapchain for HDR surface hangs on creation.</li>
+        </ul>
+  - version: 1.5.0
+    unix-timestamp: 1702166400
+    description:
+      C: >-
+        <p>This release brings HDR to chiaki-ng including:</p>
+  
+        <ul>
+          <li>Adds HDR support for chiaki-ng perfect with the Steam Deck OLED.</li>
+          <li>New libplacebo vulkan renderer with better picture quality due to post-processing techniques like debanding (now
+        the default renderer)</li>
+          <li>Adds option to use controller by positional layout instead of button labels (particularly for Nintendo-style controllers)</li>
+          <li>Adds launcher script for appimage</li>
+          <li>Adds vulkan video decoding for video cards that support it (Steam Deck doesn&apos;t)</li>
+          <li>Implements basic FEC error concealment to improve streaming experience (white flashses / green blocking)</li>
+        </ul>
+  - version: 1.4.1
+    unix-timestamp: 1697500800
+    description:
+      C: >-
+        <p>This release fixes the following bug:</p>
+  
+        <ul>
+          <li>Steam Deck shake not detected in certain games because acceleration value was too low.</li>
+        </ul>
+  - version: 1.4.0
+    unix-timestamp: 1697068800
+  - version: 1.3.4
+    unix-timestamp: 1696032000
+  - version: 1.3.3
+    unix-timestamp: 1689465600
+  - version: 1.3.2
+    unix-timestamp: 1686700800
+  - version: 1.3.1
+    unix-timestamp: 1673913600
+  - version: 1.3.0
+    unix-timestamp: 1673136000
+  - version: 1.2.0
+    unix-timestamp: 1665619200
+  - version: 1.1.0
+    unix-timestamp: 1663113600
+  - version: 1.0.0
+    unix-timestamp: 1661385600
+  ContentRating:
+    oars-1.1: {}
+---
