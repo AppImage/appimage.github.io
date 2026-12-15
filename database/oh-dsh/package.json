@@ -1,0 +1,58 @@
+{
+  "name": "@oh-dsh/desktop",
+  "productName": "Oh-DSH Desktop",
+  "version": "0.2.0",
+  "description": "Oh-DSH: installable Desktop, Web, and TUI surfaces over DeepSeek Harness",
+  "author": "dsh-external",
+  "desktopName": "oh-dsh-desktop.desktop",
+  "private": true,
+  "ohDshRuntimeContract": 1,
+  "type": "module",
+  "main": "dist/main.js",
+  "bin": {
+    "ohdsh": "bin/ohdsh"
+  },
+  "exports": {
+    ".": {
+      "default": "./dist/plugin.js"
+    },
+    "./client": "./dist/client.js",
+    "./cordis.patch.yml": "./dist/cordis.patch.yml",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist/plugin.js",
+    "dist/client.js",
+    "dist/client.js.map",
+    "dist/cordis.patch.yml",
+    "dist/ohdsh.js",
+    "bin/ohdsh",
+    "bin/ohdsh.cmd"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./dist/cordis.patch.yml"
+    },
+    "client": {
+      "inject": [
+        "@oh-dsh/desktop-frame",
+        "@oh-dsh/panel-controls",
+        "@oh-dsh/pinned-summary",
+        "@oh-dsh/sidebar",
+        "@oh-dsh/plugin-marketplace"
+      ],
+      "platform": "web",
+      "immediately": true
+    }
+  },
+  "dependencies": {
+    "electron-updater": "6.8.9",
+    "semver": "7.7.4"
+  },
+  "optionalDependencies": {
+    "@deepseek-ai/node-addon-landlock-run-linux-x64": "0.1.1"
+  },
+  "engines": {
+    "node": ">=24"
+  }
+}
