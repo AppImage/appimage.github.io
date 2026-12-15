@@ -1,0 +1,23 @@
+{
+  "name": "hongguo-downloader",
+  "version": "9.5.0",
+  "description": "红果短剧播放与下载",
+  "main": "main.js",
+  "license": "GPL-3.0",
+  "dependencies": {
+    "axios": "1.20.0",
+    "electron-updater": "6.8.9",
+    "openhongguo": "0.4.1"
+  },
+  "overrides": {
+    "shell-quote": "1.12.0",
+    "joi": "17.13.9",
+    "source-map-js": "1.2.2"
+  },
+  "engines": {
+    "node": ">=22.12"
+  },
+  "desktopName": "hongguo-drama.desktop",
+  "homepage": "https://github.com/jackotom/hongguo-drama",
+  "bugs": "https://github.com/jackotom/hongguo-drama/issues"
+}
