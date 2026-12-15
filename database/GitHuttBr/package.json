@@ -1,0 +1,33 @@
+{
+  "name": "githuttbr",
+  "productName": "GitHuttBr",
+  "desktopName": "githuttbr.desktop",
+  "version": "4.96.0",
+  "description": "A lightweight Git client built with Electron, React and clean architecture",
+  "main": "out/main/index.js",
+  "engines": {
+    "node": ">=22.22.2"
+  },
+  "license": "Apache-2.0",
+  "homepage": "https://github.com/StarleyDev/githuttbr",
+  "author": {
+    "name": "Starley - Mestre Jedi",
+    "email": "9012499+StarleyDev@users.noreply.github.com",
+    "url": "https://github.com/StarleyDev"
+  },
+  "dependencies": {
+    "@simple-git/argv-parser": "3.0.0",
+    "electron-updater": "^6.8.11",
+    "js-yaml": "^5.5.0",
+    "jsonrepair": "^3.15.0",
+    "jszip": "^3.10.1",
+    "mammoth": "^1.12.0",
+    "marked": "^18.4.0",
+    "simple-git": "^4.1.0",
+    "web-tree-sitter": "^0.27.2",
+    "xlsx": "https://cdn.sheetjs.com/xlsx-0.20.3/xlsx-0.20.3.tgz"
+  },
+  "optionalDependencies": {
+    "node-pty": "^1.0.0"
+  }
+}
