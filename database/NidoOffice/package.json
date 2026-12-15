@@ -1,0 +1,12 @@
+{
+  "name": "nidooffice",
+  "productName": "NidoOffice",
+  "version": "0.13.4",
+  "license": "UNLICENSED",
+  "homepage": "https://office.nido-holdings.com",
+  "private": true,
+  "description": "NidoOffice: Local-First AI Office Suite (Docs, Sheets, Slides, PDF, Markdown, HTML)",
+  "main": "out/main/index.js",
+  "desktopName": "nidooffice.desktop",
+  "author": "NidoOffice"
+}
