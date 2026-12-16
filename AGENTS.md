@@ -518,6 +518,11 @@ GitHub Pages (Jekyll) from this repository.
   open and the job hangs until the Actions timeout instead of failing. The
   `cleanup` EXIT trap kills them and unmounts; redirect the output of new
   background processes, and wrap X11 calls in `timeout`.
+- File names in the AppDir and in `database/NAME/` can contain spaces (Tauri names
+  the desktop file after the product name: `Hexagon Call.desktop`). Test for a file
+  with a glob (`ls database/NAME/*.desktop`), never with a name read from the output
+  of `dir` or `ls`: `dir` escapes the space, and such a test left the `desktop:`
+  block, and with it the categories, out of 183 pages (December 2026).
 - `worker.sh` runs with `set -v` (and partly `set -x`), so the log contains its
   own source lines and traces. Patterns in `code/diagnose.sh` for the worker's own
   messages are anchored with `^`, and the excerpt drops lines that are verbatim

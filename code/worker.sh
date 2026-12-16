@@ -963,8 +963,10 @@ sudo chmod a+x appstreamcli-x86_64.AppImage
     # echo "  - type: Download" >> apps/$INPUTBASENAME.md
     # echo "    url: https://bitbucket.org/$BB_USER/$BB_REPO/downloads" >> apps/$INPUTBASENAME.md
   # fi
-  # Add content of desktop file
-  if [ -f "database/$INPUTBASENAME/$(dir -C -w 1 database/$INPUTBASENAME | grep -m1 '.desktop')" ]; then
+  # Add content of desktop file. A glob, not a name read from the output of dir:
+  # dir escapes a space ("Hexagon\ Call.desktop"), so this test failed and the
+  # page had no desktop: block, and with it no categories in feed.json
+  if ls database/$INPUTBASENAME/*.desktop >/dev/null 2>&1; then
     sudo dv database/$INPUTBASENAME/*.desktop --yaml -o database/$INPUTBASENAME/desktop.yaml # Do we need sudo to prevent '`load': cannot load such file'?
     echo "" >> apps/$INPUTBASENAME.md
     echo "desktop:" >> apps/$INPUTBASENAME.md
