@@ -1,0 +1,45 @@
+{
+  "name": "pullwave",
+  "version": "0.35.2",
+  "description": "Desktop video downloader (yt-dlp), anime library & player (ani-cli), and manga reader (Mihon/Tachiyomi) for Linux and Windows.",
+  "main": "out/main/index.js",
+  "author": {
+    "name": "monothread",
+    "email": "realrukasu@proton.me"
+  },
+  "license": "MIT",
+  "private": true,
+  "type": "commonjs",
+  "engines": {
+    "node": ">=26"
+  },
+  "desktopName": "pullwave.desktop",
+  "dependencies": {
+    "electron-updater": "^6.8.11",
+    "hls.js": "^1.7.4",
+    "openpgp": "^6.3.2",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "tar": "^8.1.4",
+    "yauzl": "^3.4.0",
+    "yazl": "^3.3.1",
+    "zustand": "^5.1.0"
+  },
+  "homepage": "https://github.com/monothread/pullwave",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/monothread/pullwave.git"
+  },
+  "overrides": {
+    "@electron/get": "^5.1.0",
+    "glob": "^14.0.6",
+    "minimatch": "^11.0.4",
+    "tar": "$tar",
+    "app-builder-lib": {
+      "semver": "^7.8.6"
+    },
+    "electron-updater": {
+      "semver": "^7.8.6"
+    }
+  }
+}
