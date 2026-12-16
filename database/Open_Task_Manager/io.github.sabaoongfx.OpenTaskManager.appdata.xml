@@ -1,0 +1,165 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  AppStream metadata: what software centers (GNOME Software, KDE Discover) and the AppImage
+  catalog show for the app. Installed to /usr/share/metainfo/ by every Linux package.
+  Named *.appdata.xml (the older suffix) because the AppImage catalog's appdir-lint.sh only
+  detects that name.
+  On each release, add a <release> entry at the top of <releases>.
+  Check it with appstreamcli validate (offline mode: the no-net flag).
+-->
+<component type="desktop-application">
+  <id>io.github.sabaoongfx.OpenTaskManager</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>MIT</project_license>
+
+  <name>Open Task Manager</name>
+  <summary>See what your computer is actually doing</summary>
+  <developer id="io.github.sabaoongfx">
+    <name>Sabaoon</name>
+  </developer>
+
+  <description>
+    <p>
+      Open Task Manager is a free, open-source process and performance monitor with the
+      Windows 11 Task Manager layout, rebuilt with Tauri and Rust instead of Electron.
+    </p>
+    <ul>
+      <li>Processes grouped by app, searchable and sortable, with heat-mapped CPU and disk usage</li>
+      <li>End any task from a right-click menu</li>
+      <li>Live CPU, memory, disk and network graphs with a 60-second history</li>
+      <li>App history, startup apps, users, per-process details and systemd services</li>
+      <li>A disk usage view in the style of WinDirStat: folder tree, space per file type and a treemap</li>
+      <li>A terminal version, otm, with the same eight tabs for SSH sessions and servers</li>
+    </ul>
+    <p>No telemetry and no background service: it only reads your system while it is open.</p>
+  </description>
+
+  <launchable type="desktop-id">open-task-manager.desktop</launchable>
+  <provides>
+    <binary>open-task-manager</binary>
+    <binary>otm</binary>
+  </provides>
+
+  <categories>
+    <category>System</category>
+    <category>Monitor</category>
+  </categories>
+  <keywords>
+    <keyword>task manager</keyword>
+    <keyword>process</keyword>
+    <keyword>system monitor</keyword>
+    <keyword>cpu</keyword>
+    <keyword>memory</keyword>
+  </keywords>
+
+  <url type="homepage">https://otm.sabaoon.dev/</url>
+  <url type="bugtracker">https://github.com/sabaoongfx/Open-Task-Manager/issues</url>
+  <url type="vcs-browser">https://github.com/sabaoongfx/Open-Task-Manager</url>
+
+  <screenshots>
+    <screenshot type="default">
+      <caption>Processes grouped by app, sorted by CPU</caption>
+      <image>https://raw.githubusercontent.com/sabaoongfx/Open-Task-Manager/main/docs/screenshot-processes.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>Live CPU, memory, disk and network graphs</caption>
+      <image>https://raw.githubusercontent.com/sabaoongfx/Open-Task-Manager/main/docs/screenshot-performance.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>otm, the terminal version</caption>
+      <image>https://raw.githubusercontent.com/sabaoongfx/Open-Task-Manager/main/docs/screenshot-terminal.png</image>
+    </screenshot>
+  </screenshots>
+
+  <branding>
+    <color type="primary" scheme_preference="light">#FFDB56</color>
+    <color type="primary" scheme_preference="dark">#E93233</color>
+  </branding>
+
+  <supports>
+    <control>keyboard</control>
+    <control>pointing</control>
+  </supports>
+  <requires>
+    <display_length compare="ge">768</display_length>
+  </requires>
+
+  <content_rating type="oars-1.1" />
+
+  <releases>
+    <release version="0.6.0" date="2026-12-13">
+      <description>
+        <p>One search box, a graph for every processor, and much more on Windows.</p>
+        <ul>
+          <li>Search processes by name or PID, and on Windows by publisher</li>
+          <li>One CPU history graph per logical processor</li>
+          <li>Windows: the Services and Startup apps pages now list real entries (view only)</li>
+          <li>Windows: the window appears sooner</li>
+          <li>New square app icon</li>
+          <li>End task can no longer reach a process that the search is hiding</li>
+        </ul>
+      </description>
+    </release>
+    <release version="0.5.1" date="2026-11-27">
+      <description>
+        <p>Maintenance release. Nothing in the interface changes on purpose.</p>
+        <ul>
+          <li>Updated the system information library to sysinfo 0.40</li>
+          <li>Fixed the AUR publishing step in the Linux release workflow</li>
+        </ul>
+      </description>
+    </release>
+    <release version="0.5.0" date="2026-11-26">
+      <description>
+        <p>Linux: see failed services at a glance, and per-core CPU and disk read/write in Performance.</p>
+        <ul>
+          <li>Services lists failed system and user units first, with a scope column and a failed count</li>
+          <li>Performance shows a bar for each processor, and splits disk throughput into read and write</li>
+          <li>otm shows the same per-core load and service scope</li>
+        </ul>
+      </description>
+    </release>
+    <release version="0.4.2" date="2026-09-27">
+      <description>
+        <p>Clearer process list: full names, CPU like Windows, and many more app icons.</p>
+        <ul>
+          <li>Process CPU is now a share of the whole processor, so the rows add up to the total</li>
+          <li>Linux: long process names are no longer cut off at 15 characters</li>
+          <li>About 80 more app icons, and the app's own logo</li>
+          <li>Bigger toolbar icons</li>
+        </ul>
+      </description>
+    </release>
+    <release version="0.4.1" date="2026-09-27">
+      <description>
+        <p>A lighter app: about half the CPU while open, and next to none while minimized.</p>
+        <ul>
+          <li>Stops refreshing while the window is minimized or hidden</li>
+          <li>Linux: threads are no longer listed as separate processes, which also fixes inflated memory totals</li>
+          <li>The publisher is now shown as Sabaoon</li>
+        </ul>
+      </description>
+    </release>
+    <release version="0.4.0" date="2026-09-27">
+      <description>
+        <p>Adds a disk usage view in the style of WinDirStat.</p>
+        <ul>
+          <li>New Disk usage tab: folder tree, space per file type and a treemap of every file</li>
+          <li>otm gets the same tab, scanning the folder it was started in</li>
+          <li>AppStream metadata in every Linux package</li>
+        </ul>
+      </description>
+    </release>
+    <release version="0.3.0" date="2026-09-24">
+      <description>
+        <p>Adds otm, a terminal version of the app, and Linux packages.</p>
+        <ul>
+          <li>New terminal UI (otm) with the same seven tabs</li>
+          <li>Signed apt and pacman repositories; every Linux package installs both apps</li>
+          <li>The package is now named open-task-manager</li>
+        </ul>
+      </description>
+    </release>
+    <release version="0.2.0" date="2026-09-15" />
+  </releases>
+</component>
