@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+<title>rpv</title>
+<rect x="24" y="24" width="464" height="464" rx="104" fill="#0b0b0c"/>
+<rect x="27" y="27" width="458" height="458" rx="101" fill="none" stroke="#fff" stroke-opacity=".16" stroke-width="6"/>
+<path d="M256 344 H416" fill="none" stroke="#fff" stroke-width="22" stroke-linecap="round" stroke-linejoin="round" stroke-opacity=".34"/>
+<path d="M96 322 V174 Q96 152 118 152 H394 Q416 152 416 174 V344" fill="none" stroke="#fff" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M96 322 Q96 344 118 344 H206" fill="none" stroke="#fff" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="206" cy="344" r="28" fill="#fff"/>
+<path d="M228 194 L305.7 243.9 L228 293.9 Z" fill="none" stroke="#fff" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
