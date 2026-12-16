@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>stonekeep-recompiled</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>MIT</project_license>
+  <name>Stonekeep Recompiled</name>
+  <summary>Native recompilation of Stonekeep, bring your own game files</summary>
+  <description>
+    <p>
+      An unofficial native x86_64 port of Stonekeep (Interplay, 1995). The original DOS program was statically
+      recompiled to C and runs as native code, with a Vulkan presenter through SDL3. It is not DOSBox, Wine or Proton.
+    </p>
+    <p>
+      No game files are included. Import your own Stonekeep from the launcher: the GOG.com English, French, German or
+      Brazilian Portuguese release, or the original CD-ROM with Interplay's official 1.2 patch.
+    </p>
+    <ul>
+      <li>Launcher with game import, display, graphics, gameplay, cheats and controls settings</li>
+      <li>Enhanced renderer, filters, enhanced movies with subtitles and FluidSynth music</li>
+      <li>Compass, minimap and campaign objectives, cheats and a Save Editor with backups</li>
+      <li>Keyboard, mouse and gamepad, with the F10 menu on View + Menu</li>
+      <li>English, Brazilian Portuguese, French and German text, and a Bug Report page</li>
+    </ul>
+    <p>
+      The same AppImage is intended for desktop Linux and the Steam Deck; both are experimental and Steam Deck hardware
+      validation is still pending. Stonekeep is a trademark of its respective owners. This project is not affiliated
+      with or endorsed by Interplay Entertainment.
+    </p>
+  </description>
+  <launchable type="desktop-id">stonekeep-recompiled.desktop</launchable>
+  <icon type="stock">stonekeep-recompiled</icon>
+  <developer_name>saulob</developer_name>
+  <url type="homepage">https://github.com/saulob/stonekeep-recomp</url>
+  <url type="bugtracker">https://github.com/saulob/stonekeep-recomp/issues</url>
+  <url type="donation">https://github.com/sponsors/saulob</url>
+  <categories>
+    <category>Game</category>
+    <category>RolePlaying</category>
+  </categories>
+  <supports>
+    <control>keyboard</control>
+    <control>pointing</control>
+    <control>gamepad</control>
+  </supports>
+  <releases>
+    <release version="0.1.0" date="2026-12-15"/>
+  </releases>
+</component>
