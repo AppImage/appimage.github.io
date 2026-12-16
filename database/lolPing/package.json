@@ -1,0 +1,20 @@
+{
+  "name": "lolping",
+  "productName": "lolPing",
+  "version": "0.6.1",
+  "private": true,
+  "description": "League of Legends style ping wheel for your Windows, macOS and Linux desktop",
+  "author": "Danrui Meng (https://github.com/darrenprx)",
+  "license": "MIT",
+  "homepage": "https://github.com/darrenprx/lolPing#readme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/darrenprx/lolPing.git"
+  },
+  "bugs": "https://github.com/darrenprx/lolPing/issues",
+  "main": "out/main/index.js",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "desktopName": "lolping.desktop"
+}
