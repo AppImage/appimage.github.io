@@ -1,0 +1,34 @@
+{
+  "name": "vibe-usage",
+  "version": "0.2.25",
+  "description": "Track the quota left on Claude Code, Codex, Cursor, Antigravity and GitHub Copilot from the Windows tray, the macOS menu bar or the terminal",
+  "author": "Mustafa Çağrı Güven",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mustafacagri/vibe-usage.git"
+  },
+  "homepage": "https://github.com/mustafacagri/vibe-usage#readme",
+  "bugs": {
+    "url": "https://github.com/mustafacagri/vibe-usage/issues"
+  },
+  "type": "module",
+  "main": "build/main/main.js",
+  "bin": {
+    "vibe-usage": "build/cli.js"
+  },
+  "files": [
+    "build/cli.js",
+    "build/core/",
+    "build/providers/",
+    "build/shared/",
+    "build/launchers/"
+  ],
+  "engines": {
+    "node": ">=24"
+  },
+  "dependencies": {
+    "electron-updater": "6.8.10"
+  },
+  "desktopName": "vibe-usage.desktop"
+}
