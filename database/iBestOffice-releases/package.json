@@ -1,0 +1,15 @@
+{
+  "name": "ioffice",
+  "private": true,
+  "version": "1.8.9",
+  "description": "iBest Office - bộ ứng dụng văn phòng miễn phí: iDoc (văn bản), iSheet (bảng tính), iSlide (trình chiếu); mở và lưu tệp Word, Excel, PowerPoint",
+  "author": "iBest Office",
+  "homepage": "https://ibestgroup.vn",
+  "desktopName": "ibestoffice.desktop",
+  "type": "module",
+  "main": "desktop/main.cjs",
+  "dependencies": {
+    "bytenode": "^2.1.0",
+    "mathlive": "^0.111.4"
+  }
+}
