@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- The icon of py-svg2tikz: a Bézier curve with its control handles (the SVG) becoming a clean circle (the TikZ). -->
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <rect x="6" y="6" width="116" height="116" rx="22" fill="#24496b"/>
+  <!-- La curva con sus asas -->
+  <g stroke="#9ec3e6" stroke-width="3" fill="none">
+    <line x1="22" y1="96" x2="30" y2="38"/>
+    <line x1="68" y1="40" x2="58" y2="92"/>
+  </g>
+  <path d="M22,96 C30,38 68,40 58,92" fill="none" stroke="#ffffff" stroke-width="6" stroke-linecap="round"/>
+  <g fill="#ffd166" stroke="#24496b" stroke-width="2">
+    <rect x="25" y="33" width="10" height="10"/>
+    <rect x="63" y="35" width="10" height="10"/>
+  </g>
+  <g fill="#ffffff">
+    <circle cx="22" cy="96" r="5"/>
+    <circle cx="58" cy="92" r="5"/>
+  </g>
+  <!-- La flecha y el círculo limpio -->
+  <path d="M74,70 H90" stroke="#ffd166" stroke-width="5" stroke-linecap="round"/>
+  <path d="M86,62 L95,70 L86,78" fill="none" stroke="#ffd166" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="101" cy="45" r="12" fill="none" stroke="#ffffff" stroke-width="6"/>
+</svg>
