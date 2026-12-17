@@ -7,9 +7,8 @@ license: "LicenseRef-SWHub-Proprietary"
 
 icons:
   - SWHub/icons/512x512/wqhub.png
-
 screenshots:
-  - SWHub/screenshot.png
+- https://raw.githubusercontent.com/SoumyaK4/SWHub/refs/heads/SWHub/Images/Screenshots/Puzzles.png
 
 authors:
   - name: "SoumyaK4"
@@ -54,9 +53,8 @@ appdata:
     C: Study, review, and play Go
   Description:
     C: >-
-      <p>SWHub is a desktop Go application with study boards, game records,
-            training tools, KataGo analysis, online play, and optional FoxWQ and
-            Teaching Rooms builds.</p>
+      <p>SWHub is a Go application with puzzles, training tools, KataGo analysis, online play (OGS, KGS, IGS/Pandanet, FoxWQ,
+      TygemGo), and optional Teaching Rooms.</p>
   ProjectLicense: LicenseRef-SWHub-Proprietary
   Url:
     homepage: https://github.com/SoumyaK4/SWHub
@@ -66,6 +64,14 @@ appdata:
   Provides:
     binaries:
     - swhub
+  Screenshots:
+  - default: true
+    caption:
+      C: Practise Go puzzles
+    thumbnails: []
+    source-image:
+      url: https://raw.githubusercontent.com/SoumyaK4/SWHub/refs/heads/SWHub/Images/Screenshots/Puzzles.png
+      lang: C
   ContentRating:
     oars-1.1: {}
 ---
