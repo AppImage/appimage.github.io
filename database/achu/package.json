@@ -1,0 +1,24 @@
+{
+  "name": "achu",
+  "version": "26.12.0",
+  "description": "A lightweight desktop app for Windows, macOS, and Linux that turns raw screenshots into polished visual assets.",
+  "main": "main.js",
+  "author": "NaveenKumar Namachivayam <catch.nkn@gmail.com>",
+  "license": "MIT",
+  "engines": {
+    "node": "^22.13.0 || >=24.0.0"
+  },
+  "dependencies": {
+    "@paper-design/shaders": "0.0.77",
+    "@paper-design/shaders-react": "^0.0.77",
+    "electron-updater": "6.8.9",
+    "geist": "1.7.1",
+    "image-size": "2.0.2",
+    "jsonrepair": "^3.14.0",
+    "lucide-react": "^0.435.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "sharp": "^0.34.5",
+    "tesseract.js": "^7.0.0"
+  }
+}
