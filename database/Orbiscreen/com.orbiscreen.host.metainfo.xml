@@ -1,0 +1,242 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>com.orbiscreen.host</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-3.0-or-later</project_license>
+  <name>Orbiscreen</name>
+  <summary>Use an Android tablet or phone as a second display for Linux</summary>
+  <developer id="com.orbiscreen">
+    <name>shadow-x78</name>
+  </developer>
+  <description>
+    <p>Orbiscreen turns an Android tablet or phone into a low-latency second monitor for Linux over Wi-Fi or USB.</p>
+    <p>It streams H.264 with hardware encoding when available, sends touch and stylus input back to the desktop, and can create a real virtual display on KDE Plasma without root.</p>
+    <ul>
+      <li>Low-latency H.264 over LAN or USB</li>
+      <li>Hardware encoders: VA-API, NVENC, or x264</li>
+      <li>Touch and pressure-sensitive stylus input</li>
+      <li>Multiple clients, one virtual screen per client on KDE Plasma</li>
+      <li>QR-code pairing and a browser client with no install</li>
+    </ul>
+    <p>On KDE Plasma Wayland, Orbiscreen uses the KWin virtual-output protocol. On GNOME, wlroots, X11, and COSMIC it captures an existing display through the desktop portal or X11, so those sessions share one screen across clients.</p>
+  </description>
+  <launchable type="desktop-id">com.orbiscreen.host.desktop</launchable>
+  <url type="homepage">https://orbiscreen.com</url>
+  <url type="bugtracker">https://github.com/shadow-x78/orbiscreen/issues</url>
+  <url type="vcs-browser">https://github.com/shadow-x78/orbiscreen</url>
+  <screenshots>
+    <screenshot type="default">
+      <image>https://raw.githubusercontent.com/shadow-x78/orbiscreen/main/assets/screenshots/control-panel.png</image>
+      <caption>Control the virtual display, encoder, touch, and stylus from one panel</caption>
+    </screenshot>
+    <screenshot>
+      <image>https://raw.githubusercontent.com/shadow-x78/orbiscreen/main/assets/screenshots/screens.png</image>
+      <caption>Manage active screens and approve pairing requests</caption>
+    </screenshot>
+  </screenshots>
+  <releases>
+    <release version="0.53.3" date="2026-12-17">
+      <description>
+        <p>EVDI page-flip servicing is now decoupled from the configured tablet streaming FPS. EVDI request_update/grab_pixels run at the desktop refresh cadence (auto-detected from active X11 RandR outputs, fallback 60 Hz, or ORBISCREEN_EVDI_SERVICE_HZ) while frame conversion and delivery stay at the stream FPS on a separate worker.</p>
+        <p>This keeps high-refresh physical monitors responsive on X11 multi-monitor desktops while streaming at 30 fps, and a latest-frame slot drops stale frames instead of blocking EVDI servicing when the consumer is slow.</p>
+      </description>
+      <url>https://github.com/shadow-x78/orbiscreen/releases/tag/v0.53.3</url>
+    </release>
+    <release version="0.53.2" date="2026-12-17">
+      <description>
+        <p>Codebase audit and cleanup release: removed body comments from shell, motion-graphics and Python helper scripts while keeping credit banners and tool directives, and normalized comments in environment, workflow and Android resource files.</p>
+        <p>Dependency lockfiles refreshed after an MCP/OSV CVE scan and npm/Cargo audits: root and site npm audits now report 0 vulnerabilities (Wrangler 4.175.0, Astro 7.5.2 with css-what/css-select overrides), yanked serde crates updated to 1.0.230, and pre-existing ruff issues fixed. Site production build and checks pass.</p>
+      </description>
+      <url>https://github.com/shadow-x78/orbiscreen/releases/tag/v0.53.2</url>
+    </release>
+    <release version="0.53.1" date="2026-12-17">
+      <description>
+        <p>Patch re-release of 0.53.0 to rerun the Launchpad PPA build after the 0.53.0 Launchpad builder failed without producing a build log. No source changes.</p>
+      </description>
+      <url>https://github.com/shadow-x78/orbiscreen/releases/tag/v0.53.1</url>
+    </release>
+    <release version="0.53.0" date="2026-12-17">
+      <description>
+        <p>The desktop host GUI now matches the latest design: a custom More menu with View, Window and Language submenus, the updated USB icon and active-screen details, and refreshed English/Arabic copy.</p>
+        <p>More &gt; Window adds Use System Window Frame for tiling managers such as Krohnkite, removing the custom shadow margin and using the desktop decoration. The native frame is selected automatically when a tiling window manager or KDE tiling script is detected, and the option is saved in gui.json and applies immediately. Window controls stay on the right in LTR and mirror to the left in RTL.</p>
+        <p>EVDI frame capture is now paced to the requested refresh rate instead of grabbing frames in a tight loop, eliminating the ~333 fps CPU spike and sluggishness seen with EVDI hosts at 30 fps.</p>
+      </description>
+      <url>https://github.com/shadow-x78/orbiscreen/releases/tag/v0.53.0</url>
+    </release>
+    <release version="0.52.0" date="2026-12-17">
+      <description>
+        <p>Android tablets can now dim their screen when the host session locks, idles or suspends. The host reports its activity state through logind and the freedesktop ScreenSaver interfaces, and the Android app shows a full black overlay at brightness 0 while keeping the stream alive, then restores it instantly when the host wakes.</p>
+      </description>
+      <url>https://github.com/shadow-x78/orbiscreen/releases/tag/v0.52.0</url>
+    </release>
+    <release version="0.51.0" date="2026-12-16">
+      <description>
+        <p>Added per-device display profiles on KDE Plasma Wayland: save relative virtual-display layouts, resolution, scale and rotation, create mirror profiles, and let matching profiles apply automatically based on device and monitor-topology fingerprints. Profiles can be managed from the host GUI, CLI and D-Bus, and selected from the Android, web and host interfaces.</p>
+      </description>
+      <url>https://github.com/shadow-x78/orbiscreen/releases/tag/v0.51.0</url>
+    </release>
+    <release version="0.50.0" date="2026-12-16">
+      <description>
+        <p>The desktop host GUI has been rebuilt from scratch around the new Orbiscreen design: custom frameless window chrome, animated navigation and page transitions, a full light/dark token system, bundled Inter/Vazirmatn/Source Code Pro fonts, RTL Arabic layout, rebuilt Connect, Display and Doctor pages with applying and busy states, animated switches, progress bars, toasts, menus and an about dialog.</p>
+      </description>
+      <url>https://github.com/shadow-x78/orbiscreen/releases/tag/v0.50.0</url>
+    </release>
+    <release version="0.49.7" date="2026-12-16">
+      <description>
+        <p>The Debian/Ubuntu package now brands the Launchpad PPA apt source as Orbiscreen on install, adding an Orbiscreen header and X-Repolib-Name and renaming the source file to orbiscreen.sources or orbiscreen.list.</p>
+      </description>
+      <url>https://github.com/shadow-x78/orbiscreen/releases/tag/v0.49.7</url>
+    </release>
+    <release version="0.49.6" date="2026-12-16">
+      <description>
+        <p>Fixed two regressions from 0.49.2 that interrupted streams on slower or e-ink clients: the shared capture pump now reuses its keepalive frame buffer instead of allocating a full frame every tick, and the Android decoder tolerates a null input buffer without dropping back to wait-for-keyframe.</p>
+      </description>
+      <url>https://github.com/shadow-x78/orbiscreen/releases/tag/v0.49.6</url>
+    </release>
+    <release version="0.49.5" date="2026-12-16">
+      <description>
+        <p>The Fedora COPR package now builds against Qt 6.11 so dnf upgrade orbiscreen works on systems that cannot update to Qt 6.12 yet because other installed packages still require Qt 6.11 private symbols. The package also works on Qt 6.12 systems and brings in the Orbiscreen repository branding, the dnf5 override and the migration from 0.49.3 and 0.49.4.</p>
+      </description>
+      <url>https://github.com/shadow-x78/orbiscreen/releases/tag/v0.49.5</url>
+    </release>
+    <release version="0.49.4" date="2026-12-16">
+      <description>
+        <p>The Fedora COPR package now keeps the Copr-managed repository file and sets its displayed name to Orbiscreen with a dnf5 repository override, so dnf copr enable, disable, list and remove keep working and re-enabling does not create duplicate repositories. Upgrades from 0.49.3 restore the Copr repository file and preserve a disabled state.</p>
+      </description>
+      <url>https://github.com/shadow-x78/orbiscreen/releases/tag/v0.49.4</url>
+    </release>
+    <release version="0.49.3" date="2026-12-16">
+      <description>
+        <p>The Fedora COPR package installs its own repository file so dnf lists the repository as Orbiscreen instead of "Copr repo for orbiscreen owned by shadow-x78". The old Copr-generated file is removed on install or upgrade, and a repository disabled by the user stays disabled.</p>
+        <p>Disable the repository with <code>sudo dnf config-manager setopt orbiscreen.enabled=0</code>.</p>
+      </description>
+      <url>https://github.com/shadow-x78/orbiscreen/releases/tag/v0.49.3</url>
+    </release>
+    <release version="0.49.2" date="2026-12-13">
+      <description>
+        <p>Refactored the transport and capture pipelines around shared protocol, video-pump, clock, codec-configuration and capture-loop components. The Android app now has one clock estimator, one AVC input/output path and one stream-connection contract, verified by an on-device H.264 decode test.</p>
+        <p>Release metadata now comes from version.json, packaging uses shared web-asset and systemd sources, the Flatpak metainfo is generated from the canonical file, and the promo videos were regenerated.</p>
+      </description>
+      <url>https://github.com/shadow-x78/orbiscreen/releases/tag/v0.49.2</url>
+    </release>
+    <release version="0.49.1" date="2026-12-13">
+      <description>
+        <p>HTTP AU clients over USB tethering or LAN now fetch the host clock from /api/clock and seed the latency offset using the request round trip, so the readout no longer shows the raw host-versus-phone wall-clock difference.</p>
+        <p>Native AOA keeps the 1 Hz clock frame and uses the HTTP seed until the first frame arrives.</p>
+      </description>
+      <url>https://github.com/shadow-x78/orbiscreen/releases/tag/v0.49.1</url>
+    </release>
+    <release version="0.49.0" date="2026-12-12">
+      <description>
+        <p>The Android app now reports an accurate latency for USB AOA streams: the host sends a 1 Hz clock frame on the priority lane instead of relying on the USB open handshake, which could be delayed by session setup and show several seconds of delay on a healthy stream.</p>
+        <p>PTS-based latency in the LAN/ExoPlayer path no longer adds the host clock offset.</p>
+      </description>
+      <url>https://github.com/shadow-x78/orbiscreen/releases/tag/v0.49.0</url>
+    </release>
+    <release version="0.48.9" date="2026-12-12">
+      <description>
+        <p>Mirror mode now streams a physical KDE Wayland monitor at the monitor's own refresh rate instead of pinning the configured display rate, fixing the PipeWire "no more input formats" failure when an HDMI or DisplayPort output runs at a different rate.</p>
+        <p>The virtual-source refresh hint introduced for GNOME remains unchanged.</p>
+      </description>
+      <url>https://github.com/shadow-x78/orbiscreen/releases/tag/v0.48.9</url>
+    </release>
+    <release version="0.48.8" date="2026-12-11">
+      <description>
+        <p>KDE Wayland mirror mode now asks the portal for a physical monitor instead of a virtual screen, so HDMI and DisplayPort outputs appear in the share dialog and streaming no longer creates a virtual output or reloads the display configuration.</p>
+        <p>The auto path keeps the virtual-first behavior for GNOME and KWin with the monitor fallback; portal follows mirror.</p>
+      </description>
+      <url>https://github.com/shadow-x78/orbiscreen/releases/tag/v0.48.8</url>
+    </release>
+        <release version="0.48.7" date="2026-12-08">
+      <description>
+        <p>Security, Android, and display reliability: serde_json 1.0.157 closes three advisories, Android cleartext is loopback-only, the site worker serves the generated hash CSP, and the browser query token is opt-in.</p>
+        <p>KWin virtual displays use full-surface damage and a retried custom mode for the requested 60/90/120 Hz refresh; the web client pairing page layout is fixed.</p>
+      </description>
+      <url>https://github.com/shadow-x78/orbiscreen/releases/tag/v0.48.7</url>
+    </release>
+        <release version="0.48.6" date="2026-12-04">
+      <description>
+        <p>Security and reliability cleanup: updated DOMPurify and pin-project-lite, removed production panics from the UDP/AOA transport, and declared curl in the RPM and Debian packages.</p>
+        <p>No user-facing protocol change; existing hosts and pairings keep working.</p>
+      </description>
+      <url>https://github.com/shadow-x78/orbiscreen/releases/tag/v0.48.6</url>
+    </release>
+    <release version="0.48.5" date="2026-12-04">
+      <description>
+        <p>Android: the direct GitHub APK is the recommended build while F-Droid is under review.</p>
+        <p>Users who installed the F-Droid APK can install the GitHub APK over it; both share the same application ID and signing key, so no uninstall is needed and data is preserved.</p>
+        <p>The GitHub flavor now uses a higher version code so a later F-Droid store build cannot overwrite it.</p>
+      </description>
+      <url>https://github.com/shadow-x78/orbiscreen/releases/tag/v0.48.5</url>
+    </release>
+    <release version="0.48.4" date="2026-12-03">
+      <description>
+        <p>CI and PPA source verification no longer fail when the PipeWire source plugin is not installed. The pipeline parse test is skipped in that environment.</p>
+        <p>The GNOME portal refresh-rate fix from 0.48.3 is unchanged.</p>
+      </description>
+      <url>https://github.com/shadow-x78/orbiscreen/releases/tag/v0.48.4</url>
+    </release>
+    <release version="0.48.3" date="2026-12-03">
+      <description>
+        <p>GNOME portal capture now passes the configured refresh rate to PipeWire, so Mutter creates the virtual monitor at the requested rate instead of 60 Hz.</p>
+        <p>The new max-framerate constraint does not pin the pixel format, so DMA-BUF capture keeps working. The KWin virtual output path uses the same hint.</p>
+      </description>
+      <url>https://github.com/shadow-x78/orbiscreen/releases/tag/v0.48.3</url>
+    </release>
+    <release version="0.48.2" date="2026-12-03">
+      <description>
+        <p>The web client now works on shared-display backends when per-client display sessions are unavailable.</p>
+        <p>Paired browsers can open a session-less WebTransport stream on those hosts, and a dropped transport falls back to the HTTPS /au stream.</p>
+      </description>
+      <url>https://github.com/shadow-x78/orbiscreen/releases/tag/v0.48.2</url>
+    </release>
+    <release version="0.48.1" date="2026-12-03">
+      <description>
+        <p>Android decoders that configure but fail to start now fall through to the next decoder variant and then to software, and failed codecs are released.</p>
+        <p>The low-latency hint requests 60 fps instead of an unlimited operating rate. Settings &gt; Video can force software decoding.</p>
+      </description>
+      <url>https://github.com/shadow-x78/orbiscreen/releases/tag/v0.48.1</url>
+    </release>
+    <release version="0.48.0" date="2026-12-03">
+      <description>
+        <p>Host audio can now be played on the Android client over Wi-Fi at 96 kbps. The switch is off by default, and the bitrate is reserved from the video budget.</p>
+        <p>Automatic A/V sync follows the video presentation timestamp. USB audio and microphone remain unchanged.</p>
+      </description>
+      <url>https://github.com/shadow-x78/orbiscreen/releases/tag/v0.48.0</url>
+    </release>
+    <release version="0.47.0" date="2026-12-03">
+      <description>
+        <p>Host audio output and phone microphone over USB, with per-device ownership and automatic failover.</p>
+        <p>Virtual audio devices are created on demand and removed when the last client disconnects or the daemon stops.</p>
+      </description>
+      <url>https://github.com/shadow-x78/orbiscreen/releases/tag/v0.47.0</url>
+    </release>
+    <release version="0.46.0" date="2026-11-29">
+      <description>
+        <p>F-Droid can build the Android store flavor: the release signing config is optional when no keystore is supplied, so fdroidserver's key stripping no longer aborts Gradle configuration.</p>
+        <p>No change to the stream, the daemon, or the control panel.</p>
+      </description>
+      <url>https://github.com/shadow-x78/orbiscreen/releases/tag/v0.46.0</url>
+    </release>
+  </releases>
+  <content_rating type="oars-1.1"/>
+  <categories>
+    <category>Utility</category>
+    <category>Network</category>
+  </categories>
+  <keywords>
+    <keyword>second monitor</keyword>
+    <keyword>virtual display</keyword>
+    <keyword>android</keyword>
+    <keyword>screen sharing</keyword>
+    <keyword>tablet</keyword>
+  </keywords>
+  <provides>
+    <id>com.orbiscreen.Orbiscreen</id>
+    <binary>orbiscreen</binary>
+    <binary>orbiscreen-gui</binary>
+  </provides>
+  <replaces>
+    <id>com.orbiscreen.Orbiscreen</id>
+  </replaces>
+</component>
