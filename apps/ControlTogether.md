@@ -167,6 +167,37 @@ appdata:
       height: 900
       lang: C
   Releases:
+  - version: 1.3.6
+    unix-timestamp: 1797552000
+    description:
+      C: >-
+        <ul>
+          <li>Smooth look pictures: each scene fades in over the last, without a flicker</li>
+          <li>The shop shows you in its nameplates, whole sets and entrances, and a new look&apos;s controller skin first</li>
+          <li>New this week plays the look&apos;s music; Bring your friends shows the whole Kindred set</li>
+          <li>Every menu and dropdown in the app&apos;s own look</li>
+        </ul>
+  - version: 1.3.5
+    unix-timestamp: 1797552000
+    description:
+      C: >-
+        <ul>
+          <li>The app answers at once again as it starts: since 1.3.0 it stopped answering until New this week appeared, on
+        many Windows computers for good</li>
+          <li>The shop shows single pieces and the memberships that unlock everything side by side, with the three monthly tiers
+        and the year</li>
+          <li>A calm shop: the cards on a shelf move only while you point at one</li>
+        </ul>
+  - version: 1.3.4
+    unix-timestamp: 1797552000
+    description:
+      C: >-
+        <ul>
+          <li>The shop and Your style stay quick however many looks there are: pieces are drawn as they come into view, with
+        a quiet placeholder until then</li>
+          <li>Hear it: emote packs, entrances and a look&apos;s alerts play their sounds in the shop when you ask, never by
+        themselves</li>
+        </ul>
   - version: 1.3.3
     unix-timestamp: 1797552000
     description:

@@ -122,6 +122,33 @@
 
   <!-- Newest first; the whole story of each is in CHANGELOG.md -->
   <releases>
+    <release version="1.3.6" date="2026-12-18">
+      <description>
+        <ul>
+          <li>Smooth look pictures: each scene fades in over the last, without a flicker</li>
+          <li>The shop shows you in its nameplates, whole sets and entrances, and a new look's controller skin first</li>
+          <li>New this week plays the look's music; Bring your friends shows the whole Kindred set</li>
+          <li>Every menu and dropdown in the app's own look</li>
+        </ul>
+      </description>
+    </release>
+    <release version="1.3.5" date="2026-12-18">
+      <description>
+        <ul>
+          <li>The app answers at once again as it starts: since 1.3.0 it stopped answering until New this week appeared, on many Windows computers for good</li>
+          <li>The shop shows single pieces and the memberships that unlock everything side by side, with the three monthly tiers and the year</li>
+          <li>A calm shop: the cards on a shelf move only while you point at one</li>
+        </ul>
+      </description>
+    </release>
+    <release version="1.3.4" date="2026-12-18">
+      <description>
+        <ul>
+          <li>The shop and Your style stay quick however many looks there are: pieces are drawn as they come into view, with a quiet placeholder until then</li>
+          <li>Hear it: emote packs, entrances and a look's alerts play their sounds in the shop when you ask, never by themselves</li>
+        </ul>
+      </description>
+    </release>
     <release version="1.3.3" date="2026-12-18">
       <description>
         <ul>
