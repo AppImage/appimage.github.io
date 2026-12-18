@@ -1,0 +1,28 @@
+{
+  "name": "filelens",
+  "version": "0.2.1",
+  "private": true,
+  "type": "module",
+  "main": "dist-electron/main.js",
+  "dependencies": {
+    "@alexaltea/capstone-js": "^5.0.9",
+    "@fontsource/ibm-plex-mono": "^5.3.0",
+    "@fontsource/ibm-plex-sans-condensed": "^5.3.0",
+    "@fontsource/instrument-serif": "^5.3.0",
+    "acorn": "^8.16.0",
+    "iced-x86": "^1.22.0",
+    "jszip": "^3.10.1",
+    "pako": "^1.0.11",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  },
+  "bin": {
+    "filelens": "dist-agent/filelens.mjs"
+  },
+  "license": "MIT",
+  "author": "Randy Vickers",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Amishgangsta/File-Lens-Open-Anything.git"
+  }
+}
