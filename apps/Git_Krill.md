@@ -7,9 +7,8 @@ license: "MIT"
 
 icons:
   - Git_Krill/icons/128x128/git-krill.png
-
 screenshots:
-  - Git_Krill/screenshot.png
+- https://raw.githubusercontent.com/jean-roland/git-krill/main/docs/screenshots/graph.png
 
 authors:
   - name: "jean-roland"
@@ -32,6 +31,7 @@ desktop:
     Terminal: false
     Type: Application
   AppImageHub:
+    X-AppImage-UpdateInformation: gh-releases-zsync|jean-roland|git-krill|latest|git-krill_*_x86_64.AppImage.zsync
     X-AppImage-Signature: 'directory ''/home/runner/.gnupg'' created keybox ''/home/runner/.gnupg/pubring.kbx''
       created [don''t know]: invalid packet (ctb=0a) no signature found the signature
       could not be verified. Please remember that the signature file (.sig or .asc)

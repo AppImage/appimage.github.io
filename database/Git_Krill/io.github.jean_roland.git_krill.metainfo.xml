@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Git Krill as AppStream describes it: what app stores and the AppImage catalog show, its screenshots included -->
+<component type="desktop-application">
+  <id>io.github.jean_roland.git_krill</id>
+  <name>Git Krill</name>
+  <summary>Lean git client</summary>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>MIT</project_license>
+  <developer id="io.github.jean_roland">
+    <name>Jean-Roland Gosse</name>
+  </developer>
+  <description>
+    <p>A lean desktop git client: a clean interface, power features included, from interactive rebase to pull requests. It runs the git you already have, so your config, hooks, keys and credentials apply as usual.</p>
+  </description>
+  <launchable type="desktop-id">Git Krill.desktop</launchable>
+  <url type="homepage">https://jean-roland.github.io/git-krill/</url>
+  <url type="bugtracker">https://github.com/jean-roland/git-krill/issues</url>
+  <url type="vcs-browser">https://github.com/jean-roland/git-krill</url>
+  <content_rating type="oars-1.1"/>
+  <screenshots>
+    <screenshot type="default">
+      <caption>The commit graph with its branches, worktrees and pull requests</caption>
+      <image>https://raw.githubusercontent.com/jean-roland/git-krill/main/docs/screenshots/graph.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>A pull request with its checks, description and review thread</caption>
+      <image>https://raw.githubusercontent.com/jean-roland/git-krill/main/docs/screenshots/pull-request.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>The three-pane merge tool</caption>
+      <image>https://raw.githubusercontent.com/jean-roland/git-krill/main/docs/screenshots/merge.png</image>
+    </screenshot>
+  </screenshots>
+</component>
