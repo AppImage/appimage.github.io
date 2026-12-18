@@ -30,12 +30,14 @@ desktop:
     GenericName[es]: Herramienta de comparación y combinación
     GenericName[fr]: Outil de comparaison et de fusion
     GenericName[pt_BR]: Ferramenta de Comparação e Mesclagem
+    GenericName[zh_CN]: 比较与合并工具
     Comment: Compare and merge files and folders
     Comment[ca]: Compareu i combineu fitxers i carpetes
     Comment[de]: Dateien und Ordner vergleichen und zusammenführen
     Comment[es]: Compare y combine archivos y carpetas
     Comment[fr]: Comparer et fusionner des fichiers et des dossiers
     Comment[pt_BR]: Compare e mescle arquivos e pastas
+    Comment[zh_CN]: 比较与合并文件和文件夹
     Exec: libremerge %F
     Icon: libremerge
     Terminal: false
@@ -47,8 +49,9 @@ desktop:
     Keywords[es]: diff
     Keywords[fr]: diff
     Keywords[pt_BR]: diff
+    Keywords[zh_CN]: diff
     StartupWMClass: libremerge
-    X-AppImage-Version: 1.8.0
+    X-AppImage-Version: 1.9.0
   AppImageHub:
     X-AppImage-Signature: 'directory ''/home/runner/.gnupg'' created keybox ''/home/runner/.gnupg/pubring.kbx''
       created [don''t know]: invalid packet (ctb=0a) no signature found the signature
@@ -74,6 +77,7 @@ appdata:
     ca: Compareu i combineu fitxers i carpetes
     es: Compare y combine archivos y carpetas
     de: Dateien und Ordner vergleichen und zusammenführen
+    zh-CN: 比较与合并文件和文件夹
   Description:
     C: >-
       <p>LibreMerge brings the comparison engine of WinMerge to Linux and macOS,
@@ -129,6 +133,8 @@ appdata:
       url: https://raw.githubusercontent.com/iagodpassos/libremerge/main/docs/screenshots/linux-debian.png
       lang: C
   Releases:
+  - version: 1.9.0
+    unix-timestamp: 1797552000
   - version: 1.8.0
     unix-timestamp: 1796947200
   - version: 1.7.0
