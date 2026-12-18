@@ -1,10 +1,12 @@
 [Desktop Entry]
-Categories=Utility;
+Categories=AudioVideo;Audio;
 Comment=Control the Maono PD200X/PD200XS microphone (and PD100X, PD300X) on Linux
 Exec=pd200x-control
 StartupWMClass=pd200x-control
 Icon=pd200x-control
 Name=pd200x-control
+GenericName=Microphone settings
+Keywords=maono;pd200x;pd200xs;pd100x;pd300x;microphone;mic;usb;gain;eq;equalizer;noise;rgb;pipewire;maono link;
 Terminal=false
 Type=Application
 

@@ -49,6 +49,19 @@
   <url type="bugtracker">https://github.com/firsttris/pd200x-control/issues</url>
   <url type="vcs-browser">https://github.com/firsttris/pd200x-control</url>
   <url type="help">https://firsttris.github.io/pd200x-control/</url>
+  <keywords>
+    <keyword>Maono</keyword>
+    <keyword>PD200X</keyword>
+    <keyword>PD200XS</keyword>
+    <keyword>microphone</keyword>
+    <keyword>USB microphone</keyword>
+    <keyword>gain</keyword>
+    <keyword>equalizer</keyword>
+    <keyword>noise cancellation</keyword>
+    <keyword>RGB</keyword>
+    <keyword>PipeWire</keyword>
+    <keyword>MAONO Link</keyword>
+  </keywords>
   <categories>
     <category>AudioVideo</category>
     <category>Audio</category>
@@ -59,6 +72,6 @@
   </provides>
   <content_rating type="oars-1.1"/>
   <releases>
-    <release version="0.1.15" date="2026-12-18"/>
+    <release version="0.1.16" date="2026-12-18"/>
   </releases>
 </component>

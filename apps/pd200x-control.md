@@ -22,12 +22,14 @@ links:
 
 desktop:
   Desktop Entry:
-    Categories: Utility
+    Categories: AudioVideo
     Comment: Control the Maono PD200X/PD200XS microphone (and PD100X, PD300X) on Linux
     Exec: pd200x-control
     StartupWMClass: pd200x-control
     Icon: pd200x-control
     Name: pd200x-control
+    GenericName: Microphone settings
+    Keywords: maono
     Terminal: false
     Type: Application
   AppImageHub:
@@ -69,6 +71,19 @@ appdata:
   Categories:
   - AudioVideo
   - Audio
+  Keywords:
+    C:
+    - Maono
+    - PD200X
+    - PD200XS
+    - microphone
+    - USB microphone
+    - gain
+    - equalizer
+    - noise cancellation
+    - RGB
+    - PipeWire
+    - MAONO Link
   Url:
     homepage: https://github.com/firsttris/pd200x-control
     bugtracker: https://github.com/firsttris/pd200x-control/issues
@@ -108,7 +123,7 @@ appdata:
       url: https://raw.githubusercontent.com/firsttris/pd200x-control/main/docs/screenshot-calibrate.png
       lang: C
   Releases:
-  - version: 0.1.15
+  - version: 0.1.16
     unix-timestamp: 1797552000
   ContentRating:
     oars-1.1: {}
