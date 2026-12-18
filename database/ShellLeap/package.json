@@ -1,0 +1,14 @@
+{
+  "name": "shell-leap",
+  "version": "1.2.5",
+  "description": "Advanced SSH & SFTP Client",
+  "author": "Shareef",
+  "main": "dist/electron/main.js",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.20.0",
+    "node-pty": "^1.1.0",
+    "ssh2": "^1.17.0",
+    "ssh2-sftp-client": "^12.0.1"
+  },
+  "license": "GPL-3.0-or-later"
+}
