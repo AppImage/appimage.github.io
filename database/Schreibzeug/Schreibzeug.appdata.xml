@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- AppStream metadata, shipped in the AppImage as usr/share/metainfo/Schreibzeug.appdata.xml (the
+     name follows the desktop entry Tauri writes); the AppImage catalog (appimage.github.io) takes
+     its description, screenshots and links from here. -->
+<component type="desktop-application">
+  <id>org.speicherstadt.schreibzeug</id>
+  <name>Schreibzeug</name>
+  <summary>Edit Word, Excel, PowerPoint and PDF files, together in real time</summary>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>AGPL-3.0-only</project_license>
+  <developer id="org.speicherstadt">
+    <name>Speicherstadt</name>
+  </developer>
+  <description>
+    <p>
+      Schreibzeug is the self-hosted, open-source alternative to Google Docs and Microsoft Office.
+      The desktop app edits the Office files in your Documents folder with no server at all, opened
+      by double-clicking a file, or works as a window onto a Schreibzeug server to edit them
+      together in real time. Files stay .docx, .xlsx and .pptx.
+    </p>
+    <ul>
+      <li>Documents with comments and track changes, tables of contents, spell check, templates and mail merge</li>
+      <li>Spreadsheets with formulas, filters, charts, pivot tables and conditional formatting</li>
+      <li>Presentations with layouts, themes, transitions, speaker notes and a slide show</li>
+      <li>PDFs: fill in and sign forms, request signatures, redaction and text recognition for scans</li>
+      <li>ZUGFeRD e-invoices, Markdown and plain text</li>
+    </ul>
+    <p>
+      In German and English. Schreibzeug is in beta: make a backup before every update.
+    </p>
+  </description>
+  <screenshots>
+    <screenshot type="default">
+      <caption>A Word document in the editor</caption>
+      <image>https://raw.githubusercontent.com/Speicherstadt/schreibzeug/main/docs/screenshots/editor-light.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>A spreadsheet</caption>
+      <image>https://raw.githubusercontent.com/Speicherstadt/schreibzeug/main/docs/screenshots/spreadsheet-light.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>A presentation</caption>
+      <image>https://raw.githubusercontent.com/Speicherstadt/schreibzeug/main/docs/screenshots/presentation-light.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>Comments next to the document, with replies</caption>
+      <image>https://raw.githubusercontent.com/Speicherstadt/schreibzeug/main/docs/screenshots/comments-light.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>A PDF: fill in a form, sign, redact</caption>
+      <image>https://raw.githubusercontent.com/Speicherstadt/schreibzeug/main/docs/screenshots/pdf-light.png</image>
+    </screenshot>
+  </screenshots>
+  <launchable type="desktop-id">Schreibzeug.desktop</launchable>
+  <url type="homepage">https://schreibzeug.app/</url>
+  <url type="bugtracker">https://github.com/Speicherstadt/schreibzeug/issues</url>
+  <url type="vcs-browser">https://github.com/Speicherstadt/schreibzeug</url>
+  <keywords>
+    <keyword>office suite</keyword>
+    <keyword>Word documents</keyword>
+    <keyword>Excel spreadsheets</keyword>
+    <keyword>PowerPoint presentations</keyword>
+    <keyword>docx</keyword>
+    <keyword>xlsx</keyword>
+    <keyword>pptx</keyword>
+    <keyword>PDF</keyword>
+    <keyword>PDF editor</keyword>
+    <keyword>spreadsheet</keyword>
+    <keyword>presentation</keyword>
+    <keyword>collaborative editing</keyword>
+    <keyword>Google Docs alternative</keyword>
+    <keyword>Microsoft Office alternative</keyword>
+    <keyword>ONLYOFFICE alternative</keyword>
+    <keyword>ZUGFeRD</keyword>
+    <keyword>e-invoice</keyword>
+    <keyword>Markdown</keyword>
+  </keywords>
+  <categories>
+    <category>Office</category>
+    <category>WordProcessor</category>
+    <category>Spreadsheet</category>
+    <category>Presentation</category>
+  </categories>
+  <provides>
+    <binary>schreibzeug-desktop</binary>
+  </provides>
+  <content_rating type="oars-1.1"/>
+</component>
