@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- AppStream metadata of the AppImage (packaging/appimage/build.sh), the basis of its entry in the AppImage
+     catalog. build.sh fills in 0.2.1 and 2026-12-18 of the build. -->
+<component type="desktop-application">
+  <id>io.github.firsttris.namarr</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>AGPL-3.0-only</project_license>
+  <name>namarr</name>
+  <summary>Renamer for movies, series, anime and music, a free FileBot and ReNamer alternative</summary>
+  <description>
+    <p>
+      namarr gives your media files the names Plex, Jellyfin, Emby and Kodi expect. It looks every movie, episode and
+      album up in a real metadata database (TMDB, TheTVDB, TVmaze, AniDB or MusicBrainz), shows the new name next to
+      the old one before anything happens, and moves the file into your library. For everything else, photos, scans
+      or documents, it renames with rules like ReNamer: replace, regular expressions, numbering, EXIF dates and more.
+    </p>
+    <ul>
+      <li>Preview first: every job starts in test mode and only shows old and new names, with the match and its confidence</li>
+      <li>Undo, always: per file, per job or back to a point in time, as long as the target is unchanged</li>
+      <li>Naming formats for Plex, Jellyfin, Emby and Kodi built in, your own templates, or the format detected from your existing library</li>
+      <li>Anime with AniDB and absolute numbering, aired and DVD order for series, IDs in folder names</li>
+      <li>Music albums matched against MusicBrainz by tags, track count and track lengths</li>
+      <li>Conflicts handled: skip, overwrite with a backup, add a suffix, or keep the better file by resolution, HDR, codec and audio</li>
+      <li>Watch folders that rename finished downloads, with an inbox for matches that need your approval</li>
+      <li>Reads resolution, codecs and tags with ffprobe, which comes with the AppImage</li>
+    </ul>
+    <p>
+      The AppImage runs namarr on your own computer, in its own window, with its data in your home folder. It listens
+      only on this computer and needs no login. On a home server or NAS, namarr runs as a Docker container instead.
+      The interface is in English and German. Free and open source under the AGPL.
+    </p>
+  </description>
+  <launchable type="desktop-id">io.github.firsttris.namarr.desktop</launchable>
+  <url type="homepage">https://github.com/firsttris/namarr</url>
+  <url type="bugtracker">https://github.com/firsttris/namarr/issues</url>
+  <url type="help">https://firsttris.github.io/namarr/</url>
+  <developer id="io.github.firsttris">
+    <name>Tristan Teufel</name>
+  </developer>
+  <screenshots>
+    <screenshot type="default">
+      <caption>The workbench: a season with old and new names and the template editor</caption>
+      <image>https://raw.githubusercontent.com/firsttris/namarr/main/docs/screenshot-workbench.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>The dashboard with the inbox, watch folders and the latest jobs</caption>
+      <image>https://raw.githubusercontent.com/firsttris/namarr/main/docs/screenshot-dashboard.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>The inbox: uncertain matches wait for your approval or a correction</caption>
+      <image>https://raw.githubusercontent.com/firsttris/namarr/main/docs/screenshot-inbox.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>The history: every rename can be undone per file, per job or back to a point in time</caption>
+      <image>https://raw.githubusercontent.com/firsttris/namarr/main/docs/screenshot-history.png</image>
+    </screenshot>
+  </screenshots>
+  <keywords>
+    <keyword>renamer</keyword>
+    <keyword>rename</keyword>
+    <keyword>batch rename</keyword>
+    <keyword>media</keyword>
+    <keyword>movies</keyword>
+    <keyword>series</keyword>
+    <keyword>TV shows</keyword>
+    <keyword>anime</keyword>
+    <keyword>music</keyword>
+    <keyword>TMDB</keyword>
+    <keyword>TheTVDB</keyword>
+    <keyword>TVmaze</keyword>
+    <keyword>AniDB</keyword>
+    <keyword>MusicBrainz</keyword>
+    <keyword>Plex</keyword>
+    <keyword>Jellyfin</keyword>
+    <keyword>Emby</keyword>
+    <keyword>Kodi</keyword>
+    <keyword>FileBot alternative</keyword>
+    <keyword>ReNamer alternative</keyword>
+    <keyword>media library</keyword>
+  </keywords>
+  <categories>
+    <category>AudioVideo</category>
+    <category>Utility</category>
+  </categories>
+  <provides>
+    <binary>namarr</binary>
+  </provides>
+  <content_rating type="oars-1.1"/>
+  <branding>
+    <color type="primary" scheme_preference="light">#f6c48e</color>
+    <color type="primary" scheme_preference="dark">#6b4313</color>
+  </branding>
+  <releases>
+    <release version="0.2.1" date="2026-12-18">
+      <url type="details">https://github.com/firsttris/namarr/releases/tag/v0.2.1</url>
+    </release>
+  </releases>
+</component>
