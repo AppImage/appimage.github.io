@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <defs>
+    <linearGradient id="ring" gradientUnits="userSpaceOnUse" x1="30" y1="30" x2="226" y2="226">
+      <stop offset="0%" stop-color="#ffd479"/>
+      <stop offset="36%" stop-color="#d9a54c"/>
+      <stop offset="68%" stop-color="#3a4754"/>
+      <stop offset="100%" stop-color="#9fb0bf"/>
+    </linearGradient>
+  </defs>
+  <circle cx="128" cy="128" r="120" fill="#14181f"/>
+  <circle cx="128" cy="128" r="109" fill="none" stroke="url(#ring)" stroke-width="22"/>
+  <circle cx="128" cy="128" r="88" fill="none" stroke="#f5c76b" stroke-width="4.5" opacity="0.55"/>
+  <text x="128" y="147" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, Segoe UI, sans-serif" font-weight="400" font-size="52" fill="#f4efe6">ODST</text>
+</svg>
