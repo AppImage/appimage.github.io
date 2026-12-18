@@ -1,10 +1,11 @@
 [Desktop Entry]
 Type=Application
 Name=ControlTogether
-Comment=Play together on one PlayStation: shared Remote Play
+Comment=Play your games together, from anywhere: on a PS5 or PS4, your computer or an Xbox
 Exec=PSRemotePlayTogether
-Icon=chiaking
+Icon=net.gamernova.controltogether
 Categories=Game;Network;RemoteAccess;
+Keywords=Remote Play;PlayStation;PS5;PS4;Xbox;Steam Deck;co-op;multiplayer;voice chat;Twitch;OBS;
 StartupWMClass=PSRemotePlayTogether
 
 [AppImageHub]
