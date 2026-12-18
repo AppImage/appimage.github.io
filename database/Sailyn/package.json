@@ -1,0 +1,14 @@
+{
+  "name": "sailyn-desktop",
+  "productName": "Sailyn",
+  "desktopName": "sailyn.desktop",
+  "version": "1.0.17",
+  "description": "Sailyn for Windows, Mac and Linux: the app, reminders and alarms from the tray or the menu bar, and programs, games and sites held shut during a session.",
+  "author": {
+    "name": "Sailyn",
+    "email": "hello@joinsailyn.com"
+  },
+  "homepage": "https://joinsailyn.com",
+  "private": true,
+  "main": "main.js"
+}
