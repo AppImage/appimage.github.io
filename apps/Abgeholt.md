@@ -58,16 +58,40 @@ appdata:
   Description:
     C: >-
       <p>Abgeholt fetches your invoices from online portals, from Amazon to your mobile provider, via API or in the
-            browser with your own session, and hands them on via file webhook, for example to the document archive Belegt
-            or the bookkeeping app Haben.</p>
-      <p>Open source, on your own computer, no subscription, and your credentials stay with you. The interface opens in
-            its own window or a browser tab.</p>
-  DeveloperName:
-    C: Tristan Teufel
+            browser with your own session, and hands them on via file webhook, for example to the document archive Belegt,
+            the bookkeeping app Haben or Lexware Office. A GetMyInvoices alternative: open source, on your own computer,
+            no subscription, and your credentials stay with you.</p>
+      <ul>
+        <li>Recipes for many portals included, such as Amazon, eBay, Google, GitHub, Tesla, Booking.com and Airbnb</li>
+        <li>Sign in on the portal&apos;s real page, with 2FA, captcha or passkey; Abgeholt keeps the session, not your password</li>
+        <li>Several accounts per portal, one click fetches everything new, or daily on its own</li>
+        <li>A list of all invoices with preview of the PDF and the e-invoice XML</li>
+        <li>Forwarding by webhook with templates for Belegt, Haben and Lexware Office, with retries</li>
+        <li>A portal is missing? Your AI agent builds the recipe with you from the app (MCP server included)</li>
+      </ul>
+  
+      <p>The interface opens in its own window or a browser tab, in German and English.</p>
   ProjectLicense: AGPL-3.0-only
   Categories:
   - Office
   - Finance
+  Keywords:
+    C:
+    - invoices
+    - receipts
+    - bookkeeping
+    - portal
+    - accounting
+    - Amazon
+    - eBay
+    - Cloudflare
+    - GitHub
+    - Google
+    - webhook
+    - GetMyInvoices alternative
+    - Rechnungen
+    - Belege
+    - Buchhaltung
   Url:
     homepage: https://speicherstadt.org/abgeholt/
     bugtracker: https://github.com/Speicherstadt/abgeholt/issues
@@ -90,6 +114,18 @@ appdata:
     thumbnails: []
     source-image:
       url: https://raw.githubusercontent.com/Speicherstadt/abgeholt/main/docs/assets/screenshots/konten-hell.png
+      lang: C
+  - caption:
+      C: Forwarding to Belegt, Haben or other apps, with the state of every delivery
+    thumbnails: []
+    source-image:
+      url: https://raw.githubusercontent.com/Speicherstadt/abgeholt/main/docs/assets/screenshots/weitergabe-hell.png
+      lang: C
+  - caption:
+      C: The recipe catalog with search and filter
+    thumbnails: []
+    source-image:
+      url: https://raw.githubusercontent.com/Speicherstadt/abgeholt/main/docs/assets/screenshots/rezepte-hell.png
       lang: C
   ContentRating:
     oars-1.1: {}

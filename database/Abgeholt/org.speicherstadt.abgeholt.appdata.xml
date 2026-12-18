@@ -9,18 +9,28 @@
   <description>
     <p>
       Abgeholt fetches your invoices from online portals, from Amazon to your mobile provider, via API or in the
-      browser with your own session, and hands them on via file webhook, for example to the document archive Belegt
-      or the bookkeeping app Haben.
+      browser with your own session, and hands them on via file webhook, for example to the document archive Belegt,
+      the bookkeeping app Haben or Lexware Office. A GetMyInvoices alternative: open source, on your own computer,
+      no subscription, and your credentials stay with you.
     </p>
+    <ul>
+      <li>Recipes for many portals included, such as Amazon, eBay, Google, GitHub, Tesla, Booking.com and Airbnb</li>
+      <li>Sign in on the portal's real page, with 2FA, captcha or passkey; Abgeholt keeps the session, not your password</li>
+      <li>Several accounts per portal, one click fetches everything new, or daily on its own</li>
+      <li>A list of all invoices with preview of the PDF and the e-invoice XML</li>
+      <li>Forwarding by webhook with templates for Belegt, Haben and Lexware Office, with retries</li>
+      <li>A portal is missing? Your AI agent builds the recipe with you from the app (MCP server included)</li>
+    </ul>
     <p>
-      Open source, on your own computer, no subscription, and your credentials stay with you. The interface opens in
-      its own window or a browser tab.
+      The interface opens in its own window or a browser tab, in German and English.
     </p>
   </description>
   <launchable type="desktop-id">org.speicherstadt.abgeholt.desktop</launchable>
   <url type="homepage">https://speicherstadt.org/abgeholt/</url>
   <url type="bugtracker">https://github.com/Speicherstadt/abgeholt/issues</url>
-  <developer_name>Tristan Teufel</developer_name>
+  <developer id="org.speicherstadt">
+    <name>Tristan Teufel</name>
+  </developer>
   <screenshots>
     <screenshot type="default">
       <caption>Invoices from several portals with search, filters and forwarding status</caption>
@@ -30,7 +40,32 @@
       <caption>Accounts, one per portal</caption>
       <image>https://raw.githubusercontent.com/Speicherstadt/abgeholt/main/docs/assets/screenshots/konten-hell.png</image>
     </screenshot>
+    <screenshot>
+      <caption>Forwarding to Belegt, Haben or other apps, with the state of every delivery</caption>
+      <image>https://raw.githubusercontent.com/Speicherstadt/abgeholt/main/docs/assets/screenshots/weitergabe-hell.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>The recipe catalog with search and filter</caption>
+      <image>https://raw.githubusercontent.com/Speicherstadt/abgeholt/main/docs/assets/screenshots/rezepte-hell.png</image>
+    </screenshot>
   </screenshots>
+  <keywords>
+    <keyword>invoices</keyword>
+    <keyword>receipts</keyword>
+    <keyword>bookkeeping</keyword>
+    <keyword>portal</keyword>
+    <keyword>accounting</keyword>
+    <keyword>Amazon</keyword>
+    <keyword>eBay</keyword>
+    <keyword>Cloudflare</keyword>
+    <keyword>GitHub</keyword>
+    <keyword>Google</keyword>
+    <keyword>webhook</keyword>
+    <keyword>GetMyInvoices alternative</keyword>
+    <keyword>Rechnungen</keyword>
+    <keyword>Belege</keyword>
+    <keyword>Buchhaltung</keyword>
+  </keywords>
   <categories>
     <category>Office</category>
     <category>Finance</category>
