@@ -6,9 +6,8 @@ license: "MIT"
 
 icons:
   - osuwave/icons/64x64/osu-wave.png
-
 screenshots:
-  - osuwave/screenshot.png
+- https://raw.githubusercontent.com/tohrumeow/osu-wave/v2.0/docs/release-v2.0-en.png
 
 authors:
   - name: "tohrumeow"
