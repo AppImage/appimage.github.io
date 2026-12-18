@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- AppStream metadata (installed by scripts/make-appimage.sh); the *.appdata.xml name is what the AppImage catalog looks for -->
+<component type="desktop-application">
+  <id>io.github.ernold11.termigator</id>
+  <name>Termigator</name>
+  <summary>SSH launcher and terminal with saved connections</summary>
+  <metadata_license>MIT</metadata_license>
+  <project_license>MIT</project_license>
+  <developer id="io.github.ernold11">
+    <name>Ernold11</name>
+  </developer>
+  <description>
+    <p>
+      A lightweight SSH launcher and terminal for your desktop: saved connections in a folder tree,
+      an embedded terminal built on Ghostty's terminal engine or an external Konsole window,
+      a file sidebar, tunnels, and RDP, VNC, telnet and serial launching.
+    </p>
+    <ul>
+      <li>Connections in nested folders with drag and drop, search and quick connect</li>
+      <li>Embedded terminal with tabs, split panes, detachable tabs, session logging and MultiExec</li>
+      <li>Files panel that follows the active SSH tab and reuses its connection</li>
+      <li>SSH tunnels, an encrypted password vault and import from PuTTY, MobaXterm, Remmina and ~/.ssh/config</li>
+    </ul>
+  </description>
+  <launchable type="desktop-id">termigator.desktop</launchable>
+  <url type="homepage">https://github.com/Ernold11/Termigator</url>
+  <url type="bugtracker">https://github.com/Ernold11/Termigator/issues</url>
+  <screenshots>
+    <screenshot type="default">
+      <caption>Host tree with labels and a split terminal</caption>
+      <image>https://raw.githubusercontent.com/Ernold11/Termigator/main/assets/screenshots/hosts.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>Files panel following a local shell</caption>
+      <image>https://raw.githubusercontent.com/Ernold11/Termigator/main/assets/screenshots/files.png</image>
+    </screenshot>
+  </screenshots>
+  <categories>
+    <category>Network</category>
+  </categories>
+  <content_rating type="oars-1.1"/>
+  <provides>
+    <binary>termigator</binary>
+  </provides>
+</component>
