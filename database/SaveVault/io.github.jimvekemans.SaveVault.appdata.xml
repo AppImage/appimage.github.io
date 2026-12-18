@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>io.github.jimvekemans.SaveVault</id>
+  <name>SaveVault</name>
+  <summary>Back up, restore and sync game saves</summary>
+  <developer_name>Jim Vekemans</developer_name>
+  <metadata_license>MIT</metadata_license>
+  <project_license>MIT</project_license>
+  <description>
+    <p>SaveVault finds your installed games and their save folders, snapshots every change, and lets you go back to any earlier point.</p>
+    <ul>
+      <li>Finds games from Steam, GOG, Epic, Heroic, Lutris, Bottles, RetroArch and more</li>
+      <li>Keeps separate save profiles per game and records mod setups</li>
+      <li>Syncs saves between PCs through a private git repository</li>
+    </ul>
+  </description>
+  <launchable type="desktop-id">savevault.desktop</launchable>
+  <url type="homepage">https://github.com/jimvekemans/SaveVault</url>
+  <url type="bugtracker">https://github.com/jimvekemans/SaveVault/issues</url>
+  <content_rating type="oars-1.1"/>
+  <releases>
+    <release version="1.0.1" date="2026-12-18" type="stable"/>
+  </releases>
+  <provides>
+    <binary>save_game_manager</binary>
+  </provides>
+</component>
