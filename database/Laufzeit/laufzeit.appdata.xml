@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>io.github.firsttris.Laufzeit</id>
+  <name>Laufzeit</name>
+  <!-- The name Laufzeit had before -->
+  <replaces>
+    <id>io.github.firsttris.Prefixr</id>
+  </replaces>
+  <summary>Run Windows games with Wine and Proton</summary>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-3.0-only</project_license>
+  <developer id="io.github.firsttris">
+    <name>Tristan Teufel</name>
+  </developer>
+  <description>
+    <p>
+      Laufzeit manages Wine and Proton prefixes for Windows games on Linux: add a game, pick a
+      runner, and start it. It downloads Proton-GE, Wine and umu-launcher itself, applies the
+      game's protonfixes, and sets up DXVK, MangoHud, Gamescope and GameMode per game.
+    </p>
+    <ul>
+      <li>A library with artwork from SteamGridDB, categories and play time</li>
+      <li>Games from Epic Games, GOG and Amazon Games</li>
+      <li>Shortcuts for the desktop, the start menu and Steam</li>
+      <li>A command line for scripts and AI agents</li>
+    </ul>
+  </description>
+  <screenshots>
+    <screenshot type="default">
+      <caption>The library with covers, categories and compatibility badges</caption>
+      <image>https://raw.githubusercontent.com/firsttris/laufzeit/main/docs/screenshot-library.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>A game's details: play time, runner, prefix and test result</caption>
+      <image>https://raw.githubusercontent.com/firsttris/laufzeit/main/docs/screenshot-game.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>The installed Proton and Wine runners</caption>
+      <image>https://raw.githubusercontent.com/firsttris/laufzeit/main/docs/screenshot-runners.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>Downloading a new Proton-GE release</caption>
+      <image>https://raw.githubusercontent.com/firsttris/laufzeit/main/docs/screenshot-runner-downloads.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>Store games downloading from Epic Games and GOG</caption>
+      <image>https://raw.githubusercontent.com/firsttris/laufzeit/main/docs/screenshot-downloads.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>The MangoHud overlay settings with a live preview</caption>
+      <image>https://raw.githubusercontent.com/firsttris/laufzeit/main/docs/screenshot-settings.png</image>
+    </screenshot>
+  </screenshots>
+  <launchable type="desktop-id">laufzeit.desktop</launchable>
+  <url type="homepage">https://github.com/firsttris/laufzeit</url>
+  <url type="bugtracker">https://github.com/firsttris/laufzeit/issues</url>
+  <url type="vcs-browser">https://github.com/firsttris/laufzeit</url>
+  <keywords>
+    <keyword>Wine</keyword>
+    <keyword>Proton</keyword>
+    <keyword>Proton-GE</keyword>
+    <keyword>umu</keyword>
+    <keyword>Windows games</keyword>
+    <keyword>game launcher</keyword>
+    <keyword>Epic Games</keyword>
+    <keyword>GOG</keyword>
+    <keyword>Amazon Games</keyword>
+    <keyword>Steam</keyword>
+    <keyword>DXVK</keyword>
+    <keyword>MangoHud</keyword>
+    <keyword>Gamescope</keyword>
+    <keyword>Lutris</keyword>
+    <keyword>Heroic</keyword>
+    <keyword>Bottles</keyword>
+  </keywords>
+  <categories>
+    <category>Game</category>
+  </categories>
+  <content_rating type="oars-1.1"/>
+  <branding>
+    <color type="primary" scheme_preference="light">#5b8cff</color>
+    <color type="primary" scheme_preference="dark">#4576f0</color>
+  </branding>
+  <releases>
+    <release version="0.2.8" date="2026-12-18"/>
+  </releases>
+</component>
