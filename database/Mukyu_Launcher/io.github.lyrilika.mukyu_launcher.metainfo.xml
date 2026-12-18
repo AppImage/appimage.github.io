@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>io.github.lyrilika.mukyu_launcher</id>
+  <name>Mukyu Launcher</name>
+  <summary>A multi-purpose Touhou launcher built on rust made for Linux.</summary>
+  <metadata_license>FSFAP</metadata_license>
+  <project_license>AGPL-3.0-or-later</project_license>
+
+  <description>
+    <p>
+      Organize your Touhou games and choose a runner and launch options for each title.
+      Use a controller to browse your collection, open game settings, and launch games.
+    </p>
+    <p>
+      Save favorite tracks for easy access. Read downloaded print works in the
+      built-in PDF reader, with fullscreen viewing and controller support for turning pages.
+    </p>
+  </description>
+
+  <launchable type="desktop-id">mukyulauncher.desktop</launchable>
+  <url type="homepage">https://github.com/Lyrilika/mukyu-launcher</url>
+  <url type="bugtracker">https://github.com/Lyrilika/mukyu-launcher/issues</url>
+</component>

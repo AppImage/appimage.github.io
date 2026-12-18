@@ -29,7 +29,8 @@ desktop:
     StartupWMClass: DotnetDeployer.Fleet.Desktop
     Icon: dotnetdeployer-fleet
     Comment: Coordinate DotnetDeployer builds and deployments across remote workers
-    X-AppImage-Version: 0.1.38
+    Categories: Utility
+    X-AppImage-Version: 0.1.74
   AppImageHub:
     X-AppImage-Signature: 'directory ''/home/runner/.gnupg'' created keybox ''/home/runner/.gnupg/pubring.kbx''
       created [don''t know]: invalid packet (ctb=0a) no signature found the signature
@@ -44,7 +45,7 @@ desktop:
 
 appdata:
   Type: desktop-application
-  ID: DotnetDeployer.Fleet.Desktop
+  ID: io.github.superjmn.dotnetdeployer.fleet
   Name:
     C: DotnetDeployer Fleet
   Summary:
@@ -52,7 +53,9 @@ appdata:
   Description:
     C: >-
       <p>Coordinate DotnetDeployer builds and deployments across remote workers</p>
+  Url:
+    homepage: https://github.com/SuperJMN/DotnetDeployer.Fleet
   Launchable:
     desktop-id:
-    - dotnetdeployer-fleet.desktop
+    - io.github.superjmn.dotnetdeployer.fleet.desktop
 ---

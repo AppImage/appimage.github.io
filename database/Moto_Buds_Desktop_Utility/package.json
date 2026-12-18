@@ -1,0 +1,30 @@
+{
+  "name": "motobudsdesktoputility",
+  "private": true,
+  "version": "3.0.0",
+  "description": "Open-source desktop utility for configuring and controlling Motorola Moto Buds on Linux.",
+  "homepage": "https://thiswasaryan.in",
+  "author": {
+    "name": "Aryan Raj",
+    "email": "hi@thiswasaryan.in",
+    "url": "https://thiswasaryan.in"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ThisWasAryan/MotoBudsDesktopUtility.git"
+  },
+  "main": "dist-electron/main.js",
+  "type": "module",
+  "dependencies": {
+    "clsx": "^2.1.1",
+    "framer-motion": "^12.40.0",
+    "lucide-react": "^1.17.0",
+    "playwright": "^1.60.0",
+    "react": "^19.2.6",
+    "react-dom": "^19.2.6",
+    "zustand": "^5.0.14"
+  },
+  "overrides": {
+    "nan": "^2.22.0"
+  }
+}

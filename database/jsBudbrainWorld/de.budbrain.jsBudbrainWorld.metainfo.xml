@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Copyright (c) 2026 Josef Sejrek / Budbrain Software -->
+<component type="desktop-application">
+  <id>de.budbrain.jsBudbrainWorld</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>LicenseRef-proprietary</project_license>
+  <name>Budbrain's World</name>
+  <summary>Build a cosy island village and watch it come to life</summary>
+  <summary xml:lang="de">Bau ein gemütliches Inseldorf und sieh zu, wie es lebendig wird</summary>
+  <description>
+    <p>Turn a quiet stretch of coast into a lively village. Plant fields, keep animals and open workshops – and your villagers get to work on their own.</p>
+    <p xml:lang="de">Mach aus einem stillen Küstenstreifen ein lebendiges Dorf. Bestell Felder, halte Tiere, eröffne Werkstätten – und deine Bewohner machen sich von selbst an die Arbeit.</p>
+    <ul>
+      <li>Fields, orchards, animals and workshops that keep running while you are away</li>
+      <li xml:lang="de">Felder, Obstgärten, Tiere und Werkstätten, die weiterlaufen, während du weg bist</li>
+      <li>Villagers with jobs, skills, families and wishes of their own</li>
+      <li xml:lang="de">Bewohner mit Berufen, Fähigkeiten, Familien und eigenen Wünschen</li>
+      <li>A market with prices that rise and fall</li>
+      <li xml:lang="de">Ein Markt mit Preisen, die steigen und fallen</li>
+      <li>Ships, sea voyages and new islands to settle</li>
+      <li xml:lang="de">Schiffe, Seereisen und neue Inseln zum Besiedeln</li>
+      <li>Seasons, day and night, weather and festive lights</li>
+      <li xml:lang="de">Jahreszeiten, Tag und Nacht, Wetter und festliche Lichter</li>
+    </ul>
+  </description>
+  <!-- Ohne <screenshots> nimmt AppImageHub selbst eines auf. Die URLs zeigen auf die Bilder der Website
+       (website-software/generate-site.sh: dist/store/screenshots-windows/, deutsch); optimize-images.py
+       laesst genau diese Dateien auf dem Server stehen, weil sie hier genannt sind. -->
+  <screenshots>
+    <screenshot type="default">
+      <caption>Your village at night – warm windows, lanterns and lights</caption>
+      <caption xml:lang="de">Dein Dorf bei Nacht – warme Fenster, Laternen und Lichter</caption>
+      <image>https://www.budbrain.de/budbrain-software/images/linux/budbrainsworld-1-dorf-nacht.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>Fields, workshops and villagers at work</caption>
+      <caption xml:lang="de">Felder, Werkstätten und Bewohner bei der Arbeit</caption>
+      <image>https://www.budbrain.de/budbrain-software/images/linux/budbrainsworld-2-dorf-tag.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>Prices on the market rise and fall</caption>
+      <caption xml:lang="de">Auf dem Markt steigen und fallen die Preise</caption>
+      <image>https://www.budbrain.de/budbrain-software/images/linux/budbrainsworld-3-markt.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>Build houses, workshops and decorations as you like</caption>
+      <caption xml:lang="de">Häuser, Werkstätten und Deko nach Lust und Laune bauen</caption>
+      <image>https://www.budbrain.de/budbrain-software/images/linux/budbrainsworld-4-bauen.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>When a fire breaks out, the fire brigade turns out</caption>
+      <caption xml:lang="de">Brennt es, rückt die Feuerwehr aus</caption>
+      <image>https://www.budbrain.de/budbrain-software/images/linux/budbrainsworld-5-feuerwehr.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>Every villager with a job, skills and wishes</caption>
+      <caption xml:lang="de">Jeder Bewohner mit Beruf, Fähigkeiten und Wünschen</caption>
+      <image>https://www.budbrain.de/budbrain-software/images/linux/budbrainsworld-6-bewohner.png</image>
+    </screenshot>
+  </screenshots>
+  <launchable type="desktop-id">de.budbrain.jsBudbrainWorld.desktop</launchable>
+  <url type="homepage">https://www.budbrain.de</url>
+  <developer id="de.budbrain">
+    <name>Budbrain Software</name>
+  </developer>
+  <!-- <url type="contact"> nimmt KEIN mailto: — appstreamcli verwirft sonst die ganze Datei -->
+  <url type="contact">https://www.budbrain.de/kontakt.html</url>
+  <content_rating type="oars-1.1"/>
+  <releases>
+    <release version="1.2.0" date="2026-12-13">
+      <description>
+        <ul>
+          <li>New title music</li>
+          <li>Small improvements and bug fixes</li>
+        </ul>
+      </description>
+    </release>
+    <release version="0.1.1" date="2026-12-13">
+      <description>
+        <ul>
+          <li>New: fire protection for every house – extinguisher, smoke alarm, sprinklers</li>
+          <li>No more fires while you are away</li>
+          <li>Small improvements and bug fixes</li>
+        </ul>
+      </description>
+    </release>
+    <release version="0.1.0" date="2026-12-13">
+      <description>
+        <p>First release.</p>
+      </description>
+    </release>
+  </releases>
+</component>

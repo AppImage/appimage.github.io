@@ -14,7 +14,7 @@ authors:
 
 links:
   - type: Download
-    url: https://devside.nl/archive-manager/downloads/ArchiveManager-beta-x86_64.AppImage
+    url: https://digitaldot.nl/archive-manager/downloads/ArchiveManager-beta-x86_64.AppImage
 
 desktop:
   Desktop Entry:

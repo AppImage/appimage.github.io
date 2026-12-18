@@ -5,7 +5,7 @@ Terminal=false
 Type=Application
 Icon=strideterm
 StartupWMClass=strIDEterm
-X-AppImage-Version=2.5.13
+X-AppImage-Version=3.4.8
 Comment=Multi-workspace terminal app for developers with Docker, Git, remote access, and plugin support
 Categories=Development;
 

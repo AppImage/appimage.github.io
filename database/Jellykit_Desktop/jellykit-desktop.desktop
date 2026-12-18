@@ -1,0 +1,23 @@
+[Desktop Entry]
+Name=Jellykit Desktop
+Exec=AppRun %U
+Terminal=false
+Type=Application
+Icon=jellykit-desktop
+StartupWMClass=jellykit-desktop
+X-AppImage-Version=1.5.0
+Comment=Opens the free tools of jellykit.site in a desktop window and keeps a copy of them on the computer, so that the tools also work without a connection.
+MimeType=application/pdf;image/png;image/jpeg;image/webp;image/gif;image/svg+xml;image/avif;image/heic;image/bmp;image/tiff;text/plain;text/csv;text/markdown;application/json;application/xml;application/zip;audio/mpeg;audio/wav;video/mp4;video/webm;application/vnd.openxmlformats-officedocument.wordprocessingml.document;application/vnd.openxmlformats-officedocument.spreadsheetml.sheet;application/vnd.openxmlformats-officedocument.presentationml.presentation;
+Categories=Utility;
+
+[AppImageHub]
+# Dear upstream developer, please include update information in your AppImage
+# (e.g., with appimagetool -u) so that users can easily update the AppImage
+X-AppImage-Signature=directory '/home/runner/.gnupg' created keybox '/home/runner/.gnupg/pubring.kbx' created [don't know]: invalid packet (ctb=0a) no signature found the signature could not be verified. Please remember that the signature file (.sig or .asc) should be the first file given on the command line. 
+X-AppImage-Type=2
+X-AppImage-Architecture=x86_64
+X-AppImage-Libc=host
+X-AppImage-Runtime=static
+X-AppImage-Self-Contained=false
+X-AppImage-Glibc-Required=GLIBC_2.25
+X-AppImage-Payload-License=MIT

@@ -1,0 +1,16 @@
+{
+  "name": "arc-desktop",
+  "version": "0.17.0",
+  "private": true,
+  "description": "Electron shell that runs the Agent Remote Control server as a child process and shows the web app in a window.",
+  "license": "MIT",
+  "type": "module",
+  "main": "dist/main.js",
+  "dependencies": {
+    "@agent-remote-control/protocol": "workspace:*",
+    "electron-updater": "^6.8.11",
+    "i18next": "^27.2.11",
+    "zod": "^4.6.5"
+  },
+  "productName": "ARC"
+}

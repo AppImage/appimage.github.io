@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>io.github.alihaydarsucu.FocusPath</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>MIT</project_license>
+  <name>FocusPath</name>
+  <summary>Track focus sessions and see where your attention went</summary>
+  <developer id="io.github.alihaydarsucu">
+    <name>Ali Haydar Sucu</name>
+  </developer>
+  <description>
+    <p>
+      FocusPath times a focus session, notes which app has focus while it runs
+      and then shows how much of the session went to the apps you meant to use.
+    </p>
+    <ul>
+      <li>Pick the apps a session allows and set a timer</li>
+      <li>See a written summary, an app-by-app timeline and every distraction</li>
+      <li>Browse past sessions and a weekly focus heat map</li>
+      <li>Works on X11, GNOME, KDE Plasma, Hyprland, Sway and other wlroots-style compositors</li>
+      <li>Collects no data: no network access, accounts or analytics; everything stays on your computer</li>
+      <li>Available in English and Turkish</li>
+    </ul>
+  </description>
+  <launchable type="desktop-id">io.github.alihaydarsucu.FocusPath.desktop</launchable>
+  <url type="homepage">https://github.com/alihaydarsucu/FocusPath</url>
+  <url type="bugtracker">https://github.com/alihaydarsucu/FocusPath/issues</url>
+  <screenshots>
+    <screenshot type="default">
+      <caption>Session report</caption>
+      <image>https://raw.githubusercontent.com/alihaydarsucu/FocusPath/main/docs/screenshots/after-report.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>Dashboard</caption>
+      <image>https://raw.githubusercontent.com/alihaydarsucu/FocusPath/main/docs/screenshots/after-dashboard.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>Weekly focus heat map</caption>
+      <image>https://raw.githubusercontent.com/alihaydarsucu/FocusPath/main/docs/screenshots/after-history.png</image>
+    </screenshot>
+  </screenshots>
+  <content_rating type="oars-1.1"/>
+  <releases>
+    <release version="0.3.0" date="2026-12-06">
+      <description>
+        <p>FocusPath runs on Windows 10 and 11 and on macOS 12 or newer, as well as Linux.</p>
+      </description>
+    </release>
+    <release version="0.2.0" date="2026-12-05">
+      <description>
+        <p>Window tracking on KDE Plasma, Hyprland, Sway, niri and other wlroots-style Wayland compositors.</p>
+      </description>
+    </release>
+    <release version="0.1.0" date="2026-11-30">
+      <description>
+        <p>First release.</p>
+      </description>
+    </release>
+  </releases>
+</component>

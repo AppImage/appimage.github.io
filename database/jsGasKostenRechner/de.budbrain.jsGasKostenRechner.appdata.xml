@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>de.budbrain.jsGasKostenRechner</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>LicenseRef-proprietary</project_license>
+
+  <name>jsGasKostenRechner</name>
+  <summary>See what your gas costs, straight from your meter reading</summary>
+
+  <developer id="de.budbrain">
+    <name>Josef Sejrek / Budbrain Software</name>
+  </developer>
+
+  <description>
+    <p>
+      Enter your previous and current meter reading – the app converts the cubic metres into kWh just like your gas bill and shows what the period costs.
+    </p>
+    <ul>
+      <li>Costs from your meter reading, worked out like your gas bill</li>
+      <li>Works with the prices of any gas supplier</li>
+      <li>Save periods and see the total for each year</li>
+      <li>Shows whether your monthly payment covers the costs</li>
+      <li>Saved periods keep their prices, even after a price rise</li>
+      <li>Undo and redo every change</li>
+      <li>Available in 20 languages</li>
+    </ul>
+  </description>
+
+  <screenshots>
+    <screenshot type="default">
+      <caption>Costs from the current meter reading with your tariff</caption>
+      <image>https://www.budbrain.de/budbrain-software/images/linux/jsgaskostenrechner_01-costs-dark.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>Pick the reading date from the calendar</caption>
+      <image>https://www.budbrain.de/budbrain-software/images/linux/jsgaskostenrechner_02-calendar-light.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>Undo and redo every change</caption>
+      <image>https://www.budbrain.de/budbrain-software/images/linux/jsgaskostenrechner_03-undo-dark.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>Saved periods with the total for each year</caption>
+      <image>https://www.budbrain.de/budbrain-software/images/linux/jsgaskostenrechner_04-all-years-light.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>Choose from 20 languages</caption>
+      <image>https://www.budbrain.de/budbrain-software/images/linux/jsgaskostenrechner_05-languages-dark.png</image>
+    </screenshot>
+  </screenshots>
+
+  <launchable type="desktop-id">jsgaskostenrechner.desktop</launchable>
+
+  <provides>
+    <binary>jsGasKostenRechner</binary>
+  </provides>
+
+  <categories>
+    <category>Office</category>
+    <category>Finance</category>
+  </categories>
+
+  <url type="homepage">https://www.budbrain.de</url>
+  <url type="contact">https://www.budbrain.de</url>
+
+  <content_rating type="oars-1.1"/>
+
+  <releases>
+    <release version="1.0.0" date="2026-12-05">
+      <description>
+        <p>First release</p>
+      </description>
+    </release>
+  </releases>
+</component>

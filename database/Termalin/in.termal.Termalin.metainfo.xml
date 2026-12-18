@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  AppStream-метаданные. Обязательны для Flathub и используются GNOME Software,
+  KDE Discover и другими центрами приложений.
+
+  ВНИМАНИЕ, перед первой подачей в магазины нужно заполнить:
+    * <screenshot> — реальные изображения по HTTPS (Flathub требует минимум одно);
+    * <release> — версию обновляет build-snap.sh / релизный процесс из pubspec.yaml;
+    * подтвердить, что <project_license> совпадает с LICENSE в корне.
+-->
+<component type="desktop-application">
+  <id>in.termal.Termalin</id>
+
+  <name>Termalin</name>
+  <summary>SSH terminal client with SFTP and cloud sync</summary>
+
+  <!-- Приложение проприетарное; SPDX требует форму LicenseRef- со ссылкой. -->
+  <project_license>LicenseRef-proprietary=https://termal.in/license</project_license>
+  <metadata_license>CC0-1.0</metadata_license>
+
+  <!-- developer_name, а не <developer id=...>: последний появился в
+       AppStream 1.0, а сборочная база (Ubuntu 22.04) несёт версию постарше и
+       ругается на неизвестный тег. -->
+  <developer_name>Termalin</developer_name>
+
+  <description>
+    <p>
+      Termalin is a cross-platform SSH client that keeps terminals, files and
+      credentials in one place.
+    </p>
+    <ul>
+      <li>Terminal emulator with xterm compatibility and browser-style tabs</li>
+      <li>SFTP and FTP file management, including a dual-pane file manager</li>
+      <li>Host organisation with folders, tags and colours</li>
+      <li>SSH key generation and management with a built-in agent</li>
+      <li>Command snippets and real-time server statistics</li>
+      <li>End-to-end encrypted sync of hosts and keys across devices</li>
+    </ul>
+  </description>
+
+  <launchable type="desktop-id">in.termal.Termalin.desktop</launchable>
+
+  <url type="homepage">https://termal.in</url>
+  <!-- bugtracker намеренно не указан: репозиторий приватный, и ссылка на
+       issues отдаёт 404 всем, кроме участников, из-за чего валидация
+       метаданных не проходит. Указать, когда появится публичный трекер. -->
+
+  <categories>
+    <category>Network</category>
+    <category>RemoteAccess</category>
+    <category>System</category>
+  </categories>
+
+  <supports>
+    <control>keyboard</control>
+    <control>pointing</control>
+  </supports>
+
+  <recommends>
+    <display_length compare="ge">768</display_length>
+  </recommends>
+
+  <!-- ЗАДАЧА перед подачей в магазины: добавить блок <screenshots> с реальными
+       изображениями по HTTPS. Flathub требует минимум одно. Заглушку здесь
+       держать нельзя: недоступный URL валит валидацию метаданных. -->
+
+  <releases>
+    <release version="0.1.43" date="2026-10-03"/>
+  </releases>
+
+  <content_rating type="oars-1.1"/>
+</component>

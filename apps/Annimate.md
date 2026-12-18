@@ -2,18 +2,17 @@
 layout: app
 
 permalink: /Annimate/
-description: Annimate
-license: Apache-2.0
+description: "Your Friendly ANNIS Match Exporter"
+license: "Apache-2.0"
 
 icons:
   - Annimate/icons/128x128/Annimate.png
-
 screenshots:
-  - Annimate/screenshot.png
+- https://raw.githubusercontent.com/matthias-stemmler/annimate/v1.9.2/docs/readme/images/screenshot.png
 
 authors:
-  - name: matthias-stemmler
-    url: https://github.com/matthias-stemmler
+  - name: "matthias-stemmler"
+    url: "https://github.com/matthias-stemmler"
 
 links:
   - type: GitHub
@@ -23,8 +22,8 @@ links:
 
 desktop:
   Desktop Entry:
-    Categories: Education
-    Comment: Annimate
+    Categories: Science
+    Comment: Your Friendly ANNIS Match Exporter
     Exec: Annimate
     StartupWMClass: Annimate
     Icon: Annimate

@@ -1,0 +1,25 @@
+{
+  "name": "mindnotes-pro",
+  "version": "5.2.0",
+  "type": "module",
+  "description": "A local-first floating desktop whiteboard for screen annotation, freehand drawing, and editable mind maps.",
+  "author": "11suixing11",
+  "homepage": "https://github.com/11suixing11/mindnotes-pro",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/11suixing11/mindnotes-pro.git"
+  },
+  "desktopName": "mindnotes-pro.desktop",
+  "main": "dist-electron/main.mjs",
+  "engines": {
+    "node": ">=22.22.2"
+  },
+  "dependencies": {
+    "jspdf": "^4.2.1",
+    "lucide-react": "^1.49.0",
+    "perfect-freehand": "^1.2.2",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "zustand": "^5.0.15"
+  }
+}

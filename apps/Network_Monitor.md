@@ -2,14 +2,13 @@
 layout: app
 
 permalink: /Network_Monitor/
-description: "Per-application network monitor with blocking"
+description: "Netlink-based per-application network monitor with usage and blocking"
 license: "GPL-3.0-or-later"
 
 icons:
   - Network_Monitor/icons/256x256/network-monitor.png
-
 screenshots:
-  - Network_Monitor/screenshot.png
+- https://raw.githubusercontent.com/AsemShahen/NetworkMonitor/main/docs/screenshots/live-english.png
 
 authors:
   - name: "AsemShahen"
@@ -26,8 +25,8 @@ desktop:
     Type: Application
     Name: Network Monitor
     Name[ar]: مراقب الشبكة
-    Comment: Per-application network monitor with blocking
-    Comment[ar]: مراقب حركة الإنترنت لكل تطبيق مع إمكانية الحظر
+    Comment: Netlink-based per-application network monitor with usage and blocking
+    Comment[ar]: مراقب حركة الإنترنت لكل تطبيق عبر Netlink مع استهلاك وإمكانية الحظر
     GenericName: Network Monitor
     GenericName[en_US]: Network Monitor
     Exec: network-monitor
@@ -37,7 +36,7 @@ desktop:
     Keywords: network
     StartupNotify: true
     StartupWMClass: network-monitor
-    X-AppImage-Version: 1.0.4
+    X-AppImage-Version: 1.1.0
   AppImageHub:
     X-AppImage-UpdateInformation: gh-releases-zsync|AsemShahen|NetworkMonitor|latest|NetworkMonitor-*-x86_64.AppImage.zsync
     X-AppImage-Signature: 'directory ''/home/runner/.gnupg'' created keybox ''/home/runner/.gnupg/pubring.kbx''

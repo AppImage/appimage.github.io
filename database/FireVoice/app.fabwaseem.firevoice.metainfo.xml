@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- AppStream metadata for Linux software centres and the AppImage catalog (installed by tauri.linux.conf.json). -->
+<component type="desktop-application">
+  <id>app.fabwaseem.firevoice</id>
+  <name>FireVoice</name>
+  <summary>Expressive text-to-speech, voice cloning and dictation on your own computer</summary>
+  <metadata_license>MIT</metadata_license>
+  <project_license>MIT</project_license>
+  <developer id="com.github.fabwaseem">
+    <name>fabwaseem</name>
+  </developer>
+  <description>
+    <p>
+      FireVoice turns text into expressive speech, copies and designs voices, types what you say into any program,
+      dubs recordings into other languages and makes sound effects and music. Everything runs on your own computer
+      and graphics card: nothing is uploaded.
+    </p>
+    <ul>
+      <li>Speak: write a script, pick a voice and render it, with pauses, pace and delivery styles</li>
+      <li>A library of ready voices, and your own voices cloned from a short clip or designed from a description</li>
+      <li>Dialogue with a cast of voices, and dubbing into other languages</li>
+      <li>Dictation into any program, and transcription of recordings</li>
+      <li>Sound effects and music from a description</li>
+    </ul>
+  </description>
+  <launchable type="desktop-id">FireVoice.desktop</launchable>
+  <url type="homepage">https://firevoice.fabwaseem.com</url>
+  <url type="bugtracker">https://github.com/fabwaseem/firevoice/issues</url>
+  <url type="vcs-browser">https://github.com/fabwaseem/firevoice</url>
+  <screenshots>
+    <screenshot type="default">
+      <caption>Speak: a script, the chosen voice and the engine settings</caption>
+      <image>https://raw.githubusercontent.com/fabwaseem/firevoice/main/docs/screenshots/appstream/speak.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>The voice library</caption>
+      <image>https://raw.githubusercontent.com/fabwaseem/firevoice/main/docs/screenshots/appstream/voices.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>Dialogue: a script with a cast of voices</caption>
+      <image>https://raw.githubusercontent.com/fabwaseem/firevoice/main/docs/screenshots/appstream/dialogue.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>Dubbing a recording into another language</caption>
+      <image>https://raw.githubusercontent.com/fabwaseem/firevoice/main/docs/screenshots/appstream/dub.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>Sound effects and music from a description</caption>
+      <image>https://raw.githubusercontent.com/fabwaseem/firevoice/main/docs/screenshots/appstream/sound.png</image>
+    </screenshot>
+  </screenshots>
+  <categories>
+    <category>AudioVideo</category>
+    <category>Audio</category>
+  </categories>
+  <content_rating type="oars-1.1"/>
+  <releases>
+    <release version="2.0.2" date="2026-11-24"/>
+  </releases>
+</component>

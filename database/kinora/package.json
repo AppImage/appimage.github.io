@@ -1,0 +1,23 @@
+{
+  "name": "@kinora/desktop",
+  "productName": "kinora",
+  "type": "module",
+  "version": "0.29.0",
+  "private": true,
+  "description": "kinora desktop: cloud dashboard + local Playwright trace viewer (Electron).",
+  "author": "Joris Gallot",
+  "license": "FSL-1.1-MIT",
+  "main": "dist/main.cjs",
+  "dependencies": {
+    "@kinora/core": "workspace:*",
+    "@kinora/trace-viewer": "workspace:*",
+    "@kinora/ui": "workspace:*",
+    "@lucide/vue": "^1.87.0",
+    "@sentry/electron": "^8.5.0",
+    "@trpc/client": "^11.28.3",
+    "@trpc/server": "^11.28.3",
+    "electron-updater": "^6.8.11",
+    "fflate": "^0.8.3",
+    "vue": "^3.5.47"
+  }
+}

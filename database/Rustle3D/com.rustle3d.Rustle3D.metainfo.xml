@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- AppStream metainfo of the Linux packages (AppImage, Flathub), spec 55.
+     scripts/release.sh adds the <releases> of the version it builds. -->
+<component type="desktop-application">
+  <id>com.rustle3d.Rustle3D</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-3.0-or-later</project_license>
+  <name>Rustle3D</name>
+  <summary>Design garments and drape them in 3D</summary>
+  <developer id="com.rustle3d">
+    <name>The Rustle3D authors</name>
+  </developer>
+  <description>
+    <p>
+      Rustle3D is a garment design app: draft sewing patterns in 2D, sew
+      their pieces together and drape the garment on a body, with cloth
+      that falls and folds in real time.
+    </p>
+    <ul>
+      <li>Patterns drawn with curves, darts, pleats, notches and dimensions, graded in every size</li>
+      <li>Ready-made garments to start from: shirts, dresses, skirts, trousers, jeans, hoodies, children's clothes</li>
+      <li>Bodies of every size and silhouette, adults and children, or your own body scan</li>
+      <li>Fabrics, prints, elastics, topstitching, quilting, buttons and zippers</li>
+      <li>Photo renders, tech packs and exports for printing, cutting and 3D (PDF, SVG, DXF-AAMA, OBJ, glTF)</li>
+      <li>A command-line tool and an MCP server, so AI agents can draft and drape garments too</li>
+    </ul>
+  </description>
+  <launchable type="desktop-id">com.rustle3d.Rustle3D.desktop</launchable>
+  <url type="homepage">https://app.rustle3d.com</url>
+  <url type="bugtracker">https://github.com/jbm-home/rustle3d/issues</url>
+  <url type="vcs-browser">https://github.com/jbm-home/rustle3d</url>
+  <url type="help">https://app.rustle3d.com/en/guide/</url>
+  <branding>
+    <color type="primary" scheme_preference="light">#D9D0FF</color>
+    <color type="primary" scheme_preference="dark">#5634E6</color>
+  </branding>
+  <content_rating type="oars-1.1"/>
+  <provides>
+    <binary>rustle3d</binary>
+    <binary>r3d</binary>
+  </provides>
+  <categories>
+    <category>Graphics</category>
+    <category>3DGraphics</category>
+  </categories>
+  <keywords>
+    <keyword>sewing</keyword>
+    <keyword>pattern</keyword>
+    <keyword>garment</keyword>
+    <keyword>fashion</keyword>
+    <keyword>cloth simulation</keyword>
+  </keywords>
+  <requires>
+    <display_length compare="ge">768</display_length>
+  </requires>
+  <supports>
+    <control>pointing</control>
+    <control>keyboard</control>
+  </supports>
+  <releases>
+    <release version="26.12.10" date="2026-12-10">
+      <url>https://github.com/jbm-home/rustle3d/releases/tag/v26.12.10</url>
+    </release>
+  </releases>
+</component>

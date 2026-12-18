@@ -2,8 +2,8 @@
 Type=Application
 Name=Network Monitor
 Name[ar]=مراقب الشبكة
-Comment=Per-application network monitor with blocking
-Comment[ar]=مراقب حركة الإنترنت لكل تطبيق مع إمكانية الحظر
+Comment=Netlink-based per-application network monitor with usage and blocking
+Comment[ar]=مراقب حركة الإنترنت لكل تطبيق عبر Netlink مع استهلاك وإمكانية الحظر
 GenericName=Network Monitor
 GenericName[en_US]=Network Monitor
 Exec=network-monitor
@@ -13,7 +13,7 @@ Categories=Network;Monitor;Security;
 Keywords=network;bandwidth;firewall;monitor;شبكة;حظر;
 StartupNotify=true
 StartupWMClass=network-monitor
-X-AppImage-Version=1.0.4
+X-AppImage-Version=1.1.0
 
 [AppImageHub]
 X-AppImage-UpdateInformation=gh-releases-zsync|AsemShahen|NetworkMonitor|latest|NetworkMonitor-*-x86_64.AppImage.zsync

@@ -1,0 +1,33 @@
+{
+  "name": "youputdesk",
+  "productName": "YouputDesk",
+  "version": "0.5.5",
+  "description": "YouTube Music desktop app with an equalizer, synced lyrics, themes, a mini player and global hotkeys",
+  "type": "module",
+  "main": "out/main/index.js",
+  "private": true,
+  "dependencies": {
+    "@xhayper/discord-rpc": "^1.5.1",
+    "electron-store": "^12.0.0",
+    "electron-updater": "^6.8.11",
+    "preact": "^11.2.0"
+  },
+  "allowScripts": {
+    "esbuild@0.25.12": true,
+    "esbuild@0.28.2": true,
+    "electron-winstaller": false,
+    "electron@44.11.6": true
+  },
+  "author": "roderio",
+  "homepage": "https://github.com/roderio/youputdesk",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/roderio/youputdesk.git"
+  },
+  "license": "Apache-2.0",
+  "overrides": {
+    "tar": "^8.1.2",
+    "minimatch@^9": "^11.0.10",
+    "minimatch@^10": "^11.0.10"
+  }
+}

@@ -1,0 +1,318 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  AppStream metadata for 5DO.
+
+  The component ID is reverse-DNS so the same file can be reused by a future
+  Flatpak/Flathub submission. The desktop entry keeps its short name (5do.desktop)
+  for command-line compatibility; <launchable> links the two.
+
+  Screenshots are 4x nearest-neighbour captures of the native 320x240 frame, which
+  is exactly what the sharp-bilinear presenter shows on a HiDPI display. Replace
+  them with real window captures when a screenshot pass is available.
+-->
+<component type="desktop-application">
+  <id>io.github.purelogiccode.FiveDO</id>
+
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>LicenseRef-FreeDO-modified-LGPL-2.1</project_license>
+
+  <name>5DO</name>
+  <summary>3DO Interactive Multiplayer emulator</summary>
+
+  <developer id="io.github.purelogiccode">
+    <name>5DO contributors</name>
+  </developer>
+
+  <description>
+    <p>
+      5DO is a source-available 3DO Interactive Multiplayer emulator derived from the
+      FreeDO core. It ships a desktop application with a game library, BIOS manager,
+      save states, cheats, TAS movies, RetroAchievements, and a headless command-line
+      tool for automation and verification.
+    </p>
+    <p>Features:</p>
+    <ul>
+      <li>Accurate ARM60, CLIO, MADAM, DSP, and CD-ROM emulation with a 378-title compatibility set.</li>
+      <li>OpenGL, GLES, Vulkan, and Direct3D 11 presentation with Accurate, Nearest, SharpBilinear, Bicubic, xBR, HQx, MMPX, and FSR 1.0 filters.</li>
+      <li>Game library with cover art, metadata, cheats, and per-game profiles.</li>
+      <li>Eight-player input profiles, evdev gamepads, lightguns, and scripted input timelines.</li>
+      <li>ISO, BIN/CUE, CHD, CDI, and NRG disc images, plus disc conversion.</li>
+      <li>Localized UI in nine languages.</li>
+    </ul>
+    <p>
+      5DO does not include a BIOS ROM or any game images. Users must supply legally
+      obtained files.
+    </p>
+  </description>
+
+  <launchable type="desktop-id">5do.desktop</launchable>
+
+  <url type="homepage">https://github.com/purelogiccode/5DO</url>
+  <url type="bugtracker">https://github.com/purelogiccode/5DO/issues</url>
+  <url type="help">https://purelogiccode.github.io/5DO/</url>
+  <url type="vcs-browser">https://github.com/purelogiccode/5DO</url>
+  <url type="contribute">https://github.com/purelogiccode/5DO/blob/master/CONTRIBUTING.md</url>
+
+  <screenshots>
+    <screenshot type="default">
+      <caption>Star Control II running through the Vulkan presenter</caption>
+      <image type="source">https://purelogiccode.github.io/5DO/assets/screenshots/star-control-ii.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>Battle Chess with the default sharp-bilinear filter</caption>
+      <image type="source">https://purelogiccode.github.io/5DO/assets/screenshots/battle-chess.png</image>
+    </screenshot>
+  </screenshots>
+
+  <languages>
+    <lang>de</lang>
+    <lang>en</lang>
+    <lang>es</lang>
+    <lang>fr</lang>
+    <lang>it</lang>
+    <lang>ja</lang>
+    <lang>ko</lang>
+    <lang>pt_BR</lang>
+    <lang>zh_CN</lang>
+  </languages>
+
+  <releases>
+    <release version="1.23.0" date="2026-12-12">
+       <description>
+         <p>
+           Runtime-patch, recording, notes, IPC, and CEL-profiling release: in-memory
+           IPS/BPS/xdelta3 game patches, configurable MP4/GIF recording, private per-game
+           notes, an opt-in local IPC control socket, and CEL profiling with the GPU CEL
+           path documented as deferred. Also includes library completion, compatibility
+           badges, true-2x completeness, turbo/macros, the ODE desktop root, disc patches,
+           the memory viewer, frame-time overlay, time stretch, and netplay hardening.
+         </p>
+       </description>
+    </release>
+    <release version="1.22.0" date="2026-12-05">
+       <description>
+         <p>
+           VRR and paged-library release: adaptive-sync presentation follows the emulated
+           field rate instead of re-presenting at the monitor's maximum refresh, the game
+           library opens with 30 rows plus on-demand 100-row pages and a cache-first first
+           page, and display-cadence/input-latency telemetry is logged every ten seconds.
+           Fixes the welcome-guide BIOS folder crash (#70891), the cover-cache clear
+           warning during an active download (#70885), and expected non-3DO disc errors
+           filing bug reports (#70847).
+         </p>
+       </description>
+    </release>
+    <release version="1.21.3" date="2026-12-03">
+       <description>
+         <p>
+           Disc-browser maintenance release: 3DO file names that store a grouping slash
+           (hot/cold.cel, 02_mainMenu/100) parse, fully filled directory blocks without
+           an end-of-block marker are accepted, repeated names in one directory are kept
+           with a numeric suffix instead of rejecting the disc, and a lost OpenGL context
+           recovers in place without filing a bug report.
+         </p>
+       </description>
+    </release>
+    <release version="1.21.2" date="2026-11-30">
+      <description>
+        <p>
+          Archive-scan maintenance release: ZIP/7z library metadata is probed without
+          decompressing the whole disc image, full entries use one exact-size buffer, and
+          allocation failures report extraction guidance instead of an unhandled
+          out-of-memory crash (#70764-#70770).
+        </p>
+      </description>
+    </release>
+    <release version="1.21.1" date="2026-11-29">
+      <description>
+        <p>
+          Maintenance release: Windows DirectInput gamepads, staged large-library
+          startup, actionable lobby join errors, 640x480 presentation enabled for new
+          desktop settings, the status-bar health badge removed, and the shared lobby
+          server moved to GameLobby.
+        </p>
+      </description>
+    </release>
+    <release version="1.21.0" date="2026-11-28">
+      <description>
+        <p>
+          Adds desktop lobby netplay to Netplay &gt; Host/Join Session: room codes,
+          online host/join, automatic punching with relay fallback, forced relay or
+          direct-only transport, room close on stop, and reconnect.
+        </p>
+      </description>
+    </release>
+    <release version="1.20.0" date="2026-11-28">
+      <description>
+        <p>
+          Adds the emulator-agnostic VPS lobby prototype: room/join codes, WebSocket
+          signaling, TCP control relay, UDP punch/relay, the 5do netplay --lobby CLI,
+          and the FiveDo.LobbyProbe harness.
+        </p>
+      </description>
+    </release>
+    <release version="1.19.0" date="2026-11-27">
+      <description>
+        <p>
+          Adds direct-IP two-player netplay with TCP state transfer, UDP lockstep,
+          reconnect, a desktop host/join dialog, and the 5do netplay CLI.
+        </p>
+      </description>
+    </release>
+    <release version="1.18.1" date="2026-11-26">
+      <description>
+        <p>
+          Adds one-click FFmpeg installation for MP4 recording through the desktop
+          and CLI, with SHA-256 verification and H.264/AAC checks.
+        </p>
+      </description>
+    </release>
+    <release version="1.18.0" date="2026-11-26">
+      <description>
+        <p>
+          Adds read-only Alcohol MDS/MDX and CloneCD CCD/IMG/SUB images, optional
+          FFmpeg-based H.264/AAC MP4 recording with Low/Medium/High quality,
+          high-refresh frame interpolation, patterned GPU void bars, and live
+          CPU-clock changes.
+        </p>
+      </description>
+    </release>
+    <release version="1.17.1" date="2026-11-25">
+      <description>
+        <p>
+          Fixes malformed-ZIP library refresh, unobserved OpenGL framebuffer fallback,
+          and slow stop reporting. Linux releases now publish SHA256SUMS only.
+        </p>
+      </description>
+    </release>
+    <release version="1.17.0" date="2026-11-22">
+      <description>
+        <p>
+          Rolling autosave with startup resume and validated disc/BIOS matching,
+          plus direct ZIP/7z ISO, BIN, and CUE+BIN containers across the desktop
+          library and CLI.
+        </p>
+      </description>
+    </release>
+    <release version="1.16.1" date="2026-11-21">
+      <description>
+        <p>
+          CD-DA extraction to WAV with `disc audio`, `disc verify` progress and
+          mixed-mode track totals, and the optical collection/BIOS verification
+          evidence. Retains physical CD-DA, disc read-error, Steam Deck, Arcade CRT,
+          and optical-drive fixes.
+        </p>
+      </description>
+    </release>
+    <release version="1.16.0" date="2026-11-21">
+      <description>
+        <p>
+          Physical CD-DA playback from a host optical drive, CD-DA end addressing
+          follow the disc track table, damaged or failing disc reads are reported to
+          the guest instead of stopping emulation, and a failed screenshot or save-slot
+          thumbnail write no longer crashes the UI.
+        </p>
+      </description>
+    </release>
+    <release version="1.15.0" date="2026-11-21">
+      <description>
+        <p>
+          Steam Deck/SteamOS first-run setup with a larger BIOS layout, the Arcade CRT
+          filter on OpenGL/GLES, Vulkan, Direct3D 11, and the software fallback, and
+          fixes for Windows physical optical-drive discovery, JIT soft-reset state,
+          and single-pad PBUS input.
+        </p>
+      </description>
+    </release>
+    <release version="1.14.2" date="2026-11-21">
+      <description>
+        <p>
+          Packaging and diagnostics bug-fix release: Windows bundles include the
+          app-local MSVC runtime OpenAL Soft needs, AppImage update metadata resolves
+          the next release, cover-catalog HTTP failures fall back to the cached
+          catalog, and expected user conditions no longer file bug reports.
+        </p>
+      </description>
+    </release>
+    <release version="1.14.1" date="2026-11-20">
+      <description>
+        <p>
+          Bug-fix release for the deep-review pass: CHD Mode 2 native track sectors,
+          cropped-frame pointer and CPU presentation dimensions, atomic state/cache
+          writes, malformed settings recovery, and shutdown handling for audio,
+          RetroAchievements, and presentation threads.
+        </p>
+      </description>
+    </release>
+    <release version="1.14.0" date="2026-11-20">
+      <description>
+        <p>
+          High-resolution presentation is now a safe 2x upscale for every title, the
+          OpenGL 480-line upload is fixed, and the Gamegun defaults keep a joypad
+          alongside the gun. P pauses, Space toggles fast-forward, F1 connects the
+          Gamegun, and Alt+Enter toggles fullscreen.
+        </p>
+      </description>
+    </release>
+    <release version="1.13.2" date="2026-11-19">
+      <description>
+        <p>
+          Bug-fix release: movie verification matches the recorded evidence again, and a
+          partial extraction shows a clear startup message instead of a Skia crash.
+        </p>
+      </description>
+    </release>
+    <release version="1.13.1" date="2026-11-18">
+      <description>
+        <p>
+          Linux artifacts carry the platform and version in their file names, and the
+          release lists a per-platform download table.
+        </p>
+      </description>
+    </release>
+    <release version="1.13.0" date="2026-11-18">
+      <description>
+        <p>
+          Native Metal surface on macOS, Phoenix/4DO presentation options, and
+          GPG-signed Linux artifacts with a published keyring.
+        </p>
+      </description>
+    </release>
+    <release version="1.12.0" date="2026-11-17">
+      <description>
+        <p>
+          macOS arm64 GPU presentation through Vulkan/MoltenVK, a packaged GPU
+          runtime, and self-contained single-file apphosts for every platform.
+        </p>
+      </description>
+    </release>
+  </releases>
+
+  <content_rating type="oars-1.1"/>
+
+  <categories>
+    <category>Game</category>
+    <category>Emulator</category>
+  </categories>
+
+  <keywords>
+    <keyword>3do</keyword>
+    <keyword>emulator</keyword>
+    <keyword>panasonic</keyword>
+    <keyword>retro</keyword>
+    <keyword>disc</keyword>
+    <keyword>iso</keyword>
+    <keyword>chd</keyword>
+  </keywords>
+
+  <supports>
+    <control>gamepad</control>
+    <control>keyboard</control>
+    <control>pointing</control>
+  </supports>
+
+  <provides>
+    <binary>5do</binary>
+    <binary>5do-cli</binary>
+  </provides>
+</component>

@@ -1,0 +1,16 @@
+{
+  "name": "agent-mesh-desktop",
+  "version": "0.1.2",
+  "private": true,
+  "description": "agent-mesh desktop app",
+  "type": "module",
+  "main": "dist-electron/electron/main.js",
+  "dependencies": {
+    "@noble/hashes": "^2.5.0",
+    "electron-updater": "^6.8.11",
+    "ws": "^8.23.0"
+  },
+  "author": "agent-mesh developers",
+  "homepage": "https://github.com/Luisotee/agent-mesh",
+  "desktopName": "agent-mesh-desktop.desktop"
+}

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- AppStream metadata of the Linux packages (tools/linux/package.sh). -->
+<component type="desktop-application">
+  <id>io.github.torisutan.rayman2_pc_sdl</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <!-- no license is granted (tools/linux/copyright) -->
+  <project_license>LicenseRef-proprietary</project_license>
+  <name>Rayman 2: The Great Escape</name>
+  <summary>Engine for Rayman 2: The Great Escape</summary>
+  <description>
+    <p>
+      A portable build of the Rayman 2 engine, made from a decompilation of the PC version, with
+      SDL3 and an OpenGL 3.3 renderer.
+    </p>
+    <p>
+      This package holds the engine only, no game data. It plays the data of your own copy of the
+      game: point it to an installed game folder or to the GOG offline installer with
+      "rayman2-pc-sdl --setup".
+    </p>
+  </description>
+  <launchable type="desktop-id">io.github.torisutan.rayman2_pc_sdl.desktop</launchable>
+  <url type="homepage">https://github.com/Torisutan/rayman2-pc-sdl</url>
+  <url type="bugtracker">https://github.com/Torisutan/rayman2-pc-sdl/issues</url>
+  <developer id="io.github.torisutan">
+    <name>rayman2-pc-sdl contributors</name>
+  </developer>
+  <categories>
+    <category>Game</category>
+    <category>ActionGame</category>
+  </categories>
+  <content_rating type="oars-1.1"/>
+  <provides>
+    <binary>rayman2-pc-sdl</binary>
+  </provides>
+</component>

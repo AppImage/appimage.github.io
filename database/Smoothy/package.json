@@ -1,0 +1,22 @@
+{
+  "name": "smoothyedit",
+  "version": "3.7.0",
+  "description": "SmoothyEdit - local multicam editing for Premiere Pro and Resolve Free",
+  "main": "out/main/index.js",
+  "author": "SmoothyEdit",
+  "dependencies": {
+    "@xmldom/xmldom": "0.9.12",
+    "adm-zip": "0.6.1",
+    "electron-store": "^8.1.0",
+    "electron-updater": "^6.8.11",
+    "ffmpeg-static": "^5.3.0",
+    "ffprobe-static": "^3.1.0",
+    "mammoth": "1.13.0",
+    "onnxruntime-node": "1.31.1",
+    "qrcode-generator": "^2.0.4",
+    "sharp": "0.35.6",
+    "unpdf": "1.8.1",
+    "ws": "^8.23.1"
+  },
+  "homepage": "https://smoothyedit.com"
+}

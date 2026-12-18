@@ -46,9 +46,24 @@ GitHub Pages (Jekyll) from this repository.
      collide) and fails rather than guesses when several fit; a URL
      ending with `/` that is no listing is downloaded as it is),
      checks its type, mounts it with a separate runtime (never executes the
-     AppImage's own runtime), runs `code/appdir-lint.sh` (vendored from
+     AppImage's own runtime); DwarFS (uruntime, quick-sharun) is accepted only
+     in a hybrid SquashFS/DwarFS AppImage (`code/payload-kind.sh` tells by the
+     bytes behind the runtime): appimagetool 0.6.0+ with
+     `SQUASHFS_METADATA_SIDECAR=1` writes a SquashFS part of 128 KiB with
+     `.DirIcon`, the desktop file and a stub `AppRun`, then a DwarFS part with the
+     application. The SquashFS part must hold the desktop file and the icon; the
+     separate runtime mounts it, and a pinned uruntime
+     (`uruntime-appimage-dwarfs-lite-x86_64` v0.8.5, from this repository's `deps` release,
+     by checksum, `code/fetch-deps.sh`) extracts the DwarFS part to `dwarfs/AppDir`
+     with `TARGET_APPIMAGE`, inside firejail (no network, only `dwarfs/` writable;
+     so firejail is installed before the AppImage is mounted), which then serves
+     as the AppDir and is started in firejail directly (`firejail --appimage`
+     would mount the SquashFS part with its stub);
+     runs `code/appdir-lint.sh` (vendored from
      AppImage/AppImages with fixes: errors are reported instead of ending the
-     script under `set -e`, the excludelist check works with several matches; the
+     script under `set -e`, the excludelist check works with several matches, a
+     key that the runner's older `desktop-file-validate` does not know, such as
+     `SingleMainWindow` of the Desktop Entry Specification 1.5, only warns; the
      `excludelist` itself is still downloaded from there), finds the icon;
    - `code/check-libc.sh`: does it need a compatible C library on the host?
      (`X-AppImage-Libc=none|bundled|host`, `X-AppImage-Runtime`,
@@ -109,8 +124,14 @@ GitHub Pages (Jekyll) from this repository.
      the page and in `feed.json`) gets the repository and its releases for
      GitHub, Codeberg and GitLab entries, and otherwise a `Download` link to
      the URL in `data/` if it stays valid for new versions (a download
-     directory or a "latest" link: no version number in its path). On PRs it
-     stops there; on `master` it commits the result (`[ci skip]`).
+     directory or a "latest" link: no version number in its path). It never
+     commits: on `master` (and in manual runs) the test job (read-only
+     permissions, no stored git credentials) uploads `database/NAME/` and
+     `apps/NAME.md` of each entry that passed as the `catalog-result` artifact,
+     and the separate `commit` job checks it (only files and directories, only
+     names in `data/`, nothing else) and commits it (`[ci skip]`, retrying when
+     another run pushed first). The application runs in firejail without
+     network, without `GH_TOKEN` and with the working directory read-only.
    Afterwards the workflow collects a `pr-result` artifact: PR number,
    screenshot (or screen capture on failure), `code/diagnose.sh` hints and the
    excerpt of the log around the first error, and the libc flags.
@@ -150,7 +171,11 @@ GitHub Pages (Jekyll) from this repository.
    (`code/repo-url-for-entry.sh --shortens`: `https://github.com/o/r/releases` or
    `.../releases/download/...` to `https://github.com/o/r`); even a change within
    the same owner may be a different project that shares the file name (#8569).
-   `merge-labeled.yml` applies the same rule. A merge with the
+   `merge-labeled.yml` (nightly, see "Nightly run") merges every open PR with `screenshot-ok` and
+   no `error-*` label and none of `needs-maintainer`, `manual-check-needed`,
+   `do-not-merge`, `opt-out`, `not-upstream`, `repackaged`, `suspicious-stars`,
+   `invalid`, `wontfix` (other labels such as `auto-discovered` do not matter),
+   with the first-line rule above. A merge with the
    workflow's token does not trigger push workflows, so it starts `test.yml`
    by `workflow_dispatch` with the merge commit (input `commit`), which writes
    `database/` as a push would. Re-test PRs (branch `retest/*` in this
@@ -224,7 +249,12 @@ GitHub Pages (Jekyll) from this repository.
    release, `entry-unavailable` issues), and the automation (whether
    `SCREENSHOT_UPLOAD_TOKEN` works and when it expires, last runs). It sets the
    `needs-maintainer` label exactly on the PRs blocked on a maintainer (and removes
-   it elsewhere), so that they can be found among the thousands handled by bots.
+   it elsewhere), so that they can be found among the thousands handled by bots:
+   `manual-check-needed` ones, auto-discovered ones that passed but carry `not-upstream`,
+   `repackaged` or `suspicious-stars`, and contributors' PRs that passed more than a day
+   ago and are still open (the nightly merge left them). `needs-maintainer` keeps
+   `merge-labeled.yml` from merging a PR, so it must not be set on PRs that the nightly
+   run would merge.
 
 4. `.github/workflows/ping-authors.yml` (monthly `schedule`, a real run, and
    `workflow_dispatch` with `dry_run` (default true), `max_issues`
@@ -488,6 +518,11 @@ GitHub Pages (Jekyll) from this repository.
   open and the job hangs until the Actions timeout instead of failing. The
   `cleanup` EXIT trap kills them and unmounts; redirect the output of new
   background processes, and wrap X11 calls in `timeout`.
+- File names in the AppDir and in `database/NAME/` can contain spaces (Tauri names
+  the desktop file after the product name: `Hexagon Call.desktop`). Test for a file
+  with a glob (`ls database/NAME/*.desktop`), never with a name read from the output
+  of `dir` or `ls`: `dir` escapes the space, and such a test left the `desktop:`
+  block, and with it the categories, out of 183 pages (December 2026).
 - `worker.sh` runs with `set -v` (and partly `set -x`), so the log contains its
   own source lines and traces. Patterns in `code/diagnose.sh` for the worker's own
   messages are anchored with `^`, and the excerpt drops lines that are verbatim
@@ -499,6 +534,10 @@ GitHub Pages (Jekyll) from this repository.
   without a label (warnings, remarks) never start it.
 - The test runs **without network** (`firejail --net=none`); many applications
   show "update check failed" and similar. That is why soft error words only warn.
+- A window counts as shown if `xdotool search --onlyvisible --name '.'` finds it (that reads
+  `WM_NAME`, which Qt leaves empty when the application sets no title: Tiled with nothing
+  open) or a visible window with a class has a `_NET_WM_NAME` (`has_window()` in
+  `worker.sh`); unmapped helper windows (GTK tray icons, WebKit) never count.
 - Terminal applications (`Terminal=true`) run with `--help` in xterm; screenshot
   checks only warn for them.
 - Thresholds in `code/check-screenshot.sh` were calibrated on the ~1500

@@ -1,0 +1,16 @@
+{
+  "name": "nirvana-desktop",
+  "productName": "Nirvana Desktop",
+  "version": "0.1.36",
+  "description": "Nirvana Desktop: the desktop workspace for Nirvana-OS.",
+  "license": "Apache-2.0",
+  "author": "Luiz Gustavo Vieira Rodrigues",
+  "homepage": "https://squads.sh",
+  "main": "out/main/index.js",
+  "dependencies": {
+    "@lydell/node-pty": "1.2.0-beta.18",
+    "@lydell/node-pty-linux-x64": "1.2.0-beta.18",
+    "sherpa-onnx-node": "2.0.3",
+    "sherpa-onnx-linux-x64": "2.0.3"
+  }
+}

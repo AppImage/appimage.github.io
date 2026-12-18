@@ -1,0 +1,26 @@
+[Desktop Entry]
+Name=ByTune
+Exec=AppRun %U
+Terminal=false
+Type=Application
+Icon=bytune
+StartupWMClass=bytune
+X-AppImage-Version=1.3.1
+GenericName=Music Player
+Keywords=music;player;youtube;lyrics;playlist;audio;
+StartupNotify=true
+Comment=ByTune plays YouTube Music in a desktop player of its own: synced lyrics, an equalizer, Replay listening stats, your own music folders, Rooms to listen together, and your library synced through your Google Drive.
+MimeType=audio/mpeg;audio/mp4;audio/x-m4a;audio/aac;audio/flac;audio/x-flac;audio/ogg;audio/x-vorbis+ogg;audio/opus;audio/x-opus+ogg;audio/wav;audio/x-wav;audio/webm;x-scheme-handler/bytune;
+Categories=AudioVideo;Audio;Player;
+
+[AppImageHub]
+# Dear upstream developer, please include update information in your AppImage
+# (e.g., with appimagetool -u) so that users can easily update the AppImage
+X-AppImage-Signature=directory '/home/runner/.gnupg' created keybox '/home/runner/.gnupg/pubring.kbx' created [don't know]: invalid packet (ctb=0a) no signature found the signature could not be verified. Please remember that the signature file (.sig or .asc) should be the first file given on the command line. 
+X-AppImage-Type=2
+X-AppImage-Architecture=x86_64
+X-AppImage-Libc=host
+X-AppImage-Runtime=static
+X-AppImage-Self-Contained=false
+X-AppImage-Glibc-Required=GLIBC_2.25
+X-AppImage-Payload-License=GPL-3.0

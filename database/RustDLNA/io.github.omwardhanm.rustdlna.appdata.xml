@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>io.github.omwardhanm.rustdlna</id>
+  <metadata_license>FSFAP</metadata_license>
+  <project_license>MIT</project_license>
+  <name>RustDLNA</name>
+  <summary>Lightweight, portable DLNA Media Server</summary>
+  <developer id="io.github.omwardhanm">
+    <name>Omwardhan Mishra</name>
+  </developer>
+  <description>
+    <p>A fast, lightweight, performance-oriented, portable DLNA and UPnP AV Digital Media Server written in Rust with a native desktop GUI.</p>
+    <p>Stream local movies, TV shows, music, and photos over your local network to Smart TVs, VLC, Kodi, Android TV, Apple TV, PlayStation, and Xbox with HTTP byte-range seeking and automatic sidecar subtitles, without transcoding.</p>
+  </description>
+  <launchable type="desktop-id">io.github.omwardhanm.rustdlna.desktop</launchable>
+  <url type="homepage">https://github.com/omwardhanM/RustDLNA</url>
+  <url type="vcs-browser">https://github.com/omwardhanM/RustDLNA</url>
+  <url type="bugtracker">https://github.com/omwardhanM/RustDLNA/issues</url>
+  <branding>
+    <color type="primary" scheme_preference="light">#f7f5f2</color>
+    <color type="primary" scheme_preference="dark">#0d0f13</color>
+  </branding>
+  <screenshots>
+    <screenshot type="default">
+      <caption>Library view with folder tree and automatic sidecar subtitle matching</caption>
+      <image>https://raw.githubusercontent.com/omwardhanM/RustDLNA/v1.2.1/docs/screenshots/library.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>Settings view for server port, network interface, and tray behavior</caption>
+      <image>https://raw.githubusercontent.com/omwardhanM/RustDLNA/v1.2.1/docs/screenshots/settings.png</image>
+    </screenshot>
+  </screenshots>
+  <content_rating type="oars-1.1" />
+  <releases>
+    <release version="1.2.1" date="2026-12-09">
+      <url type="details">https://github.com/omwardhanM/RustDLNA/releases/tag/v1.2.1</url>
+    </release>
+    <release version="1.2.0" date="2026-12-09">
+      <url type="details">https://github.com/omwardhanM/RustDLNA/releases/tag/v1.2.0</url>
+    </release>
+  </releases>
+</component>

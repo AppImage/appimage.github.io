@@ -1,0 +1,20 @@
+{
+  "name": "@pi-desktop/desktop",
+  "version": "0.24.0",
+  "desktopName": "pi-desktop.desktop",
+  "private": true,
+  "description": "PI-Desktop Electron application",
+  "homepage": "https://github.com/vastsa/PI-Desktop",
+  "author": {
+    "name": "vastsa",
+    "email": "hhxk666@gmail.com"
+  },
+  "main": "./out/main/index.js",
+  "type": "module",
+  "dependencies": {
+    "@picovoice/pvrecorder-node": "1.2.9",
+    "transcribe-cpp": "0.2.2",
+    "electron-updater": "^6.8.9"
+  },
+  "piDistribution": "installed"
+}

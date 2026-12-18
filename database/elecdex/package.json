@@ -1,0 +1,41 @@
+{
+  "name": "elecdex",
+  "productName": "elecdex",
+  "version": "0.1.11",
+  "private": true,
+  "description": "A science-fiction desktop terminal emulator and system monitor. A modern rewrite of eDEX-UI.",
+  "homepage": "https://github.com/kurouna/elecdex",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kurouna/elecdex.git"
+  },
+  "bugs": {
+    "url": "https://github.com/kurouna/elecdex/issues"
+  },
+  "license": "GPL-3.0-only",
+  "type": "module",
+  "main": "out/main/index.js",
+  "engines": {
+    "node": ">=22"
+  },
+  "author": {
+    "name": "kurouna",
+    "url": "https://github.com/kurouna"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "1.17.0",
+    "@ip-location-db/geo-whois-asn-country-mmdb": "^2.3.2026061719",
+    "@xterm/addon-serialize": "^0.14.0",
+    "@xterm/addon-unicode11": "^0.9.0",
+    "@xterm/headless": "^6.0.0",
+    "fast-xml-parser": "^5.12.1",
+    "mmdb-lib": "^3.0.5",
+    "node-pty": "1.2.0-beta.19",
+    "sucrase": "3.35.1",
+    "systeminformation": "^5.33.32",
+    "zod": "^4.6.7"
+  },
+  "overrides": {
+    "global-agent": "4.1.3"
+  }
+}

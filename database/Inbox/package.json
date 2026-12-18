@@ -1,0 +1,54 @@
+{
+  "name": "@gricha/inbox",
+  "productName": "Inbox",
+  "version": "0.2.132",
+  "description": "A local desk that sorts your GitHub review load into boards and a priority queue.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/gricha/inbox.git"
+  },
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
+  },
+  "files": [
+    "bin",
+    "lib",
+    "skills",
+    "web/dist",
+    "web/src/styles.css",
+    "web/src/doc.css",
+    "web/src/fonts"
+  ],
+  "type": "module",
+  "main": "electron/main.ts",
+  "desktopName": "inbox.desktop",
+  "bin": {
+    "inbox": "bin/inbox"
+  },
+  "engines": {
+    "node": ">=22.18"
+  },
+  "dependencies": {
+    "@hono/node-server": "^2.1.5",
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "effect": "^4.1.2",
+    "electron-updater": "^6.8.11",
+    "elkjs": "^0.12.1",
+    "hono": "^4.13.14",
+    "lucide-react": "^1.77.0",
+    "simple-icons": "^16.38.1",
+    "smol-toml": "^1.9.1",
+    "zod": "^4.6.7"
+  },
+  "simple-git-hooks": {
+    "pre-commit": "npx lint-staged",
+    "pre-push": "npm run check"
+  },
+  "lint-staged": {
+    "*.{ts,tsx,cjs,js,json,md,css,html,yml}": "prettier --write",
+    "*.{ts,tsx}": "oxlint --type-aware --deny-warnings",
+    "*.css": "stylelint --fix"
+  }
+}

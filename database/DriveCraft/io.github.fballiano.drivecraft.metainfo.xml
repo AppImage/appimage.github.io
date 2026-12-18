@@ -1,0 +1,258 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- At each release, add a <release> element with the version and the date. -->
+<component type="desktop-application">
+  <id>io.github.fballiano.drivecraft</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>MIT OR Apache-2.0</project_license>
+  <name>DriveCraft</name>
+  <summary>Sync your cloud files with a folder</summary>
+  <developer id="io.github.fballiano">
+    <name>Fabrizio Balliano</name>
+  </developer>
+  <description>
+    <p>
+      Replace the official apps of OneDrive, Dropbox, Box, and more with one light, private, open source app.
+      DriveCraft sends no telemetry, and puts no server of its own between your computer and your cloud.
+    </p>
+    <p>
+      DriveCraft keeps real copies of your cloud files in a folder on your computer, and syncs them in both directions.
+      You select the folders that sync. The other folders stay only online.
+    </p>
+    <p>It works with these clouds:</p>
+    <ul>
+      <li>OneDrive</li>
+      <li>Dropbox</li>
+      <li>Box</li>
+      <li>pCloud</li>
+      <li>kDrive</li>
+      <li>HiDrive</li>
+      <li>Yandex Disk</li>
+      <li>iCloud Drive</li>
+      <li>MEGA</li>
+      <li>Nextcloud</li>
+    </ul>
+    <p>Highlights:</p>
+    <ul>
+      <li>More than one account at a time. Each account syncs to a folder of its own in ~/DriveCraft.</li>
+      <li>A switch for each folder: on, it syncs to this computer; off, it stays only online.</li>
+      <li>After a sign-in, nothing downloads until you select the folders and start the first sync.</li>
+      <li>A missing folder stops the sync, so it cannot delete your files online.</li>
+      <li>A file that changed on both sides keeps both versions.</li>
+    </ul>
+    <p>
+      For the sync, DriveCraft uses rclone, a tool that people trust with their files for more than ten years.
+      DriveCraft includes rclone. You sign in on the website of your cloud, in your browser.
+    </p>
+  </description>
+  <launchable type="desktop-id">io.github.fballiano.drivecraft.desktop</launchable>
+  <screenshots>
+    <screenshot type="default">
+      <caption>The accounts and their status</caption>
+      <image>https://drivecraft.fabrizioballiano.com/screenshots/overview.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>Add an account of OneDrive, Dropbox, iCloud Drive, MEGA, or another cloud</caption>
+      <image>https://drivecraft.fabrizioballiano.com/screenshots/add-account.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>Select the folders that sync to this computer</caption>
+      <image>https://drivecraft.fabrizioballiano.com/screenshots/account-folders.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>Each file that a sync changed</caption>
+      <image>https://drivecraft.fabrizioballiano.com/screenshots/activity.png</image>
+    </screenshot>
+  </screenshots>
+  <url type="homepage">https://drivecraft.fabrizioballiano.com/</url>
+  <url type="bugtracker">https://github.com/fballiano/drivecraft/issues</url>
+  <url type="vcs-browser">https://github.com/fballiano/drivecraft</url>
+  <url type="donation">https://github.com/sponsors/fballiano</url>
+  <content_rating type="oars-1.1"/>
+  <branding>
+    <color type="primary" scheme_preference="light">#c9c2f7</color>
+    <color type="primary" scheme_preference="dark">#3a3270</color>
+  </branding>
+  <provides>
+    <binary>drivecraft</binary>
+  </provides>
+  <requires>
+    <display_length compare="ge">768</display_length>
+  </requires>
+  <supports>
+    <control>pointing</control>
+    <control>keyboard</control>
+  </supports>
+  <releases>
+    <release version="0.18.0" date="2026-12-04">
+      <description>
+        <ul>
+          <li>New: pixeldrain. DriveCraft syncs the filesystem of pixeldrain, which needs the Prepaid plan or a Pro subscription. You sign in with an API key that you make on the website of pixeldrain. Nobody has tested pixeldrain with a real account yet: tell us if something does not work.</li>
+          <li>Sign in again with keys (S3 and pixeldrain): if the new keys do not work, DriveCraft always puts the old keys back.</li>
+        </ul>
+      </description>
+    </release>
+    <release version="0.17.0" date="2026-12-03">
+      <description>
+        <ul>
+          <li>New: Vietnamese.</li>
+          <li>OneDrive: the Personal Vault no longer stops the sync. Microsoft does not let other apps read it. DriveCraft finds it when you add the account, or at the first sync, and switches it off in Folders. If you switch it on, DriveCraft tries it again at the next sync.</li>
+          <li>When the next sync compares all files again, a folder that you switch off and that has no files on this computer is switched off at once. Before, the change waited for a sync that could stop at that folder.</li>
+          <li>Sign out with "Move the folder to the Trash": the dialog also names hidden folders that have files. If a folder that is only on this computer comes during the last sync, DriveCraft does not sign out. Sign out again to see the folder.</li>
+          <li>Safer removal of local folders: DriveCraft removes only system files and empty folders when it switches off a folder without a sync, and it never follows a link out of the DriveCraft folder. On Windows, a folder name with a drive or a backslash cannot point outside the DriveCraft folder.</li>
+          <li>AppImage: it runs on Ubuntu 22.04 and other older Linux versions, and it brings the keyboard libraries that some systems do not have. Its file name has the architecture (x86_64, aarch64), not "linux".</li>
+        </ul>
+      </description>
+    </release>
+    <release version="0.16.0" date="2026-12-02">
+      <description>
+        <ul>
+          <li>New: SFTP servers. You type the server address, your user name, your password, and the folder to sync. DriveCraft makes an SSH key for this computer and adds it to the server. Then it deletes your password. A Hetzner Storage Box is an SFTP server: DriveCraft finds it from the address.</li>
+          <li>New: S3 storage, for example Amazon S3, Cloudflare R2, Backblaze B2, Wasabi, Hetzner Object Storage, or MinIO. You type the server address, the bucket, and an access key. DriveCraft keeps the access key in its rclone file.</li>
+          <li>When an access key or an SSH key stops working, DriveCraft tells you and asks you to sign in again.</li>
+          <li>When the sign-in to a new account fails, the error shows under the provider buttons. Before, the page showed only the buttons again.</li>
+          <li>OneDrive: when rclone cannot use the first drive of your account after the sign-in, DriveCraft continues, and finds your drive.</li>
+          <li>After a sync that stopped with a critical error, the next sync compares all files again (full resync). It deletes nothing.</li>
+        </ul>
+      </description>
+    </release>
+    <release version="0.15.0" date="2026-12-01">
+      <description>
+        <ul>
+          <li>OneDrive for work or school: DriveCraft now uses your own OneDrive. Before, it could use the first drive that Microsoft gave, for example an empty library, and the Folders tab showed no folders. Accounts that you added before do not change. If the Folders tab of such an account shows no folders, sign out and add the account again.</li>
+          <li>If your OneDrive or kDrive account has more than one drive, you choose the drive for this computer. To sync one more drive, add the account again.</li>
+          <li>kDrive: you do not type a drive number. DriveCraft finds your drive after the sign-in. Before, the wrong number from the web address stopped each sync.</li>
+          <li>"Sign in again" keeps the drive of the account. While the sign-in runs, no sync of the account starts.</li>
+          <li>Windows: the drive lists of OneDrive and kDrive use the proxy server of Windows, as rclone does.</li>
+        </ul>
+      </description>
+    </release>
+    <release version="0.14.0" date="2026-12-01">
+      <description>
+        <ul>
+          <li>New: DriveCraft shows its text in the language of your system: English, Čeština, Dansk, Deutsch, Español, Français, Italiano, Nederlands, Norsk, Polski, Português, Suomi, Svenska, Türkçe, or Українська. Settings &gt; Language can select a different language.</li>
+          <li>A sign-in in the browser stops when rclone stops at an error after the sign-in, and DriveCraft shows the error. Before, DriveCraft waited 15 minutes and showed no error.</li>
+          <li>Windows: the uninstaller asks if it must also remove the settings of DriveCraft. It never removes your synced folders.</li>
+          <li>The file lists of the sync are now in a DriveCraft folder, not in the cache folder of rclone. DriveCraft moves them one time.</li>
+        </ul>
+      </description>
+    </release>
+    <release version="0.13.1" date="2026-12-01">
+      <description>
+        <ul>
+          <li>The welcome page scrolls. Before, the bottom of a sign-in form was out of reach on a small screen or with a large display scale.</li>
+          <li>Cancel stops a sign-in in the browser at once. Before, the sign-in stopped only after 15 minutes.</li>
+        </ul>
+      </description>
+    </release>
+    <release version="0.13.0" date="2026-11-30">
+      <description>
+        <ul>
+          <li>New: Nextcloud. You type the address of your server, sign in on your server in your browser, and approve DriveCraft. Your server gives an app password for this device. You can revoke it in Nextcloud.</li>
+          <li>The activity list no longer shows a download when the sync only compared two equal files.</li>
+        </ul>
+      </description>
+    </release>
+    <release version="0.12.0" date="2026-11-30">
+      <description>
+        <ul>
+          <li>A new Linux package: an AppImage for x64 and Arm. It is one file that you make executable and start.</li>
+          <li>In an AppImage, the start at login uses the path of the AppImage file.</li>
+        </ul>
+      </description>
+    </release>
+    <release version="0.11.1" date="2026-11-30">
+      <description>
+        <ul>
+          <li>Only your user can open the settings folder on macOS and Linux. DriveCraft corrects the folder of an older version at the start.</li>
+          <li>The password of the local rclone API comes from the random source of the operating system.</li>
+          <li>The rclone log does not include debug data from a sign-in in the browser.</li>
+          <li>The README has a new Security section.</li>
+        </ul>
+      </description>
+    </release>
+    <release version="0.11.0" date="2026-11-20">
+      <description>
+        <ul>
+          <li>Linux has a tray icon. It shows the sync status and has the same menu as on macOS and Windows. KDE Plasma, Cinnamon, XFCE, MATE, Budgie, LXQt, and Ubuntu show it. Plain GNOME shows it only with the AppIndicator extension.</li>
+          <li>Linux with X11: closing the window hides it in the tray, and after a start at login the window stays hidden.</li>
+          <li>Linux with Wayland: closing the window minimizes it, so the sync continues.</li>
+        </ul>
+      </description>
+    </release>
+    <release version="0.10.0" date="2026-11-19">
+      <description>
+        <ul>
+          <li>Check for updates: when you installed DriveCraft from a download, it asks GitHub once a day for a new version, and Overview shows a Download button. It sends no data about you. Homebrew, Scoop, Flatpak, and the AUR update DriveCraft themselves.</li>
+          <li>Settings has a switch to turn off the check.</li>
+        </ul>
+      </description>
+    </release>
+    <release version="0.9.0" date="2026-11-19">
+      <description>
+        <ul>
+          <li>New: iCloud Drive. You sign in with your Apple ID, your password, and the code that Apple shows on your devices. DriveCraft skips macOS packages, which iCloud gives only as archives, and shows the storage use.</li>
+          <li>New: MEGA. You sign in with your email, your password, and the optional two-factor code. MEGA keeps no modification times, so this computer is the master.</li>
+          <li>DriveCraft does not save the password of iCloud Drive and MEGA: rclone uses it for the sign-in only.</li>
+          <li>A sync that stopped in the middle (a crash, or a quit during a sync) no longer blocks the later syncs.</li>
+          <li>A clear message when MEGA stops at the transfer limit of a free account.</li>
+          <li>The cloud buttons are in alphabetical order.</li>
+        </ul>
+      </description>
+    </release>
+    <release version="0.8.0" date="2026-11-19">
+      <description>
+        <ul>
+          <li>Sign in again: when a provider ends the sign-in, DriveCraft stops the sync of that account and asks for a new sign-in. The Account tab also has a button for it.</li>
+          <li>If rclone stops by itself, DriveCraft starts it again and reports it.</li>
+          <li>DriveCraft refuses the folders of the iCloud apps of macOS and Windows.</li>
+        </ul>
+      </description>
+    </release>
+    <release version="0.7.0" date="2026-11-19">
+      <description>
+        <ul>
+          <li>Windows: the sign-in opens no empty console window any more.</li>
+          <li>Windows: rclone uses the proxy server of the system.</li>
+          <li>Windows: DriveCraft.exe has its icon and its version.</li>
+          <li>The sign-in writes a log, and stops after 15 minutes if it cannot finish.</li>
+        </ul>
+      </description>
+    </release>
+    <release version="0.6.0" date="2026-11-19">
+      <description>
+        <ul>
+          <li>Windows: the window uses DirectX 12. This fixes a crash at the start with some Intel graphics drivers.</li>
+          <li>If the graphics driver crashes, the next start uses a different graphics backend.</li>
+          <li>The window uses the GPU with the lower power use.</li>
+        </ul>
+      </description>
+    </release>
+    <release version="0.5.0" date="2026-11-19">
+      <description>
+        <ul>
+          <li>DriveCraft starts when you sign in to the computer. You can turn this off in Settings.</li>
+          <li>Only one DriveCraft runs at a time. A second start shows the window of the running DriveCraft.</li>
+        </ul>
+      </description>
+    </release>
+    <release version="0.1.3" date="2026-11-19">
+      <description>
+        <ul>
+          <li>Windows: an installer for your user, with a shortcut in the Start menu.</li>
+          <li>Linux: a desktop file, an icon, and AppStream metadata.</li>
+          <li>Flatpak: DriveCraft finds the folders of other cloud clients, and moves a folder to the Trash of the system.</li>
+        </ul>
+      </description>
+    </release>
+    <release version="0.1.1" date="2026-11-19">
+      <description>
+        <p>A click on the tray icon hides the window when the window is in front.</p>
+      </description>
+    </release>
+    <release version="0.1.0" date="2026-11-19">
+      <description>
+        <p>The first release.</p>
+      </description>
+    </release>
+  </releases>
+</component>

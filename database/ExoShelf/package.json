@@ -1,0 +1,11 @@
+{
+  "name": "exoshelf",
+  "version": "0.2.3",
+  "private": true,
+  "description": "Local-first ebook library manager (bookshelf style) built with Electron + React + a Rust sidecar.",
+  "homepage": "https://github.com/tuunanet/exoshelf",
+  "license": "GPL-3.0-or-later",
+  "main": "electron/dist/main.cjs",
+  "packageManager": "pnpm@10.34.5",
+  "desktopName": "exoshelf.desktop"
+}

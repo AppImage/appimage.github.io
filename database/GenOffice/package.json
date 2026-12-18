@@ -1,0 +1,19 @@
+{
+  "name": "@genoffice/shell",
+  "productName": "GenOffice",
+  "version": "0.14.625",
+  "license": "Apache-2.0",
+  "homepage": "https://github.com/genspark-ai/genoffice",
+  "private": true,
+  "description": "Unified GenOffice shell: one app hosting the docs and sheets modules behind a home/launcher window",
+  "main": "out/main/index.js",
+  "desktopName": "genoffice.desktop",
+  "author": "GenOffice",
+  "genofficeAnalytics": {
+    "measurementId": "G-Q9E1SCQ2BQ",
+    "apiSecret": "QeMdnKmmQIa_zeumUfK9lA"
+  },
+  "genofficeGskApp": {
+    "id": "gapp_c5e78ba2c71727462311e7cdbbc336be"
+  }
+}

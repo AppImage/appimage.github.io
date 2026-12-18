@@ -32,7 +32,7 @@ desktop:
     Categories: Office
     MimeType: application/vnd.oasis.opendocument.text
     StartupWMClass: PulseOffice
-    X-AppImage-Version: 0.14.2
+    X-AppImage-Version: 0.18.0
   AppImageHub:
     X-AppImage-UpdateInformation: gh-releases-zsync|pulseoffice|pulseoffice|latest|PulseOffice-*-x86_64.AppImage.zsync
     X-AppImage-Signature: 'directory ''/home/runner/.gnupg'' created keybox ''/home/runner/.gnupg/pubring.kbx''

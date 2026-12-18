@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- AppStream metainfo for the AppImage (docs/RELEASE.md "AppImage
+     specifics"). The appimage.github.io catalog reads the summary, license,
+     screenshots, and release list from it — its page builder converts
+     *appdata.xml files, so the file carries that suffix — and the catalog's
+     AppDir lint runs `appstreamcli validate-tree` over the image, which
+     exits non-zero on warnings as well as errors, so everything here stays
+     warning-free: the reverse-DNS id pairs with the desktop-file copy under
+     usr/share/applications/ in the image
+     (build/appstream/com.exoshelf.app.desktop). developer_name stays in the
+     deprecated-but-universal form because the modern <developer> element is
+     an unknown tag to the older validators (the catalog runner runs
+     appstream 0.15), and an unknown tag prints an issue there.
+     metadata_license covers this
+     file itself, so it is permissive (CC0) even though the app is GPL.
+     scripts/bump-version.sh inserts a stable release's <release> at the
+     top; scripts/check-appimage.sh asserts the file stays valid. -->
+<component type="desktop-application">
+  <id>com.exoshelf.app</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-3.0-or-later</project_license>
+  <name>ExoShelf</name>
+  <summary>Local-first ebook library and reader</summary>
+  <description>
+    <p>
+      ExoShelf is a local-first ebook library and reader for Linux. Point it
+      at a folder of EPUB and PDF files: ExoShelf indexes the metadata and
+      covers into a local SQLite database, keeps your collections and
+      reading progress, and opens each book in a reader. It works offline
+      and needs no account; optional sync moves that state between machines
+      through a folder that a cloud client such as Dropbox, Google Drive,
+      Nextcloud, or Syncthing already mirrors, without calling the provider
+      API.
+    </p>
+    <ul>
+      <li>A bookshelf view with covers, format badges, and reading progress</li>
+      <li>Collections, watched folders, and multi-select to organize many books at once</li>
+      <li>An EPUB reader with custom fonts, themes, and a two-page spread</li>
+      <li>A PDF reader with smooth zoom, dark mode, and presentation mode</li>
+      <li>Bookmarks, highlights, and notes in both readers</li>
+      <li>Search in the library and search inside a book (Ctrl+F)</li>
+      <li>A reading position for each book, so that the book opens where you stopped</li>
+    </ul>
+  </description>
+  <launchable type="desktop-id">com.exoshelf.app.desktop</launchable>
+  <url type="homepage">https://github.com/tuunanet/exoshelf</url>
+  <url type="bugtracker">https://github.com/tuunanet/exoshelf/issues</url>
+  <developer_name>Tuomo Tuunanen</developer_name>
+  <screenshots>
+    <screenshot type="default">
+      <image>https://exoshelf.github.io/img/library.png</image>
+      <caption>The library bookshelf with covers, collections, and reading progress</caption>
+    </screenshot>
+    <screenshot>
+      <image>https://exoshelf.github.io/img/epub-reader.png</image>
+      <caption>The EPUB reader: a two-page spread with highlighted passages and the appearance panel</caption>
+    </screenshot>
+    <screenshot>
+      <image>https://exoshelf.github.io/img/pdf-reader.png</image>
+      <caption>The PDF reader: a page in the dark theme with the appearance panel open</caption>
+    </screenshot>
+  </screenshots>
+  <content_rating type="oars-1.1"/>
+  <releases>
+    <release version="0.2.3" date="2026-12-03"/>
+    <release version="0.2.0" date="2026-12-01"/>
+    <release version="0.1.12" date="2026-11-27"/>
+    <release version="0.1.11" date="2026-11-17"/>
+    <release version="0.1.10" date="2026-11-11"/>
+    <release version="0.1.9" date="2026-11-04"/>
+    <release version="0.1.8" date="2026-11-04"/>
+    <release version="0.1.7" date="2026-11-04"/>
+    <release version="0.1.6" date="2026-11-03"/>
+    <release version="0.1.5" date="2026-11-02"/>
+    <release version="0.1.4" date="2026-11-02"/>
+    <release version="0.1.3" date="2026-10-31"/>
+    <release version="0.1.2" date="2026-10-28"/>
+    <release version="0.1.1" date="2026-10-25"/>
+    <release version="0.1.0" date="2026-10-21"/>
+  </releases>
+</component>

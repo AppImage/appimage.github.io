@@ -1,0 +1,18 @@
+{
+  "name": "streamhub",
+  "version": "0.7.0",
+  "description": "A desktop wrapper that hosts the official streaming websites (Netflix, Prime Video, Disney+, Max, Hulu, YouTube) behind one unified UI. Playback stays on each service's own site using its own DRM.",
+  "main": "src/main.js",
+  "author": "StreamHub",
+  "license": "MIT",
+  "private": true,
+  "allowScripts": {
+    "electron": true
+  },
+  "dependencies": {
+    "@ghostery/adblocker-electron": "^2.20.3",
+    "@httptoolkit/dbus-native": "^0.1.5",
+    "electron-updater": "^6.8.11",
+    "tldts-experimental": "^7.6.4"
+  }
+}

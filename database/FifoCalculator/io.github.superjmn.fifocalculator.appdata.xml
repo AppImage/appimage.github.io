@@ -1,0 +1,14 @@
+<component type="desktop-application">
+  <id>io.github.superjmn.fifocalculator</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <name>FIFOCalculator</name>
+  <summary>Calculate capital gains and losses using the FIFO method</summary>
+  <description>
+    <p>Calculate capital gains and losses using the FIFO method</p>
+  </description>
+  <launchable type="desktop-id">io.github.superjmn.fifocalculator.desktop</launchable>
+  <url type="homepage">https://github.com/SuperJMN/Avalonia-FifoCalculator</url>
+  <provides>
+    <id>io.github.superjmn.fifocalculator.desktop</id>
+  </provides>
+</component>

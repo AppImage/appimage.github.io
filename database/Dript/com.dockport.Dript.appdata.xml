@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>com.dockport.Dript</id>
+  <metadata_license>MIT</metadata_license>
+  <project_license>MIT</project_license>
+  <name>DRIPT</name>
+  <summary>Save rare music as local files</summary>
+  <description>
+    <p>DRIP'T downloads audio from a link and saves one local file. Paste a link from YouTube, SoundCloud, or any site that yt-dlp supports, pick MP3, WAV, or FLAC, and choose a folder.</p>
+    <p>The AppImage bundles yt-dlp and FFmpeg, so the user installs nothing. Files carry the track title as the name and as the title tag, and MP3 and FLAC files include cover art.</p>
+  </description>
+  <launchable type="desktop-id">dript.desktop</launchable>
+  <url type="homepage">https://github.com/DOCKPORT/dript</url>
+  <url type="bugtracker">https://github.com/DOCKPORT/dript/issues</url>
+  <releases>
+    <release version="1.0.0" date="2026-12-01"/>
+  </releases>
+  <categories>
+    <category>AudioVideo</category>
+    <category>Audio</category>
+  </categories>
+</component>

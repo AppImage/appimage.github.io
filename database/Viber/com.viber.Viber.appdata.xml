@@ -31,11 +31,31 @@
 
   <screenshots>
     <screenshot type="default">
-      <image type="source">https://www.viber.com/app/uploads/main_WINDOWS.png</image>
-      <caption>Chats and calls</caption>
+      <image type="source" width="1280" height="720">https://download.cdn.viber.com/desktop/Linux/screenshots/viber-chats.png</image>
+      <caption>Chats that follow you on every device</caption>
+    </screenshot>
+    <screenshot>
+      <image type="source" width="1280" height="720">https://download.cdn.viber.com/desktop/Linux/screenshots/viber-group-call.png</image>
+      <caption>Group video calls</caption>
+    </screenshot>
+    <screenshot>
+      <image type="source" width="1280" height="720">https://download.cdn.viber.com/desktop/Linux/screenshots/viber-file-sharing.png</image>
+      <caption>Drag and drop file sharing</caption>
+    </screenshot>
+    <screenshot>
+      <image type="source" width="1280" height="720">https://download.cdn.viber.com/desktop/Linux/screenshots/viber-call-transfer.png</image>
+      <caption>Move a call from your phone to the desktop</caption>
+    </screenshot>
+    <screenshot>
+      <image type="source" width="1280" height="720">https://download.cdn.viber.com/desktop/Linux/screenshots/viber-no-phone.png</image>
+      <caption>Keep chatting when your phone is off</caption>
     </screenshot>
   </screenshots>
 
+  <branding>
+    <color type="primary" scheme_preference="light">#F97A4E</color>
+    <color type="primary" scheme_preference="dark">#4E4879</color>
+  </branding>
   <categories>
     <category>Network</category>
     <category>InstantMessaging</category>
@@ -65,6 +85,6 @@
   </content_rating>
 
   <releases>
-    <release version="29.4.0.7" date="2026-11-05"/>
+    <release version="29.7.0.15" date="2026-11-30"/>
   </releases>
 </component>

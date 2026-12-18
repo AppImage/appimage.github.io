@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Copyright 2026 Adam Bauer -->
+<component type="desktop-application">
+  <id>io.github.asbestboi.Still</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-3.0-or-later</project_license>
+
+  <name>Still</name>
+  <summary>A quiet photo editor</summary>
+  <developer id="io.github.asbestboi">
+    <name>Adam Bauer</name>
+  </developer>
+
+  <description>
+    <p>
+      Still edits the tone, colour and film texture of your photos, and adds a few restrained glitches.
+    </p>
+    <ul>
+      <li>Opens JPEG, PNG, TIFF, WebP, GIF, EXR and camera RAW files</li>
+      <li>Fifteen built-in presets with live thumbnails, and your own presets</li>
+      <li>Exposure, contrast, white balance, split toning and noise reduction</li>
+      <li>Masks: object selection, gradients, a brush and colour ranges</li>
+      <li>Layers with text, blend modes, perspective and mesh</li>
+      <li>Film grain, bloom, halation, vignette and other effects</li>
+      <li>Glitches: pixel sort, data streaks, slice shift and RGB split</li>
+      <li>A photo browser to mark photos and move the rest to the Trash</li>
+    </ul>
+  </description>
+
+  <launchable type="desktop-id">io.github.asbestboi.Still.desktop</launchable>
+  <provides>
+    <binary>still</binary>
+  </provides>
+
+  <screenshots>
+    <screenshot type="default">
+      <caption>Presets on a photo of a misty valley</caption>
+      <image>https://raw.githubusercontent.com/asbestboi/still/v0.7.3/assets/screenshots/presets.jpg</image>
+    </screenshot>
+    <screenshot>
+      <caption>Light and colour adjustments</caption>
+      <image>https://raw.githubusercontent.com/asbestboi/still/v0.7.3/assets/screenshots/adjust.jpg</image>
+    </screenshot>
+    <screenshot>
+      <caption>A pixel sort glitch</caption>
+      <image>https://raw.githubusercontent.com/asbestboi/still/v0.7.3/assets/screenshots/glitch.jpg</image>
+    </screenshot>
+    <screenshot>
+      <caption>The photo browser</caption>
+      <image>https://raw.githubusercontent.com/asbestboi/still/v0.7.3/assets/screenshots/photos.jpg</image>
+    </screenshot>
+  </screenshots>
+
+  <url type="homepage">https://github.com/asbestboi/still</url>
+  <url type="bugtracker">https://github.com/asbestboi/still/issues</url>
+  <url type="vcs-browser">https://github.com/asbestboi/still</url>
+
+  <branding>
+    <color type="primary" scheme_preference="light">#d9dde2</color>
+    <color type="primary" scheme_preference="dark">#26282c</color>
+  </branding>
+
+  <content_rating type="oars-1.1"/>
+
+  <requires>
+    <display_length compare="ge">960</display_length>
+  </requires>
+  <supports>
+    <control>pointing</control>
+    <control>keyboard</control>
+  </supports>
+
+  <categories>
+    <category>Graphics</category>
+    <category>Photography</category>
+  </categories>
+
+  <keywords>
+    <keyword>photo</keyword>
+    <keyword>raw</keyword>
+    <keyword>film</keyword>
+    <keyword>glitch</keyword>
+  </keywords>
+
+  <releases>
+    <release version="0.7.3" date="2026-12-09">
+      <description>
+        <p>Still is now under the GPL-3.0 license. Installs from Flatpak and Linux packages get their updates from the package manager.</p>
+      </description>
+    </release>
+    <release version="0.7.1" date="2026-12-09">
+      <description>
+        <p>The AppImage now contains the keyboard and X11 libraries that Still needs, so it starts on more systems.</p>
+      </description>
+    </release>
+    <release version="0.7.0" date="2026-11-29">
+      <description>
+        <p>Plugins for themes and preset packs, zoom and a histogram in the photo browser, layer crop and a faster clone brush.</p>
+      </description>
+    </release>
+    <release version="0.6.0" date="2026-11-26">
+      <description>
+        <p>Noise reduction, Find a Control, an eye to hide each change, and separate adjustments, effects and glitches for each mask.</p>
+      </description>
+    </release>
+  </releases>
+</component>

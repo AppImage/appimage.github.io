@@ -1,0 +1,31 @@
+{
+  "name": "tote",
+  "productName": "Tote",
+  "version": "0.5.18",
+  "description": "One window for all your LLMs - web apps, native apps and CLI agents organized around workspaces.",
+  "main": "src/main/main.js",
+  "license": "MIT",
+  "author": {
+    "name": "yusyus",
+    "email": "yusufkaraaslan.yk@gmail.com"
+  },
+  "dependencies": {
+    "@xterm/addon-fit": "^0.11.0",
+    "@xterm/addon-serialize": "^0.14.0",
+    "@xterm/headless": "^6.0.0",
+    "@xterm/xterm": "^6.0.0",
+    "chokidar": "^6.0.0",
+    "node-pty": "^1.0.0",
+    "ws": "^8.23.1"
+  },
+  "allowScripts": {
+    "node-pty@1.1.0": true
+  },
+  "engines": {
+    "node": ">=22.22.0"
+  },
+  "desktopName": "tote.desktop",
+  "overrides": {
+    "minimatch@>=7 <11": "11.0.9"
+  }
+}

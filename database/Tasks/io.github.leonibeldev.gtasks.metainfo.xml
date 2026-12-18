@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>io.github.leonibeldev.gtasks</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>MIT</project_license>
+  <name>Tasks</name>
+  <summary>Kanban task board with encrypted local storage</summary>
+  <description>
+    <p>Tasks is a lightweight Scrum-style Kanban board for the Linux desktop. It keeps everything on your machine in an encrypted SQLite database (SQLCipher) and follows your light or dark appearance preference.</p>
+    <ul>
+      <li>Pending, In progress and Done columns with drag-and-drop cards</li>
+      <li>Due dates with overdue, today and tomorrow highlights</li>
+      <li>Filters for Overdue, Today and Upcoming, plus sorting by due date</li>
+      <li>Apple-style light and dark themes selectable in Preferences</li>
+      <li>Encrypted local storage with a key generated on first launch</li>
+    </ul>
+  </description>
+  <launchable type="desktop-id">gtasks.desktop</launchable>
+  <url type="homepage">https://github.com/LeonibelDev/gtasks</url>
+  <url type="bugtracker">https://github.com/LeonibelDev/gtasks/issues</url>
+  <developer id="github.com.leonibeldev">
+    <name>LeonibelDev</name>
+  </developer>
+  <screenshots>
+    <screenshot type="default">
+      <image>https://raw.githubusercontent.com/LeonibelDev/gtasks/main/screenshots/board-light.png</image>
+      <caption>Kanban board in light mode</caption>
+    </screenshot>
+    <screenshot>
+      <image>https://raw.githubusercontent.com/LeonibelDev/gtasks/main/screenshots/board-dark.png</image>
+      <caption>Kanban board in dark mode</caption>
+    </screenshot>
+  </screenshots>
+  <releases>
+    <release version="1.0.0" date="2026-12-17"/>
+  </releases>
+  <content_rating type="oars-1.1"/>
+</component>

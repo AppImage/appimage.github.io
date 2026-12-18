@@ -1,0 +1,28 @@
+{
+  "name": "youtube-desktop",
+  "version": "1.0.9",
+  "productName": "YouTube Desktop",
+  "description": "A simple YouTube Desktop application, built using Electron.js",
+  "main": "main.js",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/mikepruett3/youtube-desktop.git"
+  },
+  "keywords": [
+    "Electron",
+    "Youtube"
+  ],
+  "author": {
+    "name": "Mike Pruett",
+    "email": "mikepruett3@gmail.com"
+  },
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/mikepruett3/youtube-desktop/issues"
+  },
+  "homepage": "https://github.com/mikepruett3/youtube-desktop#readme",
+  "dependencies": {
+    "electron-squirrel-startup": "^1.0.1",
+    "electron-store": "^8.1.0"
+  }
+}

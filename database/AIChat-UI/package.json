@@ -1,0 +1,14 @@
+{
+  "name": "aiui",
+  "version": "11.2.1",
+  "description": "AIUI Desktop Application",
+  "author": "JHCWColin",
+  "main": "src/main/main.js",
+  "dependencies": {
+    "@supabase/supabase-js": "2.103.0",
+    "electron-updater": "^6.8.9",
+    "onnxruntime-web": "^1.27.0",
+    "unpdf": "2.2.3",
+    "ws": "^8.21.1"
+  }
+}

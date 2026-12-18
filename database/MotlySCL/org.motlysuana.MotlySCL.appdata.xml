@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>org.motlysuana.MotlySCL</id>
+  <name>MotlySCL</name>
+  <summary>Ultra-lightweight pure Native Rust SoundCloud desktop client</summary>
+  <metadata_license>FSFAP</metadata_license>
+  <project_license>GPL-3.0-only</project_license>
+  <developer_name>Motlysuana</developer_name>
+  <description>
+    <p>
+      MotlySCL is a standalone SoundCloud desktop music player written in pure native Rust
+      using winit, glutin, egui_glow (OpenGL), rodio/symphonia, and rustls with zero Electron or WebView2 bloat.
+    </p>
+    <p>
+      Features include Discover charts, Related Tracks Radio, non-DRM Go+ HQ (256kbps AAC/Opus/HLS),
+      10-band graphic equalizer with custom presets, AutoMix beat-sync crossfade, smart volume
+      normalization, A-B loop, Sleep Timer, synced LRCLib lyrics, third-party playlist importer,
+      and Secret Service credential protection.
+    </p>
+  </description>
+  <launchable type="desktop-id">motly-scl.desktop</launchable>
+  <url type="homepage">https://motlysuana.org</url>
+  <url type="bugtracker">https://github.com/motly-suana/MotlySCL/issues</url>
+  <screenshots>
+    <screenshot type="default">
+      <caption>MotlySCL Liquid Glass multi-theme workspace with Discover, Playlist Importer, Synced Lyrics, and Artist Profiles</caption>
+      <image>https://raw.githubusercontent.com/motly-suana/MotlySCL/main/docs/showcase-hero.png</image>
+    </screenshot>
+  </screenshots>
+  <content_rating type="oars-1.1" />
+  <releases>
+    <release version="1.7.8" date="2026-12-05">
+      <url>https://github.com/motly-suana/MotlySCL/releases/tag/v1.7.8</url>
+    </release>
+    <release version="1.7.7" date="2026-12-05">
+      <url>https://github.com/motly-suana/MotlySCL/releases/tag/v1.7.7</url>
+    </release>
+  </releases>
+</component>

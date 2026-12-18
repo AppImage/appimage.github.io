@@ -8,7 +8,7 @@ license: "LicenseRef-proprietary=https://www.viber.com/en/terms/viber-terms-use/
 icons:
   - Viber/icons/256x256/viber.png
 screenshots:
-- https://www.viber.com/app/uploads/main_WINDOWS.png
+- https://download.cdn.viber.com/desktop/Linux/screenshots/viber-chats.png
 
 authors:
 
@@ -26,7 +26,7 @@ desktop:
     Type: Application
     Categories: Network
     MimeType: x-scheme-handler/viber
-    X-AppImage-Version: 29.4.0.7
+    X-AppImage-Version: 29.7.0.15
   AppImageHub:
     X-AppImage-UpdateInformation: zsync|https://download.cdn.viber.com/desktop/Linux/viber.AppImage.zsync
     X-AppImage-Signature: 'directory ''/home/runner/.gnupg'' created keybox ''/home/runner/.gnupg/pubring.kbx''
@@ -81,14 +81,48 @@ appdata:
   Screenshots:
   - default: true
     caption:
-      C: Chats and calls
+      C: Chats that follow you on every device
     thumbnails: []
     source-image:
-      url: https://www.viber.com/app/uploads/main_WINDOWS.png
+      url: https://download.cdn.viber.com/desktop/Linux/screenshots/viber-chats.png
+      width: 1280
+      height: 720
+      lang: C
+  - caption:
+      C: Group video calls
+    thumbnails: []
+    source-image:
+      url: https://download.cdn.viber.com/desktop/Linux/screenshots/viber-group-call.png
+      width: 1280
+      height: 720
+      lang: C
+  - caption:
+      C: Drag and drop file sharing
+    thumbnails: []
+    source-image:
+      url: https://download.cdn.viber.com/desktop/Linux/screenshots/viber-file-sharing.png
+      width: 1280
+      height: 720
+      lang: C
+  - caption:
+      C: Move a call from your phone to the desktop
+    thumbnails: []
+    source-image:
+      url: https://download.cdn.viber.com/desktop/Linux/screenshots/viber-call-transfer.png
+      width: 1280
+      height: 720
+      lang: C
+  - caption:
+      C: Keep chatting when your phone is off
+    thumbnails: []
+    source-image:
+      url: https://download.cdn.viber.com/desktop/Linux/screenshots/viber-no-phone.png
+      width: 1280
+      height: 720
       lang: C
   Releases:
-  - version: 29.4.0.7
-    unix-timestamp: 1793836800
+  - version: 29.7.0.15
+    unix-timestamp: 1795996800
   ContentRating:
     oars-1.1:
       social-chat: intense

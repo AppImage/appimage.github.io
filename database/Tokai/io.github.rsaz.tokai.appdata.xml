@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  AppStream metadata for Linux app catalogs (AppImageHub, GNOME Software, KDE Discover).
+  Bundled into the AppImage, .deb and .rpm at usr/share/metainfo (tauri.conf.json, bundle.linux).
+  Named .appdata.xml because AppImageHub's test looks for that name; check with
+  `appstreamcli validate packaging/linux/io.github.rsaz.tokai.appdata.xml`.
+-->
+<component type="desktop-application">
+  <id>io.github.rsaz.tokai</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>MIT</project_license>
+
+  <name>Tokai</name>
+  <summary>Your AI coding token usage and plan limits, live</summary>
+  <developer id="io.github.rsaz">
+    <name>Richard Zampieri</name>
+  </developer>
+
+  <description>
+    <p>
+      Coding tools sell you a plan with limits: a 5-hour session, a weekly cap, per-model pools,
+      credits. Tokai keeps all of them in one small panel, for Claude Code, Codex, Cursor, OpenCode
+      and Antigravity, so you can use what you pay for without hitting a wall mid-task.
+    </p>
+    <ul>
+      <li>See every limit at a glance: how much is used, when it resets, and whether you are ahead of an even pace.</li>
+      <li>Know which tool to use now: the one with room left whose limit resets soonest.</li>
+      <li>Know where your tokens go: tokens by day, model and tool, read from each tool's own records.</li>
+      <li>Watch the burn live: your rate against the sustainable pace, and which sessions and subagents are using it.</li>
+      <li>Find what wastes tokens: Checkup compares your Claude Code and Codex settings with sensible targets.</li>
+    </ul>
+    <p>
+      Tokai finds the tools you have signed in and shows only those. It is read-only and local:
+      nothing is uploaded, and it sends no usage data.
+    </p>
+  </description>
+
+  <launchable type="desktop-id">Tokai.desktop</launchable>
+  <provides>
+    <binary>tokai</binary>
+  </provides>
+
+  <url type="homepage">https://rsaz.github.io/tokai/</url>
+  <url type="bugtracker">https://github.com/rsaz/tokai/issues</url>
+  <url type="help">https://rsaz.github.io/tokai/docs/</url>
+  <url type="vcs-browser">https://github.com/rsaz/tokai</url>
+
+  <categories>
+    <category>Development</category>
+  </categories>
+  <keywords>
+    <keyword>Claude Code</keyword>
+    <keyword>Codex</keyword>
+    <keyword>Cursor</keyword>
+    <keyword>tokens</keyword>
+    <keyword>usage</keyword>
+    <keyword>limits</keyword>
+  </keywords>
+
+  <screenshots>
+    <screenshot type="default">
+      <caption>The quick panel: every limit, when it resets, and the tool to use now</caption>
+      <image>https://rsaz.github.io/tokai/img/panel.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>Analytics: tokens by day, model and tool</caption>
+      <image>https://rsaz.github.io/tokai/img/analytics.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>Live: the burn rate against the sustainable pace, and the active sessions</caption>
+      <image>https://rsaz.github.io/tokai/img/live.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>Checkup: settings that waste tokens, and the habits that cost the most</caption>
+      <image>https://rsaz.github.io/tokai/img/checkup.png</image>
+    </screenshot>
+  </screenshots>
+
+  <content_rating type="oars-1.1"/>
+</component>

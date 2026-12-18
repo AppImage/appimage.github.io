@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>com.sylas.desktop</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>LicenseRef-proprietary</project_license>
+  <name>Sylas</name>
+  <summary>Collaborate on files with your team and AI</summary>
+  <description>
+    <p>Sylas brings a team's files into a shared workspace. You can ask questions about those files, review edits suggested by AI, and publish changes for your team.</p>
+  </description>
+  <launchable type="desktop-id">Sylas.desktop</launchable>
+  <url type="homepage">https://getsylas.com</url>
+</component>

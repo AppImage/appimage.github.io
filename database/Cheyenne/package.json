@@ -1,0 +1,14 @@
+{
+  "name": "cheyenne-desktop",
+  "productName": "Cheyenne",
+  "version": "0.1.0",
+  "description": "Cheyenne OSINT tracking board, as a desktop application",
+  "homepage": "https://github.com/MJCruickshank/cheyenne",
+  "author": "Michael Cruickshank",
+  "license": "MIT",
+  "private": true,
+  "main": "main.js",
+  "dependencies": {
+    "electron-updater": "^6.8.11"
+  }
+}

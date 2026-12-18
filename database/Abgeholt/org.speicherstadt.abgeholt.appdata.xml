@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- AppStream-Metadaten für das AppImage (release.yml), Grundlage des Eintrags im AppImage-Katalog -->
+<component type="desktop-application">
+  <id>org.speicherstadt.abgeholt</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>AGPL-3.0-only</project_license>
+  <name>Abgeholt</name>
+  <summary>Fetch invoices from online portals and forward them</summary>
+  <description>
+    <p>
+      Abgeholt fetches your invoices from online portals, from Amazon to your mobile provider, via API or in the
+      browser with your own session, and hands them on via file webhook, for example to the document archive Belegt
+      or the bookkeeping app Haben.
+    </p>
+    <p>
+      Open source, on your own computer, no subscription, and your credentials stay with you. The interface opens in
+      its own window or a browser tab.
+    </p>
+  </description>
+  <launchable type="desktop-id">org.speicherstadt.abgeholt.desktop</launchable>
+  <url type="homepage">https://speicherstadt.org/abgeholt/</url>
+  <url type="bugtracker">https://github.com/Speicherstadt/abgeholt/issues</url>
+  <developer_name>Tristan Teufel</developer_name>
+  <screenshots>
+    <screenshot type="default">
+      <caption>Invoices from several portals with search, filters and forwarding status</caption>
+      <image>https://raw.githubusercontent.com/Speicherstadt/abgeholt/main/docs/assets/screenshots/rechnungen-hell.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>Accounts, one per portal</caption>
+      <image>https://raw.githubusercontent.com/Speicherstadt/abgeholt/main/docs/assets/screenshots/konten-hell.png</image>
+    </screenshot>
+  </screenshots>
+  <categories>
+    <category>Office</category>
+    <category>Finance</category>
+  </categories>
+  <provides>
+    <binary>abgeholt</binary>
+  </provides>
+  <content_rating type="oars-1.1"/>
+</component>

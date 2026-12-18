@@ -1,0 +1,29 @@
+{
+  "name": "fishbone-desktop-client",
+  "productName": "FishBone",
+  "version": "0.20.0",
+  "description": "FishBone · 个人开发者的项目管理工作台（项目、需求/BUG、版本与 Obsidian 知识库）",
+  "author": {
+    "name": "TaokoPlay",
+    "email": "83125654@qq.com"
+  },
+  "private": true,
+  "main": "dist/main/main.js",
+  "dependencies": {
+    "@dbml/parse": "^13.1.0",
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "@tabler/icons": "3.53.0",
+    "@tabler/icons-react": "3.53.0",
+    "@taokoplay/sdk-node": "file:../TaokoPlay-SDK/TaokoPlay-Node-SDK",
+    "better-sqlite3": "^13.2.0",
+    "docx-preview": "^0.4.1",
+    "electron-updater": "^6.8.11",
+    "mermaid": "^12.4.1",
+    "pixi.js": "^8.23.0",
+    "pptx-preview": "^1.0.7",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "xlsx": "^0.18.5",
+    "yaml": "^2.9.1"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "name": "pianogame-electron",
+  "version": "0.1.8",
+  "private": true,
+  "description": "PianoGame desktop build (Electron, macOS/Linux/Windows)",
+  "homepage": "https://github.com/manh9011/PianoGame",
+  "author": {
+    "name": "Lương Xuân Mạnh",
+    "email": "manh9011@gmail.com"
+  },
+  "desktopName": "PianoGame",
+  "main": "main.cjs"
+}

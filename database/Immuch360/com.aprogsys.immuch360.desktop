@@ -1,0 +1,26 @@
+[Desktop Entry]
+Type=Application
+Name=Immuch360 Desktop
+GenericName=Photo and video viewer
+Comment=Photos and videos, 360° included, from Immich, your folders and your network shares
+Exec=immuch360 %F
+Icon=com.aprogsys.immuch360
+Terminal=false
+StartupNotify=true
+StartupWMClass=com.aprogsys.immuch360
+PrefersNonDefaultGPU=true
+Categories=Graphics;Viewer;Photography;
+Keywords=Immich;360;Photo;Video;Panorama;VR;
+MimeType=image/jpeg;image/png;image/heif;image/heic;image/avif;image/webp;image/tiff;image/x-adobe-dng;image/x-insta360-insp;video/mp4;video/quicktime;video/x-m4v;video/x-matroska;video/webm;video/x-insta360-insv;video/x-gopro-360;video/x-dji-osv;video/x-ivf;video/x-av2-obu;
+X-AppImage-Version=3.4.8-desktop.38
+
+[AppImageHub]
+X-AppImage-UpdateInformation=gh-releases-zsync|freeKC|Immuch360|appimage-update|Immuch360-Desktop-*-x86_64.AppImage.zsync
+X-AppImage-Signature=directory '/home/runner/.gnupg' created keybox '/home/runner/.gnupg/pubring.kbx' created [don't know]: invalid packet (ctb=0a) no signature found the signature could not be verified. Please remember that the signature file (.sig or .asc) should be the first file given on the command line. 
+X-AppImage-Type=2
+X-AppImage-Architecture=x86_64
+X-AppImage-Libc=host
+X-AppImage-Runtime=static
+X-AppImage-Self-Contained=false
+X-AppImage-Glibc-Required=GLIBC_2.35
+X-AppImage-Payload-License=AGPL-3.0

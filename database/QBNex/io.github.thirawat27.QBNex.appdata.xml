@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>io.github.thirawat27.QBNex</id>
+  <name>QBNex</name>
+  <summary>QBasic compiler that builds standalone executables</summary>
+  <developer id="io.github.thirawat27">
+    <name>thirawat27</name>
+  </developer>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-3.0-or-later</project_license>
+  <description>
+    <p>
+      QBNex is a modern QBasic compiler built to keep the QuickBASIC and QBasic spirit alive.
+      Classic BASIC programs compile as they are, and a standard library, editor tools and
+      a browser build come with it.
+    </p>
+    <p>
+      QBNex is a command line tool: run qb with a .bas file to build a standalone
+      executable, or qb --help to see what it can do.
+    </p>
+  </description>
+  <launchable type="desktop-id">io.github.thirawat27.QBNex.desktop</launchable>
+  <url type="homepage">https://github.com/thirawat27/QBNex</url>
+  <url type="bugtracker">https://github.com/thirawat27/QBNex/issues</url>
+  <categories>
+    <category>Development</category>
+  </categories>
+  <provides>
+    <binary>qb</binary>
+  </provides>
+  <screenshots>
+    <screenshot type="default">
+      <caption>Write a QBasic program, compile it with qb and run the result</caption>
+      <image>https://raw.githubusercontent.com/thirawat27/QBNex/v2.1.2/assets/showcase/qbnex-at-work.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>A ray tracer in about 100 lines of BASIC, compiled with QBNex</caption>
+      <image>https://raw.githubusercontent.com/thirawat27/QBNex/v2.1.2/assets/showcase/raytrace.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>A QuickBASIC-style text-mode application</caption>
+      <image>https://raw.githubusercontent.com/thirawat27/QBNex/v2.1.2/assets/showcase/textui.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>Star Patrol, an arcade game written in BASIC</caption>
+      <image>https://raw.githubusercontent.com/thirawat27/QBNex/v2.1.2/assets/showcase/starfighter.png</image>
+    </screenshot>
+  </screenshots>
+  <content_rating type="oars-1.1"/>
+  <releases>
+    <release version="2.1.2" date="2026-12-05"/>
+  </releases>
+</component>

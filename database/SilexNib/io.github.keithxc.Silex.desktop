@@ -1,0 +1,25 @@
+[Desktop Entry]
+Type=Application
+Name=Silex
+GenericName=Markdown Knowledge Base
+GenericName[zh_TW]=個人知識庫
+GenericName[ja]=ナレッジベース
+GenericName[ko]=개인 지식 베이스
+GenericName[de]=Wissensdatenbank
+Comment=Pure-native Markdown notes, daily journal, EPUB/PDF & handwriting notebook
+Exec=silex %F
+Icon=silex
+Terminal=false
+Categories=Office;
+MimeType=text/markdown;text/plain;application/pdf;application/epub+zip;
+StartupWMClass=io.github.keithxc.Silex
+
+[AppImageHub]
+# Dear upstream developer, please include update information in your AppImage
+# (e.g., with appimagetool -u) so that users can easily update the AppImage
+X-AppImage-Signature=directory '/home/runner/.gnupg' created keybox '/home/runner/.gnupg/pubring.kbx' created [don't know]: invalid packet (ctb=0a) no signature found the signature could not be verified. Please remember that the signature file (.sig or .asc) should be the first file given on the command line. 
+X-AppImage-Type=2
+X-AppImage-Architecture=x86_64
+X-AppImage-Libc=bundled
+X-AppImage-Runtime=static
+X-AppImage-Self-Contained=true

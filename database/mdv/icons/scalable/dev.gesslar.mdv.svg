@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <title>mdv</title>
+  <defs>
+    <linearGradient id="sky" gradientUnits="userSpaceOnUse" x1="90" y1="40" x2="420" y2="380">
+      <stop offset="0" stop-color="#f978bc"/>
+      <stop offset="1" stop-color="#fd5f88"/>
+    </linearGradient>
+    <linearGradient id="deep" gradientUnits="userSpaceOnUse" x1="180" y1="0" x2="440" y2="0">
+      <stop offset="0" stop-color="#f4166b"/>
+      <stop offset="1" stop-color="#c5003d"/>
+    </linearGradient>
+  </defs>
+  <circle cx="256" cy="256" r="256" fill="url(#sky)"/>
+  <path fill="#f4166b" d="M489,150 C460,153 420,162 380,180 C330,206 290,240 255,300 C230,345 210,378 160,389 C110,397 65,386 30,376 A256,256 0 0 0 489,150 Z"/>
+  <path fill="url(#deep)" d="M128,478 C175,420 215,378 260,356 C300,334 340,314 372,313 C420,312 462,330 490,360 A256,256 0 0 1 128,478 Z"/>
+  <path fill="#ffffff" d="M212.00,148.00A20.0,20.0 0 0 1 232.00,128.00L279.00,128.00A20.0,20.0 0 0 1 299.00,148.00L299.00,248.00L339.86,248.00A23.0,23.0 0 0 1 356.91,286.44L270.32,382.01A20.0,20.0 0 0 1 240.68,382.01L154.09,286.44A23.0,23.0 0 0 1 171.14,248.00L212.00,248.00Z"/>
+</svg>
