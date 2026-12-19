@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  AppStream metadata for the Linux AppImage (AppImage catalog, software centres).
+  electron-builder.cjs fills 1.4.8 and 2026-12-18 and puts the result in the AppImage at
+  usr/share/metainfo/com.bahuckel.edexo.metainfo.xml. Check: appstreamcli validate <file>.
+-->
+<component type="desktop-application">
+  <id>com.bahuckel.edexo</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>PolyForm-Noncommercial-1.0.0</project_license>
+  <name>EDEXO</name>
+  <summary>Exobiology companion for Elite Dangerous</summary>
+  <developer id="com.bahuckel">
+    <name>Bahuckel</name>
+  </developer>
+  <description>
+    <p>
+      EDEXO reads your local Elite Dangerous journal and predicts which species can grow on a body from the
+      FSS and DSS scans alone, with payout ranges, first-footfall tracking, a system map and a species
+      encyclopedia.
+    </p>
+    <p>Features:</p>
+    <ul>
+      <li>Candidate species per body with their value, ranked by how well the body fits</li>
+      <li>Live HUD overlays next to the game for scans, routes and samples</li>
+      <li>System map, galaxy map and a route planner with predicted stars</li>
+      <li>Session log of every journal event, by period, with search</li>
+    </ul>
+    <p>
+      Made by Bahuckel, reviewed and improved with Claude Code. EDEXO is independent fan software and is not
+      affiliated with Frontier Developments. Elite Dangerous is a trademark of Frontier Developments.
+    </p>
+  </description>
+  <launchable type="desktop-id">edexo-compare.desktop</launchable>
+  <url type="homepage">https://bahuckel.com/projects/edexo-compare</url>
+  <url type="bugtracker">https://github.com/bahuckel/EDEXO/issues</url>
+  <url type="vcs-browser">https://github.com/bahuckel/EDEXO</url>
+  <categories>
+    <category>Game</category>
+    <category>Utility</category>
+  </categories>
+  <screenshots>
+    <screenshot type="default">
+      <caption>A body's candidate species, its value and the system around it</caption>
+      <image>https://raw.githubusercontent.com/bahuckel/EDEXO/main/packaging/linux/edexo-main-window.jpg</image>
+    </screenshot>
+  </screenshots>
+  <content_rating type="oars-1.1"/>
+  <releases>
+    <release version="1.4.8" date="2026-12-18"/>
+  </releases>
+</component>

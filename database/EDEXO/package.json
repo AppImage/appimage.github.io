@@ -1,0 +1,21 @@
+{
+  "name": "edexo-compare",
+  "private": true,
+  "version": "1.4.8",
+  "description": "Journal-linked Elite Dangerous exobiology companion. Reads your local journal, merges scans and organic signals, and predicts the candidate species on a body from FSS/DSS telemetry alone — with payout ranges, first-footfall tracking, a system map and a species encyclopedia. Made by Bahuckel (CMDR FALrenica); reviewed and improved by Claude Code.",
+  "homepage": "https://bahuckel.com/projects/edexo-compare",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/bahuckel/EDEXO.git"
+  },
+  "bugs": {
+    "url": "https://github.com/bahuckel/EDEXO/issues"
+  },
+  "author": "Bahuckel (CMDR FALrenica)",
+  "license": "SEE LICENSE IN LICENSE",
+  "type": "module",
+  "main": "electron/main.cjs",
+  "engines": {
+    "node": ">=22"
+  }
+}
