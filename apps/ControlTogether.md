@@ -32,6 +32,7 @@ desktop:
     Keywords: Remote Play
     StartupWMClass: PSRemotePlayTogether
   AppImageHub:
+    X-AppImage-UpdateInformation: gh-releases-zsync|Crypto90|ControlTogether|latest|ControlTogether-*-linux-x86_64.AppImage.zsync
     X-AppImage-Signature: 'directory ''/home/runner/.gnupg'' created keybox ''/home/runner/.gnupg/pubring.kbx''
       created [don''t know]: invalid packet (ctb=0a) no signature found the signature
       could not be verified. Please remember that the signature file (.sig or .asc)
@@ -70,6 +71,8 @@ appdata:
         <li>Go live on Twitch straight from the app, or add the overlay to OBS, with every player, webcam and controller live
       and no capture card</li>
         <li>Friends who only want to join need no download: the invite opens in a web browser</li>
+        <li>Make it yours: a controller colour, emotes and an entrance for everybody, free; and a new look every Friday with
+      its stream scenes, controller skin, nameplate, emote pack and entrance, one piece at a time or all of them with a membership</li>
       </ul>
   
       <p>ControlTogether is free and open source, built on chiaki-ng. It is not endorsed or certified by Sony Interactive Entertainment,
@@ -109,6 +112,14 @@ appdata:
       url: https://raw.githubusercontent.com/Crypto90/ControlTogether/main/docs/images/screenshots/playing.jpg
       width: 1600
       height: 1000
+      lang: C
+  - caption:
+      C: 'A look''s whole set: controller skin, nameplate, emotes and entrance, a new one every Friday'
+    thumbnails: []
+    source-image:
+      url: https://controltogether.com/img/store/look-set.jpg
+      width: 1280
+      height: 720
       lang: C
   - caption:
       C: 'The start page: host or join, and your consoles and game computers'
@@ -167,6 +178,16 @@ appdata:
       height: 900
       lang: C
   Releases:
+  - version: 1.3.7
+    unix-timestamp: 1797552000
+    description:
+      C: >-
+        <ul>
+          <li>A faster start: the kept looks load beside the window, the shop when it first opens</li>
+          <li>Looks come even on a busy day: a few downloads at a time, asked again soon when one fails</li>
+          <li>You as your friends see you: your nameplate and your controller on the start page and in Friends</li>
+          <li>The AppImage carries its update information for AppImage tools</li>
+        </ul>
   - version: 1.3.6
     unix-timestamp: 1797552000
     description:

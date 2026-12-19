@@ -33,6 +33,7 @@
       <li>Voice chat, webcams, a text chat, friends and public rooms are built in</li>
       <li>Go live on Twitch straight from the app, or add the overlay to OBS, with every player, webcam and controller live and no capture card</li>
       <li>Friends who only want to join need no download: the invite opens in a web browser</li>
+      <li>Make it yours: a controller colour, emotes and an entrance for everybody, free; and a new look every Friday with its stream scenes, controller skin, nameplate, emote pack and entrance, one piece at a time or all of them with a membership</li>
     </ul>
     <p>
       ControlTogether is free and open source, built on chiaki-ng. It is not endorsed or certified by Sony Interactive Entertainment, Microsoft or Valve.
@@ -90,6 +91,11 @@
       <caption>Four players on one game picture, each controller in its own colour</caption>
       <image type="source" width="1600" height="1000">https://raw.githubusercontent.com/Crypto90/ControlTogether/main/docs/images/screenshots/playing.jpg</image>
     </screenshot>
+    <!-- A look's whole set: on controltogether.com (no premium design goes into the repository) -->
+    <screenshot>
+      <caption>A look's whole set: controller skin, nameplate, emotes and entrance, a new one every Friday</caption>
+      <image type="source" width="1280" height="720">https://controltogether.com/img/store/look-set.jpg</image>
+    </screenshot>
     <screenshot>
       <caption>The start page: host or join, and your consoles and game computers</caption>
       <image type="source" width="1600" height="1000">https://raw.githubusercontent.com/Crypto90/ControlTogether/main/docs/images/screenshots/start-page.jpg</image>
@@ -122,6 +128,16 @@
 
   <!-- Newest first; the whole story of each is in CHANGELOG.md -->
   <releases>
+    <release version="1.3.7" date="2026-12-18">
+      <description>
+        <ul>
+          <li>A faster start: the kept looks load beside the window, the shop when it first opens</li>
+          <li>Looks come even on a busy day: a few downloads at a time, asked again soon when one fails</li>
+          <li>You as your friends see you: your nameplate and your controller on the start page and in Friends</li>
+          <li>The AppImage carries its update information for AppImage tools</li>
+        </ul>
+      </description>
+    </release>
     <release version="1.3.6" date="2026-12-18">
       <description>
         <ul>
