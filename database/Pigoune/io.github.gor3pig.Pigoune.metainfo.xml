@@ -1,0 +1,734 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>io.github.gor3pig.Pigoune</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-3.0-or-later AND MIT AND OFL-1.1</project_license>
+  <name translate="no">Pigoune</name>
+  <summary>Organize, find and reuse your graphic assets</summary>
+  <summary xml:lang="fr">Rangez, retrouvez et réutilisez vos éléments graphiques</summary>
+  <description>
+    <p>
+      All your graphic assets, organized and within reach. Drop your icons, logos and
+      illustrations into Pigoune: it keeps a safe copy, helps you organize them and gives
+      them back with a simple drag and drop.
+    </p>
+    <p xml:lang="fr">Tous vos éléments graphiques, rangés et à portée de main. Déposez vos icônes, logos et illustrations dans Pigoune : il en garde une copie en lieu sûr, vous aide à les organiser et vous les rend d’un simple glisser-déposer.</p>
+    <ul>
+      <li>Import SVG, PNG, JPEG, WebP, AVIF, HEIC, JPEG XL, GIF, TIFF, BMP, ICO, PSD, Krita, OpenRaster, ICNS, SVGZ, TGA, DDS, QOI, EXR, HDR, GIMP, PDF, EPS and Illustrator files</li>
+      <li xml:lang="fr">Importez des fichiers SVG, PNG, JPEG, WebP, AVIF, HEIC, JPEG XL, GIF, TIFF, BMP, ICO, PSD, Krita, OpenRaster, ICNS, SVGZ, TGA, DDS, QOI, EXR, HDR, GIMP, PDF, EPS et Illustrator</li>
+      <li>Organize with nested collections, smart collections, tags and favorites</li>
+      <li xml:lang="fr">Organisez avec des collections imbriquées, des collections dynamiques, des tags et des favoris</li>
+      <li>Find anything instantly with search and filters, also from the GNOME search</li>
+      <li xml:lang="fr">Retrouvez tout instantanément grâce à la recherche et aux filtres, y compris depuis la recherche de GNOME</li>
+      <li>Reuse assets with drag and drop or the clipboard</li>
+      <li xml:lang="fr">Réutilisez vos éléments par glisser-déposer ou via le presse-papiers</li>
+      <li>Convert assets to PNG, JPEG, WebP, AVIF or ICO, at any size</li>
+      <li xml:lang="fr">Convertissez vos éléments en PNG, JPEG, WebP, AVIF ou ICO, à la taille voulue</li>
+      <li>Take screenshots or paste images and annotate them in the app</li>
+      <li xml:lang="fr">Faire des captures d’écran ou coller des images et les annoter dans l’application</li>
+      <li>Portable libraries, fully local, original files never touched</li>
+      <li xml:lang="fr">Bibliothèques portables, 100 % locales, fichiers d’origine jamais modifiés</li>
+    </ul>
+  </description>
+  <screenshots>
+    <screenshot type="default">
+      <image type="source" width="2740" height="1540">https://raw.githubusercontent.com/Gor3pig/Pigoune/v3.6.4/data/screenshots/01.png</image>
+      <caption>Browse your graphic assets in a thumbnail grid</caption>
+      <caption xml:lang="fr">Parcourez vos éléments graphiques dans une grille de vignettes</caption>
+    </screenshot>
+    <screenshot>
+      <image type="source" width="2740" height="1540">https://raw.githubusercontent.com/Gor3pig/Pigoune/v3.6.4/data/screenshots/02.png</image>
+      <caption>Narrow down your library with search and filters</caption>
+      <caption xml:lang="fr">Affinez votre bibliothèque avec la recherche et les filtres</caption>
+    </screenshot>
+    <screenshot>
+      <image type="source" width="2740" height="1540">https://raw.githubusercontent.com/Gor3pig/Pigoune/v3.6.4/data/screenshots/03.png</image>
+      <caption>Look closely at an asset and step through its animation</caption>
+      <caption xml:lang="fr">Examinez un élément de près et parcourez son animation</caption>
+    </screenshot>
+    <screenshot>
+      <image type="source" width="2740" height="1540">https://raw.githubusercontent.com/Gor3pig/Pigoune/v3.6.4/data/screenshots/04.png</image>
+      <caption>Convert assets to PNG, JPEG, WebP, AVIF or ICO</caption>
+      <caption xml:lang="fr">Convertissez vos éléments en PNG, JPEG, WebP, AVIF ou ICO</caption>
+    </screenshot>
+    <screenshot>
+      <image type="source" width="2740" height="1540">https://raw.githubusercontent.com/Gor3pig/Pigoune/v3.6.4/data/screenshots/05.png</image>
+      <caption>See what your library holds, in light or dark style</caption>
+      <caption xml:lang="fr">Découvrez le contenu de votre bibliothèque, en style clair ou sombre</caption>
+    </screenshot>
+    <screenshot>
+      <image type="source" width="2740" height="1540">https://raw.githubusercontent.com/Gor3pig/Pigoune/v3.6.4/data/screenshots/06.png</image>
+      <caption>Combine words with “and” or “or” in one click</caption>
+      <caption xml:lang="fr">Combinez les mots avec « et » ou « ou » d’un simple clic</caption>
+    </screenshot>
+    <screenshot>
+      <image type="source" width="2740" height="1540">https://raw.githubusercontent.com/Gor3pig/Pigoune/v3.6.4/data/screenshots/07.png</image>
+      <caption>Save a search as a smart collection that fills itself</caption>
+      <caption xml:lang="fr">Enregistrez une recherche dans une collection dynamique qui se remplit toute seule</caption>
+    </screenshot>
+    <screenshot>
+      <image type="source" width="2580" height="1540">https://raw.githubusercontent.com/Gor3pig/Pigoune/v3.6.4/data/screenshots/08.png</image>
+      <caption>Find the images that fit your screen</caption>
+      <caption xml:lang="fr">Trouvez les images adaptées à votre écran</caption>
+    </screenshot>
+    <screenshot>
+      <image type="source" width="2580" height="1540">https://raw.githubusercontent.com/Gor3pig/Pigoune/v3.6.4/data/screenshots/09.png</image>
+      <caption>Frame any image and set it as your wallpaper</caption>
+      <caption xml:lang="fr">Cadrez n’importe quelle image et faites-en votre fond d’écran</caption>
+    </screenshot>
+    <screenshot>
+      <image type="source" width="2740" height="1540">https://raw.githubusercontent.com/Gor3pig/Pigoune/v3.6.4/data/screenshots/10.png</image>
+      <caption>Nest your tags and browse them level by level</caption>
+      <caption xml:lang="fr">Imbriquez vos tags et parcourez-les niveau par niveau</caption>
+    </screenshot>
+    <screenshot>
+      <image type="source" width="2740" height="1540">https://raw.githubusercontent.com/Gor3pig/Pigoune/v3.6.4/data/screenshots/11.png</image>
+      <caption>Check that every file of your library is still there and intact</caption>
+      <caption xml:lang="fr">Vérifiez que chaque fichier de votre bibliothèque est toujours là et intact</caption>
+    </screenshot>
+    <screenshot>
+      <image type="source" width="2740" height="1540">https://raw.githubusercontent.com/Gor3pig/Pigoune/v3.6.4/data/screenshots/12.png</image>
+      <caption>Annotate a screenshot or any image without touching the original</caption>
+      <caption xml:lang="fr">Annotez une capture ou n’importe quelle image sans toucher à l’original</caption>
+    </screenshot>
+    <screenshot>
+      <image type="source" width="2740" height="1540">https://raw.githubusercontent.com/Gor3pig/Pigoune/v3.6.4/data/screenshots/13.png</image>
+      <caption>Layers, hand-drawn looks and panels that fold away</caption>
+      <caption xml:lang="fr">Calques, tracés esquissés et panneaux repliables</caption>
+    </screenshot>
+  </screenshots>
+  <developer id="io.github.gor3pig">
+    <name translate="no">Gor3pig</name>
+  </developer>
+  <launchable type="desktop-id">io.github.gor3pig.Pigoune.desktop</launchable>
+  <provides>
+    <binary>pigoune</binary>
+  </provides>
+  <url type="homepage">https://gor3pig.github.io/Pigoune/</url>
+  <url type="bugtracker">https://github.com/Gor3pig/Pigoune/issues</url>
+  <url type="help">https://github.com/Gor3pig/Pigoune/blob/main/help/en/README.md</url>
+  <url type="vcs-browser">https://github.com/Gor3pig/Pigoune</url>
+  <branding>
+    <color type="primary" scheme_preference="light">#a6d4f2</color>
+    <color type="primary" scheme_preference="dark">#1d4f7a</color>
+  </branding>
+  <requires>
+    <display_length compare="ge">440</display_length>
+  </requires>
+  <supports>
+    <control>keyboard</control>
+    <control>pointing</control>
+    <control>touch</control>
+  </supports>
+  <content_rating type="oars-1.1"/>
+  <releases>
+    <release version="3.6.4" date="2026-12-19">
+      <description>
+        <p>The AppImage no longer opens a black window on some systems.</p>
+        <p xml:lang="fr">L’AppImage n’ouvre plus de fenêtre noire sur certains systèmes.</p>
+        <ul>
+          <li>On systems that only have a software Vulkan driver, such as virtual machines, the AppImage showed a black window. It now draws with GTK's standard OpenGL renderer by default.</li>
+          <li xml:lang="fr">Sur les systèmes qui n’ont qu’un pilote Vulkan logiciel, comme les machines virtuelles, l’AppImage affichait une fenêtre noire. Elle dessine maintenant par défaut avec le moteur OpenGL standard de GTK.</li>
+        </ul>
+      </description>
+    </release>
+    <release version="3.6.3" date="2026-12-18">
+      <description>
+        <p>The RPM, DEB and AppImage packages can now be kept up to date.</p>
+        <p xml:lang="fr">Les paquets RPM, DEB et AppImage peuvent maintenant rester à jour.</p>
+        <ul>
+          <li>Fedora, openSUSE Tumbleweed, Ubuntu and Debian users can add the signed Pigoune repository once, and their system then updates Pigoune with the rest.</li>
+          <li xml:lang="fr">Les utilisatrices et utilisateurs de Fedora, openSUSE Tumbleweed, Ubuntu et Debian peuvent ajouter une fois le dépôt signé de Pigoune, et leur système met ensuite Pigoune à jour avec le reste.</li>
+          <li>The AppImage carries update information and a zsync file, so AppImageUpdate and AppManager can update it by downloading only what changed.</li>
+          <li xml:lang="fr">L’AppImage embarque ses informations de mise à jour et un fichier zsync : AppImageUpdate et AppManager peuvent donc la mettre à jour en ne téléchargeant que ce qui a changé.</li>
+        </ul>
+      </description>
+    </release>
+    <release version="3.6.2" date="2026-12-18">
+      <description>
+        <p>Pigoune now comes in four formats.</p>
+        <p xml:lang="fr">Pigoune est maintenant proposé en quatre formats.</p>
+        <ul>
+          <li>New RPM package for Fedora and openSUSE Tumbleweed, DEB package for Ubuntu 26.04 and Debian testing, and AppImage for most recent distributions. The Flatpak remains the recommended way to install Pigoune.</li>
+          <li xml:lang="fr">Nouveau paquet RPM pour Fedora et openSUSE Tumbleweed, paquet DEB pour Ubuntu 26.04 et Debian testing, et AppImage pour la plupart des distributions récentes. Le Flatpak reste la façon recommandée d’installer Pigoune.</li>
+          <li>PDF, EPS and Illustrator files are drawn again on Ubuntu, where the security profile of Ghostscript refused the temporary page file.</li>
+          <li xml:lang="fr">Les fichiers PDF, EPS et Illustrator sont de nouveau dessinés sur Ubuntu, où le profil de sécurité de Ghostscript refusait le fichier temporaire de la page.</li>
+        </ul>
+      </description>
+    </release>
+    <release version="3.6.1" date="2026-11-24">
+      <description>
+        <p>A reliability update: fewer ways to lose work, and a library that opens more reliably.</p>
+        <p xml:lang="fr">Une mise à jour de fiabilité : moins de façons de perdre son travail, et une bibliothèque qui s’ouvre plus sûrement.</p>
+        <ul>
+          <li>Pigoune asks before quitting while annotations are unsaved or an import is running, and an unsaved capture is kept whole for the next start.</li>
+          <li xml:lang="fr">Pigoune demande confirmation avant de quitter quand des annotations ne sont pas enregistrées ou qu’un import est en cours, et une capture non enregistrée est conservée intacte jusqu’au prochain démarrage.</li>
+          <li>A library opens even when its cache file cannot be used, and emptying the trash tells you about files that could not be deleted.</li>
+          <li xml:lang="fr">Une bibliothèque s’ouvre même si son fichier de cache est inutilisable, et le vidage de la corbeille signale les fichiers qui n’ont pas pu être supprimés.</li>
+          <li>Taking a screenshot no longer gets stuck when the system answers quickly, and gives up after five minutes.</li>
+          <li xml:lang="fr">Les captures d’écran ne restent plus bloquées quand le système répond vite, et s’abandonnent au bout de cinq minutes.</li>
+        </ul>
+      </description>
+    </release>
+    <release version="3.6.0" date="2026-11-23">
+      <description>
+        <p>Keep GIMP, PDF, EPS and Illustrator files in your library.</p>
+        <p xml:lang="fr">Gardez vos fichiers GIMP, PDF, EPS et Illustrator dans votre bibliothèque.</p>
+        <ul>
+          <li>GIMP (XCF) files are drawn from their layers, groups and masks with the blend modes GIMP uses, checked pixel by pixel against GIMP itself. The few features that cannot be reproduced are flagged in the preview.</li>
+          <li xml:lang="fr">Les fichiers GIMP (XCF) sont dessinés à partir de leurs calques, groupes et masques avec les modes de fusion de GIMP, vérifiés pixel par pixel contre GIMP lui-même. Les rares fonctions qui ne peuvent pas être reproduites sont signalées dans l’aperçu.</li>
+          <li>PDF, EPS and Adobe Illustrator (AI) files are drawn from their first page by Ghostscript, now bundled in the package. They stay sharp at every zoom and a PDF shows its number of pages. A password-protected PDF is kept and the preview says why it cannot be shown.</li>
+          <li xml:lang="fr">Les fichiers PDF, EPS et Adobe Illustrator (AI) sont dessinés à partir de leur première page par Ghostscript, désormais fourni dans le paquet. Ils restent nets à tous les zooms et un PDF affiche son nombre de pages. Un PDF protégé par un mot de passe est conservé et l’aperçu dit pourquoi il ne peut pas être affiché.</li>
+          <li>The library format moves to 17. Older versions of Pigoune cannot open a library after this version has opened it, and say so.</li>
+          <li xml:lang="fr">Le format de bibliothèque passe à la version 17. Les versions plus anciennes de Pigoune ne peuvent plus ouvrir une bibliothèque que celle-ci a ouverte, et le disent.</li>
+        </ul>
+      </description>
+    </release>
+    <release version="3.5.0" date="2026-11-22">
+      <description>
+        <p>Keep more kinds of files in your library, and see Photoshop files more faithfully.</p>
+        <p xml:lang="fr">Gardez plus de types de fichiers dans votre bibliothèque, et voyez les fichiers Photoshop plus fidèlement.</p>
+        <ul>
+          <li>New formats: Krita (KRA) and OpenRaster (ORA) files, shown from the merged image they hold; macOS icons (ICNS), old ones included; compressed SVG (SVGZ), drawn as a vector; and texture and render files (TGA, DDS, QOI, OpenEXR and Radiance HDR).</li>
+          <li xml:lang="fr">Nouveaux formats : les fichiers Krita (KRA) et OpenRaster (ORA), affichés à partir de l’image fusionnée qu’ils contiennent ; les icônes macOS (ICNS), même anciennes ; le SVG compressé (SVGZ), dessiné comme un vecteur ; et les fichiers de textures et de rendus (TGA, DDS, QOI, OpenEXR et Radiance HDR).</li>
+          <li>Photoshop files are read faster and with less memory, even large layered ones. Transparent areas stay transparent, files saved without a merged image are recognized, and the preview says why a file cannot be shown.</li>
+          <li xml:lang="fr">Les fichiers Photoshop sont lus plus vite et avec moins de mémoire, même les gros fichiers à calques. Les zones transparentes restent transparentes, les fichiers enregistrés sans image fusionnée sont reconnus, et l’aperçu dit pourquoi un fichier ne peut pas être affiché.</li>
+          <li>The library format moves to 16. Older versions of Pigoune cannot open a library after this version has opened it, and say so.</li>
+          <li xml:lang="fr">Le format de bibliothèque passe à la version 16. Les versions plus anciennes de Pigoune ne peuvent plus ouvrir une bibliothèque que celle-ci a ouverte, et le disent.</li>
+        </ul>
+      </description>
+    </release>
+    <release version="3.4.0" date="2026-11-22">
+      <description>
+        <p>Find your assets from the GNOME search, and keep Photoshop files in your library.</p>
+        <p xml:lang="fr">Retrouvez vos éléments depuis la recherche de GNOME, et gardez vos fichiers Photoshop dans votre bibliothèque.</p>
+        <ul>
+          <li>Type in the GNOME search and Pigoune offers the matching assets with a preview. Click one to see it in the library, or click Pigoune to continue the search there. Turn it on in the Search settings of GNOME.</li>
+          <li xml:lang="fr">Tapez dans la recherche de GNOME et Pigoune propose les éléments qui correspondent, avec un aperçu. Cliquez sur l’un d’eux pour le voir dans la bibliothèque, ou cliquez sur Pigoune pour poursuivre la recherche dans l’application. Activez-la dans les réglages de recherche de GNOME.</li>
+          <li>PSD files are imported, found and shown from their merged image, and can be copied, exported or used as a wallpaper. Layers are not shown and the file stays untouched.</li>
+          <li xml:lang="fr">Les fichiers PSD sont importés, retrouvés et affichés à partir de leur image fusionnée, et peuvent être copiés, exportés ou utilisés comme fond d’écran. Les calques ne sont pas montrés et le fichier reste intact.</li>
+          <li>In Files, right-click images and choose Open With Pigoune to add them to the library, in Unclassified.</li>
+          <li xml:lang="fr">Dans Fichiers, faites un clic droit sur des images et choisissez Ouvrir avec Pigoune pour les ajouter à la bibliothèque, dans Non classés.</li>
+          <li>The library format moves to 15. Older versions of Pigoune cannot open a library after this version has opened it, and say so.</li>
+          <li xml:lang="fr">Le format de bibliothèque passe à la version 15. Les versions plus anciennes de Pigoune ne peuvent plus ouvrir une bibliothèque que celle-ci a ouverte, et le disent.</li>
+        </ul>
+      </description>
+    </release>
+    <release version="3.3.0" date="2026-10-26">
+      <description>
+        <p>Add comic speech bubbles to your annotated images, and keep the tools, properties and layers always in view.</p>
+        <p xml:lang="fr">Ajoutez des bulles de BD à vos images annotées et gardez les outils, les propriétés et les calques toujours sous les yeux.</p>
+        <ul>
+          <li>The new Bubble tool draws a comic bubble: an oval, a rounded rectangle or a thought cloud, with a tail you can aim anywhere by dragging its round handle (it stops one bubble size from the edge) and text centered inside.</li>
+          <li xml:lang="fr">Le nouvel outil Bulle dessine une bulle de BD : ovale, rectangle arrondi ou nuage de pensée, avec une pointe que vous dirigez où vous voulez en tirant sa poignée ronde (elle s’arrête à une taille de bulle du bord) et un texte centré.</li>
+          <li>Type in a comic font (Comic Neue, included with Pigoune) or in the normal font, in bold or italic. Turn on a soft or a hard shadow, a hand-drawn look, or a dashed outline for a whisper.</li>
+          <li xml:lang="fr">Tapez dans une police de BD (Comic Neue, fournie avec Pigoune) ou dans la police normale, en gras ou en italique. Activez une ombre douce ou dure, un trait esquissé ou un contour en tirets pour un murmure.</li>
+          <li>While you turn an arrow, a line or a pen stroke, its frame keeps its shape and the angle is shown next to the handle.</li>
+          <li xml:lang="fr">Quand vous faites pivoter une flèche, une ligne ou un trait de crayon, son cadre garde sa forme et l’angle s’affiche près de la poignée.</li>
+          <li>The tools are a small grid of icons, and Properties and Layers are always shown below, with a handle to share their height. Hover a tool to see its name and shortcut. F9 still hides the panel.</li>
+          <li xml:lang="fr">Les outils forment une petite grille d’icônes, et Propriétés et Calques restent toujours affichés dessous, avec une poignée pour partager leur hauteur. Survolez un outil pour voir son nom et son raccourci. F9 masque toujours le panneau.</li>
+          <li>Older versions of Pigoune keep your bubbles when they open an annotated image, but do not draw them.</li>
+          <li xml:lang="fr">Les versions précédentes de Pigoune conservent vos bulles quand elles ouvrent une image annotée, mais ne les dessinent pas.</li>
+        </ul>
+      </description>
+    </release>
+    <release version="3.2.0" date="2026-10-24">
+      <description>
+        <p>Choose your theme, see which collections are left out of the duplicate search, and get your thumbnails back after clearing them.</p>
+        <p xml:lang="fr">Choisissez votre thème, voyez quelles collections sont exclues de la recherche de doublons, et retrouvez vos vignettes après les avoir vidées.</p>
+        <ul>
+          <li>Three round buttons at the top of the main menu, and of the menu of the welcome page, follow the system or always use the light or the dark theme. The choice applies at once and is remembered.</li>
+          <li xml:lang="fr">Trois boutons ronds en haut du menu principal, et du menu de la page d’accueil, suivent le système ou utilisent toujours le thème clair ou le thème sombre. Le choix s’applique tout de suite et est retenu.</li>
+          <li>The Left Out button of the Duplicates tab lists the collections left out of the duplicate search, with where each one sits and how many sub-collections go with it, and Include brings one back. The sidebar no longer shows a mark for them.</li>
+          <li xml:lang="fr">Le bouton Exclues de l’onglet Doublons liste les collections exclues de la recherche de doublons, avec leur emplacement et le nombre de sous-collections qui les suivent, et Inclure en remet une. La barre latérale n’affiche plus de marque pour elles.</li>
+          <li>After Clear next to the thumbnails in Manage Library, Pigoune makes them again quietly in the background, while you are not using it.</li>
+          <li xml:lang="fr">Après Vider, à côté des vignettes dans Gérer la bibliothèque, Pigoune les refait discrètement en arrière-plan, quand vous ne l’utilisez pas.</li>
+        </ul>
+      </description>
+    </release>
+    <release version="3.1.1" date="2026-10-23">
+      <description>
+        <p>Show the original of an annotated image in your file manager, and drag images out of a library opened with the folder chooser.</p>
+        <p xml:lang="fr">Affichez l’original d’une image annotée dans votre gestionnaire de fichiers, et glissez des images hors d’une bibliothèque ouverte avec le sélecteur de dossier.</p>
+        <ul>
+          <li>Show Original replaces View Original: it opens your file manager on the untouched image stored in the library, instead of starting another application that could fail to launch.</li>
+          <li xml:lang="fr">Afficher l’original remplace Voir l’original : il ouvre votre gestionnaire de fichiers sur l’image intacte stockée dans la bibliothèque, au lieu de lancer une autre application qui pouvait échouer à démarrer.</li>
+          <li>For an annotated image, Show in Files now shows a copy of the annotated image. An image that is not annotated is shown as before.</li>
+          <li xml:lang="fr">Pour une image annotée, Afficher dans Fichiers montre maintenant une copie de l’image annotée. Une image non annotée est montrée comme avant.</li>
+          <li>Dragging an image out of Pigoune into the file manager works again for a library opened with the folder chooser. The file manager used to show a forbidden cursor.</li>
+          <li xml:lang="fr">Glisser une image hors de Pigoune vers le gestionnaire de fichiers fonctionne de nouveau pour une bibliothèque ouverte avec le sélecteur de dossier. Le gestionnaire de fichiers affichait auparavant un curseur d’interdiction.</li>
+          <li>A drag whose files cannot be prepared now says so.</li>
+          <li xml:lang="fr">Un glisser dont les fichiers n’ont pas pu être préparés le dit désormais.</li>
+        </ul>
+      </description>
+    </release>
+    <release version="3.1.0" date="2026-10-23">
+      <description>
+        <p>Turn your annotations, resize a text, and leave collections out of the duplicate search.</p>
+        <p xml:lang="fr">Faites pivoter vos annotations, redimensionnez un texte et excluez des collections de la recherche de doublons.</p>
+        <ul>
+          <li>Turn a rectangle, an ellipse, a text, a line, an arrow, a pen stroke, a highlighter, a blur or a pixelation with the round handle above it, by steps of 15 degrees while you hold Shift, or set an exact angle with the Rotation setting of the panel.</li>
+          <li xml:lang="fr">Faites pivoter un rectangle, une ellipse, un texte, une ligne, une flèche, un trait de crayon, un surligneur, un flou ou une pixelisation avec la poignée ronde au-dessus, par pas de 15 degrés en maintenant Maj, ou réglez un angle exact avec le réglage Rotation du panneau.</li>
+          <li>A selected text has handles like the other annotations: drag one to make the letters bigger or smaller.</li>
+          <li xml:lang="fr">Un texte sélectionné a des poignées comme les autres annotations : tirez-en une pour agrandir ou réduire les lettres.</li>
+          <li>The spotlight can leave a rounded rectangle lit, steps are bigger and can grow larger, and a blur can go up to a radius of 150.</li>
+          <li xml:lang="fr">Le projecteur peut éclairer un rectangle arrondi, les étapes sont plus grandes et peuvent grossir davantage, et un flou peut aller jusqu’à un rayon de 150.</li>
+          <li>A layer is renamed with a double click on its name, or with a second click once it is selected, and its name can be dragged to reorder the layers.</li>
+          <li xml:lang="fr">Un calque se renomme par un double-clic sur son nom, ou par un second clic une fois sélectionné, et son nom peut être glissé pour réordonner les calques.</li>
+          <li>A collection can be left out of the duplicate search from its menu in the sidebar, and Undo brings it back.</li>
+          <li xml:lang="fr">Une collection peut être exclue de la recherche de doublons depuis son menu dans la barre latérale, et Annuler la remet.</li>
+          <li>A blur now hides everything up to the edges of the image. Before, a blur very close to an edge could let a faint trace of the sharp image show through. Images annotated earlier are drawn again without it.</li>
+          <li xml:lang="fr">Un flou cache désormais tout jusqu’aux bords de l’image. Avant, un flou très proche d’un bord pouvait laisser transparaître une légère trace de l’image nette. Les images annotées auparavant sont redessinées sans ce défaut.</li>
+          <li>Files that Pigoune hands to other applications, for an export, a copy or an opening, each get a folder of their own and are cleaned up after a while, and Pigoune refuses a library or a cache folder that is a link.</li>
+          <li xml:lang="fr">Les fichiers que Pigoune confie à d’autres applications, pour un export, une copie ou une ouverture, reçoivent chacun leur propre dossier et sont nettoyés au bout d’un moment, et Pigoune refuse une bibliothèque ou un dossier de cache qui est un lien.</li>
+          <li>Pigoune is quicker with large libraries. The grid and the counts in the sidebar are no longer rebuilt after every import or background analysis, stored thumbnails appear before the original is checked, and dragging many assets out of Pigoune is smoother.</li>
+          <li xml:lang="fr">Pigoune est plus rapide avec les grandes bibliothèques. La grille et les compteurs de la barre latérale ne sont plus reconstruits après chaque import ou analyse en arrière-plan, les vignettes déjà stockées apparaissent avant que l’original soit contrôlé, et le glisser de nombreux éléments hors de Pigoune est plus fluide.</li>
+          <li>A library opened with this version can no longer be opened with Pigoune 3.0 or older.</li>
+          <li xml:lang="fr">Une bibliothèque ouverte avec cette version ne peut plus être ouverte avec Pigoune 3.0 ou plus ancien.</li>
+        </ul>
+      </description>
+    </release>
+    <release version="3.0.0" date="2026-10-17">
+      <description>
+        <p>Capture your screen and annotate it, right inside Pigoune.</p>
+        <p xml:lang="fr">Capturez votre écran et annotez-le, directement dans Pigoune.</p>
+        <ul>
+          <li>Take a screenshot with Take a Screenshot (Ctrl+Shift+S, the import menu, the launcher icon, or the pigoune --capture command that your desktop can bind to a shortcut), or paste an image with Paste and Annotate (Ctrl+Shift+V). The image opens in an editor inside the window of your library.</li>
+          <li xml:lang="fr">Faites une capture d’écran avec Faire une capture d’écran (Ctrl+Maj+S, le menu d’importation, l’icône de lancement, ou la commande pigoune --capture que votre bureau peut associer à un raccourci), ou collez une image avec Coller et annoter (Ctrl+Maj+V). L’image s’ouvre dans un éditeur, dans la fenêtre de votre bibliothèque.</li>
+          <li>Annotate with rectangles, ellipses, lines, curved or tapered arrows, a pen, a highlighter, numbered or lettered steps, texts with a bubble or an outline, a spotlight, and a blur or a pixelation to hide what is private. Hold Shift for straight lines and perfect squares, pick colors from the image with the eyedropper, choose each tool with a letter, and let the guides align what you move.</li>
+          <li xml:lang="fr">Annotez avec des rectangles, des ellipses, des lignes, des flèches courbes ou effilées, un crayon, un surligneur, des étapes numérotées ou lettrées, des textes avec bulle ou contour, un projecteur, et un flou ou une pixelisation pour cacher ce qui est privé. Maintenez Maj pour des lignes droites et des carrés parfaits, prélevez des couleurs dans l’image avec la pipette, choisissez chaque outil avec une lettre, et laissez les guides aligner ce que vous déplacez.</li>
+          <li>Draw shapes, lines and arrows with a solid, dashed or dotted stroke, and give them a precise, sketchy or very sketchy hand-drawn look.</li>
+          <li xml:lang="fr">Dessinez des formes, des lignes et des flèches avec un trait continu, en tirets ou pointillé, et donnez-leur un aspect précis, esquissé ou très esquissé, comme dessiné à la main.</li>
+          <li>Annotations stay editable: the untouched capture is kept next to the annotated image, which is the one shown and exported. Annotate reopens it and View Original shows the capture as it was.</li>
+          <li xml:lang="fr">Les annotations restent modifiables : la capture intacte est conservée à côté de l’image annotée, qui est celle qu’on voit et qu’on exporte. Annoter la rouvre et Voir l’original montre la capture telle qu’elle était.</li>
+          <li>Layers let you reorder, hide and lock annotations, and the panels of the editor fold away, or hide altogether with F9, to leave room for the image.</li>
+          <li xml:lang="fr">Les calques permettent de réordonner, masquer et verrouiller les annotations, et les panneaux de l’éditeur se replient, ou se masquent entièrement avec F9, pour laisser de la place à l’image.</li>
+          <li>In the detailed preview, hold a button on an annotated image to see the original for as long as you press it.</li>
+          <li xml:lang="fr">Dans l’aperçu détaillé, maintenez un bouton sur une image annotée pour voir l’original tant que vous appuyez.</li>
+          <li>Pigoune warns you before you copy, export or open with another application an image whose blur or pixelation is hidden, and refuses to drag it out.</li>
+          <li xml:lang="fr">Pigoune vous avertit avant de copier, d’exporter ou d’ouvrir avec une autre application une image dont un flou ou une pixelisation est masqué, et refuse de la glisser hors de l’application.</li>
+          <li>Copy or export the annotated image as a PNG, or save it in the library, where it receives the capture tag. A capture being edited is kept as a draft if Pigoune closes.</li>
+          <li xml:lang="fr">Copiez ou exportez l’image annotée en PNG, ou enregistrez-la dans la bibliothèque, où elle reçoit le tag capture. Une capture en cours de modification est gardée en brouillon si Pigoune se ferme.</li>
+          <li>A library opened with this version can no longer be opened with Pigoune 2.12 or older.</li>
+          <li xml:lang="fr">Une bibliothèque ouverte avec cette version ne peut plus être ouverte avec Pigoune 2.12 ou une version plus ancienne.</li>
+        </ul>
+      </description>
+    </release>
+    <release version="2.12.0" date="2026-10-15">
+      <description>
+        <p>When look-alikes are not duplicates, you can now tell Pigoune so.</p>
+        <p xml:lang="fr">Quand des éléments qui se ressemblent ne sont pas des doublons, vous pouvez maintenant le dire à Pigoune.</p>
+        <ul>
+          <li>Ignore Group, in the “⋯” menu of a group, and Not a Duplicate, in the menu of a row, stop Pigoune from offering those assets together. Ignored (N) lists them, Stop Ignoring brings one back, Show All Again brings them all back, and Undo works for each.</li>
+          <li xml:lang="fr">Ignorer le groupe, dans le menu « ⋯ » d’un groupe, et Pas un doublon, dans le menu d’une ligne, empêchent Pigoune de proposer ces éléments ensemble. Ignorés (N) les liste, Ne plus ignorer en remet un, Tout réafficher les remet tous, et Annuler fonctionne pour chacun.</li>
+          <li>The Duplicates tab is lighter: the trash button only appears once something is ticked, and each group has a clearer title.</li>
+          <li xml:lang="fr">L’onglet Doublons est plus léger : le bouton de la corbeille n’apparaît qu’une fois une case cochée, et chaque groupe a un titre plus clair.</li>
+          <li>The fine details used to find duplicates now live in their own file in the cache folder, which keeps the database small. If that file is lost or damaged, Pigoune makes it again.</li>
+          <li xml:lang="fr">Les détails fins qui servent à trouver les doublons sont maintenant dans leur propre fichier, dans le dossier du cache, ce qui garde la base de données petite. Si ce fichier est perdu ou abîmé, Pigoune le refait.</li>
+          <li>A library opened with this version can no longer be opened with Pigoune 2.11 or older.</li>
+          <li xml:lang="fr">Une bibliothèque ouverte avec cette version ne peut plus être ouverte avec Pigoune 2.11 ou plus ancien.</li>
+        </ul>
+      </description>
+    </release>
+    <release version="2.11.1" date="2026-10-14">
+      <description>
+        <p>Pigoune is fast again after the update to 2.11.0.</p>
+        <p xml:lang="fr">Pigoune est de nouveau rapide après la mise à jour vers la 2.11.0.</p>
+        <ul>
+          <li>Opening a library and Manage Library are quick again, above all for a library stored where files are read through a sandbox portal.</li>
+          <li xml:lang="fr">L’ouverture d’une bibliothèque et « Gérer la bibliothèque » sont de nouveau rapides, surtout pour une bibliothèque dont les fichiers sont lus à travers un portail du bac à sable.</li>
+          <li>The background analysis of your assets starts a moment after a library opens, waits while you are using Pigoune, and stops when you open another library. Manage Library shows how far it has got.</li>
+          <li xml:lang="fr">L’analyse de vos éléments en arrière-plan démarre un instant après l’ouverture d’une bibliothèque, attend pendant que vous utilisez Pigoune et s’arrête quand vous ouvrez une autre bibliothèque. « Gérer la bibliothèque » montre où elle en est.</li>
+          <li>The fine details used to find duplicates are now computed when you first search for duplicates, for the assets that could be duplicates only, with a progress bar.</li>
+          <li xml:lang="fr">Les détails fins servant à trouver les doublons sont maintenant calculés à votre première recherche de doublons, pour les seuls éléments qui pourraient être des doublons, avec une barre de progression.</li>
+        </ul>
+      </description>
+    </release>
+    <release version="2.11.0" date="2026-10-14">
+      <description>
+        <p>The Duplicates tab is rebuilt so that nothing can go to the trash by accident.</p>
+        <p xml:lang="fr">L’onglet Doublons est reconstruit pour que rien ne puisse partir à la corbeille par accident.</p>
+        <ul>
+          <li>Nothing is ticked for you any more: choose the asset to keep, then tick, one by one, the assets to move to the trash. A confirmation lists exactly what will move, and Pigoune checks every asset again just before moving it.</li>
+          <li xml:lang="fr">Plus rien n’est coché à votre place : choisissez l’élément à garder, puis cochez un par un ceux à mettre à la corbeille. Une confirmation liste exactement ce qui sera déplacé, et Pigoune revérifie chaque élément juste avant de le déplacer.</li>
+          <li>Groups only gather assets that all look alike, each marked Identical or Probable, instead of chaining assets that merely resemble a neighbor. Pigoune now compares colors and details too.</li>
+          <li xml:lang="fr">Les groupes ne réunissent que des éléments qui se ressemblent tous, chacun marqué Identique ou Probable, au lieu d’enchaîner des éléments qui ressemblent seulement à leur voisin. Pigoune compare maintenant aussi les couleurs et les détails.</li>
+          <li>Pigoune analyzes your assets again in the background to learn these details. A library opened with this version can no longer be opened with Pigoune 2.10 or older.</li>
+          <li xml:lang="fr">Pigoune analyse de nouveau vos éléments en arrière-plan pour apprendre ces détails. Une bibliothèque ouverte avec cette version ne peut plus être ouverte avec Pigoune 2.10 ou une version plus ancienne.</li>
+          <li>Earlier versions could offer unrelated assets as duplicates, and Keep This One could send them all to the trash. They stay in the trash until it is emptied or, if automatic emptying is on, for 30 days: open Trash and restore the ones you want.</li>
+          <li xml:lang="fr">Les versions précédentes pouvaient proposer des éléments sans rapport comme doublons, et « Garder celui-ci » pouvait tous les envoyer à la corbeille. Ils y restent jusqu’au vidage de la corbeille ou, si le vidage automatique est activé, pendant 30 jours : ouvrez la Corbeille et restaurez ceux que vous voulez.</li>
+        </ul>
+      </description>
+    </release>
+    <release version="2.10.1" date="2026-10-13">
+      <description>
+        <p>Searching for look-alikes is more accurate, and the Duplicates tab is much faster.</p>
+        <p xml:lang="fr">La recherche des éléments qui se ressemblent est plus précise, et l’onglet Doublons est beaucoup plus rapide.</p>
+        <ul>
+          <li>Find Similar no longer offers assets of a very different shape or color, such as a tall wallpaper for a small logo, and puts the assets with the closest colors first.</li>
+          <li xml:lang="fr">Trouver des éléments similaires ne propose plus d’éléments de forme ou de couleur très différentes, comme un fond d’écran vertical pour un petit logo, et met en premier ceux dont les couleurs sont les plus proches.</li>
+          <li>The Duplicates tab shows its list at once, loads thumbnails as you scroll, shows a progress bar while searching, and keeps large groups short with a Show More button.</li>
+          <li xml:lang="fr">L’onglet Doublons affiche sa liste tout de suite, charge les vignettes au fil du défilement, montre une barre de progression pendant la recherche et garde les gros groupes courts grâce à un bouton « Afficher les autres ».</li>
+        </ul>
+      </description>
+    </release>
+    <release version="2.10.0" date="2026-10-13">
+      <description>
+        <p>Pigoune can now find assets that look alike, even in another format or size.</p>
+        <p xml:lang="fr">Pigoune sait maintenant retrouver les éléments qui se ressemblent, même dans un autre format ou une autre taille.</p>
+        <ul>
+          <li>Right-click an asset and choose Find Similar to list the assets that resemble it, closest first.</li>
+          <li xml:lang="fr">Faites un clic droit sur un élément et choisissez « Trouver des éléments similaires » pour lister ceux qui lui ressemblent, du plus proche au plus éloigné.</li>
+          <li>A new Duplicates tab in Manage Library groups assets that look alike, such as the same logo as a PNG and an SVG. Keep the one you want: the others go to the trash, and Undo brings them back.</li>
+          <li xml:lang="fr">Un nouvel onglet Doublons dans « Gérer la bibliothèque » regroupe les éléments qui se ressemblent, comme le même logo en PNG et en SVG. Gardez celui que vous voulez : les autres vont à la corbeille, et Annuler les ramène.</li>
+          <li>Pigoune analyzes your assets in the background after a library opens. A library opened with this version can no longer be opened with Pigoune 2.9 or older.</li>
+          <li xml:lang="fr">Pigoune analyse vos éléments en arrière-plan après l’ouverture d’une bibliothèque. Une bibliothèque ouverte avec cette version ne peut plus être ouverte avec Pigoune 2.9 ou une version plus ancienne.</li>
+          <li>A message no longer loses its text when a name contains an ampersand or an angle bracket.</li>
+          <li xml:lang="fr">Un message ne perd plus son texte quand un nom contient une esperluette ou un chevron.</li>
+        </ul>
+      </description>
+    </release>
+    <release version="2.9.0" date="2026-10-13">
+      <description>
+        <p>Asset names can be turned into plain text, and a click next to a thumbnail no longer selects it.</p>
+        <p xml:lang="fr">Les noms des éléments peuvent devenir du simple texte, et un clic à côté d’une vignette ne la sélectionne plus.</p>
+        <ul>
+          <li>A new option in Preferences, under Display, makes asset names plain text. A name that is not clickable counts as empty space: a selection rectangle can start from it, and nothing is selected, opened or dragged from it.</li>
+          <li xml:lang="fr">Une nouvelle option des Préférences, dans Affichage, transforme les noms des éléments en simple texte. Un nom non cliquable compte comme de l’espace vide : un rectangle de sélection peut en partir, et rien n’y est sélectionné, ouvert ou glissé.</li>
+          <li>Clicking just outside a thumbnail no longer selects it: the clickable area is now exactly the thumbnail and its name.</li>
+          <li xml:lang="fr">Un clic juste à côté d’une vignette ne la sélectionne plus : la zone cliquable est maintenant exactement la vignette et son nom.</li>
+        </ul>
+      </description>
+    </release>
+    <release version="2.8.0" date="2026-10-12">
+      <description>
+        <p>Undo and Redo get their own buttons, the keyboard shortcuts can be changed, and moving assets is clearer.</p>
+        <p xml:lang="fr">Annuler et Rétablir ont leurs propres boutons, les raccourcis clavier peuvent être modifiés, et le déplacement des éléments est plus clair.</p>
+        <ul>
+          <li>Two buttons at the top of the sidebar undo and redo your changes. The message after an undo offers to redo it, and the message after a redo offers to undo it again.</li>
+          <li xml:lang="fr">Deux boutons en haut de la barre latérale annulent et rétablissent vos modifications. Le message qui suit une annulation propose de la rétablir, et celui qui suit un rétablissement propose de l’annuler de nouveau.</li>
+          <li>The keyboard shortcuts can be changed in Preferences, on the new Shortcuts page. Standard ones such as copy, paste and undo are locked, and actions like exporting or importing a folder can be given a key.</li>
+          <li xml:lang="fr">Les raccourcis clavier peuvent être modifiés dans les Préférences, sur la nouvelle page Raccourcis. Les raccourcis standards comme copier, coller et annuler sont verrouillés, et des actions comme exporter ou importer un dossier peuvent recevoir une touche.</li>
+          <li>New shortcuts: Ctrl+K adds the selection to a collection, Ctrl+M moves it, Ctrl+T adds a tag, Ctrl+Shift+Z redoes and Ctrl+W closes the window.</li>
+          <li xml:lang="fr">Nouveaux raccourcis : Ctrl+K ajoute la sélection à une collection, Ctrl+M la déplace, Ctrl+T ajoute un tag, Ctrl+Maj+Z rétablit et Ctrl+W ferme la fenêtre.</li>
+          <li>Dragging assets from All or Unclassified into a collection now moves them, and holding Ctrl adds them without removing them from their other collections. Dropping assets on Unclassified removes them from all their collections.</li>
+          <li xml:lang="fr">Glisser des éléments depuis Tout ou Non classés vers une collection les déplace désormais, et maintenir Ctrl les ajoute sans les retirer de leurs autres collections. Déposer des éléments sur Non classés les retire de toutes leurs collections.</li>
+          <li>Adding, removing, favoriting, tagging and moving assets, collections and tags now show a message with Undo, whether you use a drag, a menu or a key. Refused drops explain why.</li>
+          <li xml:lang="fr">Ajouter, retirer, mettre en favori, étiqueter et déplacer des éléments, des collections et des tags affiche désormais un message avec Annuler, que vous passiez par un glisser, un menu ou une touche. Les dépôts refusés expliquent pourquoi.</li>
+          <li>Manage Library opens at once instead of waiting for the disk, which was slow for libraries kept behind the Flatpak document portal.</li>
+          <li xml:lang="fr">Gérer la bibliothèque s’ouvre tout de suite au lieu d’attendre le disque, ce qui était lent pour les bibliothèques conservées derrière le portail de documents de Flatpak.</li>
+        </ul>
+      </description>
+    </release>
+    <release version="2.7.0" date="2026-10-11">
+      <description>
+        <p>Choose from 294 icons for your collections, sorted by theme, and enjoy a faster, steadier Pigoune.</p>
+        <p xml:lang="fr">Choisissez parmi 294 icônes pour vos collections, classées par thème, et profitez d’un Pigoune plus rapide et plus stable.</p>
+        <ul>
+          <li>Collections now offer 294 icons in 13 themes, with a search field to find one quickly. Collections you already customized keep their look.</li>
+          <li xml:lang="fr">Les collections proposent désormais 294 icônes en 13 thèmes, avec un champ de recherche pour en trouver une rapidement. Les collections déjà personnalisées gardent leur apparence.</li>
+          <li>Searching, filtering and the sidebar counts are several times faster on large libraries.</li>
+          <li xml:lang="fr">La recherche, les filtres et les nombres de la barre latérale sont plusieurs fois plus rapides sur les grandes bibliothèques.</li>
+          <li>Marking a favorite, adding a tag or renaming an asset no longer rebuilds the grid: your scroll position and selection stay put.</li>
+          <li xml:lang="fr">Mettre en favori, ajouter un tag ou renommer un élément ne reconstruit plus la grille : votre position de défilement et votre sélection restent en place.</li>
+          <li>The records in Manage Library now show their thumbnails at once.</li>
+          <li xml:lang="fr">Le palmarès de Gérer la bibliothèque affiche maintenant ses miniatures immédiatement.</li>
+          <li>The collection icons come from Phosphor Icons, credited in the About dialog.</li>
+          <li xml:lang="fr">Les icônes des collections viennent de Phosphor Icons, crédité dans la fenêtre À propos.</li>
+          <li>Libraries stay compatible with older versions, but a collection with one of the new icons shows a gray folder in Pigoune 2.6.1 and earlier.</li>
+          <li xml:lang="fr">Les bibliothèques restent compatibles avec les anciennes versions, mais une collection dotée de l’une des nouvelles icônes affiche un dossier gris dans Pigoune 2.6.1 et les versions précédentes.</li>
+        </ul>
+      </description>
+    </release>
+    <release version="2.6.1" date="2026-10-10">
+      <description>
+        <p>A fix for a crash when dragging assets over the tags.</p>
+        <p xml:lang="fr">Un correctif pour un plantage survenant en glissant des éléments sur les tags.</p>
+        <ul>
+          <li>Pigoune no longer closes when you hold dragged assets over a tag with sub-tags, then move the pointer out of the tag list.</li>
+          <li xml:lang="fr">Pigoune ne se ferme plus quand on maintient des éléments glissés sur un tag ayant des sous-tags, puis qu’on sort le pointeur de la liste des tags.</li>
+        </ul>
+      </description>
+    </release>
+    <release version="2.6.0" date="2026-10-10">
+      <description>
+        <p>A finishing release: simpler tag navigation, accurate counts, wider image support and much faster deletion of large selections.</p>
+        <p xml:lang="fr">Une version de finitions : navigation dans les tags simplifiée, compteurs fidèles, meilleure prise en charge des images et suppression des grosses sélections bien plus rapide.</p>
+        <ul>
+          <li>Clicking a tag now shows it and opens its sub-tags at once, and holding dragged assets over a tag with sub-tags for a second opens that level so you can drop them deeper.</li>
+          <li xml:lang="fr">Un clic sur un tag l’affiche et ouvre ses sous-tags d’un seul geste, et garder des éléments glissés une seconde sur un tag qui a des sous-tags ouvre ce niveau pour les déposer plus profondément.</li>
+          <li>The numbers beside tags and collections follow the search and the filters, and tags with no match are dimmed.</li>
+          <li xml:lang="fr">Les nombres à côté des tags et des collections suivent la recherche et les filtres, et les tags sans résultat sont estompés.</li>
+          <li>HEIC photos can be imported when your system can decode them, and unusual ICO, BMP, AVIF and SVG files are recognized more reliably.</li>
+          <li xml:lang="fr">Les photos HEIC peuvent être importées quand votre système sait les décoder, et les fichiers ICO, BMP, AVIF et SVG atypiques sont mieux reconnus.</li>
+          <li>Deleting a large selection is much faster, and SVG files built to exhaust memory are refused.</li>
+          <li xml:lang="fr">Supprimer une grosse sélection est bien plus rapide, et les fichiers SVG conçus pour saturer la mémoire sont refusés.</li>
+          <li>Show in Files and Move to for collections join menus that are now ordered the same way everywhere.</li>
+          <li xml:lang="fr">« Afficher dans Fichiers » et « Déplacer vers… » pour les collections rejoignent des menus désormais rangés de la même façon partout.</li>
+          <li>Keyboard and screen reader access to the preview and the tags is better, and a failed export says what went wrong.</li>
+          <li xml:lang="fr">L’accès au clavier et au lecteur d’écran dans l’aperçu et les tags est meilleur, et un export qui échoue dit ce qui s’est passé.</li>
+        </ul>
+      </description>
+    </release>
+    <release version="2.5.0" date="2026-10-09">
+      <description>
+        <p>Tags can now be nested, the library can check its own health, and the interface uses one consistent vocabulary.</p>
+        <p xml:lang="fr">Les tags peuvent maintenant être imbriqués, la bibliothèque peut vérifier sa santé, et l’interface emploie un vocabulaire cohérent.</p>
+        <ul>
+          <li>Nest tags like Subject › Animals › goat: type a path with a slash, browse the tags level by level in the sidebar, and move, merge or delete a tag together with its sub-tags.</li>
+          <li xml:lang="fr">Imbriquez les tags comme Sujet › Animaux › chèvre : tapez un chemin avec une barre oblique, parcourez les tags niveau par niveau dans la barre latérale, et déplacez, fusionnez ou supprimez un tag avec ses sous-tags.</li>
+          <li>The new Health tab of Manage Library finds missing, damaged and unrecorded files, and lets you add, replace, remove or trash them.</li>
+          <li xml:lang="fr">Le nouvel onglet Santé de Gérer la bibliothèque repère les fichiers manquants, abîmés ou sans fiche, et permet de les ajouter, remplacer, retirer ou mettre à la corbeille.</li>
+          <li>Export the whole library as folders, and import images dragged straight from a web browser.</li>
+          <li xml:lang="fr">Exportez toute la bibliothèque en dossiers, et importez des images glissées directement depuis un navigateur web.</li>
+          <li>The search field shows where it searches, and a magnifier opens the search in narrow windows.</li>
+          <li xml:lang="fr">Le champ de recherche indique où il cherche, et une loupe ouvre la recherche dans les fenêtres étroites.</li>
+          <li>The French interface now says “élément” instead of “ressource”, with the same wording in the other languages, and Manage Library is laid out in a centered column.</li>
+          <li xml:lang="fr">L’interface française dit maintenant « élément » au lieu de « ressource », avec les mêmes mots dans les autres langues, et Gérer la bibliothèque est présentée dans une colonne centrée.</li>
+          <li>Libraries opened with Pigoune 2.5 can no longer be opened with older versions.</li>
+          <li xml:lang="fr">Une bibliothèque ouverte avec Pigoune 2.5 ne peut plus être ouverte avec une version plus ancienne.</li>
+        </ul>
+      </description>
+    </release>
+    <release version="2.4.0" date="2026-10-07">
+      <description>
+        <p>A short window now tells you what is new after each update, and clearing the thumbnails moves to the library information.</p>
+        <p xml:lang="fr">Une courte fenêtre présente désormais les nouveautés après chaque mise à jour, et le vidage des vignettes passe dans les informations de la bibliothèque.</p>
+        <ul>
+          <li>A short window sums up the main news the first time a new version starts. You can turn it off in the Preferences.</li>
+          <li xml:lang="fr">Une courte fenêtre résume les principales nouveautés au premier démarrage d’une nouvelle version. Vous pouvez la désactiver dans les Préférences.</li>
+          <li>Clearing the thumbnails is now done in the Storage tab of the library information, next to the space they take, instead of in the Preferences.</li>
+          <li xml:lang="fr">Le vidage des vignettes se fait maintenant dans l’onglet Stockage des informations de la bibliothèque, à côté de la place qu’elles occupent, et non plus dans les Préférences.</li>
+        </ul>
+      </description>
+    </release>
+    <release version="2.3.0" date="2026-10-07">
+      <description>
+        <p>Much faster on large libraries, a clearer wallpaper window and shorter, simpler tags.</p>
+        <p xml:lang="fr">Beaucoup plus rapide sur les grandes bibliothèques, une fenêtre de fond d’écran plus claire, des tags plus courts et plus simples.</p>
+        <ul>
+          <li>Opening a library and searching are several times faster, and scrolling through thousands of thumbnails stays smooth, even before they have been created.</li>
+          <li xml:lang="fr">L’ouverture d’une bibliothèque et la recherche sont plusieurs fois plus rapides, et le défilement de milliers de vignettes reste fluide, même avant leur création.</li>
+          <li>A tag is now a single word of up to 20 characters: a space ends the tag you are typing and a hyphen joins several words. Existing tags are left as they are.</li>
+          <li xml:lang="fr">Un tag est désormais un seul mot de 20 caractères au plus : une espace termine le tag en cours de saisie et un tiret relie plusieurs mots. Les tags existants restent tels quels.</li>
+          <li>The wallpaper framing window is rearranged around the virtual screen, with a discreet note when the image will look blurry.</li>
+          <li xml:lang="fr">La fenêtre de cadrage du fond d’écran est réorganisée autour de l’écran virtuel, avec une note discrète quand l’image sera floue.</li>
+          <li>Long names are shortened instead of stretching the panels, and the windows fit the narrowest size even with larger text.</li>
+          <li xml:lang="fr">Les noms longs sont raccourcis au lieu d’élargir les panneaux, et les fenêtres tiennent dans la plus petite taille, même avec un texte agrandi.</li>
+          <li>The search finds œ and æ when you type oe and ae, and exporting can no longer ask for a size that would crash Pigoune.</li>
+          <li xml:lang="fr">La recherche trouve œ et æ quand vous tapez oe et ae, et l’export ne peut plus demander une taille qui ferait planter Pigoune.</li>
+          <li>Pigoune now tells you when an image cannot be loaded and when links were ignored while importing a folder.</li>
+          <li xml:lang="fr">Pigoune indique maintenant quand une image ne peut pas être chargée et quand des liens ont été ignorés pendant l’import d’un dossier.</li>
+        </ul>
+      </description>
+    </release>
+    <release version="2.2.0" date="2026-10-06">
+      <description>
+        <p>Turn your images into wallpapers, framed exactly the way you want.</p>
+        <p xml:lang="fr">Faites de vos images des fonds d’écran, cadrés exactement comme vous le voulez.</p>
+        <ul>
+          <li>Frame an image on a virtual copy of your screen, under the bars of your desktop, and set it as your wallpaper.</li>
+          <li xml:lang="fr">Cadrez une image sur une copie virtuelle de votre écran, sous les barres de votre bureau, puis faites-en votre fond d’écran.</li>
+          <li>Fill the empty space with a color of the image, a gradient, a blur or a mosaic, and darken or mirror the image if you wish.</li>
+          <li xml:lang="fr">Comblez l’espace vide avec une couleur de l’image, un dégradé, un flou ou une mosaïque, et assombrissez ou retournez l’image si vous le souhaitez.</li>
+          <li>Filter assets by shape and keep only the images that fit your screen, also in smart collections.</li>
+          <li xml:lang="fr">Filtrez les éléments par forme et gardez seulement les images adaptées à votre écran, aussi dans les collections dynamiques.</li>
+          <li>Libraries opened with Pigoune 2.2 can no longer be opened with older versions.</li>
+          <li xml:lang="fr">Une bibliothèque ouverte avec Pigoune 2.2 ne peut plus être ouverte avec une version plus ancienne.</li>
+        </ul>
+      </description>
+    </release>
+    <release version="2.1.0" date="2026-10-06">
+      <description>
+        <p>Pigoune speaks more languages and looks the same everywhere.</p>
+        <p xml:lang="fr">Pigoune parle plus de langues et garde le même visage partout.</p>
+        <ul>
+          <li>The interface is now available in German, Spanish, Brazilian Portuguese, Italian, Dutch and Polish.</li>
+          <li xml:lang="fr">L’interface est maintenant disponible en allemand, espagnol, portugais du Brésil, italien, néerlandais et polonais.</li>
+          <li>Choose the language of Pigoune in the preferences, or keep the one of your system.</li>
+          <li xml:lang="fr">Choisissez la langue de Pigoune dans les préférences, ou gardez celle de votre système.</li>
+          <li>The icons of Pigoune are the same on every distribution.</li>
+          <li xml:lang="fr">Les icônes de Pigoune sont les mêmes sur toutes les distributions.</li>
+        </ul>
+      </description>
+    </release>
+    <release version="2.0.0" date="2026-10-06">
+      <description>
+        <p>A fresh look for the sidebar, the details and the preview, collections with their own icon and color, and a search by color.</p>
+        <p xml:lang="fr">Un nouveau visage pour la barre latérale, les détails et l’aperçu, des collections avec leur propre icône et leur couleur, et une recherche par couleur.</p>
+        <ul>
+          <li>Each collection can have its own icon and color.</li>
+          <li xml:lang="fr">Chaque collection peut avoir sa propre icône et sa couleur.</li>
+          <li>Filter assets by their main colors, or by any color you pick.</li>
+          <li xml:lang="fr">Filtrez les éléments par leurs couleurs principales, ou par la couleur de votre choix.</li>
+          <li>The sidebar folds its sections and shows tags as pills.</li>
+          <li xml:lang="fr">La barre latérale replie ses sections et affiche les tags en pastilles.</li>
+          <li>The details panel is organized in foldable sections, with quick actions and the detected colors.</li>
+          <li xml:lang="fr">Le panneau de détails est organisé en sections repliables, avec des actions rapides et les couleurs détectées.</li>
+          <li>The preview zooms in from the thumbnail, shows a strip of thumbnails and can show the details panel next to the asset.</li>
+          <li xml:lang="fr">L’aperçu s’ouvre en zoomant depuis la vignette, montre une bande de vignettes et peut afficher le panneau de détails à côté de l’élément.</li>
+          <li>The library information and the preferences are organized in tabs.</li>
+          <li xml:lang="fr">Les informations sur la bibliothèque et les préférences sont organisées en onglets.</li>
+          <li>Libraries opened with Pigoune 2.0 can no longer be opened with older versions.</li>
+          <li xml:lang="fr">Une bibliothèque ouverte avec Pigoune 2.0 ne peut plus être ouverte avec une version plus ancienne : mettez Pigoune à jour sur tous vos ordinateurs.</li>
+        </ul>
+      </description>
+    </release>
+    <release version="1.6.1" date="2026-10-05">
+      <description>
+        <p>Update notices and smoother organizing.</p>
+        <p xml:lang="fr">Avis de mise à jour et organisation plus fluide.</p>
+        <ul>
+          <li>Pigoune tells you when a new version is available and installs it in one click.</li>
+          <li xml:lang="fr">Pigoune vous prévient quand une nouvelle version est disponible et l’installe en un clic.</li>
+          <li>Creating a collection can now be undone.</li>
+          <li xml:lang="fr">La création d’une collection peut désormais être annulée.</li>
+          <li>A rename in the details panel is confirmed by clicking anywhere else, and the full name appears when it is shortened.</li>
+          <li xml:lang="fr">Un renommage dans le panneau de détails est validé par un clic n’importe où ailleurs, et le nom complet apparaît quand il est raccourci.</li>
+          <li>The shortcuts window lists the keys of the sidebar, and a few preferences are worded more clearly.</li>
+          <li xml:lang="fr">La fenêtre des raccourcis présente les touches de la barre latérale, et quelques préférences sont formulées plus clairement.</li>
+        </ul>
+      </description>
+    </release>
+    <release version="1.6.0" date="2026-10-05">
+      <description>
+        <p>Smart collections, richer searches and more preferences.</p>
+        <p xml:lang="fr">Des collections dynamiques, des recherches plus riches et de nouvelles préférences.</p>
+        <ul>
+          <li>Create smart collections that fill themselves with the assets matching your words, types and favorites.</li>
+          <li xml:lang="fr">Créez des collections dynamiques qui se remplissent toutes seules avec les éléments correspondant à vos mots, types et favoris.</li>
+          <li>Search several words at once: words joined by “and” must all be found, words joined by “or” are alternatives.</li>
+          <li xml:lang="fr">Recherchez plusieurs mots à la fois : les mots reliés par « et » doivent tous être trouvés, les mots reliés par « ou » sont des alternatives.</li>
+          <li>The search shows where it looks and how many assets it found.</li>
+          <li xml:lang="fr">La recherche indique où elle cherche et combien d’éléments elle a trouvés.</li>
+          <li>New preferences: thumbnail background, format badges, double-click to open, search the whole library, and showing or hiding tags and smart collections in the sidebar.</li>
+          <li xml:lang="fr">Nouvelles préférences : fond des vignettes, pastilles de format, ouverture par double-clic, recherche dans toute la bibliothèque, et affichage ou non des tags et des collections dynamiques dans la barre latérale.</li>
+          <li>The details panel keeps the same width whatever the selected asset.</li>
+          <li xml:lang="fr">Le panneau de détails garde la même largeur quel que soit l’élément sélectionné.</li>
+          <li>Libraries opened with Pigoune 1.6 can no longer be opened with an older version, so update Pigoune on all your computers.</li>
+          <li xml:lang="fr">Une bibliothèque ouverte avec Pigoune 1.6 ne peut plus être ouverte avec une version plus ancienne : mettez Pigoune à jour sur tous vos ordinateurs.</li>
+        </ul>
+      </description>
+    </release>
+    <release version="1.5.1" date="2026-10-04">
+      <description>
+        <p>Pigoune now has its own website and updates itself.</p>
+        <p xml:lang="fr">Pigoune a désormais son propre site web et se met à jour tout seul.</p>
+        <ul>
+          <li>The About window links to the new website of Pigoune.</li>
+          <li xml:lang="fr">La fenêtre À propos mène au nouveau site web de Pigoune.</li>
+          <li>Pigoune installed from its website updates itself through Software.</li>
+          <li xml:lang="fr">Pigoune installé depuis son site web se met à jour tout seul avec Logiciels.</li>
+        </ul>
+      </description>
+    </release>
+    <release version="1.5.0" date="2026-10-04">
+      <description>
+        <p>Libraries ready to grow, and their real location shown in Flatpak.</p>
+        <p xml:lang="fr">Des bibliothèques prêtes à grandir, et leur vrai emplacement affiché en Flatpak.</p>
+        <ul>
+          <li>Assets are now sorted into small subfolders inside a library, so very large libraries stay easy to handle for file managers, backups, sync tools and USB drives.</li>
+          <li xml:lang="fr">Les éléments sont désormais rangés dans de petits sous-dossiers de la bibliothèque : même une très grande bibliothèque reste facile à manipuler pour les gestionnaires de fichiers, les sauvegardes, les outils de synchronisation et les clés USB.</li>
+          <li>The welcome page, the recent libraries and the library information show the real folder of a library instead of a technical path.</li>
+          <li xml:lang="fr">La page d’accueil, les bibliothèques récentes et les informations sur la bibliothèque affichent son vrai dossier au lieu d’un chemin technique.</li>
+          <li>Libraries opened with Pigoune 1.5 can no longer be opened with an older version, so update Pigoune on all your computers.</li>
+          <li xml:lang="fr">Une bibliothèque ouverte avec Pigoune 1.5 ne peut plus être ouverte avec une version plus ancienne : mettez Pigoune à jour sur tous vos ordinateurs.</li>
+        </ul>
+      </description>
+    </release>
+    <release version="1.4.0" date="2026-10-04">
+      <description>
+        <p>A big update, with new formats, conversion and a closer look at your libraries.</p>
+        <p xml:lang="fr">Une grosse mise à jour, avec de nouveaux formats, la conversion et un regard neuf sur vos bibliothèques.</p>
+        <ul>
+          <li>Import AVIF, JPEG XL, TIFF and BMP images, and play animated PNG and WebP images.</li>
+          <li xml:lang="fr">Importez des images AVIF, JPEG XL, TIFF et BMP, et regardez s’animer les PNG et WebP animés.</li>
+          <li>Pause an animation in the preview and step through it frame by frame.</li>
+          <li xml:lang="fr">Mettez une animation en pause dans l’aperçu et parcourez-la image par image.</li>
+          <li>Export assets converted to PNG, JPEG, WebP, AVIF or ICO, with size, quality, background and multi-size icons.</li>
+          <li xml:lang="fr">Exportez vos éléments convertis en PNG, JPEG, WebP, AVIF ou ICO, avec taille, qualité, fond et icônes à plusieurs tailles.</li>
+          <li>See the key figures of a library, a chart of the space used by each format, its disk space and its records.</li>
+          <li xml:lang="fr">Découvrez les chiffres clés d’une bibliothèque, un graphique de la place prise par chaque format, son espace disque et ses records.</li>
+          <li>Reopen recent libraries from the main menu or the welcome page.</li>
+          <li xml:lang="fr">Rouvrez vos bibliothèques récentes depuis le menu principal ou la page d’accueil.</li>
+          <li>Choose whether to reopen the last library, play animations on hover and how many recent libraries to keep, and clear the thumbnails.</li>
+          <li xml:lang="fr">Choisissez de rouvrir ou non la dernière bibliothèque, d’animer ou non les vignettes au survol et le nombre de bibliothèques récentes, et videz les vignettes.</li>
+          <li>Libraries opened with Pigoune 1.4 can no longer be opened with an older version, so update Pigoune on all your computers.</li>
+          <li xml:lang="fr">Une bibliothèque ouverte avec Pigoune 1.4 ne peut plus être ouverte avec une version plus ancienne : mettez Pigoune à jour sur tous vos ordinateurs.</li>
+        </ul>
+      </description>
+    </release>
+    <release version="1.3.0" date="2026-10-04">
+      <description>
+        <p>Take a much closer look at your assets in the detailed preview.</p>
+        <p xml:lang="fr">Examinez vos éléments de bien plus près dans l’aperçu détaillé.</p>
+        <ul>
+          <li>Move between assets with on-screen arrows, a two-finger swipe, Home and End.</li>
+          <li xml:lang="fr">Passez d’un élément à l’autre avec les flèches à l’écran, un balayage à deux doigts, Début et Fin.</li>
+          <li>See the format, dimensions and size of the shown asset.</li>
+          <li xml:lang="fr">Voyez le format, les dimensions et le poids de l’élément affiché.</li>
+          <li>Drag the image freely, zoom with new buttons, and fill the screen with F11.</li>
+          <li xml:lang="fr">Déplacez l’image librement, zoomez avec de nouveaux boutons et passez en plein écran avec F11.</li>
+          <li>Spot the real edges of an image and, from 800%, every single pixel.</li>
+          <li xml:lang="fr">Repérez les vrais bords d’une image et, à partir de 800 %, chacun de ses pixels.</li>
+          <li>Star, copy, export or open the shown asset without leaving the preview.</li>
+          <li xml:lang="fr">Mettez en favori, copiez, exportez ou ouvrez l’élément affiché sans quitter l’aperçu.</li>
+          <li>Switch between the sizes stored in an ICO file.</li>
+          <li xml:lang="fr">Passez d’une taille à l’autre dans un fichier ICO.</li>
+          <li>Open any asset in another application with Open With.</li>
+          <li xml:lang="fr">Ouvrez n’importe quel élément dans une autre application avec Ouvrir avec.</li>
+          <li>Grab the window more easily by the middle of the library header.</li>
+          <li xml:lang="fr">Attrapez plus facilement la fenêtre par le milieu de la barre de la bibliothèque.</li>
+        </ul>
+      </description>
+    </release>
+    <release version="1.2.1" date="2026-10-03">
+      <description>
+        <p>Stop the thumbnail grid from flickering while the window is resized.</p>
+        <p xml:lang="fr">La grille de vignettes ne clignote plus quand on redimensionne la fenêtre.</p>
+      </description>
+    </release>
+    <release version="1.2.0" date="2026-10-03">
+      <description>
+        <p>Give the thumbnail grid a cleaner look.</p>
+        <p xml:lang="fr">Une grille de vignettes plus soignée.</p>
+        <ul>
+          <li>Thumbnails sit in square frames, evenly spaced across the whole width.</li>
+          <li xml:lang="fr">Les vignettes sont posées dans des cadres carrés, régulièrement espacés sur toute la largeur.</li>
+          <li>Favorites show a larger yellow star that grows with the thumbnails.</li>
+          <li xml:lang="fr">Les favoris affichent une étoile jaune plus grande, qui suit la taille des vignettes.</li>
+          <li>A new preference hides the names under the thumbnails.</li>
+          <li xml:lang="fr">Une nouvelle préférence masque les noms sous les vignettes.</li>
+          <li>Small images stay sharp, and the lasso shows the selection while it is drawn.</li>
+          <li xml:lang="fr">Les petites images restent nettes, et le lasso montre la sélection pendant le geste.</li>
+        </ul>
+      </description>
+    </release>
+    <release version="1.1.0" date="2026-10-03">
+      <description>
+        <p>Add a user guide, available from the main menu or with F1.</p>
+        <p xml:lang="fr">Ajout d’un guide d’utilisation, accessible depuis le menu principal ou avec F1.</p>
+      </description>
+    </release>
+    <release version="1.0.0" date="2026-10-03">
+      <description>
+        <p>The first public version of Pigoune.</p>
+        <p xml:lang="fr">La première version publique de Pigoune.</p>
+        <ul>
+          <li>Import SVG, PNG, JPEG, WebP, GIF and ICO files, or whole folders, with duplicate detection</li>
+          <li xml:lang="fr">Importez des fichiers SVG, PNG, JPEG, WebP, GIF et ICO, ou des dossiers entiers, avec détection des doublons</li>
+          <li>Organize assets with nested collections, tags, favorites, notes and credits</li>
+          <li xml:lang="fr">Organisez vos éléments avec des collections imbriquées, des tags, des favoris, des notes et des crédits</li>
+          <li>Find any asset instantly with search and filters</li>
+          <li xml:lang="fr">Retrouvez n’importe quel élément instantanément grâce à la recherche et aux filtres</li>
+          <li>Preview assets up close, animated GIFs included</li>
+          <li xml:lang="fr">Examinez vos éléments de près, GIF animés compris</li>
+          <li>Reuse assets by dragging, copying or exporting them</li>
+          <li xml:lang="fr">Réutilisez-les par glisser-déposer, copie ou export</li>
+          <li>Undo changes and restore assets from the trash</li>
+          <li xml:lang="fr">Annulez vos modifications et restaurez vos éléments depuis la corbeille</li>
+        </ul>
+      </description>
+    </release>
+  </releases>
+</component>
