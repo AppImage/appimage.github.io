@@ -178,6 +178,13 @@ appdata:
       height: 900
       lang: C
   Releases:
+  - version: 1.3.8
+    unix-timestamp: 1797638400
+    description:
+      C: >-
+        <ul>
+          <li>Phones, tablets and TVs: a live stream keeps its last seconds when it is stopped over a slow connection</li>
+        </ul>
   - version: 1.3.7
     unix-timestamp: 1797552000
     description:
