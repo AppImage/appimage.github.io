@@ -1,0 +1,16 @@
+{
+  "name": "@wat/panel",
+  "version": "0.1.7",
+  "private": true,
+  "productName": "wat",
+  "desktopName": "wat.desktop",
+  "description": "wat: a command fails, type wat, get one screen that fixes it",
+  "author": "ChloeVPin",
+  "homepage": "https://github.com/ChloeVPin/Wat",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ChloeVPin/Wat.git"
+  },
+  "license": "MIT",
+  "main": "out/main.cjs"
+}
