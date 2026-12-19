@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <!-- RadeonVI Launcher icon. Original artwork, GPL-3.0-or-later. -->
+  <defs>
+    <linearGradient id="bar" x1="0" y1="1" x2="0.35" y2="0">
+      <stop offset="0" stop-color="#ED1C24"/>
+      <stop offset="1" stop-color="#FF6A3D"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.86" cy="0.9" r="0.62">
+      <stop offset="0" stop-color="#FF6A3D" stop-opacity="0.42"/>
+      <stop offset="0.45" stop-color="#ED1C24" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#ED1C24" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="sheen" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.06"/>
+      <stop offset="0.5" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="vfill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F4F4F6"/>
+      <stop offset="1" stop-color="#C9C9D3"/>
+    </linearGradient>
+  </defs>
+  <rect x="8" y="8" width="240" height="240" rx="56" fill="#0C0A12"/>
+  <rect x="8" y="8" width="240" height="240" rx="56" fill="url(#glow)"/>
+  <rect x="8" y="8" width="240" height="240" rx="56" fill="url(#sheen)"/>
+  <rect x="9" y="9" width="238" height="238" rx="55" fill="none" stroke="#ED1C24" stroke-opacity="0.35" stroke-width="2"/>
+  <path fill="url(#vfill)" d="M53.39 70.00 L91.39 70.00 L91.84 146.00 L127.39 70.00 L165.39 70.00 L102.15 188.00 L62.15 188.00 Z"/>
+  <path fill="url(#bar)" d="M177.39 70.00 L211.39 70.00 L184.15 188.00 L150.15 188.00 Z"/>
+</svg>

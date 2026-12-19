@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- SPDX-License-Identifier: CC0-1.0 -->
+<component type="desktop-application">
+  <id>io.github.andbal23.RadeonVILauncher</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-3.0-or-later</project_license>
+  <name>RadeonVI Launcher</name>
+  <summary>Set up, tune and launch the RadeonVI engine on AMD GPUs</summary>
+  <summary xml:lang="hu">A RadeonVI motor beállítása, finomhangolása és indítása AMD GPU-n</summary>
+  <description>
+    <p>
+      RadeonVI Launcher prepares a Linux system for the RadeonVI engine, keeps the
+      engine up to date and starts it with the right Proton, vkd3d-proton and
+      runtime files.
+    </p>
+    <p xml:lang="hu">
+      A RadeonVI Launcher felkészíti a linuxos rendszert a RadeonVI motorra,
+      naprakészen tartja a motort, és a megfelelő Proton-, vkd3d-proton- és
+      futtatókörnyezet-fájlokkal indítja el.
+    </p>
+    <ul>
+      <li>Readiness checks with one-click fixes for Proton, vkd3d-proton, runtime DLLs, NTSync, GameMode and Resizable BAR</li>
+      <li xml:lang="hu">Készenléti ellenőrzések egykattintásos javításokkal (Proton, vkd3d-proton, futtatókörnyezet DLL-ek, NTSync, GameMode, Resizable BAR)</li>
+      <li>Plain-English graphics, HDR and performance settings with hardware recommendations</li>
+      <li xml:lang="hu">Közérthető grafikai, HDR- és teljesítménybeállítások hardverhez igazított javaslatokkal</li>
+      <li>Gamescope and MangoHud integration with a live command preview</li>
+      <li xml:lang="hu">Gamescope- és MangoHud-integráció élő parancselőnézettel</li>
+      <li>Engine release installs with SHA-256 verification, source builds and rollback</li>
+      <li xml:lang="hu">Motorkiadások telepítése SHA-256 ellenőrzéssel, fordítás forrásból és visszaállítás</li>
+      <li>PortWatch benchmark runs, logs, diagnostics and shader cache tools</li>
+      <li xml:lang="hu">PortWatch teljesítménytesztek, naplók, diagnosztika és shader-gyorsítótár eszközök</li>
+    </ul>
+    <p>Not affiliated with AMD or Rockstar Games.</p>
+    <p xml:lang="hu">Nem áll kapcsolatban az AMD-vel vagy a Rockstar Games-szel.</p>
+  </description>
+  <launchable type="desktop-id">io.github.andbal23.RadeonVILauncher.desktop</launchable>
+  <provides>
+    <binary>radeonvi-launcher</binary>
+  </provides>
+  <url type="homepage">https://github.com/Andbal23/RadeonVI</url>
+  <url type="bugtracker">https://github.com/Andbal23/RadeonVI/issues</url>
+  <url type="vcs-browser">https://github.com/Andbal23/RadeonVI</url>
+  <developer id="io.github.andbal23">
+    <name>Andbal23</name>
+  </developer>
+  <categories>
+    <category>Game</category>
+  </categories>
+  <keywords>
+    <keyword>RadeonVI</keyword>
+    <keyword>AMD</keyword>
+    <keyword>Proton</keyword>
+    <keyword>vkd3d-proton</keyword>
+  </keywords>
+  <supports>
+    <control>pointing</control>
+    <control>keyboard</control>
+  </supports>
+  <content_rating type="oars-1.1"/>
+  <releases>
+    <release version="0.1.0" date="2026-12-13">
+      <description>
+        <p>First release.</p>
+      </description>
+    </release>
+  </releases>
+</component>
