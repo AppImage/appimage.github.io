@@ -178,6 +178,15 @@ appdata:
       height: 900
       lang: C
   Releases:
+  - version: 1.3.9
+    unix-timestamp: 1797638400
+    description:
+      C: >-
+        <ul>
+          <li>Every membership in the shop, also for supporters: Supporter, Streamer and Venue side by side, on a tab of their
+        own.</li>
+          <li>Give any membership to a friend, or pay once for your own: for 1, 3, 6 or 12 months, and it ends by itself.</li>
+        </ul>
   - version: 1.3.8
     unix-timestamp: 1797638400
     description:
