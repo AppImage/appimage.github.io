@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>io.github.hTTT9.StartPack</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-3.0-only</project_license>
+  <name>StartPack</name>
+  <name xml:lang="ru">Старт-пак</name>
+  <summary>Launch groups of applications and check network connectivity</summary>
+  <summary xml:lang="ru">Запускайте группы программ и проверяйте доступность сервисов</summary>
+  <description>
+    <p>StartPack launches desktop applications in a chosen order and shows their running state. Create profiles, arrange cards in sections and check connectivity from the main window.</p>
+    <p xml:lang="ru">Старт-пак запускает приложения в заданном порядке и показывает, какие из них уже работают. Создавайте профили, переносите карточки между разделами и проверяйте связь из главного окна.</p>
+    <p>The interface is available in English and Russian. It includes compact and tile views, a floating panel and a configurable overlay. Integration with network utilities is optional.</p>
+    <p xml:lang="ru">Интерфейс доступен на русском и английском языках. Выберите компактный список или плитки, настройте цвета, оверлей и плавающую мини-панель. Сетевые утилиты подключаются по желанию.</p>
+  </description>
+  <launchable type="desktop-id">startpack.desktop</launchable>
+  <provides><binary>startpack</binary></provides>
+  <categories><category>Network</category><category>Utility</category></categories>
+  <url type="homepage">https://github.com/hTTT9/StartPack</url>
+  <url type="bugtracker">https://github.com/hTTT9/StartPack/issues</url>
+  <developer_name>hTTT9</developer_name>
+  <content_rating type="oars-1.1"/>
+  <screenshots>
+    <screenshot type="default">
+      <caption>Compact list in the light theme</caption>
+      <caption xml:lang="ru">Компактный список в светлой теме</caption>
+      <image type="source">https://raw.githubusercontent.com/hTTT9/StartPack/linux-v1.1.1/docs/linux/main-light.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>Application tiles in the dark theme</caption>
+      <caption xml:lang="ru">Плитки в тёмной теме</caption>
+      <image type="source">https://raw.githubusercontent.com/hTTT9/StartPack/linux-v1.1.1/docs/linux/tiles-dark.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>Appearance and status colors</caption>
+      <caption xml:lang="ru">Оформление и цвета статусов</caption>
+      <image type="source">https://raw.githubusercontent.com/hTTT9/StartPack/linux-v1.1.1/docs/linux/settings-dark.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>Mini panel actions and position</caption>
+      <caption xml:lang="ru">Кнопки и расположение мини-панели</caption>
+      <image type="source">https://raw.githubusercontent.com/hTTT9/StartPack/linux-v1.1.1/docs/linux/panel-light.png</image>
+    </screenshot>
+  </screenshots>
+  <releases>
+    <release version="1.1.1" date="2026-12-20" type="development">
+      <description><p>StartPack now detects the system language and lets you choose English or Russian in Settings.</p>
+        <p xml:lang="ru">Старт-пак выбирает язык системы. В настройках можно выбрать русский или английский вручную.</p>
+      </description>
+    </release>
+    <release version="1.1.0" date="2026-12-20" type="development">
+      <description><p>Added system theme support, custom colors, a floating panel and AppImageUpdate metadata.</p></description>
+    </release>
+  </releases>
+</component>

@@ -1,18 +1,20 @@
 [Desktop Entry]
 Type=Application
-Name=Старт-пак
-GenericName=Запуск программ одной кнопкой
-Comment=zapret, прокси, VPN, Telegram и Discord одной кнопкой
+Name=StartPack
+Name[ru]=Старт-пак
+GenericName=Application launcher
+GenericName[ru]=Запуск программ одной кнопкой
+Comment=Launch groups of applications and check network connectivity
+Comment[ru]=Запускайте группы программ и проверяйте доступность сервисов
 Exec=startpack
 Icon=startpack
 Terminal=false
-Categories=Network;Utility;
+Categories=Network;
 Keywords=zapret;vpn;discord;youtube;telegram;proxy;
 StartupWMClass=startpack
 
 [AppImageHub]
-# Dear upstream developer, please include update information in your AppImage
-# (e.g., with appimagetool -u) so that users can easily update the AppImage
+X-AppImage-UpdateInformation=zsync|https://github.com/hTTT9/StartPack/releases/download/linux-updates/StartPack-x86_64.AppImage.zsync
 X-AppImage-Signature=directory '/home/runner/.gnupg' created keybox '/home/runner/.gnupg/pubring.kbx' created [don't know]: invalid packet (ctb=0a) no signature found the signature could not be verified. Please remember that the signature file (.sig or .asc) should be the first file given on the command line. 
 X-AppImage-Type=2
 X-AppImage-Architecture=x86_64
