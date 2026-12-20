@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- What Linux software centres and AppImageHub show of Felix IDE for PostgreSQL (AppStream). It goes into the AppImage
+     (tauri.conf.json, bundle.linux.appimage.files); each release adds its line below (src/version.test.ts checks it). -->
+<component type="desktop-application">
+  <id>com.felixsoftlabs.felixcommunity</id>
+  <name>Felix IDE for PostgreSQL</name>
+  <summary>Free IDE for PostgreSQL with a PL/pgSQL debugger and on-device AI</summary>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>LicenseRef-proprietary=https://felixsoftlabs.com/legal/postgresql-eula/</project_license>
+  <developer id="com.felixsoftlabs">
+    <name>Felix Soft Labs</name>
+  </developer>
+  <description>
+    <p>Felix IDE for PostgreSQL is a free desktop IDE for PostgreSQL developers, commercial use included. It connects to PostgreSQL 12 or later directly: there is no database client to install.</p>
+    <ul>
+      <li>SQL and PL/pgSQL editor with completion from the catalog, formatting and code analysis</li>
+      <li>PL/pgSQL debugger with breakpoints, variables and watches (with the pldebugger extension on the server)</li>
+      <li>Data grid to sort, filter, group and edit rows, with export to Excel, CSV, JSON and SQL</li>
+      <li>Schema and data compare, ER diagrams, query plans, and a session and lock monitor</li>
+      <li>AI suggestions, a query optimizer and an AI Assistant that run on your own PC</li>
+    </ul>
+  </description>
+  <launchable type="desktop-id">Felix IDE for PostgreSQL.desktop</launchable>
+  <url type="homepage">https://felixsoftlabs.com/postgresql/</url>
+  <url type="help">https://felixsoftlabs.com/support/</url>
+  <categories>
+    <category>Development</category>
+    <category>Database</category>
+  </categories>
+  <keywords>
+    <keyword>PostgreSQL</keyword>
+    <keyword>SQL</keyword>
+    <keyword>PL/pgSQL</keyword>
+    <keyword>database</keyword>
+  </keywords>
+  <screenshots>
+    <screenshot type="default">
+      <caption>Write SQL, run it and work with the result</caption>
+      <image>https://felixsoftlabs.com/images/pg-main.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>Edit PL/pgSQL functions</caption>
+      <image>https://felixsoftlabs.com/images/pg-function.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>Draw tables and their keys</caption>
+      <image>https://felixsoftlabs.com/images/pg-er.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>See where a query spends its cost</caption>
+      <image>https://felixsoftlabs.com/images/pg-plan.png</image>
+    </screenshot>
+  </screenshots>
+  <content_rating type="oars-1.1"/>
+  <releases>
+    <release version="26.1.2" date="2026-12-20"/>
+    <release version="26.1.1" date="2026-12-20"/>
+    <release version="26.1.0" date="2026-12-20"/>
+  </releases>
+</component>
