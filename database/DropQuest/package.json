@@ -1,0 +1,18 @@
+{
+ "name": "guia-poe2-mano-imp",
+ "productName": "DropQuest",
+ "version": "1.9.31",
+ "description": "DropQuest - Impstudio: A lanterna que te guia pelos jogos. Nenhuma quest no escuro!",
+ "main": "src/main.js",
+ "author": "Mano Imp",
+ "license": "SEE LICENSE IN LICENSE",
+ "dependencies": {
+  "electron-updater": "^6.8.11",
+  "koffi": "^2.16.4"
+ },
+ "repository": {
+  "type": "git",
+  "url": "https://github.com/manoimp/DropQuest.git"
+ },
+ "homepage": "https://github.com/manoimp/DropQuest"
+}
