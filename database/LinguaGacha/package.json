@@ -1,0 +1,17 @@
+{
+  "name": "LinguaGacha",
+  "version": "0.152.0",
+  "private": true,
+  "description": "All-in-One Translation AGENT Harness",
+  "author": "neavo",
+  "type": "module",
+  "main": "build/dist-electron/index.js",
+  "backendParserPackages": [
+    "@ruby/prism",
+    "oxc-parser",
+    "web-tree-sitter"
+  ],
+  "bundledTools": {
+    "uv": "0.14.0"
+  }
+}
