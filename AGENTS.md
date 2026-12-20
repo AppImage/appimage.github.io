@@ -594,6 +594,11 @@ GitHub Pages (Jekyll) from this repository.
   Failed PRs are also re-tested when their author says it is fixed (item 7
   above), and `code/retest-pr.sh [-n] NUMBER` re-tests one PR by hand (needs
   `PAT`). The comment patterns: `echo "v1.2 is out" | code/retest-comment.sh`.
+- Who may comment `/retest` (and the auto-retest and opt-out phrases): maintainers, the PR's
+  author, the account the AppImage comes from, and, when that account is an organization,
+  its publicly listed members, or, if it lists none, the 5 top committers of the entry's
+  repository (`code/upstream-member.sh URL LOGIN`, which needs `GH_TOKEN`). `/remove` stays
+  for maintainers (it deletes).
 - `.github/workflows/retest-stale.yml` (monthly `schedule`, a real run of 20 entries;
   `workflow_dispatch` with inputs `limit` (default 20), `days` (default 365), `pinned`
   and `dry_run` (default true); `--pinned` re-tests the entries pinned to one release
