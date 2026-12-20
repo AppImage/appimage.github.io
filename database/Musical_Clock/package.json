@@ -1,0 +1,11 @@
+{
+  "name": "musical-clock",
+  "productName": "Musical Clock",
+  "version": "1.4.0",
+  "description": "A circular desktop clock that plays music when lyrics match the time",
+  "author": "Musical Clock contributors",
+  "homepage": "https://github.com/rydercalmdown/musical-clock",
+  "license": "UNLICENSED",
+  "main": "main.cjs",
+  "dependencies": {}
+}
