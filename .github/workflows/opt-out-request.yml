@@ -65,8 +65,7 @@ jobs:
             SHA=$(gh api "repos/$REPO/pulls/$PR" --jq .head.sha)
             for FILE in $(gh api --paginate "repos/$REPO/pulls/$PR/files" --jq '.[] | select(.filename | startswith("data/")) | select(.status != "removed") | .filename' | head -n 5) ; do
               URL=$(gh api -H "Accept: application/vnd.github.raw" "repos/$REPO/contents/$FILE?ref=$SHA" 2>/dev/null | head -n 1 || true)
-              OWNER=$(bash code/upstream-owner.sh "$URL")
-              [ -n "$OWNER" ] && [ "$(lower "$OWNER")" = "$(lower "$COMMENTER")" ] && ALLOWED=true
+              bash code/upstream-member.sh "$URL" "$COMMENTER" >/dev/null && ALLOWED=true
             done
           fi
           if [ "$ALLOWED" != true ] ; then
