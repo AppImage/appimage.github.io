@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>com.melanoxy.noteelus</id>
+  <name>Noteelus</name>
+  <summary>Offline notebook with live math tables, charts, offline maps, and encrypted vaults</summary>
+  <metadata_license>CC0-1.0</metadata_license>
+  <launchable type="desktop-id">noteelus.desktop</launchable>
+  <url type="homepage">https://noteelus.github.io/</url>
+  <releases>
+    <release version="1.0.255" date="2026-12-20"/>
+  </releases>
+</component>
