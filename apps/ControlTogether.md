@@ -178,6 +178,18 @@ appdata:
       height: 900
       lang: C
   Releases:
+  - version: 1.4.0
+    unix-timestamp: 1797724800
+    description:
+      C: >-
+        <ul>
+          <li>Clips: save the last 15 seconds to 2 minutes of a session and make a video of it, wide or upright, with your friends,
+        their controllers and their names in it</li>
+          <li>A clip key of your own, also on a Stream Deck; emotes and entrances in clips, and more to add afterwards</li>
+          <li>One link for everybody on the Host page, and three short steps when a friend cannot get in</li>
+          <li>Going live on every Linux computer, also without a graphics card, and on Windows with older AMD cards</li>
+          <li>The shop shows what you get, the same way for everything</li>
+        </ul>
   - version: 1.3.9
     unix-timestamp: 1797638400
     description:
