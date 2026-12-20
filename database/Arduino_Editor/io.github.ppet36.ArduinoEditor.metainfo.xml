@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>io.github.ppet36.ArduinoEditor</id>
+  <name>Arduino Editor</name>
+  <summary>Develop Arduino sketches with a Clang-powered IDE</summary>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-3.0-or-later</project_license>
+  <description>
+    <p>Arduino Editor is a development environment for Arduino projects. It uses Clang to provide code completion, live diagnostics, and navigation across multi-file sketches.</p>
+    <p>Build and upload sketches, manage boards and libraries through Arduino CLI, and review AI-assisted edits in a diff before applying them.</p>
+  </description>
+  <launchable type="desktop-id">ArduinoEditor.desktop</launchable>
+  <url type="homepage">https://github.com/ppet36/ArduinoEditor</url>
+  <url type="bugtracker">https://github.com/ppet36/ArduinoEditor/issues</url>
+  <screenshots>
+    <screenshot type="default">
+      <caption>Arduino Editor main window</caption>
+      <image>https://raw.githubusercontent.com/ppet36/ArduinoEditor/main/doc/main-light.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>Reviewing AI-assisted edits</caption>
+      <image>https://raw.githubusercontent.com/ppet36/ArduinoEditor/main/doc/diff-light.png</image>
+    </screenshot>
+  </screenshots>
+  <releases>
+    <release version="1.0.7" date="2026-12-20"/>
+  </releases>
+</component>

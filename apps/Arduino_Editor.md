@@ -2,13 +2,12 @@
 layout: app
 
 permalink: /Arduino_Editor/
-license: "GPL-3.0"
+license: "GPL-3.0-or-later"
 
 icons:
   - Arduino_Editor/icons/256x256/ArduinoEditor.png
-
 screenshots:
-  - Arduino_Editor/screenshot.png
+- https://raw.githubusercontent.com/ppet36/ArduinoEditor/main/doc/main-light.png
 
 authors:
   - name: "ppet36"
