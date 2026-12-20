@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>io.github.neonlightning.ac1recomp</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <name>AC1Recomp</name>
+  <summary>Set up and play the original Armored Core trilogy on PC</summary>
+  <description>
+    <p>Choose your own US PlayStation disc images for Armored Core, Project Phantasma
+    or Master of Arena. The launcher builds each game locally with the included
+    offline tools. Game discs are required and are supplied by the player.</p>
+    <p>Configure controllers, choose OpenGL or Vulkan and manage shared memory
+    cards. Armored Core also supports two-player Link VS over a network.</p>
+  </description>
+  <launchable type="desktop-id">io.github.neonlightning.ac1recomp.desktop</launchable>
+  <categories><category>Game</category><category>ActionGame</category></categories>
+  <url type="homepage">https://github.com/NeonLightning/AC1Recomp</url>
+  <url type="bugtracker">https://github.com/NeonLightning/AC1Recomp/issues</url>
+  <url type="help">https://github.com/NeonLightning/AC1Recomp#readme</url>
+  <developer id="io.github.neonlightning"><name>NeonLightning</name></developer>
+  <releases>
+    <release version="0.2.18" date="2026-12-20">
+      <url>https://github.com/NeonLightning/AC1Recomp/releases/tag/0.2.18</url>
+    </release>
+  </releases>
+</component>
