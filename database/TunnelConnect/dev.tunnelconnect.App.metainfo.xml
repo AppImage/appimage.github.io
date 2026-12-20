@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>dev.tunnelconnect.App</id>
+  <name>TunnelConnect</name>
+  <summary>Import tunnel configs and connect through SSH, SOCKS or a V2Ray core</summary>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>Apache-2.0</project_license>
+  <url type="homepage">https://github.com/auroxion/tunnelconnect</url>
+  <url type="bugtracker">https://github.com/auroxion/tunnelconnect/issues</url>
+  <developer id="io.github.auroxion">
+    <name>AUROXION</name>
+  </developer>
+  <provides>
+    <binary>tunnelconnect</binary>
+  </provides>
+  <description>
+    <p>
+      TunnelConnect imports the configuration files that HTTP Injector, HTTP Custom,
+      NPV Tunnel, HA Tunnel Plus, SlipNet, Dark Tunnel, TLS Tunnel and V2Ray clients
+      export, and connects through the profile they contain. A locked export opens
+      where its key is available; an NPV Tunnel export locked with an app-key table
+      this build does not carry cannot be opened outside that app, and the legacy
+      .npv4 one-liners are recognised but not opened. HTTP Injector support covers
+      plain and password-protected exports but has not yet opened a real export from
+      that app, and HA Tunnel Plus files in the app's newer v5 shape are recognised
+      but not read.
+    </p>
+    <p>
+      The window is built with Qt. Profiles connect over an SSH payload, a local
+      SOCKS or HTTP relay, or a V2Ray-family core (xray or v2ray), which the
+      packaged builds carry.
+    </p>
+    <p>
+      Full-device routing is the default on Linux and Windows. On Linux the app
+      installs an nftables kill switch before the tunnel interface exists and
+      refuses to connect if it cannot; on Windows the core's strict routing and the
+      tunnel adapter carry the same guarantee. DNS moves with the tunnel and is put
+      back on disconnect.
+    </p>
+    <p>
+      The same executable decodes a config from a terminal: "tunnelconnect decode
+      profile.hc" prints what a file holds without opening the window.
+    </p>
+  </description>
+  <launchable type="desktop-id">tunnelconnect.desktop</launchable>
+  <categories>
+    <category>Network</category>
+    <category>Utility</category>
+  </categories>
+  <content_rating type="oars-1.1"/>
+  <releases>
+    <release version="1.1.0"/>
+  </releases>
+</component>
