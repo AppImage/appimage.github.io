@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>app.marqueelauncher.MarqueeLauncher</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-3.0-only</project_license>
+  <name>Marquee Launcher</name>
+  <summary>Browse and launch arcade and desktop games</summary>
+  <developer_name>Offbeat</developer_name>
+  <description>
+    <p>
+      Marquee Launcher brings your games together in an artwork carousel.
+      Browse your library with a keyboard or controller on a desktop or an
+      arcade cabinet.
+    </p>
+    <p>
+      Add local programs, Steam games and spice2x installations. Each game
+      can have its own artwork, working directory and launch arguments.
+      Windows games require a separate installation of Wine.
+    </p>
+  </description>
+  <launchable type="desktop-id">app.marqueelauncher.MarqueeLauncher.desktop</launchable>
+  <url type="homepage">https://github.com/OffbeatDX/MarqueeLauncher</url>
+  <url type="bugtracker">https://github.com/OffbeatDX/MarqueeLauncher/issues</url>
+  <categories><category>Game</category></categories>
+  <provides><binary>MarqueeLauncher</binary></provides>
+  <supports>
+    <control>pointing</control>
+    <control>keyboard</control>
+    <control>gamepad</control>
+  </supports>
+  <content_rating type="oars-1.1"/>
+  <releases>
+    <release version="2026.12.21.1" date="2026-12-21" type="stable"/>
+  </releases>
+</component>
