@@ -11,8 +11,14 @@ screenshots:
 - https://files.goborefined.org/apps/screenshots/pinta-2.1.2-goborefined.png
 
 authors:
+  - name: "landlubber2"
+    url: "https://github.com/landlubber2"
 
 links:
+  - type: GitHub
+    url: landlubber2/Pinta-AppImage
+  - type: Download
+    url: https://github.com/landlubber2/Pinta-AppImage/releases
 
 desktop:
   Desktop Entry:
