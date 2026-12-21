@@ -11,14 +11,10 @@ screenshots:
   - x21Lab/screenshot.png
 
 authors:
-  - name: "swisscoretech"
-    url: "https://github.com/swisscoretech"
 
 links:
-  - type: GitHub
-    url: swisscoretech/x21lab
   - type: Download
-    url: https://github.com/swisscoretech/x21lab/releases
+    url: https://x21lab.com/downloads/x21Lab-linux.AppImage
 
 desktop:
   Desktop Entry:
