@@ -128,6 +128,16 @@
 
   <!-- Newest first; the whole story of each is in CHANGELOG.md -->
   <releases>
+    <release version="1.4.1" date="2026-12-21">
+      <description>
+        <ul>
+          <li>The viewer queue: a streamer's viewers get in line from the stream's link or QR code and play in turns, one or up to fifteen at a time, for a few minutes or a whole game round</li>
+          <li>!join and a code in Twitch chat proves a viewer's name; subscribers, VIPs and moderators can go first</li>
+          <li>Microphone, webcam and chat for everybody from the queue or for one of them, held back by the streamer's app itself</li>
+          <li>The player menu has the webcam and the chat in every room</li>
+        </ul>
+      </description>
+    </release>
     <release version="1.4.0" date="2026-12-20">
       <description>
         <ul>

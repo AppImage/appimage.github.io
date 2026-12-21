@@ -178,6 +178,18 @@ appdata:
       height: 900
       lang: C
   Releases:
+  - version: 1.4.1
+    unix-timestamp: 1797811200
+    description:
+      C: >-
+        <ul>
+          <li>The viewer queue: a streamer&apos;s viewers get in line from the stream&apos;s link or QR code and play in turns,
+        one or up to fifteen at a time, for a few minutes or a whole game round</li>
+          <li>!join and a code in Twitch chat proves a viewer&apos;s name; subscribers, VIPs and moderators can go first</li>
+          <li>Microphone, webcam and chat for everybody from the queue or for one of them, held back by the streamer&apos;s
+        app itself</li>
+          <li>The player menu has the webcam and the chat in every room</li>
+        </ul>
   - version: 1.4.0
     unix-timestamp: 1797724800
     description:
