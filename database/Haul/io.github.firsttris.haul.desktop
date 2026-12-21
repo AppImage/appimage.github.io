@@ -1,0 +1,25 @@
+[Desktop Entry]
+Type=Application
+Name=Haul
+GenericName=Download Manager
+GenericName[de]=Download-Manager
+Comment=Download manager for file hosters: downloads, extracts and sorts
+Comment[de]=Download-Manager für Filehoster: lädt herunter, entpackt und sortiert
+Exec=haul
+Icon=haul
+Terminal=false
+Categories=Network;FileTransfer;
+Keywords=download manager;JDownloader;pyLoad;file hoster;Rapidgator;1fichier;MEGA;ddownload;Click'n'Load;premium;extract;RAR;
+Keywords[de]=Download-Manager;JDownloader;pyLoad;Filehoster;Rapidgator;1fichier;MEGA;ddownload;Click'n'Load;Premium;entpacken;RAR;
+StartupWMClass=Haul
+
+[AppImageHub]
+X-AppImage-UpdateInformation=gh-releases-zsync|firsttris|haul|latest|haul-x86_64.AppImage.zsync
+X-AppImage-Signature=directory '/home/runner/.gnupg' created keybox '/home/runner/.gnupg/pubring.kbx' created [don't know]: invalid packet (ctb=0a) no signature found the signature could not be verified. Please remember that the signature file (.sig or .asc) should be the first file given on the command line. 
+X-AppImage-Type=2
+X-AppImage-Architecture=x86_64
+X-AppImage-Libc=host
+X-AppImage-Runtime=static
+X-AppImage-Self-Contained=false
+X-AppImage-Glibc-Required=GLIBC_2.14
+X-AppImage-Payload-License=AGPL-3.0
