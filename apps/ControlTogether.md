@@ -178,6 +178,15 @@ appdata:
       height: 900
       lang: C
   Releases:
+  - version: 1.4.2
+    unix-timestamp: 1797811200
+    description:
+      C: >-
+        <ul>
+          <li>A friend who streams can run your viewer queue for their stream: their app shows the queue and reads their Twitch
+        chat, their stream gets its card, and your computer or console keeps letting the viewers in through your relay</li>
+          <li>A QUEUE tag shows who runs the queue</li>
+        </ul>
   - version: 1.4.1
     unix-timestamp: 1797811200
     description:
