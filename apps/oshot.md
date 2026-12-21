@@ -2,13 +2,13 @@
 layout: app
 
 permalink: /oshot/
+description: "Take a screenshot, extract its text and scan QR codes and barcodes"
 license: "BSD-3-Clause"
 
 icons:
-  - oshot/icons/64x64/oshot.png
-
+  - oshot/icons/scalable/oshot.svg
 screenshots:
-  - oshot/screenshot.png
+- https://raw.githubusercontent.com/Toni500github/oshot/main/assets/screenshots/ocr.png
 
 authors:
   - name: "Toni500github"
@@ -24,12 +24,21 @@ desktop:
   Desktop Entry:
     Type: Application
     Name: oshot
-    Exec: oshot %U
+    GenericName: Screenshot Tool
+    Comment: Take a screenshot, extract its text and scan QR codes and barcodes
+    Exec: oshot
     Icon: oshot
-    Categories: Utility
     Terminal: false
-    StartupNotify: true
+    StartupNotify: false
+    Categories: Utility
+    Keywords: screenshot
+    Actions: Tray
+    X-KDE-DBUS-Restricted-Interfaces: org.kde.KWin.ScreenShot2
+  Desktop Action Tray:
+    Name: Start in the System Tray
+    Exec: oshot --tray
   AppImageHub:
+    X-AppImage-UpdateInformation: gh-releases-zsync|Toni500github|oshot|latest|oshot-x86_64-plugins-v*.AppImage.zsync
     X-AppImage-Signature: 'directory ''/home/runner/.gnupg'' created keybox ''/home/runner/.gnupg/pubring.kbx''
       created [don''t know]: invalid packet (ctb=0a) no signature found the signature
       could not be verified. Please remember that the signature file (.sig or .asc)
@@ -37,7 +46,7 @@ desktop:
     X-AppImage-Type: 2
     X-AppImage-Architecture: x86_64
     X-AppImage-Libc: host
-    X-AppImage-Runtime: dynamic
+    X-AppImage-Runtime: static
     X-AppImage-Self-Contained: false
     X-AppImage-Glibc-Required: GLIBC_2.35
     X-AppImage-Payload-License: BSD-3-Clause
