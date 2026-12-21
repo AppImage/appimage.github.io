@@ -2,8 +2,8 @@
 layout: app
 
 permalink: /Sylas/
-description: "Collaborate on files with your team and AI"
-license: "LicenseRef-proprietary"
+description: "The Company OS for humans and AI"
+license: "LicenseRef-proprietaryLicenseRef-proprietary"
 
 icons:
   - Sylas/icons/128x128/sylas.png
@@ -44,11 +44,11 @@ appdata:
   Name:
     C: Sylas
   Summary:
-    C: Collaborate on files with your team and AI
+    C: The Company OS for humans and AI
   Description:
     C: >-
-      <p>Sylas brings a team&apos;s files into a shared workspace. You can ask questions about those files, review edits suggested
-      by AI, and publish changes for your team.</p>
+      <p>Sylas brings your team, company knowledge, and AI together in one workspace built on regular files and open formats
+      you own and control.</p>
   ProjectLicense: LicenseRef-proprietary
   Url:
     homepage: https://getsylas.com
