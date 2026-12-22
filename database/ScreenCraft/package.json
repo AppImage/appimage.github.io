@@ -1,0 +1,19 @@
+{
+  "name": "screencraft",
+  "version": "0.1.0",
+  "description": "100% Free Hybrid Electron + WebCodecs auto-zoom screen recorder and multi-clip studio editor",
+  "author": "ScreenCraft Contributors",
+  "license": "MIT",
+  "main": "dist-electron/main.cjs",
+  "private": true,
+  "dependencies": {
+    "immer": "^10.1.1",
+    "lucide-react": "^0.475.0",
+    "mediabunny": "^1.24.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "uiohook-napi": "^1.5.4",
+    "zundo": "^2.3.0",
+    "zustand": "^5.0.3"
+  }
+}
