@@ -178,6 +178,16 @@ appdata:
       height: 900
       lang: C
   Releases:
+  - version: 1.4.4
+    unix-timestamp: 1797897600
+    description:
+      C: >-
+        <ul>
+          <li>Browser sources: any web page in your own stream, such as alerts, goals or a chat, on the wide picture, the upright
+        one or both, with its sound, or only on your screen</li>
+          <li>TikTok alerts, goals and chat with TikNova: its overlays are listed by themselves when it runs on your computer</li>
+          <li>Alerts, stream scenes, browser sources and Twitch elements can be changed over the game while you are live</li>
+        </ul>
   - version: 1.4.3
     unix-timestamp: 1797897600
     description:

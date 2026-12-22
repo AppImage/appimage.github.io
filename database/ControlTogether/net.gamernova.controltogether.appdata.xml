@@ -128,6 +128,15 @@
 
   <!-- Newest first; the whole story of each is in CHANGELOG.md -->
   <releases>
+    <release version="1.4.4" date="2026-12-22">
+      <description>
+        <ul>
+          <li>Browser sources: any web page in your own stream, such as alerts, goals or a chat, on the wide picture, the upright one or both, with its sound, or only on your screen</li>
+          <li>TikTok alerts, goals and chat with TikNova: its overlays are listed by themselves when it runs on your computer</li>
+          <li>Alerts, stream scenes, browser sources and Twitch elements can be changed over the game while you are live</li>
+        </ul>
+      </description>
+    </release>
     <release version="1.4.3" date="2026-12-22">
       <description>
         <ul>
