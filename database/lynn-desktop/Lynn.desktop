@@ -1,5 +1,6 @@
 [Desktop Entry]
-Categories=
+Categories=Utility;
+Comment=Animated AI desktop companion
 Exec=lynn-desktop
 StartupWMClass=lynn-desktop
 Icon=lynn-desktop

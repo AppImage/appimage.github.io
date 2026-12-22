@@ -2,13 +2,13 @@
 layout: app
 
 permalink: /lynn-desktop/
+description: "Animated AI desktop companion"
 license: "MIT"
 
 icons:
-  - lynn-desktop/icons/64x64/lynn-desktop.png
-
+  - lynn-desktop/icons/128x128/lynn-desktop.png
 screenshots:
-  - lynn-desktop/screenshot.png
+- https://lynn.rejaka.id/media/previews/lynn-tasks.png
 
 authors:
   - name: "REZ3X"
@@ -22,7 +22,8 @@ links:
 
 desktop:
   Desktop Entry:
-    Categories: 
+    Categories: Utility
+    Comment: Animated AI desktop companion
     Exec: lynn-desktop
     StartupWMClass: lynn-desktop
     Icon: lynn-desktop
@@ -41,4 +42,43 @@ desktop:
     X-AppImage-Self-Contained: false
     X-AppImage-Glibc-Required: GLIBC_2.35
     X-AppImage-Payload-License: MIT
+
+appdata:
+  Type: desktop-application
+  ID: app.lynn.desktop
+  Name:
+    C: Lynn
+  Summary:
+    C: Animated AI desktop companion
+  Description:
+    C: >-
+      <p>Lynn is an open-source desktop companion who wanders, reacts, chats, and helps complete tasks across approved applications
+      and browser tabs. She can plan steps, use desktop and browser tools, and report their observed results.</p>
+  
+      <p>Her avatar preview and local chat history are available offline. AI chat and first-time sign-in require an internet
+      connection.</p>
+  DeveloperName:
+    C: REZ3X
+  ProjectLicense: MIT
+  Categories:
+  - Utility
+  Url:
+    homepage: https://lynn.rejaka.id/
+    bugtracker: https://github.com/REZ3X/lynn-desktop/issues
+  Launchable:
+    desktop-id:
+    - Lynn.desktop
+  Screenshots:
+  - default: true
+    caption:
+      C: Lynn’s task interface with a demonstration goal
+    thumbnails: []
+    source-image:
+      url: https://lynn.rejaka.id/media/previews/lynn-tasks.png
+      lang: C
+  Releases:
+  - version: 0.2.0
+    unix-timestamp: 1797897600
+  ContentRating:
+    oars-1.1: {}
 ---

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>app.lynn.desktop</id>
+  <name>Lynn</name>
+  <summary>Animated AI desktop companion</summary>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>MIT</project_license>
+  <developer_name>REZ3X</developer_name>
+  <description>
+    <p>Lynn is an open-source desktop companion who wanders, reacts, chats, and helps complete tasks across approved applications and browser tabs. She can plan steps, use desktop and browser tools, and report their observed results.</p>
+    <p>Her avatar preview and local chat history are available offline. AI chat and first-time sign-in require an internet connection.</p>
+  </description>
+  <launchable type="desktop-id">Lynn.desktop</launchable>
+  <url type="homepage">https://lynn.rejaka.id/</url>
+  <url type="bugtracker">https://github.com/REZ3X/lynn-desktop/issues</url>
+  <categories><category>Utility</category></categories>
+  <screenshots>
+    <screenshot type="default">
+      <image>https://lynn.rejaka.id/media/previews/lynn-tasks.png</image>
+      <caption>Lynn’s task interface with a demonstration goal</caption>
+    </screenshot>
+  </screenshots>
+  <releases><release version="0.2.0" date="2026-12-22"/></releases>
+  <content_rating type="oars-1.1"/>
+</component>
