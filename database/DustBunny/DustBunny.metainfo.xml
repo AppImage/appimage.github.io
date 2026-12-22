@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>DustBunny.desktop</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>MIT</project_license>
+  <name>DustBunny</name>
+  <summary>Explore storage, search files, manage apps, and optimize your system</summary>
+  <developer id="io.github.waelabdrabbo">
+    <name>Wael Abdrabbo</name>
+  </developer>
+  <description>
+    <p>DustBunny is a local-first toolkit for your disk and system. Explore storage, find files, track changes over time, manage applications and developer runtimes, and tune the system from one app.</p>
+    <ul>
+      <li>Live sunburst, treemap, table and column views</li>
+      <li>Search across the whole computer from a local index</li>
+      <li>Scan history with comparison and coverage reporting</li>
+      <li>Read-only scans of SSH servers and cloud drives</li>
+      <li>Application, AI model, container and package cache management</li>
+      <li>System tweaks that can be reviewed and restored</li>
+      <li>Reviewed cleanup that moves items to the Trash by default</li>
+      <li>No telemetry or analytics</li>
+    </ul>
+  </description>
+  <launchable type="desktop-id">DustBunny.desktop</launchable>
+  <icon type="stock">dustbunny</icon>
+  <screenshots>
+    <screenshot type="default">
+      <caption>See what fills a folder in the sunburst view</caption>
+      <image type="source" width="1600" height="1000">https://raw.githubusercontent.com/waelabdrabbo/DustBunny/v0.1.2/docs/screenshots/scan-sunburst.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>Sort and filter folders in the table view</caption>
+      <image type="source" width="1600" height="1000">https://raw.githubusercontent.com/waelabdrabbo/DustBunny/v0.1.2/docs/screenshots/scan-table.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>Compare two scans to see what changed</caption>
+      <image type="source" width="1600" height="1000">https://raw.githubusercontent.com/waelabdrabbo/DustBunny/v0.1.2/docs/screenshots/compare.png</image>
+    </screenshot>
+  </screenshots>
+  <url type="homepage">https://github.com/waelabdrabbo/DustBunny</url>
+  <url type="bugtracker">https://github.com/waelabdrabbo/DustBunny/issues</url>
+  <provides>
+    <binary>dustbunny</binary>
+  </provides>
+  <categories>
+    <category>Utility</category>
+  </categories>
+  <content_rating type="oars-1.1"/>
+  <releases>
+    <release version="0.1.2" date="2026-12-21">
+      <url type="details">https://github.com/waelabdrabbo/DustBunny/releases/tag/v0.1.2</url>
+      <description>
+        <p>The full release notes are on the DustBunny releases page.</p>
+      </description>
+    </release>
+  </releases>
+</component>
