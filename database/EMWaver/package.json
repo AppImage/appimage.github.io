@@ -1,0 +1,17 @@
+{
+  "name": "emwaver-desktop",
+  "productName": "EMWaver",
+  "version": "0.1.1",
+  "description": "Standalone desktop workbench for EMWaver with built-in Web Serial, WebUSB, and Web MIDI hardware access.",
+  "main": "main.js",
+  "license": "MIT",
+  "author": {
+    "name": "EMWaver",
+    "email": "support@emwaver.ai"
+  },
+  "homepage": "https://emwaver.ai",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/luispl77/emwaver.git"
+  }
+}
