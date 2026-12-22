@@ -1,0 +1,13 @@
+{
+  "name": "@bootible/app",
+  "version": "2.0.0-alpha.14",
+  "license": "MIT",
+  "author": "Gavin McFall",
+  "private": true,
+  "type": "module",
+  "description": "The bootible desktop app (Electron) — the player surface for setting up a handheld.",
+  "main": "out/main/index.js",
+  "dependencies": {
+    "qrcode": "^1.5.4"
+  }
+}
