@@ -178,6 +178,16 @@ appdata:
       height: 900
       lang: C
   Releases:
+  - version: 1.4.5
+    unix-timestamp: 1797897600
+    description:
+      C: >-
+        <ul>
+          <li>One chat for Twitch and, with TikNova, TikTok: messages, gifts and follows, each with the sign of its platform,
+        in a window of its own and on the stream</li>
+          <li>Show a viewer&apos;s message big on the stream, hide one, or send them the viewer queue&apos;s link</li>
+          <li>Messages read out loud in the computer&apos;s own voice, for you and, if you like, for your viewers</li>
+        </ul>
   - version: 1.4.4
     unix-timestamp: 1797897600
     description:

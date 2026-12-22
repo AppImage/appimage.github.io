@@ -128,6 +128,15 @@
 
   <!-- Newest first; the whole story of each is in CHANGELOG.md -->
   <releases>
+    <release version="1.4.5" date="2026-12-22">
+      <description>
+        <ul>
+          <li>One chat for Twitch and, with TikNova, TikTok: messages, gifts and follows, each with the sign of its platform, in a window of its own and on the stream</li>
+          <li>Show a viewer's message big on the stream, hide one, or send them the viewer queue's link</li>
+          <li>Messages read out loud in the computer's own voice, for you and, if you like, for your viewers</li>
+        </ul>
+      </description>
+    </release>
     <release version="1.4.4" date="2026-12-22">
       <description>
         <ul>
