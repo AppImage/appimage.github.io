@@ -1,0 +1,18 @@
+{
+  "name": "shelfish",
+  "productName": "Shelfish",
+  "version": "3.3.0",
+  "description": "Shelfish: save the things worth your free time, then do them one at a time.",
+  "main": "src/main.js",
+  "author": "Yuvraj Malethia",
+  "private": true,
+  "homepage": "https://github.com/yuvraj-malethia/Shelfish",
+  "bugs": {
+    "url": "https://github.com/yuvraj-malethia/Shelfish/issues/new?template=problem.yml"
+  },
+  "license": "GPL-3.0-or-later",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yuvraj-malethia/Shelfish.git"
+  }
+}
