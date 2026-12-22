@@ -1,0 +1,23 @@
+{
+  "private": true,
+  "name": "streamcloud-desktop-v3",
+  "description": "StreamCloud is an unofficial Xbox Remote Play and Cloud Gaming client",
+  "version": "3.0.0-alpha.13",
+  "author": "RepGraphics <69086745+RepGraphics@users.noreply.github.com>",
+  "type": "module",
+  "main": "app/main.js",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/RepGraphics/streamcloud.git"
+  },
+  "dependencies": {
+    "@tanstack/react-query": "^5.100.11",
+    "@trpc/client": "^11.17.0",
+    "@trpc/server": "^11.17.0",
+    "@trpc/tanstack-react-query": "^11.18.0",
+    "electron-serve": "^3.0.0",
+    "electron-store": "^12.0.0",
+    "lucide-react": "^1.71.0",
+    "react-qr-code": "^2.2.0"
+  }
+}
