@@ -1,0 +1,27 @@
+{
+  "name": "tadomngr",
+  "version": "1.5.0",
+  "private": true,
+  "description": "Independent Electron client for the classic tado° and tado° X protocol",
+  "license": "GPL-3.0-or-later",
+  "author": "hansipie",
+  "homepage": "https://github.com/hansipie/TadoMngr",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/hansipie/TadoMngr.git"
+  },
+  "type": "module",
+  "main": "electron/entry.mjs",
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "hap-controller": "0.10.2"
+  },
+  "overrides": {
+    "tar": "8.1.7",
+    "node-gyp": {
+      "tar": "7.5.24"
+    }
+  }
+}
