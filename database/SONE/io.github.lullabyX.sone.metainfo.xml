@@ -1,0 +1,703 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>io.github.lullabyX.sone</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-3.0-only</project_license>
+  <name>SONE</name>
+  <summary>Native TIDAL client for Linux — modern UI, bit-perfect lossless FLAC and Hi-Res audio</summary>
+
+  <developer id="io.github.lullabyx">
+    <name>Hassan Rabbi</name>
+  </developer>
+
+  <description>
+    <p>SONE is a native, lightweight desktop client for TIDAL on Linux that pairs a
+       modern, polished interface with bit-perfect, lossless Hi-Res audio — no
+       compromise on either. Built with Tauri and Rust, it's small and fully native.
+       The interface is customizable to the core: a full-screen player with
+       karaoke-style synced lyrics, a floating miniplayer, and a theming engine that
+       derives a complete light or dark palette from any two colors.</p>
+    <p>It streams your library in lossless FLAC and Hi-Res quality up to
+       24-bit/192kHz, with gapless, silence-free playback. For bit-perfect output,
+       exclusive ALSA mode bypasses PulseAudio and PipeWire entirely, sending the
+       unaltered signal straight to your DAC — or use normal mode for casual
+       listening through your system's default output.</p>
+    <p>Audio</p>
+    <ul>
+      <li>Lossless FLAC and Hi-Res streaming up to 24-bit/192kHz</li>
+      <li>Exclusive ALSA output — bypasses PulseAudio and PipeWire, sending bit-perfect audio straight to your DAC</li>
+      <li>Bit-perfect mode with bit-depth promotion to your DAC's native depth</li>
+      <li>Automatic DAC format and sample-rate detection, with graceful fallback on mismatches</li>
+      <li>Channel negotiation and a stereo mix matrix for fixed-channel DACs</li>
+      <li>Hot-swap DACs — the ALSA output re-initialises on device change, no restart needed</li>
+      <li>Signal Path Transparency — inspect the live pipeline and confirm a pristine, bit-clean path to your DAC</li>
+      <li>Gapless, silence-free playback</li>
+      <li>Volume normalization (ReplayGain) with automatic album/track switching</li>
+    </ul>
+    <p>Video</p>
+    <ul>
+      <li>Music video playback in a dedicated player — full-screen or minimized to the player bar, with HLS streaming that starts at your selected quality and adapts to your bandwidth (video audio is streamed, not the bit-perfect path)</li>
+      <li>Videos and tracks share one queue, with shuffle, repeat, autoplay, and history across both</li>
+      <li>Favorite videos, browse them in Loved Tracks/Videos tabs, add them to playlists, and find them in Explore and search</li>
+    </ul>
+    <p>Interface and customization</p>
+    <ul>
+      <li>Modern, fully customizable light and dark themes</li>
+      <li>15 theme presets and a full color picker that derives a complete palette from any two colors</li>
+      <li>Full-screen player with album art, a blurred backdrop, and auto-hiding controls</li>
+      <li>Karaoke-style synced lyrics — click a line to seek</li>
+      <li>Floating, resizable miniplayer</li>
+      <li>Tabbed home page that remembers your last view</li>
+      <li>Optional custom title bar — toggle native window decorations</li>
+      <li>Customizable in-app keyboard shortcuts</li>
+    </ul>
+    <p>Library and playback</p>
+    <ul>
+      <li>Browse your library, playlists, albums, artists, and mixes</li>
+      <li>Personalized home feed and full catalog search</li>
+      <li>Playlist management — folders, create, rename, edit, reorder, and public/private toggle</li>
+      <li>Sort tracks and favorites by date added, name, or artist</li>
+      <li>Queue with append and persistence across restarts</li>
+      <li>Track and mix radio</li>
+      <li>Explicit and AI-content filters</li>
+    </ul>
+    <p>Integrations and system</p>
+    <ul>
+      <li>Scrobble to Last.fm, Libre.fm, and ListenBrainz with ISRC and MusicBrainz metadata</li>
+      <li>Discord Rich Presence with album art and a customizable status</li>
+      <li>MPRIS media controls with media-key, position, shuffle, repeat, and seek support</li>
+      <li>System tray with single-instance focus</li>
+      <li>Open and share tidal:// deep links for tracks, albums, playlists, artists, and mixes</li>
+      <li>Keep Awake — prevents the screen from sleeping during playback on X11, Wayland, and D-Bus</li>
+      <li>MCP server — external AI agents like Claude Code can search your library and control playback (off by default)</li>
+      <li>OBS stream overlay — a built-in browser source shows the current track, album art, and a live progress bar in OBS and other streaming software, styled with your theme (off by default)</li>
+      <li>Play reporting — finished plays are reported to TIDAL so Recently Played stays in sync (on by default)</li>
+      <li>Proxy support — HTTP, HTTPS, and SOCKS5</li>
+      <li>Sign in securely with PKCE inside the app</li>
+    </ul>
+    <p>Unofficial client — requires an active TIDAL subscription. SONE is a
+       streaming client only and does not support offline downloads.</p>
+  </description>
+
+  <categories>
+    <category>AudioVideo</category>
+    <category>Audio</category>
+    <category>Music</category>
+    <category>Player</category>
+  </categories>
+
+  <keywords>
+    <keyword>tidal</keyword>
+    <keyword>music</keyword>
+    <keyword>streaming</keyword>
+    <keyword>player</keyword>
+    <keyword>hifi</keyword>
+    <keyword>hi-fi</keyword>
+    <keyword>audiophile</keyword>
+    <keyword>dac</keyword>
+    <keyword>usb dac</keyword>
+    <keyword>alsa</keyword>
+    <keyword>pulseaudio</keyword>
+    <keyword>pipewire</keyword>
+    <keyword>replaygain</keyword>
+    <keyword>gapless</keyword>
+    <keyword>hi-res audio</keyword>
+    <keyword>scrobble</keyword>
+    <keyword>last.fm</keyword>
+    <keyword>listenbrainz</keyword>
+    <keyword>mpris</keyword>
+    <keyword>discord</keyword>
+    <keyword>miniplayer</keyword>
+    <keyword>lyrics</keyword>
+    <keyword>themes</keyword>
+    <keyword>dark mode</keyword>
+    <keyword>proxy</keyword>
+    <keyword>mcp</keyword>
+    <keyword>music video</keyword>
+    <keyword>music videos</keyword>
+    <keyword>video</keyword>
+    <keyword>htpc</keyword>
+  </keywords>
+
+  <launchable type="desktop-id">io.github.lullabyX.sone.desktop</launchable>
+
+  <url type="homepage">https://github.com/lullabyX/sone</url>
+  <url type="bugtracker">https://github.com/lullabyX/sone/issues</url>
+  <url type="vcs-browser">https://github.com/lullabyX/sone</url>
+  <url type="contribute">https://github.com/lullabyX/sone</url>
+  <url type="donation">https://patreon.com/lullabyX</url>
+
+  <branding>
+    <color type="primary" scheme_preference="light">#FDF2F8</color>
+    <color type="primary" scheme_preference="dark">#31274F</color>
+  </branding>
+
+  <screenshots>
+    <screenshot type="default">
+      <image>https://raw.githubusercontent.com/lullabyX/sone/master/data/sone_drawer_metainfo.png</image>
+      <caption>Now playing drawer with play queue</caption>
+    </screenshot>
+    <screenshot>
+      <image>https://raw.githubusercontent.com/lullabyX/sone/master/data/sone_fullscreen_metainfo.png</image>
+      <caption>Full-screen maximized player with auto-hiding controls and karaoke-style lyrics</caption>
+    </screenshot>
+    <screenshot>
+      <image>https://raw.githubusercontent.com/lullabyX/sone/master/data/sone_homepage_metainfo.png</image>
+      <caption>Home page with TIDAL streaming library</caption>
+    </screenshot>
+    <screenshot>
+      <image>https://raw.githubusercontent.com/lullabyX/sone/master/data/sone_search_metainfo.png</image>
+      <caption>Search and explore</caption>
+    </screenshot>
+    <screenshot>
+      <image>https://raw.githubusercontent.com/lullabyX/sone/master/data/sone_theme_metainfo.png</image>
+      <caption>Custom theme with full color customization</caption>
+    </screenshot>
+    <screenshot>
+      <video container="webm" codec="av1" width="1920" height="1080">https://raw.githubusercontent.com/lullabyX/sone/master/data/sone_demo_metainfo.webm</video>
+      <caption>SONE in action</caption>
+    </screenshot>
+  </screenshots>
+
+  <content_rating type="oars-1.1" />
+
+  <releases>
+    <release version="0.24.0" date="2026-12-20">
+      <description>
+        <p>TV Mode</p>
+        <ul>
+          <li>TV mode is a fullscreen, couch-friendly interface (10-foot UI) for TVs, media PCs and large monitors, driven by remote, gamepad or keyboard</li>
+          <li>In TV mode, browse Home, Search, Explore, My Collection and Now Playing with arrow keys, Enter and Back</li>
+          <li>Start TV mode from the user menu, Settings → General or the --tv launch option; sign in on-screen or by phone QR code</li>
+        </ul>
+        <p>Save for Later</p>
+        <ul>
+          <li>Save albums, tracks, artists, playlists, mixes and videos for later, synced with your TIDAL account across devices</li>
+          <li>A new Save for Later page in the sidebar lists saved items, with type filters</li>
+        </ul>
+        <p>Multi-Select Tracks</p>
+        <ul>
+          <li>Multi-select tracks in any track list: Ctrl-click, Shift-click, Ctrl+A or Select in the track menu</li>
+          <li>Batch actions on selected tracks: play next, add to queue, add to playlist, favorite or unfavorite, remove from playlist (with undo)</li>
+        </ul>
+        <p>UX &amp; Playback</p>
+        <ul>
+          <li>Private session (Settings → Scrobbling) pauses scrobbling to Last.fm, ListenBrainz and Libre.fm and TIDAL play reporting until SONE closes</li>
+          <li>SONE uses less CPU when idle and scrolling Home, playlists, albums and artist pages; the closed Now Playing drawer stops its animated cover and synced lyrics</li>
+          <li>The Rendering setting (Settings → General) switches between GPU and CPU rendering, with a trial before it sticks</li>
+          <li>Music playback prevents sleep and suspend; the screen stays on only in fullscreen or during video</li>
+          <li>Without an active subscription, tracks play as 30-second previews, now labelled and not reported as plays</li>
+          <li>Interrupted streams stop with a message; Play resumes where they stopped</li>
+          <li>Daily mixes like My Daily Discovery refresh in the background instead of showing yesterday's tracks</li>
+          <li>Exclusive mode releases the USB DAC when turned off and returns it to PipeWire on quit</li>
+          <li>Home's Rewind, Transfer your music and Choose your favorites shortcuts open in the browser</li>
+          <li>A third column-header click restores a playlist's own order</li>
+          <li>UI polish: context menu items fit on one line, card covers zoom from the center, dialogs share one border style, and a darker Midnight Cyan is the default theme</li>
+        </ul>
+        <p>Fixes</p>
+        <ul>
+          <li>Remove from playlist deletes the right track in sorted or filtered playlists and playlists with duplicates</li>
+          <li>Loved Tracks: no freeze when filtering, no tracks queued twice</li>
+          <li>Failed settings reads no longer sign you out or reset preferences</li>
+          <li>Exclusive mode: seeking and pausing near a track's end work again</li>
+          <li>Animated album covers loop without pauses or gradual slowdown</li>
+          <li>GPU rendering no longer shows a blank window on NVIDIA</li>
+          <li>Text fields keep their editing keys like Ctrl+Arrow instead of triggering shortcuts</li>
+          <li>Correct TV mode gamepad button layout on newer WebKitGTK versions</li>
+          <li>Escape or the title bar exits a stuck fullscreen window</li>
+        </ul>
+      </description>
+    </release>
+    <release version="0.23.0" date="2026-11-01">
+      <description>
+        <p>AI Content</p>
+        <ul>
+          <li>Tracks and albums labelled as AI-generated now carry an AI badge across Home, the Feed, search, the sidebar, and the players</li>
+          <li>A new Allow AI content setting under Playback lets you block them — blocked tracks are greyed out and never play, from any list, the queue, gapless playback, or a restored session</li>
+          <li>Turning off explicit or AI content while something is playing now asks first, since it stops playback and clears the queue</li>
+        </ul>
+        <p>Playback</p>
+        <ul>
+          <li>Play and Shuffle start right away, even on long playlists, while the rest loads into the queue in the background</li>
+          <li>Artist Play and Shuffle queue all top tracks, not just the few shown on the page</li>
+          <li>Clicking a track or playing an artist keeps the tracks you added with Play next and Add to queue</li>
+          <li>An unavailable track is skipped within its own album or playlist, and a rate-limited track is retried as the one you clicked</li>
+          <li>Streaming no longer stalls on some connections</li>
+        </ul>
+        <p>Lyrics, Cards &amp; Shortcuts</p>
+        <ul>
+          <li>Click any lyric line in the now-playing drawer to jump to that moment</li>
+          <li>Album cards show the release year, and artist pages show the release type too</li>
+          <li>Explicit badges now appear on Home rows and on artist and album page cards</li>
+          <li>New Close window (Ctrl+W) and Quit SONE (Ctrl+Q) shortcuts — your custom bindings pick them up automatically</li>
+        </ul>
+        <p>Signal Path</p>
+        <ul>
+          <li>Follows your audio through virtual sinks to the real output device, and reads its live hardware settings</li>
+          <li>Shows where resampling happens and the rate each stage really runs at — and no longer claims what it cannot verify</li>
+        </ul>
+        <p>Fixes</p>
+        <ul>
+          <li>Pausing in exclusive mode no longer freezes the app, and stopping or switching tracks no longer hangs the audio</li>
+          <li>Home shows magazine cards and uploader avatars, lays shelves out in an even grid, and reports a failed load instead of showing an empty page</li>
+          <li>Adding duplicates to a playlist still skips them, but now tells you and offers to add them anyway</li>
+          <li>Discord Rich Presence shows the SONE logo, and Snap users get a setup notice instead of a silent failure</li>
+          <li>The sign-in window no longer triggers a camera prompt under Flatpak</li>
+          <li>Password-protected proxies now work in the main window, the sign-in window, and the miniplayer</li>
+          <li>Space toggles playback right after launch, and double-clicking the title bar keeps the window maximized</li>
+          <li>Stacked menus are easier to tell apart, and picking a theme preset no longer gets reverted</li>
+        </ul>
+      </description>
+    </release>
+    <release version="0.22.1" date="2026-09-16">
+      <description>
+        <p>Activity Feed</p>
+        <ul>
+          <li>See what the people you follow are listening to and sharing, on a new Feed page grouped by month</li>
+          <li>Play or open anything straight from a feed row, or right-click it for the full context menu</li>
+          <li>An unread badge tells you when there is new activity, and clears when you open the page</li>
+        </ul>
+        <p>Stream Overlay for OBS</p>
+        <ul>
+          <li>Show what you are playing on stream — a built-in browser source for OBS and other streaming software</li>
+          <li>The overlay shows album art, title, artist, a quality badge, and a live progress bar in your current theme</li>
+          <li>Choose your own port, see status and errors right in settings, and the overlay reconnects and resyncs on its own</li>
+        </ul>
+        <p>Listening History</p>
+        <ul>
+          <li>Finished plays are now reported to TIDAL so Recently Played stays in sync — turn it off any time in settings</li>
+          <li>Single tracks, favorites, radio, and artist tracks now all show up properly in Recently Played</li>
+        </ul>
+        <p>Keyboard Shortcuts &amp; Navigation</p>
+        <ul>
+          <li>Shortcuts follow a familiar standard keymap, now with shuffle and repeat bindings — your custom keys carry over</li>
+          <li>Escape closes one thing at a time — the menu, then the dialog, then the drawer</li>
+          <li>Go back and you land exactly where you left off, even in long lists that are still loading</li>
+          <li>Arrow keys scroll the main view, and your shortcuts keep working even while a text field is focused</li>
+        </ul>
+        <p>Themes &amp; Dark Mode</p>
+        <ul>
+          <li>Your theme is now a plain file you can edit by hand — save it and SONE updates instantly, no restart</li>
+          <li>Light and dark themes are ready before the window appears, so there is no flash of the wrong colors at launch</li>
+        </ul>
+        <p>HTTP &amp; SOCKS5 Proxy Fixes</p>
+        <ul>
+          <li>Audio now plays through proxies that require a username and password, not just browsing and artwork</li>
+          <li>SOCKS5 now resolves addresses through the proxy instead of leaking them to your local DNS</li>
+          <li>If the proxy cannot be reached, SONE stops instead of sending your traffic around it — and tells you why</li>
+          <li>A blocked or silently failing proxy is now reported, with a way out before you even sign in</li>
+          <li>Switching proxies mid-song no longer restarts the track — playback picks up at the same spot</li>
+          <li>Settings are checked as you type, a bad proxy can always be undone, and turning proxying off restores your system settings</li>
+        </ul>
+        <p>Fixes</p>
+        <ul>
+          <li>Unplayable tracks are skipped instead of stalling your queue</li>
+          <li>When the service is busy, playback pauses for a moment instead of dropping the track you picked</li>
+          <li>Long track and playlist lists scroll smoothly again, and keep loading more as you reach the bottom</li>
+          <li>Window edges no longer swallow the scrollbar or the window buttons, and the title bar drags properly again</li>
+          <li>Your zoom level is set before the window appears, and icons stay crisp at every zoom level</li>
+          <li>Artists without a photo fall back to album artwork everywhere, and search suggestions show the full track title</li>
+          <li>Discord Rich Presence connects reliably, retries on its own, and no longer floods the log with errors</li>
+          <li>You stay signed in more reliably, and the MCP server releases its port cleanly when restarted</li>
+          <li>Play a music video full-screen straight from the now-playing drawer</li>
+        </ul>
+      </description>
+    </release>
+    <release version="0.21.0" date="2026-07-14">
+      <description>
+        <p>Music Videos</p>
+        <ul>
+          <li>Watch music videos in a dedicated video player — go full-screen or minimize it to the player bar and keep browsing</li>
+          <li>HLS streaming that starts at your selected quality and adapts down smoothly when your bandwidth drops</li>
+          <li>Videos and tracks share one queue — previous, next, shuffle, repeat, autoplay, and history all work across both</li>
+        </ul>
+        <p>Video Player</p>
+        <ul>
+          <li>Full transport, favorite, quality, volume, full-screen, and minimize controls</li>
+          <li>The playing video is restored when you relaunch SONE</li>
+          <li>Control video from the tray, MPRIS media keys, the miniplayer, and in-app keyboard shortcuts, just like audio</li>
+        </ul>
+        <p>Favorites</p>
+        <ul>
+          <li>Favorite videos, kept separate from your loved tracks and reflected everywhere you see them</li>
+          <li>Loved page now has Tracks and Videos tabs — a paginated, searchable video grid with tab-aware Play and Shuffle, and starting one queues the rest</li>
+        </ul>
+        <p>Playlists</p>
+        <ul>
+          <li>Add videos to your playlists; mixed playlists show an accurate "N Videos · M Tracks" count</li>
+        </ul>
+        <p>Explore &amp; Search</p>
+        <ul>
+          <li>New video sections while you explore — Featured playlist promos and wide 16:9 video cards</li>
+          <li>Videos in search — a Videos section in All Results, a dedicated Videos tab, and video rows in Top Hits</li>
+        </ul>
+      </description>
+    </release>
+    <release version="0.20.0" date="2026-06-21">
+      <description>
+        <p>Profiles</p>
+        <ul>
+          <li>View and edit your profile — bio, social links, and a croppable avatar; your public playlists appear as a scrolling row</li>
+        </ul>
+        <p>Settings</p>
+        <ul>
+          <li>Redesigned as a single centered window with a grouped sidebar for playback, themes, network, MCP, Discord, scrobbling, and more</li>
+        </ul>
+        <p>Themes</p>
+        <ul>
+          <li>Three new presets — Noir, Meadow, and Blossom — plus a custom color picker with a live in-app preview</li>
+        </ul>
+        <p>Streaming Quality</p>
+        <ul>
+          <li>Set a maximum streaming quality ceiling in playback settings</li>
+        </ul>
+        <p>Design</p>
+        <ul>
+          <li>Animated album covers in the drawer, fullscreen, and album page</li>
+          <li>Full-width cover-art banners and redesigned album, playlist, artist, and mix headers</li>
+          <li>Animated Living Heart banner on the Loved Tracks header</li>
+        </ul>
+        <p>Fixes</p>
+        <ul>
+          <li>Logging out fully tears down your session and clears cross-account state; re-login restores Discord and MCP</li>
+          <li>Playing a recommended track from a playlist now queues the visible recommended tracks, not the playlist</li>
+          <li>Detail-page shuffle button no longer toggles global shuffle</li>
+          <li>Repeat-all preserves play history on source-backed playlists</li>
+          <li>Playback position stays correct on pause/resume and miniplayer sync</li>
+        </ul>
+      </description>
+    </release>
+    <release version="0.19.0" date="2026-06-06">
+      <description>
+        <p>Gapless Playback</p>
+        <ul>
+          <li>Seamless, silence-free transitions between tracks in normal output mode; on by default</li>
+        </ul>
+        <p>Home</p>
+        <ul>
+          <li>Home page is now organized into tabs, with magazine-style cards and quick deep-link shortcuts</li>
+          <li>Remembers your last-used tab, with skeleton placeholders and a fade-in while loading</li>
+        </ul>
+        <p>Now Playing</p>
+        <ul>
+          <li>Album cover gently tilts toward your cursor with a true-perspective 3D effect</li>
+          <li>Tap the time display to switch between total duration and time remaining</li>
+          <li>Adjust volume by scrolling the mouse wheel over the volume control</li>
+        </ul>
+        <p>Keep Awake</p>
+        <ul>
+          <li>Your screen no longer sleeps or blanks while music is playing, across X11, Wayland, and D-Bus/portal desktops</li>
+        </ul>
+        <p>Scrobbling</p>
+        <ul>
+          <li>Sends the primary artist, plus MusicBrainz artist IDs when available, to Last.fm, Libre.fm, and ListenBrainz for more accurate matching</li>
+        </ul>
+        <p>Updates</p>
+        <ul>
+          <li>A gentle toast lets you know when a new version of SONE is available</li>
+        </ul>
+        <p>Logging</p>
+        <ul>
+          <li>Disk logs now capture more detail by default and keep more history (~50MB), making bug reports and troubleshooting easier</li>
+        </ul>
+        <p>Fixes</p>
+        <ul>
+          <li>Support for DACs with a fixed channel count, via automatic channel negotiation and a stereo mix matrix</li>
+          <li>Exclusive and bit-perfect output now correctly resolve ALSA plugin devices (front:, hdmi:) to the right sound card</li>
+          <li>Signal Path now classifies bit-depth widening as lossless instead of lossy</li>
+          <li>Player overlays close properly on navigation and browser back/forward</li>
+          <li>Miniplayer: clicking the album art focuses the main window, and clicking the track title opens the album</li>
+          <li>"Go to track radio" works even when a track has no associated mix</li>
+          <li>Smoother loading on long "View all" lists with incremental pagination</li>
+        </ul>
+        <p>Install &amp; Packaging</p>
+        <ul>
+          <li>Official apt/dnf/zypper repositories via Cloudsmith so SONE stays up to date with your system updates</li>
+          <li>Nix flake for `nix run` and `nix profile install`, plus a ready-to-use development shell</li>
+        </ul>
+      </description>
+    </release>
+    <release version="0.18.1" date="2026-05-21">
+      <description>
+        <p>MCP Server</p>
+        <ul>
+          <li>Embedded Model Context Protocol server on port 5577 so external agents like Claude Code can drive your library and playback</li>
+          <li>Tools for search, favorites, playlists (full CRUD), now-playing, queue, lyrics, track radio, artist top tracks, and album tracks</li>
+          <li>Playback control: play, pause, next, seek, volume, shuffle, and queue</li>
+          <li>Settings tab with live enable toggle and token regeneration; off by default; stateless transport survives restarts</li>
+        </ul>
+        <p>Signal Path Transparency</p>
+        <ul>
+          <li>New panel that shows exactly what your audio is going through, end to end — open it by clicking the format/quality badge next to the now-playing track</li>
+          <li>Probes the live GStreamer pipeline including autoaudiosink children</li>
+          <li>Maps `pactl` sink to ALSA card and surfaces OS mixer as a cable alteration</li>
+          <li>PRISTINE verdict based on audio-bit integrity, not just bit-perfect mode</li>
+          <li>Expand-to-flow-diagram view with friendly DAC names</li>
+          <li>Reads only from local sources (GStreamer pad caps, pactl info, /proc/asound hw_params); nothing is sent off-device</li>
+        </ul>
+        <p>Tooltips</p>
+        <ul>
+          <li>Native browser tooltips replaced with a themed TooltipLayer that matches the rest of the UI</li>
+        </ul>
+        <p>Fixes</p>
+        <ul>
+          <li>Bit-perfect mode now forces unity volume and disables normalization, with a smooth ramp back to normal on disable</li>
+          <li>Truthful bit-depth promotion toast</li>
+          <li>Skip metadata-unavailable tracks instead of stalling source playback</li>
+          <li>Custom title bar restored on login and auth-check screens</li>
+        </ul>
+        <p>Build &amp; Packaging</p>
+        <ul>
+          <li>Migrated package manager from `npm` to `pnpm` in light of recent supply-chain incidents in the `npm` ecosystem (Node 22+ required)</li>
+          <li>Tauri JS and Rust pinned to 2.11.x</li>
+          <li>Arch PKGBUILD: libpulse and pulseaudio-utils added for pactl</li>
+        </ul>
+      </description>
+    </release>
+    <release version="0.17.0" date="2026-05-17">
+      <description>
+        <p>Logging</p>
+        <ul>
+          <li>Optional disk logging to ~/.config/sone/logs/ with daily rotation, toggled from Settings → Utilities</li>
+          <li>Defaults to on; pre-Tauri probe ensures early-startup logs are captured</li>
+        </ul>
+        <p>Performance</p>
+        <ul>
+          <li>Virtualized the loved tracks list and main playlist track list for smooth scrolling on large libraries</li>
+        </ul>
+        <p>Loved Tracks</p>
+        <ul>
+          <li>Play and Shuffle buttons added to the loved tracks page</li>
+        </ul>
+        <p>Settings</p>
+        <ul>
+          <li>Redesigned with a vertical tab rail, one section per tab</li>
+          <li>Taller modal and tab state resets on reopen</li>
+        </ul>
+        <p>MPRIS</p>
+        <ul>
+          <li>Publishes live playback position so external media widgets show progress</li>
+        </ul>
+        <p>Fixes</p>
+        <ul>
+          <li>Reduced WebKitGTK font blur on scroll/resize via text-rendering: geometricPrecision</li>
+          <li>Active search tab is preserved across back/forward navigation</li>
+          <li>Mini search stays open during context menu interactions and when starting playback</li>
+        </ul>
+      </description>
+    </release>
+    <release version="0.16.0" date="2026-05-16">
+      <description>
+        <p>Keyboard Shortcuts</p>
+        <ul>
+          <li>Customize in-app keyboard shortcuts from a new settings page</li>
+        </ul>
+        <p>MPRIS</p>
+        <ul>
+          <li>Full coverage of Root and Player interfaces for desktop integration</li>
+        </ul>
+        <p>About</p>
+        <ul>
+          <li>New About modal with version and project info, accessible from the user menu</li>
+        </ul>
+        <p>Playback</p>
+        <ul>
+          <li>Unavailable tracks are automatically skipped and shown greyed out in track lists</li>
+          <li>Guard against rapid re-entry when starting a track</li>
+        </ul>
+        <p>Fixes</p>
+        <ul>
+          <li>Context menu positioning corrected at non-default zoom levels</li>
+          <li>Home page refreshes when the window regains focus after 5 minutes</li>
+          <li>Search track row navigates to the album; tap the cover to play</li>
+          <li>Visible text selection highlight across themes</li>
+          <li>WebKit permission prompts denied in the PKCE login window</li>
+          <li>Tightened miniplayer shadow margin for a uniform appearance</li>
+          <li>"My Tracks" tile in Recently played routes to Loved Tracks instead of failing playback</li>
+        </ul>
+      </description>
+    </release>
+    <release version="0.15.0" date="2026-05-10">
+      <description>
+        <p>Sign-In</p>
+        <ul>
+          <li>New PKCE login flow with an embedded webview — sign in directly inside SONE</li>
+        </ul>
+        <p>Audio</p>
+        <ul>
+          <li>Logarithmic volume control with a cubic taper for smoother, more natural changes across the slider's range</li>
+          <li>Keyboard volume shortcuts now respect bit-perfect mode</li>
+          <li>Persisted volume is read on launch so the backend syncs to the correct level</li>
+        </ul>
+        <p>Discord Rich Presence</p>
+        <ul>
+          <li>Customizable status text — set your own line shown on Discord</li>
+        </ul>
+        <p>Title Bar</p>
+        <ul>
+          <li>Custom title bar with a setting to hide native window decorations</li>
+        </ul>
+        <p>Fixes</p>
+        <ul>
+          <li>404 page and global error boundary handle missing routes and unexpected errors gracefully</li>
+          <li>Disabled WebKitGTK DMA-BUF renderer on NVIDIA under Wayland to fix rendering glitches</li>
+          <li>Clamped volume slider input to prevent out-of-range values</li>
+        </ul>
+      </description>
+    </release>
+    <release version="0.14.1" date="2026-03-21">
+      <description>
+        <p>Track Sorting</p>
+        <ul>
+          <li>Sort tracks in playlists and favorites by date added, name, or artist</li>
+          <li>Sortable column headers with loading skeleton</li>
+          <li>Sort preferences persist per playlist</li>
+        </ul>
+        <p>Queue</p>
+        <ul>
+          <li>Append to queue for incremental queue growth</li>
+        </ul>
+        <p>Fixes</p>
+        <ul>
+          <li>Source-aware play/pause/resume button on playlist, album, and mix pages</li>
+          <li>Non-blocking play handlers prevent UI freezes on large playlists</li>
+          <li>Batch persister with queueMicrotask to avoid redundant writes</li>
+          <li>Prevented double-fetch on playlist navigation</li>
+          <li>Fixed long history performance</li>
+          <li>Extracted SourcePlayButton to prevent full-page re-renders</li>
+        </ul>
+      </description>
+    </release>
+    <release version="0.13.0" date="2026-03-19">
+      <description>
+        <p>Explicit Content</p>
+        <ul>
+          <li>Filter explicit content with a new toggle in settings</li>
+          <li>Explicit badge on track titles</li>
+        </ul>
+        <p>Fullscreen Player</p>
+        <ul>
+          <li>Prevent sleep and display off while the fullscreen player is active</li>
+        </ul>
+        <p>Fixes</p>
+        <ul>
+          <li>Adjusted text sizes and spacing and other UI elements for miniplayer</li>
+          <li>Share button copies link to clipboard in miniplayer</li>
+          <li>Fixed "Playing From" not updating when queuing individual tracks</li>
+          <li>Fixed toast z-index in fullscreen player</li>
+        </ul>
+      </description>
+    </release>
+    <release version="0.12.1" date="2026-03-16">
+      <description>
+        <p>Miniplayer</p>
+        <ul>
+          <li>Compact floating miniplayer with album art, playback controls, and vibrant color background</li>
+          <li>Responsive layout that adapts as you resize — drag and resize freely</li>
+        </ul>
+        <p>Discord Rich Presence</p>
+        <ul>
+          <li>Show what you're listening to on Discord — album art, track info, and a direct TIDAL link</li>
+        </ul>
+        <p>Playlist Management</p>
+        <ul>
+          <li>Organize playlists into folders — create, rename, move, and delete</li>
+          <li>Edit playlist name, description, and toggle public/private visibility</li>
+          <li>Discover new music with recommended tracks at the bottom of playlists</li>
+        </ul>
+        <p>Playback</p>
+        <ul>
+          <li>"Playing from" label in the player bar shows your current listening source</li>
+          <li>Open tidal:// links directly in SONE with deep link support</li>
+          <li>Share tracks from the context menu</li>
+        </ul>
+        <p>Audio</p>
+        <ul>
+          <li>Bit-depth promotion in bit-perfect mode — lossless streams play at your DAC's native depth</li>
+          <li>Ctrl+E and Ctrl+B shortcuts to toggle exclusive and bit-perfect mode</li>
+        </ul>
+        <p>System</p>
+        <ul>
+          <li>MPRIS shuffle, repeat, and absolute seek support</li>
+          <li>Settings moved to a dedicated modal</li>
+        </ul>
+      </description>
+    </release>
+    <release version="0.11.0" date="2026-03-12">
+      <description>
+        <p>Light Theme</p>
+        <ul>
+          <li>Full light theme support — every page, component, menu, and overlay adapts to your chosen theme</li>
+          <li>Frosted glass effect for the maximized player in light mode</li>
+        </ul>
+        <p>Layout</p>
+        <ul>
+          <li>Wider page container and responsive grid that adapts from 1 to 6 columns</li>
+          <li>Adaptive and zoom-aware card scroll sections with scroll-snap and container queries</li>
+        </ul>
+        <p>System</p>
+        <ul>
+          <li>Replaced libappindicator tray with ksni for broader desktop compatibility</li>
+          <li>Single-instance support — launching SONE again focuses the existing window</li>
+        </ul>
+      </description>
+    </release>
+    <release version="0.10.1" date="2026-03-11">
+      <description>
+        <p>Library</p>
+        <ul>
+          <li>Sort your favorites (albums, artists, mixes) by date added, name, or artist</li>
+          <li>Optimistic sidebar updates — album favorites, artist follows, and mix favorites reflect instantly</li>
+        </ul>
+        <p>Playback &amp; UI</p>
+        <ul>
+          <li>Track context menu on the player bar</li>
+          <li>Display all track artists and version suffixes across the entire UI</li>
+          <li>Consolidated mix and track radio into a single page</li>
+        </ul>
+        <p>Lyrics</p>
+        <ul>
+          <li>Smoother scrolling with frame-accurate position interpolation</li>
+        </ul>
+        <p>Fixes</p>
+        <ul>
+          <li>Fixed context menu positioning across the app at non-default zoom levels</li>
+          <li>Fixed Wayland window controls becoming unresponsive after restoring from tray</li>
+        </ul>
+      </description>
+    </release>
+    <release version="0.9.0" date="2026-03-10">
+      <description>
+        <ul>
+          <li>Full-screen maximized player with album art, lyrics option, blurred background, and auto-hiding controls</li>
+          <li>Karaoke-style synced lyrics in a two-column layout with responsive font sizing</li>
+          <li>Instant track transitions with progressive album art loading</li>
+          <li>Smoother interactions — GPU compositing and optimized state management eliminate lag in the maximized view</li>
+        </ul>
+      </description>
+    </release>
+    <release version="0.8.0" date="2026-03-08">
+      <description>
+        <ul>
+          <li>HTTP, HTTPS, and SOCKS5 proxy support with a new settings UI — all traffic routes through your configured proxy</li>
+          <li>Exclusive mode now probes your DAC's supported formats and sample rates, avoiding mismatches and falling back gracefully</li>
+          <li>Toast notifications when exclusive mode resamples audio or encounters unsupported sample rates</li>
+          <li>Playback stops cleanly on network errors instead of draining the queue, with user-friendly error toasts</li>
+          <li>ALSA writer respawns on device change — hot-swapping DACs no longer requires a restart</li>
+          <li>Tray icon and global shortcuts no longer prevent startup if unsupported</li>
+        </ul>
+      </description>
+    </release>
+    <release version="0.7.0" date="2026-03-07">
+      <description>
+        <ul>
+          <li>Scrobble your listening history to Last.fm, Libre.fm, and ListenBrainz — complete with ISRC and MusicBrainz metadata</li>
+          <li>Toggle window decorations to switch between native and custom title bar</li>
+          <li>Repeat and shuffle now work correctly — wrap-around, repeat-one, and shuffle-aware playback all fixed</li>
+          <li>Fixed rapid track skipping causing the UI to freeze</li>
+          <li>User menu reorganized into clean, grouped sections</li>
+        </ul>
+      </description>
+    </release>
+  </releases>
+</component>
