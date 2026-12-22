@@ -1,0 +1,24 @@
+[Desktop Entry]
+Name=JPEG Viewer
+GenericName=Image Viewer
+Comment=Fast and lightweight GPU-accelerated image viewer
+Exec=jpeg_viewer %F
+Icon=com.jpegviewer.JpegViewer
+Terminal=false
+Type=Application
+Categories=Graphics;Viewer;Photography;
+MimeType=application/x-jpeg-viewer-queue;image/bmp;image/gif;image/jpeg;image/png;image/tiff;image/webp;image/avif;image/heic;image/heif;image/jxl;image/svg+xml;image/x-tga;image/x-dds;image/x-exr;image/x-portable-bitmap;image/x-portable-graymap;image/x-portable-pixmap;image/x-portable-anymap;image/x-farbfeld;image/qoi;image/x-camera-raw;application/zip;application/x-7z-compressed;application/vnd.rar;
+Keywords=image;viewer;photo;picture;jpeg;png;gif;
+StartupNotify=true
+StartupWMClass=com.jpegviewer.JpegViewer
+
+[AppImageHub]
+X-AppImage-UpdateInformation=gh-releases-zsync|MobinWeekend|Jpeg-Viewer|latest|JPEG-Viewer-*-x86_64.AppImage.zsync
+X-AppImage-Signature=directory '/home/runner/.gnupg' created keybox '/home/runner/.gnupg/pubring.kbx' created [don't know]: invalid packet (ctb=0a) no signature found the signature could not be verified. Please remember that the signature file (.sig or .asc) should be the first file given on the command line. 
+X-AppImage-Type=2
+X-AppImage-Architecture=x86_64
+X-AppImage-Libc=host
+X-AppImage-Runtime=static
+X-AppImage-Self-Contained=false
+X-AppImage-Glibc-Required=GLIBC_2.35
+X-AppImage-Payload-License=GPL-3.0
