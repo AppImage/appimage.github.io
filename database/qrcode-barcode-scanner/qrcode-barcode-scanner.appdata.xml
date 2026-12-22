@@ -11,8 +11,19 @@
       found as JSON: the format of each code, its exact content and where it sits in the image.
     </p>
     <p>
+      Download the x86_64 file for a PC or the aarch64 file for an ARM machine, make it
+      executable, then give it an image: ./qrcode-barcode-scanner-0.14.0-x86_64.AppImage label.png
+    </p>
+    <p>
+      One label that holds a QR code and a Code 128 barcode gives both in the same report. The
+      program also reads Data Matrix, Aztec, PDF417, EAN, UPC and the other common formats.
+    </p>
+    <p>
       For a QR code it also gives a scannability score, with the reasons behind it. That helps
       before printing an artistic or AI-generated QR code.
+    </p>
+    <p>
+      The program is static: it runs on glibc and musl systems, from Debian to Alpine Linux.
     </p>
     <p>
       It runs on this computer. No image and no result is sent over the network, and a decoded
@@ -24,17 +35,23 @@
   </developer>
   <developer_name>QR Code AI</developer_name>
   <url type="homepage">https://qrcode-ai.com/en-US/qr-code-scanner/cli</url>
-  <url type="bugtracker">https://github.com/qrcode-ai-com/qrcode-barcode-scanner/issues</url>
-  <url type="help">https://github.com/qrcode-ai-com/qrcode-barcode-scanner/blob/v0.13.0/docs/api/cli.mdx</url>
-  <url type="vcs-browser">https://github.com/qrcode-ai-com/qrcode-barcode-scanner</url>
+  <screenshots>
+    <screenshot type="default">
+      <caption>One scan returns the QR code and the Code 128 barcode of a label</caption>
+      <image type="source" width="1920" height="1080">https://raw.githubusercontent.com/qrcode-ai-com/qrcode-barcode-scanner-rust/main/distribution/appimage/screenshot.png</image>
+    </screenshot>
+  </screenshots>
+  <url type="bugtracker">https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/issues</url>
+  <url type="help">https://qrcode-ai.com/en-US/barcode-scanner/cli</url>
+  <url type="vcs-browser">https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust</url>
   <launchable type="desktop-id">qrcode-barcode-scanner.desktop</launchable>
   <provides>
     <binary>qrscan</binary>
   </provides>
   <content_rating type="oars-1.1"/>
   <releases>
-    <release version="0.13.0" date="2026-12-08">
-      <url type="details">https://github.com/qrcode-ai-com/qrcode-barcode-scanner/releases/tag/v0.13.0</url>
+    <release version="0.14.0" date="2026-12-14">
+      <url type="details">https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/releases/tag/v0.14.0</url>
     </release>
   </releases>
 </component>
