@@ -178,6 +178,18 @@ appdata:
       height: 900
       lang: C
   Releases:
+  - version: 1.4.3
+    unix-timestamp: 1797897600
+    description:
+      C: >-
+        <ul>
+          <li>Go live in several places at once: Twitch, YouTube, TikTok or any service with a stream URL and key, each with
+        its own switch and state</li>
+          <li>An upright picture of its own for phones, with your friends above the game, and every stream scene upright in
+        every look</li>
+          <li>Each kind of alert shows on the wide picture, the upright one or both, and is heard only there</li>
+          <li>A preview window of what your viewers get, wide and upright</li>
+        </ul>
   - version: 1.4.2
     unix-timestamp: 1797811200
     description:

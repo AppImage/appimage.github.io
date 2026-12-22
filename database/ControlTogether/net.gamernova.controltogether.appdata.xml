@@ -128,6 +128,16 @@
 
   <!-- Newest first; the whole story of each is in CHANGELOG.md -->
   <releases>
+    <release version="1.4.3" date="2026-12-22">
+      <description>
+        <ul>
+          <li>Go live in several places at once: Twitch, YouTube, TikTok or any service with a stream URL and key, each with its own switch and state</li>
+          <li>An upright picture of its own for phones, with your friends above the game, and every stream scene upright in every look</li>
+          <li>Each kind of alert shows on the wide picture, the upright one or both, and is heard only there</li>
+          <li>A preview window of what your viewers get, wide and upright</li>
+        </ul>
+      </description>
+    </release>
     <release version="1.4.2" date="2026-12-21">
       <description>
         <ul>
