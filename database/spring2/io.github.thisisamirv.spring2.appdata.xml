@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>io.github.thisisamirv.spring2.desktop</id>
+  <name>SPRING2</name>
+  <summary>FASTQ/FASTA compression and decompression tool</summary>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>LicenseRef-Proprietary</project_license>
+  <description>
+    <p>SPRING2 is a cross-platform genomic read compressor for FASTQ/FASTA workflows.</p>
+  </description>
+  <launchable type="desktop-id">io.github.thisisamirv.spring2.desktop</launchable>
+</component>
