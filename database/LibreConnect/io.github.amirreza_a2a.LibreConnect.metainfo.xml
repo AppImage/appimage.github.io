@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>io.github.amirreza_a2a.LibreConnect</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-3.0-only</project_license>
+  <name>LibreConnect</name>
+  <summary>Native Adobe Connect desktop client, offline ZIP player, and video exporter</summary>
+  <developer id="io.github.amirreza_a2a">
+    <name>LibreConnect Contributors</name>
+  </developer>
+  <content_rating type="oars-1.1" />
+  <description>
+    <p>
+      LibreConnect is a cross-platform C++20 and Qt 6 desktop application for attending
+      online university classes, batch-downloading recorded sessions, playing offline
+      Adobe Connect ZIP archives instantly with synchronized whiteboard, PDF slides,
+      and Persian RTL chat, and exporting shareable MP4/M4A files.
+    </p>
+  </description>
+  <launchable type="desktop-id">libreconnect.desktop</launchable>
+  <url type="homepage">https://github.com/amirreza-a2a/libreconnect</url>
+  <url type="bugtracker">https://github.com/amirreza-a2a/libreconnect/issues</url>
+  <releases>
+    <release version="0.9.1" date="2026-12-23">
+      <description>
+        <p>Hotfix release: automatic FFmpeg video encoder fallback (libx264, libopenh264, mpeg4) for Fedora ffmpeg-free and minimal FFmpeg builds, native FileDialog filter fix removing BiDi control characters and adding All files (*), and millisecond-accurate mainstream.xml A/V timeline synchronization with closed-loop playback drift correction.</p>
+      </description>
+    </release>
+    <release version="0.9.0" date="2026-12-22">
+      <description>
+        <p>Modular C++20/QML architecture, 6 parallel CTest suites with ASan/UBSan CI, full bilingual English/Persian UI with dynamic RTL/LTR switching and first-run language picker, bilingual docs, SBU Moodle mod/onlineclass and session-preserved ZIP downloads, OS-aware FFmpeg install hints, and Linux install.sh desktop/icon fixes.</p>
+      </description>
+    </release>
+    <release version="0.8.3" date="2026-12-17">
+      <description>
+        <p>Zero-reencode Native Live Mode recording, offline library folder management with sorting/search and metadata migration, bundled Windows ffprobe and native C++ FLV duration probing, Unicode/Persian ZIP extraction fixes, and RTL QML menu polish.</p>
+      </description>
+    </release>
+    <release version="0.8.2" date="2026-12-15">
+      <description>
+        <p>Three-mode voice enhancement with DeepFilterNet3 integration, outbound mic/cam publishing, webcam video reception, and the Linux one-line installer.</p>
+      </description>
+    </release>
+    <release version="0.8.1" date="2026-12-14"/>
+    <release version="0.8.0" date="2026-12-13"/>
+    <release version="0.7.0" date="2026-12-13"/>
+    <release version="0.6.0" date="2026-12-13"/>
+    <release version="0.5.1" date="2026-12-13"/>
+  </releases>
+</component>
