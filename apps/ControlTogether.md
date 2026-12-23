@@ -178,6 +178,19 @@ appdata:
       height: 900
       lang: C
   Releases:
+  - version: 1.4.6
+    unix-timestamp: 1797984000
+    description:
+      C: >-
+        <ul>
+          <li>The companion: your phone, a tablet or a second window as a live control panel beside the game, with scenes, chat,
+        players, turns, clips and your own buttons, for hosts and friends. Scan a code, there is nothing to install</li>
+          <li>Who gets in counts for private sessions too, a new invite stays the new one, and mouse and keyboard are only for
+        the players you allow</li>
+          <li>Leave me out of their streams counts in the OBS overlay as well, and pictures and names from others are checked
+        before they are shown</li>
+          <li>The start page keeps every button on the screen while a look is new</li>
+        </ul>
   - version: 1.4.5
     unix-timestamp: 1797897600
     description:
