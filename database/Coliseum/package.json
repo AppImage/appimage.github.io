@@ -1,0 +1,25 @@
+{
+  "name": "coliseum",
+  "version": "5.0.2",
+  "description": "Chess engine tournaments, testing and training, for standard chess, Chess960 and variants",
+  "main": "electron/main.js",
+  "author": "Rinarto Gibson",
+  "license": "GPL-3.0-or-later",
+  "dependencies": {
+    "chess-opening-book-reader": "^0.1.0",
+    "chess.js": "^1.0.0-beta.8",
+    "clsx": "^2.1.0",
+    "electron-squirrel-startup": "^1.0.1",
+    "electron-store": "^11.0.2",
+    "electron-updater": "^6.8.9",
+    "framer-motion": "^11.0.3",
+    "glicko2": "^1.2.1",
+    "lucide-react": "^0.316.0",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "recharts": "^3.7.0",
+    "tailwind-merge": "^2.2.1",
+    "tmi.js": "^1.8.5",
+    "tree-kill": "^1.2.2"
+  }
+}
