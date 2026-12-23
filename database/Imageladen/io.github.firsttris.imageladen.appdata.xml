@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- AppStream metadata of the AppImage (scripts/appimage.ts), the basis of its entry in the AppImage catalog -->
+<component type="desktop-application">
+  <id>io.github.firsttris.imageladen</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-3.0-only</project_license>
+  <name>Imageladen</name>
+  <summary>App store for AppImages: find, install, update and roll back</summary>
+  <description>
+    <p>
+      Imageladen is an app store for AppImages. Browse more than 10,000 apps, read the project's own README and
+      install with one click. The files come straight from the projects' GitHub releases, for your user only, without
+      root.
+    </p>
+    <ul>
+      <li>Discover apps by category, collection and top charts, with a full-text search that runs on your computer</li>
+      <li>One-click install with a start menu entry, checked against the SHA-256 digest GitHub publishes</li>
+      <li>Updates per app: install automatically, only notify, or leave alone</li>
+      <li>Go back to an older version, or pin the one that works</li>
+      <li>Add any GitHub project that releases an AppImage by its link</li>
+      <li>Take over the AppImages you already have</li>
+      <li>A command line for scripts and agents, with JSON output</li>
+    </ul>
+    <p>
+      The interface opens in a window of its own with Chrome, Chromium, Edge or Brave, otherwise in your browser. In
+      English and German. Imageladen is in beta. It does not review or sandbox the apps it installs.
+    </p>
+  </description>
+  <launchable type="desktop-id">imageladen.desktop</launchable>
+  <url type="homepage">https://github.com/firsttris/imageladen</url>
+  <url type="bugtracker">https://github.com/firsttris/imageladen/issues</url>
+  <url type="help">https://firsttris.github.io/imageladen/docs/</url>
+  <url type="vcs-browser">https://github.com/firsttris/imageladen</url>
+  <developer id="io.github.firsttris">
+    <name>Tristan Teufel</name>
+  </developer>
+  <screenshots>
+    <screenshot type="default">
+      <caption>Discover: the app of the week, a collection and the top charts</caption>
+      <image>https://raw.githubusercontent.com/firsttris/imageladen/main/docs/screenshot-discover.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>The detail page with the project's README, stars, last release and license</caption>
+      <image>https://raw.githubusercontent.com/firsttris/imageladen/main/docs/screenshot-detail.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>Installed apps, one of them with an update</caption>
+      <image>https://raw.githubusercontent.com/firsttris/imageladen/main/docs/screenshot-installed.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>Switching to another version of an app</caption>
+      <image>https://raw.githubusercontent.com/firsttris/imageladen/main/docs/screenshot-versions.png</image>
+    </screenshot>
+  </screenshots>
+  <keywords>
+    <keyword>AppImage</keyword>
+    <keyword>app store</keyword>
+    <keyword>software center</keyword>
+    <keyword>package manager</keyword>
+    <keyword>install</keyword>
+    <keyword>update</keyword>
+    <keyword>rollback</keyword>
+    <keyword>GitHub</keyword>
+  </keywords>
+  <categories>
+    <category>System</category>
+    <category>PackageManager</category>
+  </categories>
+  <provides>
+    <binary>imageladen</binary>
+    <mediatype>application/vnd.appimage</mediatype>
+    <mediatype>application/x-iso9660-appimage</mediatype>
+  </provides>
+  <content_rating type="oars-1.1"/>
+</component>

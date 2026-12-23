@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <title>Imageladen</title>
+  <!-- Imageladen: a shop front (ladenfront) whose awning shelters a box with an arrow into it -->
+  <rect width="256" height="256" rx="56" fill="#18181b"/>
+  <path d="M52 84h152l-10-26H62z" fill="#fafafa"/>
+  <path d="M52 84c0 11 9 20 19 20s19-9 19-20c0 11 9 20 19 20s19-9 19-20c0 11 9 20 19 20s19-9 19-20c0 11 9 20 19 20s19-9 19-20z" fill="#a1a1aa"/>
+  <rect x="68" y="124" width="120" height="76" rx="10" fill="none" stroke="#fafafa" stroke-width="12"/>
+  <path d="M128 112v52m-22-22 22 22 22-22" fill="none" stroke="#22c55e" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
