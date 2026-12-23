@@ -1,0 +1,43 @@
+{
+  "name": "shoal",
+  "version": "0.9.3",
+  "description": "Desktop app for managing Kubernetes clusters.",
+  "desktopName": "shoal.desktop",
+  "main": "dist-electron/main.js",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Dangalcan/shoal.git"
+  },
+  "lint-staged": {
+    "*.{js,jsx,ts,tsx}": [
+      "prettier --write",
+      "cross-env ESLINT_USE_FLAT_CONFIG=false eslint"
+    ],
+    "*.{cjs,json,css,scss,md}": [
+      "prettier --write"
+    ]
+  },
+  "author": {
+    "name": "Daniel Galván Cancio",
+    "email": "92941017+Dangalcan@users.noreply.github.com"
+  },
+  "license": "LGPL-3.0-or-later",
+  "engines": {
+    "node": ">=22.12"
+  },
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Dangalcan/shoal/issues"
+  },
+  "homepage": "https://github.com/Dangalcan/shoal#readme",
+  "dependencies": {
+    "adm-zip": "^0.6.1",
+    "better-sqlite3": "^13.1.1",
+    "electron-log": "^5.4.4",
+    "electron-updater": "^6.8.11",
+    "js-yaml": "^5.5.0",
+    "node-machine-id": "^1.1.12",
+    "node-pty": "^1.1.0",
+    "semver": "^7.8.6"
+  }
+}
