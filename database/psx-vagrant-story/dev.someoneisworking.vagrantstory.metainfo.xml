@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>dev.someoneisworking.vagrantstory</id>
+  <name>Vagrant Story Revamped</name>
+  <summary>PC-native port of Vagrant Story</summary>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>MIT</project_license>
+  <description>
+    <p>PC-native port of Vagrant Story. The original game is not included: the first launch asks for the player's own disc image.</p>
+  </description>
+  <launchable type="desktop-id">dev.someoneisworking.vagrantstory.desktop</launchable>
+  <provides>
+    <binary>vagrant_port</binary>
+  </provides>
+  <categories>
+    <category>Game</category>
+    <category>RolePlaying</category>
+  </categories>
+</component>
