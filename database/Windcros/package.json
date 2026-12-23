@@ -1,0 +1,27 @@
+{
+  "name": "windcros",
+  "productName": "Windcros",
+  "version": "1.0.0",
+  "description": "Windcros is a fast, open-source browser with split-screen tabs, live Discord Rich Presence, and deep customization.",
+  "main": "electron/main.js",
+  "author": {
+    "name": "Windcros contributors",
+    "email": "windcros@users.noreply.github.com"
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/windcros/windcros",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/windcros/windcros.git"
+  },
+  "bugs": {
+    "url": "https://github.com/windcros/windcros/issues"
+  },
+  "private": true,
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@xhayper/discord-rpc": "^1.5.1"
+  }
+}
