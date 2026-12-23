@@ -8,7 +8,7 @@ Icon=qrcode-barcode-scanner
 Terminal=true
 Categories=Utility;
 Keywords=qr;qrcode;barcode;scanner;decode;
-X-AppImage-Version=0.14.0
+X-AppImage-Version=0.14.1
 
 [AppImageHub]
 X-AppImage-UpdateInformation=gh-releases-zsync|qrcode-ai-com|qrcode-barcode-scanner-rust|appimage-latest|qrcode-barcode-scanner-*-x86_64.AppImage.zsync

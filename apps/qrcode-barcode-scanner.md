@@ -31,7 +31,7 @@ desktop:
     Terminal: true
     Categories: Utility
     Keywords: qr
-    X-AppImage-Version: 0.14.0
+    X-AppImage-Version: 0.14.1
   AppImageHub:
     X-AppImage-UpdateInformation: gh-releases-zsync|qrcode-ai-com|qrcode-barcode-scanner-rust|appimage-latest|qrcode-barcode-scanner-*-x86_64.AppImage.zsync
     X-AppImage-Signature: 'directory ''/home/runner/.gnupg'' created keybox ''/home/runner/.gnupg/pubring.kbx''
@@ -57,7 +57,7 @@ appdata:
       <p>qrscan reads the QR codes, barcodes and other 2D codes of an image file and prints what it
             found as JSON: the format of each code, its exact content and where it sits in the image.</p>
       <p>Download the x86_64 file for a PC or the aarch64 file for an ARM machine, make it
-            executable, then give it an image: ./qrcode-barcode-scanner-0.14.0-x86_64.AppImage label.png</p>
+            executable, then give it an image: ./qrcode-barcode-scanner-0.14.1-x86_64.AppImage label.png</p>
       <p>One label that holds a QR code and a Code 128 barcode gives both in the same report. The
             program also reads Data Matrix, Aztec, PDF417, EAN, UPC and the other common formats.</p>
       <p>For a QR code it also gives a scannability score, with the reasons behind it. That helps
@@ -90,8 +90,8 @@ appdata:
       height: 1080
       lang: C
   Releases:
-  - version: 0.14.0
-    unix-timestamp: 1797206400
+  - version: 0.14.1
+    unix-timestamp: 1797897600
   ContentRating:
     oars-1.1: {}
 ---
