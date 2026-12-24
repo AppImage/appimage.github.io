@@ -1,0 +1,16 @@
+{
+  "name": "diffly",
+  "private": true,
+  "version": "0.2.5",
+  "description": "Desktop diff tool for Windows, macOS, and Linux.",
+  "license": "GPL-3.0-only",
+  "type": "module",
+  "main": "out/main/main.cjs",
+  "dependencies": {
+    "@pierre/diffs": "1.3.5",
+    "@pierre/trees": "^1.0.0-beta.4",
+    "diff": "9.0.0",
+    "electron-updater": "^6.6.2",
+    "material-file-icons": "^2.4.0"
+  }
+}
