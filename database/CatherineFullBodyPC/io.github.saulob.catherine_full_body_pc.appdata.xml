@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>io.github.saulob.catherine_full_body_pc</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-2.0-or-later</project_license>
+  <name>Catherine: Full Body PC</name>
+  <summary>Unofficial PC port of Catherine: Full Body, bring your own game package</summary>
+  <description>
+    <p>
+      An unofficial native PC port of the PS4 release of Catherine: Full Body. The game's own x86-64 code runs directly
+      on the PC through replacement PS4 system libraries and a Vulkan renderer derived from shadPS4.
+    </p>
+    <p>
+      No game files are included. Install your own decrypted package or extracted game folder from the launcher:
+      CUSA14836 1.00 (USA) or CUSA15036 1.00 and 1.01 (Europe).
+    </p>
+    <ul>
+      <li>Render resolution options, Skip Intro and Remove Cutscene Borders</li>
+      <li>Frame rate options from 30 to 240 FPS with the game itself running at its original speed</li>
+      <li>Nintendo Controls, controller assignment by player and a keyboard player</li>
+      <li>Online play, Brazilian Portuguese translation, local trophies, Bug Report and a built-in updater</li>
+    </ul>
+    <p>
+      Catherine: Full Body is a trademark of ATLUS / SEGA. This port is not affiliated with or endorsed by them.
+    </p>
+  </description>
+  <launchable type="desktop-id">io.github.saulob.catherine_full_body_pc.desktop</launchable>
+  <icon type="stock">catherine-full-body-pc</icon>
+  <developer id="io.github.saulob">
+    <name>saulob</name>
+  </developer>
+  <url type="homepage">https://github.com/saulob/catherine-full-body-pc</url>
+  <url type="bugtracker">https://github.com/saulob/catherine-full-body-pc/issues</url>
+  <categories>
+    <category>Game</category>
+    <category>LogicGame</category>
+  </categories>
+  <supports>
+    <control>keyboard</control>
+    <control>pointing</control>
+    <control>gamepad</control>
+  </supports>
+  <releases>
+    <release version="0.2.0" date="2026-12-24"/>
+  </releases>
+</component>
