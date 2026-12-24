@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>org.framework.PCCompanion</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-3.0-or-later</project_license>
+  <name>FrameWork</name>
+  <summary>Customize the Steam Frame from your PC</summary>
+  <description>
+    <p>FrameWork customizes the Steam Frame: a Panel launcher, a Command Bar, wrist Bracers, a Visor HUD and your PC monitors in VR.</p>
+    <p>This AppImage installs the FrameWork PC App and its Monitors helper in your home folder.</p>
+  </description>
+  <launchable type="desktop-id">org.framework.PCCompanion.desktop</launchable>
+  <developer id="io.github.zolisoft">
+    <name>ZoliSoft</name>
+  </developer>
+  <url type="homepage">https://github.com/ZoliSoft/FrameWork</url>
+  <url type="bugtracker">https://github.com/ZoliSoft/FrameWork/issues</url>
+  <screenshots>
+    <screenshot type="default">
+      <caption>The PC App's Dashboard, connected to a Steam Frame</caption>
+      <image>https://raw.githubusercontent.com/ZoliSoft/FrameWork/main/docs/images/dashboard.png</image>
+    </screenshot>
+  </screenshots>
+  <content_rating type="oars-1.1"/>
+</component>

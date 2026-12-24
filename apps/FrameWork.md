@@ -3,13 +3,12 @@ layout: app
 
 permalink: /FrameWork/
 description: "Install the Steam Frame companion"
-license: "GPL-3.0"
+license: "GPL-3.0-or-later"
 
 icons:
   - FrameWork/icons/scalable/framework.svg
-
 screenshots:
-  - FrameWork/screenshot.png
+- https://raw.githubusercontent.com/ZoliSoft/FrameWork/main/docs/images/dashboard.png
 
 authors:
   - name: "ZoliSoft"
