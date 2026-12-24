@@ -1,0 +1,27 @@
+[Desktop Entry]
+Type=Application
+Name=MyPlayerGO
+GenericName=Media Player
+GenericName[zh_CN]=视频播放器
+Comment=Plays local files, network shares and media servers
+Comment[zh_CN]=播放本地文件、网络共享和媒体服务器里的影片
+Exec=myplayergo %f
+Icon=myplayergo
+Terminal=false
+Categories=AudioVideo;Video;Player;
+Keywords=Video;Movie;Player;NAS;影片;播放器;
+MimeType=video/x-matroska;video/matroska;video/mp4;video/x-m4v;video/quicktime;video/x-msvideo;video/vnd.avi;video/mp2t;video/mpeg;video/webm;video/ogg;video/x-ms-wmv;video/x-flv;audio/x-matroska;audio/mpeg;audio/flac;audio/x-flac;audio/mp4;audio/aac;audio/x-wav;audio/vnd.wave;audio/x-aiff;audio/x-ape;audio/ogg;audio/x-vorbis+ogg;audio/x-opus+ogg;audio/x-ms-wma;audio/x-dsf;audio/x-dff;audio/x-wavpack;
+StartupWMClass=Myplayergo
+StartupNotify=true
+
+[AppImageHub]
+# Dear upstream developer, please include update information in your AppImage
+# (e.g., with appimagetool -u) so that users can easily update the AppImage
+X-AppImage-Signature=directory '/home/runner/.gnupg' created keybox '/home/runner/.gnupg/pubring.kbx' created [don't know]: invalid packet (ctb=0a) no signature found the signature could not be verified. Please remember that the signature file (.sig or .asc) should be the first file given on the command line. 
+X-AppImage-Type=2
+X-AppImage-Architecture=x86_64
+X-AppImage-Libc=host
+X-AppImage-Runtime=static
+X-AppImage-Self-Contained=false
+X-AppImage-Glibc-Required=GLIBC_2.28
+X-AppImage-Payload-License=GPL-3.0
