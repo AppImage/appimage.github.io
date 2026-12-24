@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>io.github.SomeoneIsWorking.sparks-of-hope-revamped</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>MIT</project_license>
+  <name>Sparks of Hope: Revamped</name>
+  <summary>Plays Mario + Rabbids Sparks of Hope from your own files</summary>
+  <description>
+    <p>A PC port of the Nintendo Switch game. It runs the original program from the player's own copy, update and keys, with 60 frames a second, resolutions up to 4K and Xbox button pictures.</p>
+    <p>No game file or key is included. Not affiliated with Nintendo or Ubisoft.</p>
+  </description>
+  <launchable type="desktop-id">io.github.SomeoneIsWorking.sparks-of-hope-revamped.desktop</launchable>
+  <url type="homepage">https://github.com/SomeoneIsWorking/sparks-of-hope-revamped</url>
+  <developer id="io.github.someoneisworking"><name>SomeoneIsWorking</name></developer>
+  <content_rating type="oars-1.1"/>
+</component>
