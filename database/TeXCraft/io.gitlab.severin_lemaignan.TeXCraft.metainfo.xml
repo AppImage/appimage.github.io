@@ -1,0 +1,608 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>io.gitlab.severin_lemaignan.TeXCraft</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>MIT OR Apache-2.0</project_license>
+  <name>TeXCraft</name>
+  <developer id="io.gitlab.severin_lemaignan">
+    <name>The TeXCraft contributors</name>
+  </developer>
+  <summary>Write LaTeX and see the PDF as you type</summary>
+  <description>
+    <p>
+      TeXCraft is a LaTeX editor: a project of files, a source editor and the PDF side by side,
+      rebuilt when typing pauses by retex, a TeX engine written in Rust.
+    </p>
+    <ul>
+      <li>Project files and the outline, tabs, highlighting, line numbers and error markers</li>
+      <li>A build log whose messages explain the problem, suggest a fix and open the line</li>
+      <li>References, bibliographies and indexes settled in one build</li>
+      <li>SVG, JPEG XL and WebP images without conversion</li>
+      <li>Recent projects, keyboard shortcuts you can change, light and dark themes</li>
+      <li>A control channel and an MCP server for agents</li>
+    </ul>
+  </description>
+  <launchable type="desktop-id">io.gitlab.severin_lemaignan.TeXCraft.desktop</launchable>
+  <url type="homepage">https://gitlab.com/severin-lemaignan/texcraft</url>
+  <url type="bugtracker">https://gitlab.com/severin-lemaignan/texcraft/-/issues</url>
+  <screenshots>
+    <screenshot type="default">
+      <caption>retex's magazine sample in TeXCraft</caption>
+      <image>https://gitlab.com/severin-lemaignan/texcraft/-/raw/main/docs/images/editor-magazine.jpg</image>
+    </screenshot>
+    <screenshot>
+      <caption>The build log in the dark theme</caption>
+      <image>https://gitlab.com/severin-lemaignan/texcraft/-/raw/main/docs/images/log-dark.png</image>
+    </screenshot>
+  </screenshots>
+  <provides>
+    <mediatype>text/x-tex</mediatype>
+    <binary>texcraft</binary>
+  </provides>
+  <content_rating type="oars-1.1"/>
+  <releases>
+    <release version="0.40.2" date="2026-12-24" type="development">
+      <url type="details">https://gitlab.com/severin-lemaignan/texcraft/-/releases/v0.40.2</url>
+      <description>
+        <p>The AppImage starts on systems without the libxkbcommon-x11 library, such as a basic Ubuntu 22.04; relative folders in TEXINPUTS that lead outside the project are found.</p>
+      </description>
+    </release>
+    <release version="0.40.1" date="2026-12-24" type="development">
+      <url type="details">https://gitlab.com/severin-lemaignan/texcraft/-/releases/v0.40.1</url>
+      <description>
+        <p>Colour schemes for the source, and colours of your own; the text between matching brackets shaded; tabs in the order you drag them to; find in the PDF, and zoom up to 10000 %; documents that run programs, such as pyluatex's, once you allow it; your terminal opened in the project's folder; an app for Intel Macs.</p>
+      </description>
+    </release>
+    <release version="0.39.0" date="2026-12-23" type="development">
+      <url type="details">https://gitlab.com/severin-lemaignan/texcraft/-/releases/v0.39.0</url>
+      <description>
+        <p>The resize cursor shows again at the window's edges on Linux; a gentler text zoom, up to 72 points; the breadcrumbs and the outline read headings as the document does; the outline can move the PDF alone; matches ticked one by one in Replace; facing pages keep their side; MacTeX found on macOS.</p>
+      </description>
+    </release>
+    <release version="0.38.0" date="2026-12-19" type="development">
+      <url type="details">https://gitlab.com/severin-lemaignan/texcraft/-/releases/v0.38.0</url>
+      <description>
+        <p>Settings of a project's own; Vim mode fixes (Ctrl+W, Ctrl+Z, command history, search as you type); build messages in groups; files copied and pasted in the file tree; your email in versions; the Flatpak with the host's TeX Live and the keychain; a long document no longer fills the memory; TeXCraft runs on the Craft suite's shared interface.</p>
+      </description>
+    </release>
+    <release version="0.37.0" date="2026-12-16" type="development">
+      <url type="details">https://gitlab.com/severin-lemaignan/texcraft/-/releases/v0.37.0</url>
+      <description>
+        <p>Comments on the PDF itself that follow the text; Settings reorganised in groups and sections; the files git does not track shown in the file tree; the outline follows every input; the formatted view's text width; the browser shows the engine loading; PostScript fonts drawn in the browser.</p>
+      </description>
+    </release>
+    <release version="0.36.8" date="2026-12-15" type="development">
+      <url type="details">https://gitlab.com/severin-lemaignan/texcraft/-/releases/v0.36.8</url>
+      <description>
+        <p>Git sync says what it sends, keeps untracked files out and follows git used outside TeXCraft; comments in one margin; folders can be renamed; the PDF holds still on resize and keeps the keyboard.</p>
+      </description>
+    </release>
+    <release version="0.36.7" date="2026-12-14" type="development">
+      <url type="details">https://gitlab.com/severin-lemaignan/texcraft/-/releases/v0.36.7</url>
+      <description>
+        <p>Presentations take the whole screen; hovering a command says what it does; Add a Comment works with the margin closed; Toggle Line Comment in the context menu.</p>
+      </description>
+    </release>
+    <release version="0.36.6" date="2026-12-14" type="development">
+      <url type="details">https://gitlab.com/severin-lemaignan/texcraft/-/releases/v0.36.6</url>
+      <description>
+        <p>A project opened while another was building no longer shows the other project's PDF.</p>
+      </description>
+    </release>
+    <release version="0.36.5" date="2026-12-13" type="development">
+      <url type="details">https://gitlab.com/severin-lemaignan/texcraft/-/releases/v0.36.5</url>
+      <description>
+        <p>No crash on start on Windows with AMD graphics; Gitea and Forgejo servers as a third kind of forge; texcraft-cli builds a single .tex file and can download missing packages.</p>
+      </description>
+    </release>
+    <release version="0.36.4" date="2026-12-13" type="development">
+      <url type="details">https://gitlab.com/severin-lemaignan/texcraft/-/releases/v0.36.4</url>
+      <description>
+        <p>The website brought up to date: privacy, BibTeX references in the Tabular view, new screenshots. The app is the same as 0.36.3.</p>
+      </description>
+    </release>
+    <release version="0.36.3" date="2026-12-13" type="development">
+      <url type="details">https://gitlab.com/severin-lemaignan/texcraft/-/releases/v0.36.3</url>
+      <description>
+        <p>The PDF's pages from the keyboard, and one page or spread at a time in advanced mode; Show in PDF finds a chapter's heading (retex 2.10.7); a star on the main document's tab; the Flatpak reads an organisation's texcraft.toml.</p>
+      </description>
+    </release>
+    <release version="0.36.2" date="2026-12-13" type="development">
+      <url type="details">https://gitlab.com/severin-lemaignan/texcraft/-/releases/v0.36.2</url>
+      <description>
+        <p>A map of the file beside the source; comments beside the formatted view; keys pressed in the Keyboard Shortcuts dialog no longer run commands; texcraft.toml, for organisations that host TeXCraft: the forges offered, a TeX Live mirror, their own sign-in applications and whether Overleaf is offered.</p>
+      </description>
+    </release>
+    <release version="0.36.1" date="2026-12-12" type="development">
+      <url type="details">https://gitlab.com/severin-lemaignan/texcraft/-/releases/v0.36.1</url>
+      <description>
+        <p>The document shown is the one built when it has its own document class; Open Folder beside New Project; spelling suggestions in the browser from SCOWL's English dictionaries; Open Settings beside the search folder offered; retex 2.10.6.</p>
+      </description>
+    </release>
+    <release version="0.36.0" date="2026-12-11" type="development">
+      <url type="details">https://gitlab.com/severin-lemaignan/texcraft/-/releases/v0.36.0</url>
+      <description>
+        <p>Footnotes edited in place, commands hidden behind their text, active characters and commented passages in Formatted mode, figures moved by dragging and picked by thumbnail; Reflow Paragraph and Vim's gq, the file's own indentation, environments, a chosen toolbar and search in open files as advanced tools; facing pages in the PDF; a new home at texcraft.online.</p>
+      </description>
+    </release>
+    <release version="0.35.2" date="2026-12-10" type="development">
+      <url type="details">https://gitlab.com/severin-lemaignan/texcraft/-/releases/v0.35.2</url>
+      <description>
+        <p>The editor's tools as in Overleaf: Format and View menus, Word Count, Undo and Redo, Symbols, Add Comment and a table size grid in the toolbar, breadcrumbs, a preview of the formula at the caret, Overleaf's shortcuts; tabs closed and reopened by group; search folders for a project's own packages.</p>
+      </description>
+    </release>
+    <release version="0.35.1" date="2026-12-08" type="development">
+      <url type="details">https://gitlab.com/severin-lemaignan/texcraft/-/releases/v0.35.1</url>
+      <description>
+        <p>.bib files coloured as BibTeX in the Source view; the Tabular view's form below the table, easier to read, with the common entry types first; a click on a problem's marker lists all the line's problems with their fixes.</p>
+      </description>
+    </release>
+    <release version="0.35.0" date="2026-12-07" type="development">
+      <url type="details">https://gitlab.com/severin-lemaignan/texcraft/-/releases/v0.35.0</url>
+      <description>
+        <p>A Tabular view of .bib files: references as a sortable, searchable table with how often each is cited, edited in a form; new keys from a pattern with their citations; references added from a DOI or an arXiv identifier.</p>
+      </description>
+    </release>
+    <release version="0.34.2" date="2026-12-06" type="development">
+      <url type="details">https://gitlab.com/severin-lemaignan/texcraft/-/releases/v0.34.2</url>
+      <description>
+        <p>The formatted view's right-click menu opens again, with Bold, Italic and grammar fixes; Manage Snippets keeps its size; the symbol palette has a Close; the comments beside the text come back from the Review panel; the outline folds with one button; Settings › Editor is grouped.</p>
+      </description>
+    </release>
+    <release version="0.34.1" date="2026-12-06" type="development">
+      <url type="details">https://gitlab.com/severin-lemaignan/texcraft/-/releases/v0.34.1</url>
+      <description>
+        <p>Snippets, replace in project, and a window that remembers its place.</p>
+        <ul>
+          <li>Snippets: your own pieces of LaTeX, from a menu, a shortcut or an abbreviation</li>
+          <li>Replace in Project, leaving out the files and matches you untick</li>
+          <li>Comment lines out and back in, and Ctrl+H for Replace on Windows and Linux</li>
+          <li>Delete a folder from the file tree; long trees start folded</li>
+          <li>The window reopens where it was left, with the desktop's title bar layout</li>
+        </ul>
+      </description>
+    </release>
+    <release version="0.33.0" date="2026-12-04" type="development">
+      <url type="details">https://gitlab.com/severin-lemaignan/texcraft/-/releases/v0.33.0</url>
+      <description>
+        <p>Playing presentations, slide steps folded, sync over SSH.</p>
+        <ul>
+          <li>Play and Play from Here in a presentation's PDF toolbar</li>
+          <li>A slide's overlay steps fold under its last page, with a badge to unfold them</li>
+          <li>Projects with an SSH remote sync with your SSH keys, no token needed</li>
+          <li>Slides set in a group with their settings, and slides after code samples, are kept</li>
+          <li>A build that makes pages without end is stopped</li>
+        </ul>
+      </description>
+    </release>
+    <release version="0.32.1" date="2026-12-02" type="development">
+      <url type="details">https://gitlab.com/severin-lemaignan/texcraft/-/releases/v0.32.1</url>
+      <description>
+        <p>Files with spaces in their names build; slide fixes.</p>
+        <ul>
+          <li>A main file with spaces in its name builds again</li>
+          <li>Tables and figures inserted into a slide stay inside it</li>
+          <li>An eye on each slide hides or shows it; the PDF and the slides follow each other</li>
+        </ul>
+      </description>
+    </release>
+    <release version="0.32.0" date="2026-11-30" type="development">
+      <url type="details">https://gitlab.com/severin-lemaignan/texcraft/-/releases/v0.32.0</url>
+      <description>
+        <p>A website, pre-flight checks, a slide overview, and a new start page.</p>
+        <ul>
+          <li>A website, with the browser editor now at /edit/</li>
+          <li>Pre-flight Checks: every check of a print or accessible PDF, by category</li>
+          <li>Slides: an overview to reorder them, hidden slides, typing in a new slide</li>
+          <li>The start page in two columns, with project search and a list view</li>
+        </ul>
+      </description>
+    </release>
+    <release version="0.31.0" date="2026-11-29" type="development">
+      <url type="details">https://gitlab.com/severin-lemaignan/texcraft/-/releases/v0.31.0</url>
+      <description>
+        <p>Presentations: slide cards, new templates and minted; pdfLaTeX in the browser.</p>
+        <ul>
+          <li>Slides in the Formatted view: equal cards, New Slide, reordering by drag or keyboard</li>
+          <li>Templates in tabs, with five new presentation templates</li>
+          <li>minted code highlighting, with no Python needed</li>
+          <li>The browser downloads the TeX packages it needs and builds pdfLaTeX documents</li>
+        </ul>
+      </description>
+    </release>
+    <release version="0.30.0" date="2026-11-28" type="development">
+      <url type="details">https://gitlab.com/severin-lemaignan/texcraft/-/releases/v0.30.0</url>
+      <description>
+        <p>AI Chat, the PDF's page layout, and a clearer Sync button.</p>
+        <ul>
+          <li>AI Chat: a conversation whose proposed changes are suggestions</li>
+          <li>Page thumbnails and two pages, beside the editor or in the PDF's own window</li>
+          <li>Sync with Overleaf, GitLab or GitHub, and what waits in words</li>
+        </ul>
+      </description>
+    </release>
+    <release version="0.29.0" date="2026-11-28" type="development">
+      <url type="details">https://gitlab.com/severin-lemaignan/texcraft/-/releases/v0.29.0</url>
+      <description>
+        <p>Conflicts settled passage by passage, and a quicker first build.</p>
+        <ul>
+          <li>The conflict view: yours and theirs, passage by passage</li>
+          <li>The typesetting engine prepared while TeXCraft opens</li>
+        </ul>
+      </description>
+    </release>
+    <release version="0.28.0" date="2026-11-28" type="development">
+      <url type="details">https://gitlab.com/severin-lemaignan/texcraft/-/releases/v0.28.0</url>
+      <description>
+        <p>The desktop's accent colour, Overleaf projects by their address, and the formatted view.</p>
+        <ul>
+          <li>Accent colour: the desktop's, TeXCraft's, or one of ours</li>
+          <li>Overleaf projects imported from the address in the browser</li>
+          <li>Title pages, letters and long documents in the formatted view</li>
+        </ul>
+      </description>
+    </release>
+    <release version="0.27.1" date="2026-11-28" type="development">
+      <url type="details">https://gitlab.com/severin-lemaignan/texcraft/-/releases/v0.27.1</url>
+      <description>
+        <p>Files changed outside TeXCraft are kept, reloaded in place, and merged with your edits.</p>
+        <ul>
+          <li>A save no longer overwrites a file another program changed</li>
+          <li>Outside changes reloaded without moving the view, or merged with unsaved edits</li>
+        </ul>
+      </description>
+    </release>
+    <release version="0.27.0" date="2026-11-28" type="development">
+      <url type="details">https://gitlab.com/severin-lemaignan/texcraft/-/releases/v0.27.0</url>
+      <description>
+        <p>In the browser, sign-ins remembered across tabs and visits, and package downloads in Chrome.</p>
+      </description>
+    </release>
+    <release version="0.26.3" date="2026-11-28" type="development">
+      <url type="details">https://gitlab.com/severin-lemaignan/texcraft/-/releases/v0.26.3</url>
+      <description>
+        <p>A quick first build on the desktop, print builds in the browser, and fixes.</p>
+      </description>
+    </release>
+    <release version="0.26.2" date="2026-11-28" type="development">
+      <url type="details">https://gitlab.com/severin-lemaignan/texcraft/-/releases/v0.26.2</url>
+      <description>
+        <p>pdfLaTeX documents build in the browser and from the built-in packages.</p>
+      </description>
+    </release>
+    <release version="0.26.1" date="2026-11-28" type="development">
+      <url type="details">https://gitlab.com/severin-lemaignan/texcraft/-/releases/v0.26.1</url>
+      <description>
+        <p>Link a project to a repository that exists, and more of the formatted view.</p>
+        <ul>
+          <li>Link to a Repository: an existing project and an existing repository brought together</li>
+          <li>A click on a formula selects it; one typing is one undo</li>
+        </ul>
+      </description>
+    </release>
+    <release version="0.25.0" date="2026-11-28" type="development">
+      <url type="details">https://gitlab.com/severin-lemaignan/texcraft/-/releases/v0.25.0</url>
+      <description>
+        <p>A consistency pass over the whole window.</p>
+        <ul>
+          <li>One header and footer for every dialog</li>
+          <li>Settings as tall as the window; quick menus lead to their settings</li>
+          <li>One way to download the PDF</li>
+        </ul>
+      </description>
+    </release>
+    <release version="0.24.1" date="2026-11-28" type="development">
+      <url type="details">https://gitlab.com/severin-lemaignan/texcraft/-/releases/v0.24.1</url>
+      <description>
+        <p>The same as 0.24.0, built by a faster release pipeline.</p>
+      </description>
+    </release>
+    <release version="0.24.0" date="2026-11-27" type="development">
+      <url type="details">https://gitlab.com/severin-lemaignan/texcraft/-/releases/v0.24.0</url>
+      <description>
+        <p>A new project can start on GitLab or GitHub.</p>
+        <ul>
+          <li>New Project asks where to keep it: here, or on a forge you are connected to</li>
+        </ul>
+      </description>
+    </release>
+    <release version="0.23.0" date="2026-11-27" type="development">
+      <url type="details">https://gitlab.com/severin-lemaignan/texcraft/-/releases/v0.23.0</url>
+      <description>
+        <p>TeX Live's common packages built in, and one place for your accounts.</p>
+        <ul>
+          <li>Common documents typeset with no TeX Live installed</li>
+          <li>Settings › Accounts: every connection, its sign-in, and a default</li>
+        </ul>
+      </description>
+    </release>
+    <release version="0.22.0" date="2026-11-27" type="development">
+      <url type="details">https://gitlab.com/severin-lemaignan/texcraft/-/releases/v0.22.0</url>
+      <description>
+        <p>Missing packages asked about once, and more of the formatted view.</p>
+        <ul>
+          <li>A setting for missing packages: download, install yourself, or neither</li>
+          <li>Styles pressed with nothing selected wait for the text typed</li>
+          <li>Slides, letters and bibliographies read as the page prints them</li>
+        </ul>
+      </description>
+    </release>
+    <release version="0.21.1" date="2026-11-27" type="development">
+      <url type="details">https://gitlab.com/severin-lemaignan/texcraft/-/releases/v0.21.1</url>
+      <description>
+        <p>A fix for the web editor: builds after the first one no longer stop with an engine error.</p>
+      </description>
+    </release>
+    <release version="0.21.0" date="2026-11-27" type="development">
+      <url type="details">https://gitlab.com/severin-lemaignan/texcraft/-/releases/v0.21.0</url>
+      <description>
+        <p>The formatted view reads slides, theses, letters and CVs as documents, and many edits are fixed.</p>
+        <ul>
+          <li>Slides, title pages, bibliographies and simple user commands shown as text to edit</li>
+          <li>Find and Replace over the formatted view</li>
+          <li>Many fixes to typing, deleting and the caret in the formatted view</li>
+        </ul>
+      </description>
+    </release>
+    <release version="0.20.1" date="2026-11-27" type="development">
+      <url type="details">https://gitlab.com/severin-lemaignan/texcraft/-/releases/v0.20.1</url>
+      <description>
+        <p>The browser downloads the LaTeX packages it lacks, and many fixes to the formatted view.</p>
+        <ul>
+          <li>Missing LaTeX packages downloaded in the browser, and kept</li>
+          <li>The caret, typing, pasting and deleting in the formatted view fixed in many places</li>
+        </ul>
+      </description>
+    </release>
+    <release version="0.19.1" date="2026-11-27" type="development">
+      <url type="details">https://gitlab.com/severin-lemaignan/texcraft/-/releases/v0.19.1</url>
+      <description>
+        <p>A search in Settings, updates from within TeXCraft, and fixes; with 0.19.0's changes.</p>
+        <ul>
+          <li>Updates found and installed from within TeXCraft</li>
+          <li>A search across every setting</li>
+          <li>Edits to different sentences of one paragraph merge by themselves</li>
+          <li>pdfLaTeX chosen from the document</li>
+          <li>One switch to turn every AI feature off</li>
+        </ul>
+      </description>
+    </release>
+    <release version="0.19.0" date="2026-11-26" type="development">
+      <url type="details">https://gitlab.com/severin-lemaignan/texcraft/-/releases/v0.19.0</url>
+      <description>
+        <p>Merges that see words, a switch for AI, pdfLaTeX when a document needs it, and fixes from testing.</p>
+        <ul>
+          <li>Edits to different sentences of one paragraph merge by themselves</li>
+          <li>Tokens kept for later imports and syncs</li>
+          <li>pdfLaTeX chosen from the document</li>
+          <li>One switch to turn every AI feature off</li>
+          <li>Fixes to lists, front matter and accents in the formatted view</li>
+        </ul>
+      </description>
+    </release>
+    <release version="0.18.0" date="2026-11-26" type="development">
+      <url type="details">https://gitlab.com/severin-lemaignan/texcraft/-/releases/v0.18.0</url>
+      <description>
+        <p>Import a Project: one dialog for every place a project can come from.</p>
+        <ul>
+          <li>Import from GitLab, GitHub, Overleaf, your own server, any git address, a folder or a zip</li>
+          <li>Git projects cloned with their history, ready to sync</li>
+        </ul>
+      </description>
+    </release>
+    <release version="0.17.0" date="2026-11-26" type="development">
+      <url type="details">https://gitlab.com/severin-lemaignan/texcraft/-/releases/v0.17.0</url>
+      <description>
+        <p>Saving by itself and one-click Sync, and fixes from testing.</p>
+        <ul>
+          <li>Changes saved by themselves, versions made when they matter</li>
+          <li>One-click Sync with GitLab, GitHub, Overleaf and other git remotes</li>
+          <li>Outline folding, page thumbnails and pages side by side</li>
+          <li>British English spelling and the spelling language in the status bar</li>
+          <li>Many fixes from testing</li>
+        </ul>
+      </description>
+    </release>
+    <release version="0.16.0" date="2026-11-26" type="development">
+      <url type="details">https://gitlab.com/severin-lemaignan/texcraft/-/releases/v0.16.0</url>
+      <description>
+        <p>Fixes from testing, shorter menus with a list of all commands, a toolbar that fits, and one outline for the whole document.</p>
+        <ul>
+          <li>Shorter menus, and every command searchable with Ctrl+Shift+P</li>
+          <li>The whole document in the Outline</li>
+          <li>Zooming and dragging the PDF with the mouse</li>
+          <li>Hiding a kind of warning</li>
+          <li>Many fixes for the browser and phones</li>
+        </ul>
+      </description>
+    </release>
+    <release version="0.15.0" date="2026-11-26" type="development">
+      <url type="details">https://gitlab.com/severin-lemaignan/texcraft/-/releases/v0.15.0</url>
+      <description>
+        <p>The formatted view reads like the PDF and edits more of the document, first steps for new users, errors where they start, and versions that say what changed.</p>
+        <ul>
+          <li>References, numbers and included files in the formatted view as in the PDF</li>
+          <li>LaTeX, formulas, tables and figures edited in the formatted view</li>
+          <li>An example project, clearer templates and a tip of the day</li>
+          <li>Build errors reported where they start</li>
+          <li>Saved versions that say what changed</li>
+        </ul>
+      </description>
+    </release>
+    <release version="0.14.0" date="2026-11-26" type="development">
+      <url type="details">https://gitlab.com/severin-lemaignan/texcraft/-/releases/v0.14.0</url>
+      <description>
+        <p>TeXCraft on a phone, projects kept for good in the browser, and fixes from a review of the interface.</p>
+        <ul>
+          <li>Every dialog fits a phone's screen</li>
+          <li>Browser projects kept for good, and a zip to download</li>
+          <li>Fixes from an in-depth review of the interface</li>
+          <li>The translations brought up to date</li>
+        </ul>
+      </description>
+    </release>
+    <release version="0.13.0" date="2026-11-26" type="development">
+      <url type="details">https://gitlab.com/severin-lemaignan/texcraft/-/releases/v0.13.0</url>
+      <description>
+        <p>TeXCraft in six more languages, grammar checking, a user guide, and the formatted view as a real way to write.</p>
+        <ul>
+          <li>A formatting toolbar in the formatted view, with citation and cross-reference pickers</li>
+          <li>English grammar checked offline as you write</li>
+          <li>The interface in German, Spanish, French, Italian, Dutch and Portuguese</li>
+          <li>A user guide, from Help or F1</li>
+        </ul>
+      </description>
+    </release>
+    <release version="0.12.2" date="2026-11-26" type="development">
+      <url type="details">https://gitlab.com/severin-lemaignan/texcraft/-/releases/v0.12.2</url>
+      <description>
+        <p>Saving to GitHub or GitLab, push and pull, folders and zip files, and many fixes from testing.</p>
+        <ul>
+          <li>Save a project to GitHub or GitLab, and push and pull project folders</li>
+          <li>Project suggestions and a branch list when opening from a forge</li>
+          <li>Drop folders and zip files</li>
+          <li>Copy and paste with other programs in every field, and middle-click paste on Linux</li>
+          <li>AI assistance without a dialog before each request, with editable prompts</li>
+          <li>A layout for narrow windows and phones</li>
+        </ul>
+      </description>
+    </release>
+    <release version="0.12.0" date="2026-11-25" type="development">
+      <url type="details">https://gitlab.com/severin-lemaignan/texcraft/-/releases/v0.12.0</url>
+      <description>
+        <p>Save a project to GitHub or GitLab, push and pull, folders and zip files, and fixes from testing.</p>
+        <ul>
+          <li>Save a project to GitHub or GitLab: a new repository, set as origin, the history pushed</li>
+          <li>Push and pull for project folders</li>
+          <li>Project suggestions and a branch list when opening from a forge</li>
+          <li>Drop folders and zip files</li>
+          <li>A layout for narrow windows and phones</li>
+          <li>Many fixes from testing</li>
+        </ul>
+      </description>
+    </release>
+    <release version="0.11.0" date="2026-11-25" type="development">
+      <url type="details">https://gitlab.com/severin-lemaignan/texcraft/-/releases/v0.11.0</url>
+      <description>
+        <p>Sign in to GitLab and GitHub, and more AI assistance.</p>
+        <ul>
+          <li>Sign in with GitLab or GitHub instead of pasting a token</li>
+          <li>Make tables, equations and diagrams with AI, previewed first</li>
+          <li>Ask AI about the project, and have a section reviewed in comments</li>
+        </ul>
+      </description>
+    </release>
+    <release version="0.10.0" date="2026-11-25" type="development">
+      <url type="details">https://gitlab.com/severin-lemaignan/texcraft/-/releases/v0.10.0</url>
+      <description>
+        <p>AI assistance, spell checking, a symbol palette, and a keyboard and screen-reader pass.</p>
+        <ul>
+          <li>Optional AI assistance with a model you choose, asked before anything is sent</li>
+          <li>Spell checking that skips commands, formulas and code</li>
+          <li>A symbol palette</li>
+          <li>Search in the raw log, and the build's files to save</li>
+          <li>Better keyboard navigation in every panel and dialog</li>
+        </ul>
+      </description>
+    </release>
+    <release version="0.9.0" date="2026-11-25" type="development">
+      <url type="details">https://gitlab.com/severin-lemaignan/texcraft/-/releases/v0.9.0</url>
+      <description>
+        <p>GitHub projects, and tables and figures in the formatted view.</p>
+        <ul>
+          <li>Open, commit and update projects on GitHub</li>
+          <li>Tables edited as grids in the formatted view</li>
+          <li>A dialog to edit figures</li>
+        </ul>
+      </description>
+    </release>
+    <release version="0.8.0" date="2026-11-25" type="development">
+      <url type="details">https://gitlab.com/severin-lemaignan/texcraft/-/releases/v0.8.0</url>
+      <description>
+        <p>Projects from GitLab, editing in the formatted view, and more of the window.</p>
+        <ul>
+          <li>Open a GitLab project, commit to it, and keep up with its branch</li>
+          <li>Edit text directly in the formatted view</li>
+          <li>Keyboard access to the menus, a focus mode, and the PDF in its own window</li>
+        </ul>
+      </description>
+    </release>
+    <release version="0.7.0" date="2026-11-25" type="development">
+      <url type="details">https://gitlab.com/severin-lemaignan/texcraft/-/releases/v0.7.0</url>
+      <description>
+        <p>Suggested changes, history in the browser, folding and several carets.</p>
+        <ul>
+          <li>Suggest mode: changes proposed in the margin, accepted or rejected one by one</li>
+          <li>Browser projects keep a history of versions</li>
+          <li>Folding of sections, environments and the preamble</li>
+          <li>Several carets</li>
+        </ul>
+      </description>
+    </release>
+    <release version="0.6.0" date="2026-11-25" type="development">
+      <url type="details">https://gitlab.com/severin-lemaignan/texcraft/-/releases/v0.6.0</url>
+      <description>
+        <p>Typeset formulas, a better preview, accessible and print PDFs; with everything of 0.5.0: project history in git, export, search.</p>
+        <ul>
+          <li>Formulas typeset in the formatted view</li>
+          <li>Links, text selection, zoom presets and a presentation mode in the preview</li>
+          <li>Accessible PDF/UA and print PDF/X output, with their checks in the build log</li>
+          <li>Every project a git repository, with a History panel</li>
+          <li>Export to Word, OpenDocument, PowerPoint, HTML, Markdown and SVG</li>
+        </ul>
+      </description>
+    </release>
+    <release version="0.5.0" date="2026-11-25" type="snapshot">
+      <url type="details">https://gitlab.com/severin-lemaignan/texcraft/-/releases/v0.5.0</url>
+      <description>
+        <p>Project history in git, export to other formats, and editing comforts.</p>
+        <ul>
+          <li>Every project is a git repository, with a History panel to compare and restore versions</li>
+          <li>Export to Word, OpenDocument, PowerPoint, HTML, Markdown and SVG</li>
+          <li>Go to File, search across the project, new folders and moving files</li>
+          <li>Built-in templates for an article, a thesis, slides, a letter, a CV and homework</li>
+          <li>A context menu in the text</li>
+        </ul>
+      </description>
+    </release>
+    <release version="0.4.0" date="2026-11-24" type="development">
+      <url type="details">https://gitlab.com/severin-lemaignan/texcraft/-/releases/v0.4.0</url>
+      <description>
+        <p>Projects, templates and comments kept in the browser version, and editing comforts.</p>
+        <ul>
+          <li>The browser version keeps projects, comments and the downloaded TeX files between visits</li>
+          <li>Templates work in the browser version</li>
+          <li>The project's name is edited in place</li>
+          <li>An image dragged onto the source is inserted with includegraphics</li>
+          <li>Build messages can be copied, and the comments beside the text can be hidden</li>
+          <li>retex 2.5.0, with a quick fix that adds a missing package</li>
+        </ul>
+      </description>
+    </release>
+    <release version="0.3.0" date="2026-11-24" type="development">
+      <url type="details">https://gitlab.com/severin-lemaignan/texcraft/-/releases/v0.3.0</url>
+      <description>
+        <p>Builds in the browser version, and retex 2.4.1.</p>
+        <ul>
+          <li>The browser version compiles documents with retex running in the page</li>
+          <li>OpenType features defined from Lua apply as with lualatex</li>
+        </ul>
+      </description>
+    </release>
+    <release version="0.2.2" date="2026-11-23" type="development">
+      <url type="details">https://gitlab.com/severin-lemaignan/texcraft/-/releases/v0.2.2</url>
+      <description>
+        <p>The first development release.</p>
+        <ul>
+          <li>Projects as folders, a start page with recent projects, and a gallery of publishers' templates</li>
+          <li>TeXCraft's own source editor, with find and replace, completions and optional Vim key bindings</li>
+          <li>Builds when typing pauses, through a worker that keeps the preamble, and a build log with retex's help and fixes</li>
+          <li>Navigation between the source and the PDF</li>
+          <li>A read-only formatted view of .tex files</li>
+          <li>Comments in a margin beside their passage, kept in the project</li>
+          <li>A control channel and an MCP server for agents</li>
+        </ul>
+      </description>
+    </release>
+  </releases>
+</component>
