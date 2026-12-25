@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>io.github.javicordero.marco</id>
+  <!-- This metadata file is dedicated to the public domain (CC0-1.0); the
+       application itself is MIT (see LICENSE at the repository root and
+       https://spdx.org/licenses/MIT.html). -->
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>MIT</project_license>
+  <name>Marco</name>
+  <summary>View local images and copy their text</summary>
+  <summary xml:lang="es">Ver imágenes locales y copiar su texto</summary>
+  <description>
+    <p>
+      Marco opens a local picture and fits it to the window without going
+      past 100%, zooms around the cursor up to 3200% and browses the folder
+      with the arrow keys. Its embedded OCR (Spanish and English, fully
+      offline) lets you select words on the picture and copy them, or review
+      the whole transcription. It supports PNG/APNG, JPEG, WebP, GIF, BMP,
+      TIFF, ICO and Netpbm. There is no library, editing or conversion.
+    </p>
+    <p xml:lang="es">
+      Marco abre una imagen local y la ajusta a la ventana sin pasar del
+      100 %, amplía alrededor del cursor hasta un 3200 % y recorre la carpeta
+      con las flechas. Su OCR embebido (español e inglés, sin red) permite
+      seleccionar palabras sobre la imagen y copiarlas, o revisar la
+      transcripción completa. Admite PNG/APNG, JPEG, WebP, GIF, BMP, TIFF,
+      ICO y Netpbm. Sin biblioteca, edición ni conversión.
+    </p>
+  </description>
+  <launchable type="desktop-id">io.github.javicordero.marco.desktop</launchable>
+  <provides>
+    <binary>marco</binary>
+  </provides>
+  <url type="homepage">https://github.com/javicordero/marco</url>
+  <url type="bugtracker">https://github.com/javicordero/marco/issues</url>
+  <developer id="io.github.javicordero">
+    <name>Javi Cordero</name>
+  </developer>
+  <content_rating type="oars-1.1"/>
+  <categories>
+    <category>Graphics</category>
+  </categories>
+  <!-- The build scripts replace 1.0.0 from Cargo.toml and 2026-12-25
+       from SOURCE_DATE_EPOCH (or today). Keep the placeholders literal. -->
+  <releases>
+    <release version="1.0.0" date="2026-12-25" type="stable"/>
+  </releases>
+</component>
