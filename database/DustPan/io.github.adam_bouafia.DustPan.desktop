@@ -1,0 +1,67 @@
+[Desktop Entry]
+Type=Application
+Name=DustPan
+GenericName=System Cleaner
+Comment=Clean junk, browsers, startup apps, updates, disk space and more
+GenericName[cs]=Čistič systému
+GenericName[de]=Systembereinigung
+GenericName[es]=Limpiador del sistema
+GenericName[fr]=Nettoyeur système
+GenericName[id]=Pembersih Sistem
+GenericName[it]=Pulizia di sistema
+GenericName[ja]=システムクリーナー
+GenericName[ko]=시스템 정리 도구
+GenericName[nl]=Systeemopschoner
+GenericName[pl]=Czyszczenie systemu
+GenericName[pt_BR]=Limpador do sistema
+GenericName[ru]=Очистка системы
+GenericName[sv]=Systemrensare
+GenericName[tr]=Sistem Temizleyici
+GenericName[uk]=Очищення системи
+GenericName[zh_CN]=系统清理工具
+Comment[cs]=Vyčistí zbytečné soubory, prohlížeče, aplikace po spuštění, aktualizace, místo na disku a další
+Comment[de]=Bereinigt Datenmüll, Browser, Autostart-Apps, Aktualisierungen, Speicherplatz und mehr
+Comment[es]=Limpia archivos basura, navegadores, aplicaciones de inicio, actualizaciones, espacio en disco y más
+Comment[fr]=Nettoie les fichiers inutiles, les navigateurs, le démarrage, les mises à jour, l'espace disque et plus
+Comment[id]=Bersihkan sampah, peramban, aplikasi mulai otomatis, pembaruan, ruang disk, dan lainnya
+Comment[it]=Pulisce file inutili, browser, app all'avvio, aggiornamenti, spazio su disco e altro
+Comment[ja]=不要ファイル、ブラウザー、スタートアップ、アップデート、ディスク容量などをクリーン
+Comment[ko]=불필요한 파일, 브라우저, 시작 프로그램, 업데이트, 디스크 공간 등을 정리
+Comment[nl]=Schoon overbodige bestanden, browsers, opstart-apps, updates, schijfruimte en meer op
+Comment[pl]=Czyści zbędne pliki, przeglądarki, autostart, aktualizacje, miejsce na dysku i więcej
+Comment[pt_BR]=Limpe arquivos inúteis, navegadores, apps de inicialização, atualizações, espaço em disco e mais
+Comment[ru]=Очищает мусор, браузеры, автозапуск, обновления, место на диске и многое другое
+Comment[sv]=Rensa skräp, webbläsare, uppstartsappar, uppdateringar, diskutrymme och mer
+Comment[tr]=Gereksiz dosyaları, tarayıcıları, başlangıç uygulamalarını, güncellemeleri, disk alanını ve daha fazlasını temizler
+Comment[uk]=Очищує сміття, браузери, автозапуск, оновлення, місце на диску та інше
+Comment[zh_CN]=清理垃圾文件、浏览器、启动项、更新、磁盘空间等
+Exec=dustpan
+Icon=io.github.adam_bouafia.DustPan
+Terminal=false
+Categories=System;
+Keywords=cleaner;junk;cache;privacy;startup;uninstall;duplicates;disk;wipe;optimizer;
+StartupNotify=true
+StartupWMClass=io.github.adam_bouafia.DustPan
+Actions=quick-clean;empty-trash;
+
+X-AppImage-Name=DustPan
+X-AppImage-Version=0.1.2
+X-AppImage-Arch=x86_64
+
+[Desktop Action quick-clean]
+Name=Quick clean
+Exec=dustpan clean
+
+[Desktop Action empty-trash]
+Name=Empty the trash
+Exec=dustpan clean --only system.trash
+
+[AppImageHub]
+X-AppImage-UpdateInformation=gh-releases-zsync|adam-bouafia|dustpan|latest|*x86_64.AppImage.zsync
+X-AppImage-Signature=directory '/home/runner/.gnupg' created keybox '/home/runner/.gnupg/pubring.kbx' created [don't know]: invalid packet (ctb=0a) no signature found the signature could not be verified. Please remember that the signature file (.sig or .asc) should be the first file given on the command line. 
+X-AppImage-Type=2
+X-AppImage-Architecture=x86_64
+X-AppImage-Libc=bundled
+X-AppImage-Runtime=static
+X-AppImage-Self-Contained=true
+X-AppImage-Payload-License=GPL-3.0
