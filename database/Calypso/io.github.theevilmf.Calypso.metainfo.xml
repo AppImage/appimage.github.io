@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>io.github.theevilmf.Calypso</id>
+  <name>Calypso</name>
+  <summary>Play Twisted Metal (2012) from your own disc</summary>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>MIT</project_license>
+  <developer id="io.github.theevilmf"><name>The Calypso team</name></developer>
+  <description>
+    <p>Calypso runs Twisted Metal (2012) on a PC. You need your own disc of the game: Calypso brings none of it.</p>
+    <p>Made by fans, not by the makers of the game.</p>
+  </description>
+  <launchable type="desktop-id">calypso.desktop</launchable>
+  <url type="homepage">https://github.com/TheEvilMF/Calypso</url>
+  <content_rating type="oars-1.1">
+    <content_attribute id="violence-realistic">intense</content_attribute>
+    <content_attribute id="violence-bloodshed">intense</content_attribute>
+    <content_attribute id="social-chat">intense</content_attribute>
+    <content_attribute id="social-audio">intense</content_attribute>
+  </content_rating>
+  <releases><release version="1.1.4" date="2026-12-25"/></releases>
+</component>
