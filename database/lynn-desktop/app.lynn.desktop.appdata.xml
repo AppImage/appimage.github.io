@@ -16,10 +16,13 @@
   <categories><category>Utility</category></categories>
   <screenshots>
     <screenshot type="default">
-      <image>https://lynn.rejaka.id/media/previews/lynn-tasks.png</image>
-      <caption>Lynn’s task interface with a demonstration goal</caption>
+      <image>https://lynn.rejaka.id/media/previews/lynn-desktop-v0.2.1.png</image>
+      <caption>Lynn on a Linux desktop with her task interface and an approved application demonstration</caption>
     </screenshot>
   </screenshots>
-  <releases><release version="0.2.0" date="2026-12-22"/></releases>
+  <releases>
+    <release version="0.2.1" date="2026-12-23"/>
+    <release version="0.2.0" date="2026-12-22"/>
+  </releases>
   <content_rating type="oars-1.1"/>
 </component>

@@ -8,7 +8,7 @@ license: "MIT"
 icons:
   - lynn-desktop/icons/128x128/lynn-desktop.png
 screenshots:
-- https://lynn.rejaka.id/media/previews/lynn-tasks.png
+- https://lynn.rejaka.id/media/previews/lynn-desktop-v0.2.1.png
 
 authors:
   - name: "REZ3X"
@@ -71,12 +71,14 @@ appdata:
   Screenshots:
   - default: true
     caption:
-      C: Lynn’s task interface with a demonstration goal
+      C: Lynn on a Linux desktop with her task interface and an approved application demonstration
     thumbnails: []
     source-image:
-      url: https://lynn.rejaka.id/media/previews/lynn-tasks.png
+      url: https://lynn.rejaka.id/media/previews/lynn-desktop-v0.2.1.png
       lang: C
   Releases:
+  - version: 0.2.1
+    unix-timestamp: 1797984000
   - version: 0.2.0
     unix-timestamp: 1797897600
   ContentRating:
