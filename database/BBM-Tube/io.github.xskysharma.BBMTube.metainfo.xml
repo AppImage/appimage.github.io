@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>io.github.xskysharma.BBMTube</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>MIT</project_license>
+  <name>BBM-Tube</name>
+  <summary>YouTube without ads or an account</summary>
+  <developer id="io.github.xskysharma">
+    <name>Aakash Sharma</name>
+  </developer>
+  <description>
+    <p>
+      BBM-Tube is a native desktop YouTube client. It plays the video streams directly,
+      so there are no ads, and it works without a Google account.
+    </p>
+    <ul>
+      <li>Home, Shorts, subscriptions, channels, playlists, search and live streams with chat</li>
+      <li>Rewind live streams, up to four hours where the channel allows it</li>
+      <li>SponsorBlock, DeArrow titles and thumbnails, and Return YouTube Dislike</li>
+      <li>Background play, picture-in-picture, downloads and audio-only mode</li>
+      <li>Subscriptions, groups and history kept on your computer, with automatic backups</li>
+    </ul>
+  </description>
+  <launchable type="desktop-id">io.github.xskysharma.BBMTube.desktop</launchable>
+  <url type="homepage">https://github.com/xskysharma/bbm-tube</url>
+  <url type="bugtracker">https://github.com/xskysharma/bbm-tube/issues</url>
+  <content_rating type="oars-1.1" />
+  <releases>
+    <release version="1.0.9" date="2026-12-25" type="stable">
+      <description>
+        <p>Moving subscriptions between phones, TVs and computers with a QR code, playback that tries other sources and a lower quality by itself, a small window that takes any size you drag it to, "Time to spare", which picks videos that fit the minutes you have, new dialogs, menus and notices, a Home that brings the videos of the channels you follow, and a proxy for blocked videos alone.</p>
+      </description>
+    </release>
+    <release version="1.0.7" date="2026-12-25" type="stable">
+      <description>
+        <p>Subscriptions sorted from A to Z or in four other orders, a new Subscriptions page and channel list, picture-in-picture that stays over other apps, and a voice button in the side menu.</p>
+      </description>
+    </release>
+    <release version="1.0.6" date="2026-12-25" type="stable">
+      <description>
+        <p>A new design with stitched icons, three sizes for picture-in-picture, and downloads that can be paused, searched and played without a connection.</p>
+      </description>
+    </release>
+    <release version="1.0.5" date="2026-12-25" type="stable" />
+  </releases>
+</component>
