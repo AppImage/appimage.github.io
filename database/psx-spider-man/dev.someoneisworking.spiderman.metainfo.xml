@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>dev.someoneisworking.spiderman</id>
+  <name>Spider-Man Revamped Collection</name>
+  <summary>PC-native port of Spider-Man and Spider-Man 2: Enter Electro</summary>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>MIT</project_license>
+  <description>
+    <p>PC-native port of Spider-Man and Spider-Man 2: Enter Electro. The original game is not included: the first launch asks for the player's own disc image.</p>
+  </description>
+  <launchable type="desktop-id">dev.someoneisworking.spiderman.desktop</launchable>
+  <provides>
+    <binary>spiderman_port</binary>
+  </provides>
+  <categories>
+    <category>Game</category>
+    <category>ActionGame</category>
+  </categories>
+</component>
