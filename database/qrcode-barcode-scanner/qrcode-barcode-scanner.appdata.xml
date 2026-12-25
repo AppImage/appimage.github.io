@@ -4,31 +4,222 @@
   <metadata_license>CC0-1.0</metadata_license>
   <project_license>MIT AND Apache-2.0</project_license>
   <name>QR Code &amp; Barcode Scanner</name>
+  <name xml:lang="af">QR-kodeskandeerder en strepieskodeleser</name>
+  <name xml:lang="ar">ماسح رمز QR والباركود</name>
+  <name xml:lang="bg">Скенер за QR кодове и баркодове</name>
+  <name xml:lang="ca">Lector de codis QR i codis de barres</name>
+  <name xml:lang="cs">Čtečka QR kódů a čárových kódů</name>
+  <name xml:lang="da">QR-kodescanner og stregkodescanner</name>
+  <name xml:lang="de">QR-Code- und Barcode-Scanner</name>
+  <name xml:lang="el">QR code scanner και barcode scanner</name>
+  <name xml:lang="es">Lector QR y de códigos de barras</name>
+  <name xml:lang="fi">QR-koodinlukija ja viivakoodinlukija</name>
+  <name xml:lang="fr">Scanner QR code et code-barres</name>
+  <name xml:lang="he">סורק קוד QR וברקוד</name>
+  <name xml:lang="hi">क्यूआर कोड स्कैनर और बारकोड स्कैनर</name>
+  <name xml:lang="hu">QR-kód-olvasó és vonalkódolvasó</name>
+  <name xml:lang="id">Pemindai QR code dan barcode</name>
+  <name xml:lang="is">QR-kóðaskanni og strikamerkjaskanni</name>
+  <name xml:lang="it">Lettore QR code e codice a barre</name>
+  <name xml:lang="ja">QRコード読み取り・バーコードリーダー</name>
+  <name xml:lang="ko">QR코드 스캐너 및 바코드 스캐너</name>
+  <name xml:lang="lt">QR kodų ir brūkšninių kodų skaitytuvas</name>
+  <name xml:lang="ms">Pengimbas kod QR dan kod bar</name>
+  <name xml:lang="nb">QR-kodeskanner og strekkodeleser</name>
+  <name xml:lang="nl">QR-codescanner en barcodescanner</name>
+  <name xml:lang="pl">Skaner kodów QR i kodów kreskowych</name>
+  <name xml:lang="pt-BR">Leitor de QR Code e código de barras</name>
+  <name xml:lang="ro">Scanner de coduri QR și coduri de bare</name>
+  <name xml:lang="ru">Сканер QR-кодов и штрихкодов</name>
+  <name xml:lang="sk">Čítačka QR kódov a čiarových kódov</name>
+  <name xml:lang="sl">Čitalnik QR kod in črtnih kod</name>
+  <name xml:lang="sr-Latn">QR skener i bar kod čitač</name>
+  <name xml:lang="sv">QR-kodläsare och streckkodsläsare</name>
+  <name xml:lang="ta">QR கோடு மற்றும் பார்கோடு ஸ்கேனர்</name>
+  <name xml:lang="th">สแกนคิวอาร์โค้ดและบาร์โค้ด</name>
+  <name xml:lang="tr">QR kod okuyucu ve barkod okuyucu</name>
+  <name xml:lang="uk">Сканер QR-кодів і штрихкодів</name>
+  <name xml:lang="vi">Quét mã QR và mã vạch</name>
+  <name xml:lang="zh-CN">二维码扫描器和条形码扫描器</name>
+  <name xml:lang="zh-TW">QR Code 掃描器與條碼掃描器</name>
   <summary>Read QR codes and barcodes from image files</summary>
+  <summary xml:lang="af">Lees QR-kodes en strepieskodes uit ’n beeld op die opdragreël</summary>
+  <summary xml:lang="ar">يقرأ رموز QR والباركود من صورة عبر سطر الأوامر</summary>
+  <summary xml:lang="bg">Чете QR кодове и баркодове от изображение в командния ред</summary>
+  <summary xml:lang="ca">Llegeix codis QR i codis de barres d’una imatge a la línia d’ordres</summary>
+  <summary xml:lang="cs">Čte QR kódy a čárové kódy z obrázku v příkazovém řádku</summary>
+  <summary xml:lang="da">Læser QR-koder og stregkoder i et billede fra kommandolinjen</summary>
+  <summary xml:lang="de">Liest QR-Codes und Barcodes aus Bilddateien in der Kommandozeile</summary>
+  <summary xml:lang="el">Διαβάζει QR code και barcode από μια εικόνα στη γραμμή εντολών</summary>
+  <summary xml:lang="es">Lee códigos QR y códigos de barras de una imagen en la línea de comandos</summary>
+  <summary xml:lang="fi">Lukee kuvan QR-koodit ja viivakoodit komentorivillä</summary>
+  <summary xml:lang="fr">Lit les QR codes et les codes-barres d’une image en ligne de commande</summary>
+  <summary xml:lang="he">קורא קודי QR וברקודים מתמונה בשורת הפקודה</summary>
+  <summary xml:lang="hi">कमांड लाइन पर किसी इमेज के क्यूआर कोड और बारकोड पढ़ता है</summary>
+  <summary xml:lang="hu">QR-kódokat és vonalkódokat olvas ki képekből a parancssorban</summary>
+  <summary xml:lang="id">Membaca QR code dan barcode dari gambar lewat baris perintah</summary>
+  <summary xml:lang="is">Les QR-kóða og strikamerki af mynd í skipanalínu</summary>
+  <summary xml:lang="it">Legge QR code e codici a barre da un’immagine dalla riga di comando</summary>
+  <summary xml:lang="ja">画像のQRコードとバーコードをコマンドラインで読み取ります</summary>
+  <summary xml:lang="ko">명령줄에서 이미지 속 QR코드와 바코드를 읽습니다</summary>
+  <summary xml:lang="lt">Nuskaito QR kodus ir brūkšninius kodus iš vaizdo komandų eilutėje</summary>
+  <summary xml:lang="ms">Membaca kod QR dan kod bar daripada gambar melalui baris perintah</summary>
+  <summary xml:lang="nb">Leser QR-koder og strekkoder i et bilde fra kommandolinjen</summary>
+  <summary xml:lang="nl">Leest QR-codes en barcodes uit een afbeelding op de opdrachtregel</summary>
+  <summary xml:lang="pl">Odczytuje kody QR i kody kreskowe z obrazu w wierszu poleceń</summary>
+  <summary xml:lang="pt-BR">Lê QR Code e código de barras de uma imagem na linha de comando</summary>
+  <summary xml:lang="ro">Citește codurile QR și codurile de bare dintr-o imagine, din linia de comandă</summary>
+  <summary xml:lang="ru">Считывает QR-коды и штрихкоды с изображения в командной строке</summary>
+  <summary xml:lang="sk">Číta QR kódy a čiarové kódy z obrázka v príkazovom riadku</summary>
+  <summary xml:lang="sl">Prebere QR kode in črtne kode s slike v ukazni vrstici</summary>
+  <summary xml:lang="sr-Latn">Čita QR kodove i bar kodove sa slike iz komandne linije</summary>
+  <summary xml:lang="sv">Läser QR-koder och streckkoder i en bild från kommandoraden</summary>
+  <summary xml:lang="ta">படத்தில் உள்ள QR கோடு, பார்கோடுகளைக் கட்டளை வரியில் படிக்கும்</summary>
+  <summary xml:lang="th">อ่านคิวอาร์โค้ดและบาร์โค้ดจากภาพด้วยบรรทัดคำสั่ง</summary>
+  <summary xml:lang="tr">Bir görseldeki QR kodları ve barkodları komut satırından okur</summary>
+  <summary xml:lang="uk">Зчитує QR-коди та штрихкоди із зображення в командному рядку</summary>
+  <summary xml:lang="vi">Đọc mã QR và mã vạch trong ảnh bằng dòng lệnh</summary>
+  <summary xml:lang="zh-CN">在命令行中读取图片里的二维码和条形码</summary>
+  <summary xml:lang="zh-TW">在命令列讀取圖片中的 QR Code 與條碼</summary>
   <description>
     <p>
-      qrscan reads the QR codes, barcodes and other 2D codes of an image file and prints what it
-      found as JSON: the format of each code, its exact content and where it sits in the image.
+      qrscan reads the QR codes, Data Matrix codes and barcodes in a picture and prints a JSON
+      report: the format of each code, its text and its place in the picture. It is a command
+      for the terminal, for people who sort photos, check labels or write scripts.
     </p>
+    <p>Three steps to a first scan:</p>
+    <ol>
+      <li>Open the releases page and take the file under the tag appimage-latest: x86_64 for a PC, aarch64 for an ARM machine.</li>
+      <li>Make it executable: chmod +x qrcode-barcode-scanner-*.AppImage</li>
+      <li>Give it a photo: ./qrcode-barcode-scanner-*.AppImage --pretty photo.jpg</li>
+    </ol>
     <p>
-      Download the x86_64 file for a PC or the aarch64 file for an ARM machine, make it
-      executable, then give it an image: ./qrcode-barcode-scanner-0.14.1-x86_64.AppImage label.png
-    </p>
-    <p>
-      One label that holds a QR code and a Code 128 barcode gives both in the same report. The
-      program also reads Data Matrix, Aztec, PDF417, EAN, UPC and the other common formats.
+      A photo of a parcel with a QR code and a Code 128 barcode gives both in the same report. The
+      program also reads Micro QR, Aztec, PDF417, MaxiCode, EAN, UPC, Code 39, ITF and GS1 DataBar,
+      in PNG, JPEG, WebP and GIF files.
     </p>
     <p>
       For a QR code it also gives a scannability score, with the reasons behind it. That helps
-      before printing an artistic or AI-generated QR code.
+      before printing a QR code with a logo or an artistic design.
     </p>
     <p>
-      The program is static: it runs on glibc and musl systems, from Debian to Alpine Linux.
+      The program is static: it runs on glibc and musl systems, from Debian to Alpine Linux. It
+      works offline, no picture leaves this computer, and a decoded link is never opened.
     </p>
-    <p>
-      It runs on this computer. No image and no result is sent over the network, and a decoded
-      link is never opened.
-    </p>
+    <p xml:lang="af">qrscan lees QR-kodes, Data Matrix, Aztec, PDF417 en strepieskodes uit ’n beeld en wys ’n JSON-verslag met die tipe, die teks en die plek van elke kode. Dit lees PNG-, JPEG-, WebP- en GIF-lêers, en jou beelde bly op jou rekenaar.</p>
+    <p xml:lang="af">Dit herken kodes op produkte (EAN-13, EAN-8, UPC-A, UPC-E) en op etikette (Code 128, Code 39, ITF, GS1 DataBar). Die afsluitkode sê vir ’n skrip of ’n kode gevind is: 0 vir ’n kode, 1 vir geen, 2 vir ’n lêer wat nie gelees kan word nie.</p>
+    <p xml:lang="af">Maak ’n nuwe terminaal oop en skandeer ’n beeld: ./qrcode-barcode-scanner-*.AppImage --pretty foto.jpg</p>
+    <p xml:lang="ar">يقرأ الأمر qrscan رموز QR وData Matrix وAztec وPDF417 والباركود من صورة، ثم يعرض تقريرًا بصيغة JSON فيه نوع كل رمز ونصه وموضعه. يقرأ ملفات PNG وJPEG وWebP وGIF، وتبقى صورك على حاسوبك.</p>
+    <p xml:lang="ar">يتعرّف على رموز المنتجات (EAN-13 وEAN-8 وUPC-A وUPC-E) ورموز الملصقات (Code 128 وCode 39 وITF وGS1 DataBar). ويعرف السكربت من رمز الخروج هل وُجد رمز: 0 عند وجود رمز، و1 عند عدم وجوده، و2 عندما تتعذر قراءة الملف.</p>
+    <p xml:lang="ar">افتح نافذة طرفية جديدة ثم امسح صورة: ./qrcode-barcode-scanner-*.AppImage --pretty photo.jpg</p>
+    <p xml:lang="bg">qrscan чете QR кодове, Data Matrix, Aztec, PDF417 и баркодове от изображение и показва JSON отчет с вида, текста и мястото на всеки код. Чете файлове PNG, JPEG, WebP и GIF, а изображенията остават на вашия компютър.</p>
+    <p xml:lang="bg">Разпознава кодовете на стоки (EAN-13, EAN-8, UPC-A, UPC-E) и на етикети (Code 128, Code 39, ITF, GS1 DataBar). Кодът за изход казва на скрипта дали е намерен код: 0 при намерен код, 1 когато няма код, 2 когато файлът не може да се прочете.</p>
+    <p xml:lang="bg">Отворете нов терминал и сканирайте изображение: ./qrcode-barcode-scanner-*.AppImage --pretty foto.jpg</p>
+    <p xml:lang="ca">qrscan llegeix els codis QR, Data Matrix, Aztec, PDF417 i els codis de barres d’una imatge i mostra un informe JSON amb el tipus, el text i la posició de cada codi. Llegeix fitxers PNG, JPEG, WebP i GIF, i les teves imatges es queden al teu ordinador.</p>
+    <p xml:lang="ca">Reconeix els codis dels productes (EAN-13, EAN-8, UPC-A, UPC-E) i els de les etiquetes (Code 128, Code 39, ITF, GS1 DataBar). El codi de sortida indica a un script si s’ha trobat un codi: 0 si n’hi ha algun, 1 si no n’hi ha cap, 2 si el fitxer no es pot llegir.</p>
+    <p xml:lang="ca">Obre un terminal nou i escaneja una imatge: ./qrcode-barcode-scanner-*.AppImage --pretty foto.jpg</p>
+    <p xml:lang="cs">qrscan přečte z obrázku QR kódy, Data Matrix, Aztec, PDF417 a čárové kódy a vypíše zprávu JSON s typem, textem a polohou každého kódu. Čte soubory PNG, JPEG, WebP a GIF a vaše obrázky zůstávají ve vašem počítači.</p>
+    <p xml:lang="cs">Rozpozná kódy na zboží (EAN-13, EAN-8, UPC-A, UPC-E) i na etiketách (Code 128, Code 39, ITF, GS1 DataBar). Návratový kód řekne skriptu, zda byl kód nalezen: 0 znamená nalezený kód, 1 žádný kód, 2 soubor, který nelze přečíst.</p>
+    <p xml:lang="cs">Otevřete nový terminál a načtěte obrázek: ./qrcode-barcode-scanner-*.AppImage --pretty foto.jpg</p>
+    <p xml:lang="da">qrscan læser QR-koder, Data Matrix, Aztec, PDF417 og stregkoder i et billede og skriver en JSON-rapport med type, tekst og placering for hver kode. Den læser PNG-, JPEG-, WebP- og GIF-filer, og dine billeder bliver på din computer.</p>
+    <p xml:lang="da">Den genkender koder på varer (EAN-13, EAN-8, UPC-A, UPC-E) og på etiketter (Code 128, Code 39, ITF, GS1 DataBar). Afslutningskoden fortæller et script, om der blev fundet en kode: 0 for en kode, 1 for ingen, 2 for en fil, der ikke kan læses.</p>
+    <p xml:lang="da">Åbn en ny terminal, og scan et billede: ./qrcode-barcode-scanner-*.AppImage --pretty foto.jpg</p>
+    <p xml:lang="de">qrscan liest QR-Codes, Data Matrix, Aztec, PDF417 und Barcodes aus einem Bild und gibt einen JSON-Bericht mit Format, Text und Position jedes Codes aus. Unterstützt werden PNG, JPEG, WebP und GIF. Ihre Bilder bleiben auf Ihrem Computer.</p>
+    <p xml:lang="de">Gelesen werden Produktcodes (EAN-13, EAN-8, UPC-A, UPC-E) und Codes auf Etiketten (Code 128, Code 39, ITF, GS1 DataBar). Der Rückgabewert sagt einem Skript, ob ein Code gefunden wurde: 0 für einen Code, 1 für keinen, 2 für eine unlesbare Datei.</p>
+    <p xml:lang="de">Öffnen Sie ein neues Terminal und scannen Sie ein Bild: ./qrcode-barcode-scanner-*.AppImage --pretty foto.jpg</p>
+    <p xml:lang="el">Το qrscan διαβάζει QR code, Data Matrix, Aztec, PDF417 και barcode από μια εικόνα και εμφανίζει μια αναφορά JSON με τον τύπο, το κείμενο και τη θέση κάθε κωδικού. Διαβάζει αρχεία PNG, JPEG, WebP και GIF, και οι εικόνες σας μένουν στον υπολογιστή σας.</p>
+    <p xml:lang="el">Αναγνωρίζει τους κωδικούς των προϊόντων (EAN-13, EAN-8, UPC-A, UPC-E) και των ετικετών (Code 128, Code 39, ITF, GS1 DataBar). Ο κωδικός εξόδου λέει σε ένα script αν βρέθηκε κωδικός: 0 αν υπάρχει, 1 αν δεν υπάρχει κανένας, 2 αν το αρχείο δεν διαβάζεται.</p>
+    <p xml:lang="el">Ανοίξτε ένα νέο τερματικό και σαρώστε μια εικόνα: ./qrcode-barcode-scanner-*.AppImage --pretty photo.jpg</p>
+    <p xml:lang="es">qrscan lee los códigos QR, Data Matrix, Aztec, PDF417 y los códigos de barras de una imagen y muestra un informe JSON con el formato, el texto y la posición de cada código. Lee archivos PNG, JPEG, WebP y GIF, y tus imágenes se quedan en tu ordenador.</p>
+    <p xml:lang="es">Reconoce los códigos de productos (EAN-13, EAN-8, UPC-A, UPC-E) y los de etiquetas (Code 128, Code 39, ITF, GS1 DataBar). El código de salida indica a un script si se ha encontrado un código: 0 si hay alguno, 1 si no hay ninguno, 2 si el archivo no se puede leer.</p>
+    <p xml:lang="es">Abre una terminal nueva y escanea una imagen: ./qrcode-barcode-scanner-*.AppImage --pretty foto.jpg</p>
+    <p xml:lang="fi">qrscan lukee kuvasta QR-koodit, Data Matrix-, Aztec- ja PDF417-koodit sekä viivakoodit ja tulostaa JSON-raportin, jossa on jokaisen koodin tyyppi, teksti ja sijainti. Se lukee PNG-, JPEG-, WebP- ja GIF-tiedostoja, ja kuvasi pysyvät omalla tietokoneellasi.</p>
+    <p xml:lang="fi">Se tunnistaa tuotteiden koodit (EAN-13, EAN-8, UPC-A, UPC-E) ja etikettien koodit (Code 128, Code 39, ITF, GS1 DataBar). Paluukoodi kertoo skriptille, löytyikö koodi: 0, kun koodi löytyi, 1, kun koodia ei ole, 2, kun tiedostoa ei voi lukea.</p>
+    <p xml:lang="fi">Avaa uusi pääte ja lue kuva: ./qrcode-barcode-scanner-*.AppImage --pretty kuva.jpg</p>
+    <p xml:lang="fr">qrscan lit les QR codes, les Data Matrix, les Aztec, les PDF417 et les codes-barres d’une image, puis affiche un rapport JSON avec le format, le texte et la position de chaque code. Il lit les fichiers PNG, JPEG, WebP et GIF, et vos images restent sur votre ordinateur.</p>
+    <p xml:lang="fr">Il reconnaît les codes des produits (EAN-13, EAN-8, UPC-A, UPC-E) et ceux des étiquettes (Code 128, Code 39, ITF, GS1 DataBar). Le code de sortie indique à un script si un code a été trouvé : 0 pour un code, 1 pour aucun, 2 pour un fichier illisible.</p>
+    <p xml:lang="fr">Ouvrez un nouveau terminal, puis scannez une image : ./qrcode-barcode-scanner-*.AppImage --pretty photo.jpg</p>
+    <p xml:lang="he">הכלי qrscan קורא מתמונה קודי QR, Data Matrix, Aztec, PDF417 וברקודים, ומציג דוח JSON עם הסוג, הטקסט והמיקום של כל קוד. הוא קורא קובצי PNG, JPEG, WebP ו־GIF, והתמונות נשארות במחשב שלכם.</p>
+    <p xml:lang="he">הוא מזהה קודים של מוצרים (EAN-13, EAN-8, UPC-A, UPC-E) וקודים של תוויות (Code 128, Code 39, ITF, GS1 DataBar). קוד היציאה אומר לסקריפט אם נמצא קוד: 0 כשנמצא קוד, 1 כשאין קוד, 2 כשאי אפשר לקרוא את הקובץ.</p>
+    <p xml:lang="he">פתחו חלון מסוף חדש וסרקו תמונה: ./qrcode-barcode-scanner-*.AppImage --pretty photo.jpg</p>
+    <p xml:lang="hi">qrscan किसी इमेज से क्यूआर कोड, Data Matrix, Aztec, PDF417 और बारकोड पढ़ता है, फिर हर कोड का प्रकार, टेक्स्ट और जगह JSON रिपोर्ट में दिखाता है। यह PNG, JPEG, WebP और GIF फ़ाइलें पढ़ता है, और आपकी इमेज आपके कंप्यूटर पर ही रहती हैं।</p>
+    <p xml:lang="hi">यह सामान के कोड (EAN-13, EAN-8, UPC-A, UPC-E) और लेबल के कोड (Code 128, Code 39, ITF, GS1 DataBar) पहचानता है। एग्ज़िट कोड से स्क्रिप्ट को पता चलता है कि कोड मिला या नहीं: कोड मिलने पर 0, कोई कोड न होने पर 1, फ़ाइल न पढ़ी जा सके तो 2।</p>
+    <p xml:lang="hi">नया टर्मिनल खोलें और कोई इमेज स्कैन करें: ./qrcode-barcode-scanner-*.AppImage --pretty photo.jpg</p>
+    <p xml:lang="hu">A qrscan kiolvassa a képen lévő QR-kódokat, Data Matrix-, Aztec- és PDF417-kódokat, valamint a vonalkódokat, majd JSON-jelentést ír minden kód típusával, szövegével és helyével. PNG-, JPEG-, WebP- és GIF-fájlokat olvas, a képek pedig a saját gépeden maradnak.</p>
+    <p xml:lang="hu">Felismeri a termékek kódjait (EAN-13, EAN-8, UPC-A, UPC-E) és a címkék kódjait (Code 128, Code 39, ITF, GS1 DataBar). A kilépési kód megmondja a szkriptnek, hogy volt-e találat: 0, ha van kód, 1, ha nincs, 2, ha a fájl nem olvasható.</p>
+    <p xml:lang="hu">Nyiss egy új terminált, és olvass be egy képet: ./qrcode-barcode-scanner-*.AppImage --pretty foto.jpg</p>
+    <p xml:lang="id">qrscan membaca QR code, Data Matrix, Aztec, PDF417, dan barcode dari sebuah gambar, lalu menampilkan laporan JSON berisi format, teks, dan posisi setiap kode. Berkas PNG, JPEG, WebP, dan GIF bisa dibaca, dan gambar Anda tetap berada di komputer Anda.</p>
+    <p xml:lang="id">Kode produk (EAN-13, EAN-8, UPC-A, UPC-E) dan kode pada label (Code 128, Code 39, ITF, GS1 DataBar) ikut dikenali. Kode keluar memberi tahu skrip apakah ada kode yang ditemukan: 0 jika ada kode, 1 jika tidak ada, 2 jika berkas tidak bisa dibaca.</p>
+    <p xml:lang="id">Buka terminal baru, lalu pindai sebuah gambar: ./qrcode-barcode-scanner-*.AppImage --pretty foto.jpg</p>
+    <p xml:lang="is">qrscan les QR-kóða, Data Matrix, Aztec, PDF417 og strikamerki af mynd og birtir JSON-skýrslu með gerð, texta og staðsetningu hvers kóða. Það les PNG-, JPEG-, WebP- og GIF-skrár og myndirnar þínar verða áfram í tölvunni þinni.</p>
+    <p xml:lang="is">Það þekkir kóða á vörum (EAN-13, EAN-8, UPC-A, UPC-E) og á merkimiðum (Code 128, Code 39, ITF, GS1 DataBar). Lokakóðinn segir skriftu hvort kóði fannst: 0 ef kóði fannst, 1 ef enginn fannst, 2 ef ekki er hægt að lesa skrána.</p>
+    <p xml:lang="is">Opnaðu nýjan útstöðvarglugga og skannaðu mynd: ./qrcode-barcode-scanner-*.AppImage --pretty mynd.jpg</p>
+    <p xml:lang="it">qrscan legge QR code, Data Matrix, Aztec, PDF417 e codici a barre da un’immagine e mostra un rapporto JSON con il formato, il testo e la posizione di ogni codice. Legge file PNG, JPEG, WebP e GIF, e le tue immagini restano sul tuo computer.</p>
+    <p xml:lang="it">Riconosce i codici dei prodotti (EAN-13, EAN-8, UPC-A, UPC-E) e quelli delle etichette (Code 128, Code 39, ITF, GS1 DataBar). Il codice di uscita dice a uno script se è stato trovato un codice: 0 per un codice, 1 per nessuno, 2 per un file che non si può leggere.</p>
+    <p xml:lang="it">Apri un nuovo terminale e scansiona un’immagine: ./qrcode-barcode-scanner-*.AppImage --pretty foto.jpg</p>
+    <p xml:lang="ja">qrscanは、画像の中のQRコード、Data Matrix、Aztec、PDF417、バーコードを読み取り、それぞれの形式、文字列、位置をJSONのレポートで出力します。PNG、JPEG、WebP、GIFに対応し、画像がパソコンの外に送信されることはありません。</p>
+    <p xml:lang="ja">商品のコード（EAN-13（JAN）、EAN-8、UPC-A、UPC-E）と、ラベルでよく使われるコード（Code 128、Code 39、ITF、GS1 DataBar）を読み取れます。スクリプトでは終了コードで結果がわかります。0はコードあり、1はコードなし、2は読み込めないファイルです。</p>
+    <p xml:lang="ja">新しいターミナルを開き、画像を読み取ります：./qrcode-barcode-scanner-*.AppImage --pretty photo.jpg</p>
+    <p xml:lang="ko">qrscan은 이미지 속 QR코드, Data Matrix, Aztec, PDF417, 바코드를 읽고 각 코드의 형식, 내용, 위치를 JSON으로 출력합니다. PNG, JPEG, WebP, GIF 파일을 읽으며, 이미지는 사용자의 컴퓨터를 벗어나지 않습니다.</p>
+    <p xml:lang="ko">상품 코드(EAN-13, EAN-8, UPC-A, UPC-E)와 라벨에 쓰이는 코드(Code 128, Code 39, ITF, GS1 DataBar)를 인식합니다. 스크립트에서는 종료 코드로 결과를 알 수 있습니다. 0은 코드를 찾음, 1은 코드가 없음, 2는 읽을 수 없는 파일입니다.</p>
+    <p xml:lang="ko">새 터미널을 열고 이미지를 스캔하세요: ./qrcode-barcode-scanner-*.AppImage --pretty photo.jpg</p>
+    <p xml:lang="lt">qrscan nuskaito iš vaizdo QR kodus, Data Matrix, Aztec, PDF417 ir brūkšninius kodus, tada parodo JSON ataskaitą su kiekvieno kodo tipu, tekstu ir vieta. Skaito PNG, JPEG, WebP ir GIF failus, o jūsų vaizdai lieka jūsų kompiuteryje.</p>
+    <p xml:lang="lt">Atpažįsta prekių kodus (EAN-13, EAN-8, UPC-A, UPC-E) ir etikečių kodus (Code 128, Code 39, ITF, GS1 DataBar). Išėjimo kodas pasako scenarijui, ar kodas rastas: 0, jei kodas yra, 1, jei kodo nėra, 2, jei failo nepavyksta perskaityti.</p>
+    <p xml:lang="lt">Atverkite naują terminalą ir nuskaitykite vaizdą: ./qrcode-barcode-scanner-*.AppImage --pretty nuotrauka.jpg</p>
+    <p xml:lang="ms">qrscan membaca kod QR, Data Matrix, Aztec, PDF417 dan kod bar daripada gambar, kemudian memaparkan laporan JSON dengan jenis, teks dan kedudukan setiap kod. Ia membaca fail PNG, JPEG, WebP dan GIF, dan gambar anda kekal di komputer anda.</p>
+    <p xml:lang="ms">Ia mengenali kod pada produk (EAN-13, EAN-8, UPC-A, UPC-E) dan pada label (Code 128, Code 39, ITF, GS1 DataBar). Kod keluar memberitahu skrip sama ada kod dijumpai: 0 jika ada kod, 1 jika tiada, 2 jika fail tidak dapat dibaca.</p>
+    <p xml:lang="ms">Buka terminal baharu dan imbas gambar: ./qrcode-barcode-scanner-*.AppImage --pretty foto.jpg</p>
+    <p xml:lang="nb">qrscan leser QR-koder, Data Matrix, Aztec, PDF417 og strekkoder i et bilde og skriver en JSON-rapport med type, tekst og plassering for hver kode. Den leser PNG-, JPEG-, WebP- og GIF-filer, og bildene dine blir på maskinen din.</p>
+    <p xml:lang="nb">Den kjenner igjen koder på varer (EAN-13, EAN-8, UPC-A, UPC-E) og på etiketter (Code 128, Code 39, ITF, GS1 DataBar). Avslutningskoden forteller et skript om det ble funnet en kode: 0 for en kode, 1 for ingen, 2 for en fil som ikke kan leses.</p>
+    <p xml:lang="nb">Åpne en ny terminal, og skann et bilde: ./qrcode-barcode-scanner-*.AppImage --pretty bilde.jpg</p>
+    <p xml:lang="nl">qrscan leest QR-codes, Data Matrix, Aztec, PDF417 en barcodes uit een afbeelding en geeft een JSON-rapport met het formaat, de tekst en de plek van elke code. Het leest PNG, JPEG, WebP en GIF, en je afbeeldingen blijven op je eigen computer.</p>
+    <p xml:lang="nl">Het herkent codes op producten (EAN-13, EAN-8, UPC-A, UPC-E) en op etiketten (Code 128, Code 39, ITF, GS1 DataBar). Aan de afsluitcode ziet een script of er een code is gevonden: 0 voor een code, 1 voor geen code, 2 voor een bestand dat niet te lezen is.</p>
+    <p xml:lang="nl">Open een nieuwe terminal en scan een afbeelding: ./qrcode-barcode-scanner-*.AppImage --pretty foto.jpg</p>
+    <p xml:lang="pl">qrscan odczytuje z obrazu kody QR, Data Matrix, Aztec, PDF417 i kody kreskowe, a potem wypisuje raport JSON z formatem, treścią i położeniem każdego kodu. Obsługuje pliki PNG, JPEG, WebP i GIF, a Twoje obrazy zostają na Twoim komputerze.</p>
+    <p xml:lang="pl">Rozpoznaje kody na produktach (EAN-13, EAN-8, UPC-A, UPC-E) i na etykietach (Code 128, Code 39, ITF, GS1 DataBar). Kod wyjścia mówi skryptowi, czy znaleziono kod: 0 oznacza znaleziony kod, 1 brak kodu, 2 plik, którego nie da się odczytać.</p>
+    <p xml:lang="pl">Otwórz nowy terminal i zeskanuj obraz: ./qrcode-barcode-scanner-*.AppImage --pretty zdjecie.jpg</p>
+    <p xml:lang="pt-BR">O qrscan lê QR Code, Data Matrix, Aztec, PDF417 e códigos de barras de uma imagem e mostra um relatório JSON com o formato, o texto e a posição de cada código. Ele lê arquivos PNG, JPEG, WebP e GIF, e as suas imagens ficam no seu computador.</p>
+    <p xml:lang="pt-BR">Ele reconhece os códigos de produtos (EAN-13, EAN-8, UPC-A, UPC-E) e os de etiquetas (Code 128, Code 39, ITF, GS1 DataBar). O código de saída informa a um script se um código foi encontrado: 0 para um código, 1 para nenhum, 2 para um arquivo que não pode ser lido.</p>
+    <p xml:lang="pt-BR">Abra um novo terminal e leia uma imagem: ./qrcode-barcode-scanner-*.AppImage --pretty foto.jpg</p>
+    <p xml:lang="ro">qrscan citește codurile QR, Data Matrix, Aztec, PDF417 și codurile de bare dintr-o imagine, apoi afișează un raport JSON cu tipul, textul și poziția fiecărui cod. Citește fișiere PNG, JPEG, WebP și GIF, iar imaginile rămân pe calculatorul tău.</p>
+    <p xml:lang="ro">Recunoaște codurile de pe produse (EAN-13, EAN-8, UPC-A, UPC-E) și pe cele de pe etichete (Code 128, Code 39, ITF, GS1 DataBar). Codul de ieșire îi spune unui script dacă s-a găsit un cod: 0 dacă există un cod, 1 dacă nu există niciunul, 2 dacă fișierul nu poate fi citit.</p>
+    <p xml:lang="ro">Deschide un terminal nou și scanează o imagine: ./qrcode-barcode-scanner-*.AppImage --pretty foto.jpg</p>
+    <p xml:lang="ru">qrscan считывает с изображения QR-коды, Data Matrix, Aztec, PDF417 и штрихкоды, а затем выводит отчёт JSON, где указаны формат, текст и положение каждого кода. Поддерживаются файлы PNG, JPEG, WebP и GIF, а ваши изображения остаются на вашем компьютере.</p>
+    <p xml:lang="ru">Программа распознаёт коды на товарах (EAN-13, EAN-8, UPC-A, UPC-E) и на этикетках (Code 128, Code 39, ITF, GS1 DataBar). По коду завершения скрипт узнаёт, найден ли код: 0, если код найден, 1, если кодов нет, 2, если файл не удалось прочитать.</p>
+    <p xml:lang="ru">Откройте новое окно терминала и отсканируйте изображение: ./qrcode-barcode-scanner-*.AppImage --pretty photo.jpg</p>
+    <p xml:lang="sk">qrscan prečíta z obrázka QR kódy, Data Matrix, Aztec, PDF417 a čiarové kódy a vypíše správu JSON s typom, textom a polohou každého kódu. Číta súbory PNG, JPEG, WebP a GIF a vaše obrázky zostávajú vo vašom počítači.</p>
+    <p xml:lang="sk">Rozpozná kódy na tovare (EAN-13, EAN-8, UPC-A, UPC-E) aj na etiketách (Code 128, Code 39, ITF, GS1 DataBar). Návratový kód povie skriptu, či sa kód našiel: 0 znamená nájdený kód, 1 žiadny kód, 2 súbor, ktorý sa nedá prečítať.</p>
+    <p xml:lang="sk">Otvorte nový terminál a načítajte obrázok: ./qrcode-barcode-scanner-*.AppImage --pretty foto.jpg</p>
+    <p xml:lang="sl">qrscan prebere s slike QR kode, Data Matrix, Aztec, PDF417 in črtne kode, nato izpiše poročilo JSON z vrsto, besedilom in položajem vsake kode. Bere datoteke PNG, JPEG, WebP in GIF, vaše slike pa ostanejo v vašem računalniku.</p>
+    <p xml:lang="sl">Prepozna kode na izdelkih (EAN-13, EAN-8, UPC-A, UPC-E) in na nalepkah (Code 128, Code 39, ITF, GS1 DataBar). Izhodna koda pove skriptu, ali je bila koda najdena: 0 pomeni najdeno kodo, 1 brez kode, 2 datoteko, ki je ni mogoče prebrati.</p>
+    <p xml:lang="sl">Odprite nov terminal in skenirajte sliko: ./qrcode-barcode-scanner-*.AppImage --pretty foto.jpg</p>
+    <p xml:lang="sr-Latn">qrscan čita sa slike QR kodove, Data Matrix, Aztec, PDF417 i bar kodove, a zatim ispisuje JSON izveštaj sa vrstom, tekstom i položajem svakog koda. Čita datoteke PNG, JPEG, WebP i GIF, a vaše slike ostaju na vašem računaru.</p>
+    <p xml:lang="sr-Latn">Prepoznaje kodove na proizvodima (EAN-13, EAN-8, UPC-A, UPC-E) i na nalepnicama (Code 128, Code 39, ITF, GS1 DataBar). Izlazni kod govori skripti da li je kod pronađen: 0 ako kod postoji, 1 ako ga nema, 2 ako datoteka ne može da se pročita.</p>
+    <p xml:lang="sr-Latn">Otvorite novi terminal i skenirajte sliku: ./qrcode-barcode-scanner-*.AppImage --pretty foto.jpg</p>
+    <p xml:lang="sv">qrscan läser QR-koder, Data Matrix, Aztec, PDF417 och streckkoder i en bild och skriver ut en JSON-rapport med format, text och läge för varje kod. Programmet läser PNG, JPEG, WebP och GIF, och dina bilder stannar på din dator.</p>
+    <p xml:lang="sv">Det känner igen koder på varor (EAN-13, EAN-8, UPC-A, UPC-E) och på etiketter (Code 128, Code 39, ITF, GS1 DataBar). Returkoden talar om för ett skript om en kod hittades: 0 för en kod, 1 för ingen kod, 2 för en fil som inte går att läsa.</p>
+    <p xml:lang="sv">Öppna en ny terminal och skanna en bild: ./qrcode-barcode-scanner-*.AppImage --pretty foto.jpg</p>
+    <p xml:lang="ta">qrscan ஒரு படத்தில் உள்ள QR கோடு, Data Matrix, Aztec, PDF417 மற்றும் பார்கோடுகளைப் படித்து, ஒவ்வொரு குறியீட்டின் வகை, உரை, இடம் ஆகியவற்றை JSON அறிக்கையில் காட்டும். PNG, JPEG, WebP, GIF கோப்புகளைப் படிக்கும், உங்கள் படங்கள் உங்கள் கணினியிலேயே இருக்கும்.</p>
+    <p xml:lang="ta">பொருட்களின் குறியீடுகளையும் (EAN-13, EAN-8, UPC-A, UPC-E) லேபிள்களின் குறியீடுகளையும் (Code 128, Code 39, ITF, GS1 DataBar) அடையாளம் காணும். குறியீடு கிடைத்ததா என்பதை வெளியேறும் எண் ஸ்கிரிப்டுக்குச் சொல்லும்: குறியீடு இருந்தால் 0, இல்லையென்றால் 1, கோப்பைப் படிக்க முடியாவிட்டால் 2.</p>
+    <p xml:lang="ta">புதிய டெர்மினலைத் திறந்து ஒரு படத்தை ஸ்கேன் செய்யுங்கள்: ./qrcode-barcode-scanner-*.AppImage --pretty photo.jpg</p>
+    <p xml:lang="th">qrscan อ่านคิวอาร์โค้ด, Data Matrix, Aztec, PDF417 และบาร์โค้ดจากภาพ แล้วแสดงรายงาน JSON ที่บอกรูปแบบ ข้อความ และตำแหน่งของแต่ละโค้ด รองรับไฟล์ PNG, JPEG, WebP และ GIF โดยภาพของคุณยังอยู่ในเครื่องของคุณ</p>
+    <p xml:lang="th">รู้จักโค้ดบนสินค้า (EAN-13, EAN-8, UPC-A, UPC-E) และโค้ดบนฉลาก (Code 128, Code 39, ITF, GS1 DataBar) รหัสจบการทำงานบอกสคริปต์ว่าพบโค้ดหรือไม่: 0 คือพบโค้ด 1 คือไม่พบ และ 2 คือไฟล์ที่อ่านไม่ได้</p>
+    <p xml:lang="th">เปิดเทอร์มินัลใหม่ แล้วสแกนภาพ: ./qrcode-barcode-scanner-*.AppImage --pretty photo.jpg</p>
+    <p xml:lang="tr">qrscan bir görseldeki QR kod, Data Matrix, Aztec, PDF417 ve barkodları okur, ardından her kodun biçimini, metnini ve konumunu içeren bir JSON raporu yazar. PNG, JPEG, WebP ve GIF dosyalarını okur, görselleriniz bilgisayarınızda kalır.</p>
+    <p xml:lang="tr">Ürün kodlarını (EAN-13, EAN-8, UPC-A, UPC-E) ve etiketlerdeki kodları (Code 128, Code 39, ITF, GS1 DataBar) tanır. Çıkış kodu, betiğe kod bulunup bulunmadığını bildirir: kod bulunduysa 0, kod yoksa 1, dosya okunamıyorsa 2.</p>
+    <p xml:lang="tr">Yeni bir terminal açın ve bir görsel okutun: ./qrcode-barcode-scanner-*.AppImage --pretty foto.jpg</p>
+    <p xml:lang="uk">qrscan зчитує із зображення QR-коди, Data Matrix, Aztec, PDF417 і штрихкоди, а потім виводить звіт JSON із типом, текстом і розташуванням кожного коду. Підтримує файли PNG, JPEG, WebP і GIF, а ваші зображення лишаються на вашому комп’ютері.</p>
+    <p xml:lang="uk">Розпізнає коди товарів (EAN-13, EAN-8, UPC-A, UPC-E) і коди на етикетках (Code 128, Code 39, ITF, GS1 DataBar). Код завершення повідомляє скрипту, чи знайдено код: 0, якщо код є, 1, якщо коду немає, 2, якщо файл не вдалося прочитати.</p>
+    <p xml:lang="uk">Відкрийте новий термінал і відскануйте зображення: ./qrcode-barcode-scanner-*.AppImage --pretty foto.jpg</p>
+    <p xml:lang="vi">qrscan đọc mã QR, Data Matrix, Aztec, PDF417 và mã vạch trong một ảnh, rồi in ra báo cáo JSON gồm định dạng, nội dung và vị trí của từng mã. Lệnh này đọc được tệp PNG, JPEG, WebP và GIF, và ảnh của bạn vẫn nằm trên máy của bạn.</p>
+    <p xml:lang="vi">Lệnh nhận ra mã trên sản phẩm (EAN-13, EAN-8, UPC-A, UPC-E) và mã trên nhãn (Code 128, Code 39, ITF, GS1 DataBar). Mã thoát cho tập lệnh biết có tìm thấy mã hay không: 0 là có mã, 1 là không có mã, 2 là tệp không đọc được.</p>
+    <p xml:lang="vi">Mở một cửa sổ terminal mới rồi quét một ảnh: ./qrcode-barcode-scanner-*.AppImage --pretty anh.jpg</p>
+    <p xml:lang="zh-CN">qrscan 会读取图片中的二维码、Data Matrix、Aztec、PDF417 和条形码，并输出 JSON 报告，列出每个码的格式、内容和位置。支持 PNG、JPEG、WebP 和 GIF 文件，你的图片会留在你自己的电脑上。</p>
+    <p xml:lang="zh-CN">可以识别商品上的码（EAN-13、EAN-8、UPC-A、UPC-E）和标签上的码（Code 128、Code 39、ITF、GS1 DataBar）。脚本可以通过退出码了解结果：0 表示找到了码，1 表示没有码，2 表示文件无法读取。</p>
+    <p xml:lang="zh-CN">打开新的终端，然后扫描一张图片：./qrcode-barcode-scanner-*.AppImage --pretty photo.jpg</p>
+    <p xml:lang="zh-TW">qrscan 會讀取圖片中的 QR Code、Data Matrix、Aztec、PDF417 與條碼，並輸出 JSON 報告，列出每個碼的格式、內容與位置。支援 PNG、JPEG、WebP 與 GIF 檔案，您的圖片會留在您的電腦上。</p>
+    <p xml:lang="zh-TW">可以辨識商品上的碼（EAN-13、EAN-8、UPC-A、UPC-E）與標籤上的碼（Code 128、Code 39、ITF、GS1 DataBar）。指令碼可以從結束代碼得知結果：0 表示找到碼，1 表示沒有碼，2 表示檔案無法讀取。</p>
+    <p xml:lang="zh-TW">開啟新的終端機，然後掃描一張圖片：./qrcode-barcode-scanner-*.AppImage --pretty photo.jpg</p>
   </description>
   <developer id="com.qrcode_ai">
     <name>QR Code AI</name>
@@ -37,21 +228,301 @@
   <url type="homepage">https://qrcode-ai.com/en-US/qr-code-scanner/cli</url>
   <screenshots>
     <screenshot type="default">
-      <caption>One scan returns the QR code and the Code 128 barcode of a label</caption>
+      <caption>One scan returns the QR code and the Code 128 barcode of a parcel</caption>
       <image type="source" width="1920" height="1080">https://raw.githubusercontent.com/qrcode-ai-com/qrcode-barcode-scanner-rust/main/distribution/appimage/screenshot.png</image>
     </screenshot>
   </screenshots>
   <url type="bugtracker">https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/issues</url>
   <url type="help">https://qrcode-ai.com/en-US/barcode-scanner/cli</url>
+  <url type="faq">https://qrcode-ai-com.gitbook.io/qrcode-barcode-scanner/fix-a-code/code-not-scanning</url>
   <url type="vcs-browser">https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust</url>
   <launchable type="desktop-id">qrcode-barcode-scanner.desktop</launchable>
+  <categories>
+    <category>Utility</category>
+  </categories>
+  <keywords>
+    <keyword>qr code reader</keyword>
+    <keyword>qr code scanner</keyword>
+    <keyword>barcode reader</keyword>
+    <keyword>barcode scanner</keyword>
+    <keyword>data matrix</keyword>
+    <keyword>pdf417</keyword>
+    <keyword>ean</keyword>
+    <keyword>command line</keyword>
+    <keyword xml:lang="af">barcode</keyword>
+    <keyword xml:lang="af">qr code</keyword>
+    <keyword xml:lang="af">qr kode skandeerder</keyword>
+    <keyword xml:lang="af">qrcode</keyword>
+    <keyword xml:lang="af">skandeer qr kode</keyword>
+    <keyword xml:lang="af">strepieskode</keyword>
+    <keyword xml:lang="af">strepieskodeleser</keyword>
+    <keyword xml:lang="ar">barcode</keyword>
+    <keyword xml:lang="ar">qr code</keyword>
+    <keyword xml:lang="ar">qrcode</keyword>
+    <keyword xml:lang="ar">باركود</keyword>
+    <keyword xml:lang="ar">قارئ الباركود</keyword>
+    <keyword xml:lang="ar">قارئ رمز qr</keyword>
+    <keyword xml:lang="ar">ماسح رمز qr</keyword>
+    <keyword xml:lang="bg">barcode</keyword>
+    <keyword xml:lang="bg">qr code</keyword>
+    <keyword xml:lang="bg">qrcode</keyword>
+    <keyword xml:lang="bg">баркод</keyword>
+    <keyword xml:lang="bg">баркод скенер</keyword>
+    <keyword xml:lang="bg">сканиране на qr код</keyword>
+    <keyword xml:lang="bg">скенер за qr код</keyword>
+    <keyword xml:lang="ca">barcode</keyword>
+    <keyword xml:lang="ca">codi de barres</keyword>
+    <keyword xml:lang="ca">escanejar codi qr</keyword>
+    <keyword xml:lang="ca">lector de codis de barres</keyword>
+    <keyword xml:lang="ca">lector qr</keyword>
+    <keyword xml:lang="ca">qr code</keyword>
+    <keyword xml:lang="ca">qrcode</keyword>
+    <keyword xml:lang="cs">barcode</keyword>
+    <keyword xml:lang="cs">qr code</keyword>
+    <keyword xml:lang="cs">qrcode</keyword>
+    <keyword xml:lang="cs">skener qr kódů</keyword>
+    <keyword xml:lang="cs">čtečka qr kódů</keyword>
+    <keyword xml:lang="cs">čtečka čárových kódů</keyword>
+    <keyword xml:lang="cs">čárový kód</keyword>
+    <keyword xml:lang="da">barcode</keyword>
+    <keyword xml:lang="da">qr code</keyword>
+    <keyword xml:lang="da">qr kode scanner</keyword>
+    <keyword xml:lang="da">qrcode</keyword>
+    <keyword xml:lang="da">scan qr kode</keyword>
+    <keyword xml:lang="da">stregkode</keyword>
+    <keyword xml:lang="da">stregkode scanner</keyword>
+    <keyword xml:lang="de">barcode</keyword>
+    <keyword xml:lang="de">barcode scanner</keyword>
+    <keyword xml:lang="de">qr code</keyword>
+    <keyword xml:lang="de">qr code lesen</keyword>
+    <keyword xml:lang="de">qr code scanner</keyword>
+    <keyword xml:lang="de">qrcode</keyword>
+    <keyword xml:lang="de">strichcode</keyword>
+    <keyword xml:lang="el">barcode</keyword>
+    <keyword xml:lang="el">barcode scanner</keyword>
+    <keyword xml:lang="el">qr code</keyword>
+    <keyword xml:lang="el">qr code scanner</keyword>
+    <keyword xml:lang="el">qrcode</keyword>
+    <keyword xml:lang="el">γραμμωτός κώδικας</keyword>
+    <keyword xml:lang="el">σάρωση qr code</keyword>
+    <keyword xml:lang="es">barcode</keyword>
+    <keyword xml:lang="es">código de barras</keyword>
+    <keyword xml:lang="es">escáner qr</keyword>
+    <keyword xml:lang="es">lector código de barras</keyword>
+    <keyword xml:lang="es">lector qr</keyword>
+    <keyword xml:lang="es">qr code</keyword>
+    <keyword xml:lang="es">qrcode</keyword>
+    <keyword xml:lang="fi">barcode</keyword>
+    <keyword xml:lang="fi">qr code</keyword>
+    <keyword xml:lang="fi">qr koodi</keyword>
+    <keyword xml:lang="fi">qr koodinlukija</keyword>
+    <keyword xml:lang="fi">qrcode</keyword>
+    <keyword xml:lang="fi">viivakoodi</keyword>
+    <keyword xml:lang="fi">viivakoodinlukija</keyword>
+    <keyword xml:lang="fr">barcode</keyword>
+    <keyword xml:lang="fr">code barres</keyword>
+    <keyword xml:lang="fr">lecteur code barres</keyword>
+    <keyword xml:lang="fr">lecteur qr code</keyword>
+    <keyword xml:lang="fr">qr code</keyword>
+    <keyword xml:lang="fr">qrcode</keyword>
+    <keyword xml:lang="fr">scanner qr code</keyword>
+    <keyword xml:lang="he">barcode</keyword>
+    <keyword xml:lang="he">qr code</keyword>
+    <keyword xml:lang="he">qrcode</keyword>
+    <keyword xml:lang="he">ברקוד</keyword>
+    <keyword xml:lang="he">סורק qr</keyword>
+    <keyword xml:lang="he">סורק ברקוד</keyword>
+    <keyword xml:lang="he">קוד qr</keyword>
+    <keyword xml:lang="hi">barcode</keyword>
+    <keyword xml:lang="hi">qr code</keyword>
+    <keyword xml:lang="hi">qrcode</keyword>
+    <keyword xml:lang="hi">क्यूआर कोड</keyword>
+    <keyword xml:lang="hi">क्यूआर कोड स्कैनर</keyword>
+    <keyword xml:lang="hi">बारकोड</keyword>
+    <keyword xml:lang="hi">बारकोड स्कैनर</keyword>
+    <keyword xml:lang="hu">barcode</keyword>
+    <keyword xml:lang="hu">qr code</keyword>
+    <keyword xml:lang="hu">qr kód</keyword>
+    <keyword xml:lang="hu">qr kód olvasó</keyword>
+    <keyword xml:lang="hu">qrcode</keyword>
+    <keyword xml:lang="hu">vonalkód</keyword>
+    <keyword xml:lang="hu">vonalkód olvasó</keyword>
+    <keyword xml:lang="id">barcode</keyword>
+    <keyword xml:lang="id">pemindai barcode</keyword>
+    <keyword xml:lang="id">pemindai qr code</keyword>
+    <keyword xml:lang="id">qr code</keyword>
+    <keyword xml:lang="id">qrcode</keyword>
+    <keyword xml:lang="id">scan barcode</keyword>
+    <keyword xml:lang="id">scan qr code</keyword>
+    <keyword xml:lang="is">barcode</keyword>
+    <keyword xml:lang="is">qr code</keyword>
+    <keyword xml:lang="is">qr kóði</keyword>
+    <keyword xml:lang="is">qr skanni</keyword>
+    <keyword xml:lang="is">qrcode</keyword>
+    <keyword xml:lang="is">strikamerki</keyword>
+    <keyword xml:lang="is">strikamerkjaskanni</keyword>
+    <keyword xml:lang="it">barcode</keyword>
+    <keyword xml:lang="it">codice a barre</keyword>
+    <keyword xml:lang="it">lettore codice a barre</keyword>
+    <keyword xml:lang="it">lettore qr code</keyword>
+    <keyword xml:lang="it">qr code</keyword>
+    <keyword xml:lang="it">qrcode</keyword>
+    <keyword xml:lang="it">scansiona qr code</keyword>
+    <keyword xml:lang="ja">barcode</keyword>
+    <keyword xml:lang="ja">qr code</keyword>
+    <keyword xml:lang="ja">qrcode</keyword>
+    <keyword xml:lang="ja">qrコードリーダー</keyword>
+    <keyword xml:lang="ja">qrコード読み取り</keyword>
+    <keyword xml:lang="ja">コマンドライン</keyword>
+    <keyword xml:lang="ja">バーコードリーダー</keyword>
+    <keyword xml:lang="ko">barcode</keyword>
+    <keyword xml:lang="ko">qr code</keyword>
+    <keyword xml:lang="ko">qrcode</keyword>
+    <keyword xml:lang="ko">qr코드 스캐너</keyword>
+    <keyword xml:lang="ko">qr코드 스캔</keyword>
+    <keyword xml:lang="ko">바코드</keyword>
+    <keyword xml:lang="ko">바코드 스캐너</keyword>
+    <keyword xml:lang="lt">barcode</keyword>
+    <keyword xml:lang="lt">barkodų skaitytuvas</keyword>
+    <keyword xml:lang="lt">brūkšninis kodas</keyword>
+    <keyword xml:lang="lt">nuskaityti qr kodą</keyword>
+    <keyword xml:lang="lt">qr code</keyword>
+    <keyword xml:lang="lt">qr kodo skaitytuvas</keyword>
+    <keyword xml:lang="lt">qrcode</keyword>
+    <keyword xml:lang="ms">barcode</keyword>
+    <keyword xml:lang="ms">imbas kod qr</keyword>
+    <keyword xml:lang="ms">kod bar</keyword>
+    <keyword xml:lang="ms">pengimbas kod bar</keyword>
+    <keyword xml:lang="ms">pengimbas kod qr</keyword>
+    <keyword xml:lang="ms">qr code</keyword>
+    <keyword xml:lang="ms">qrcode</keyword>
+    <keyword xml:lang="nb">barcode</keyword>
+    <keyword xml:lang="nb">qr code</keyword>
+    <keyword xml:lang="nb">qr kodeskanner</keyword>
+    <keyword xml:lang="nb">qrcode</keyword>
+    <keyword xml:lang="nb">skanne qr kode</keyword>
+    <keyword xml:lang="nb">strekkode</keyword>
+    <keyword xml:lang="nb">strekkodeleser</keyword>
+    <keyword xml:lang="nl">barcode</keyword>
+    <keyword xml:lang="nl">barcode scanner</keyword>
+    <keyword xml:lang="nl">qr code</keyword>
+    <keyword xml:lang="nl">qr code scannen</keyword>
+    <keyword xml:lang="nl">qr code scanner</keyword>
+    <keyword xml:lang="nl">qrcode</keyword>
+    <keyword xml:lang="nl">streepjescode</keyword>
+    <keyword xml:lang="pl">barcode</keyword>
+    <keyword xml:lang="pl">czytnik kodów qr</keyword>
+    <keyword xml:lang="pl">kod kreskowy</keyword>
+    <keyword xml:lang="pl">qr code</keyword>
+    <keyword xml:lang="pl">qrcode</keyword>
+    <keyword xml:lang="pl">skaner kodów kreskowych</keyword>
+    <keyword xml:lang="pl">skaner kodów qr</keyword>
+    <keyword xml:lang="pt-BR">barcode</keyword>
+    <keyword xml:lang="pt-BR">código de barras</keyword>
+    <keyword xml:lang="pt-BR">leitor código de barras</keyword>
+    <keyword xml:lang="pt-BR">leitor de qr code</keyword>
+    <keyword xml:lang="pt-BR">ler qr code</keyword>
+    <keyword xml:lang="pt-BR">qr code</keyword>
+    <keyword xml:lang="pt-BR">qrcode</keyword>
+    <keyword xml:lang="ro">barcode</keyword>
+    <keyword xml:lang="ro">cititor cod qr</keyword>
+    <keyword xml:lang="ro">cititor coduri de bare</keyword>
+    <keyword xml:lang="ro">cod de bare</keyword>
+    <keyword xml:lang="ro">qr code</keyword>
+    <keyword xml:lang="ro">qrcode</keyword>
+    <keyword xml:lang="ro">scanare cod qr</keyword>
+    <keyword xml:lang="ru">barcode</keyword>
+    <keyword xml:lang="ru">qr code</keyword>
+    <keyword xml:lang="ru">qrcode</keyword>
+    <keyword xml:lang="ru">сканер qr кода</keyword>
+    <keyword xml:lang="ru">сканер штрихкодов</keyword>
+    <keyword xml:lang="ru">считать qr код</keyword>
+    <keyword xml:lang="ru">штрихкод</keyword>
+    <keyword xml:lang="sk">barcode</keyword>
+    <keyword xml:lang="sk">qr code</keyword>
+    <keyword xml:lang="sk">qrcode</keyword>
+    <keyword xml:lang="sk">skener qr kódov</keyword>
+    <keyword xml:lang="sk">čiarový kód</keyword>
+    <keyword xml:lang="sk">čítačka qr kódov</keyword>
+    <keyword xml:lang="sk">čítačka čiarových kódov</keyword>
+    <keyword xml:lang="sl">barcode</keyword>
+    <keyword xml:lang="sl">qr code</keyword>
+    <keyword xml:lang="sl">qrcode</keyword>
+    <keyword xml:lang="sl">skeniranje qr kode</keyword>
+    <keyword xml:lang="sl">čitalnik qr kod</keyword>
+    <keyword xml:lang="sl">čitalnik črtnih kod</keyword>
+    <keyword xml:lang="sl">črtna koda</keyword>
+    <keyword xml:lang="sr-Latn">bar kod</keyword>
+    <keyword xml:lang="sr-Latn">bar kod čitač</keyword>
+    <keyword xml:lang="sr-Latn">barcode</keyword>
+    <keyword xml:lang="sr-Latn">qr code</keyword>
+    <keyword xml:lang="sr-Latn">qr skener</keyword>
+    <keyword xml:lang="sr-Latn">qrcode</keyword>
+    <keyword xml:lang="sr-Latn">skeniranje qr koda</keyword>
+    <keyword xml:lang="sv">barcode</keyword>
+    <keyword xml:lang="sv">qr code</keyword>
+    <keyword xml:lang="sv">qr kodläsare</keyword>
+    <keyword xml:lang="sv">qrcode</keyword>
+    <keyword xml:lang="sv">skanna qr kod</keyword>
+    <keyword xml:lang="sv">streckkod</keyword>
+    <keyword xml:lang="sv">streckkodsläsare</keyword>
+    <keyword xml:lang="ta">barcode</keyword>
+    <keyword xml:lang="ta">qr code</keyword>
+    <keyword xml:lang="ta">qr கோடு</keyword>
+    <keyword xml:lang="ta">qr கோடு ஸ்கேனர்</keyword>
+    <keyword xml:lang="ta">qrcode</keyword>
+    <keyword xml:lang="ta">பார்கோடு</keyword>
+    <keyword xml:lang="ta">பார்கோடு ஸ்கேனர்</keyword>
+    <keyword xml:lang="th">barcode</keyword>
+    <keyword xml:lang="th">qr code</keyword>
+    <keyword xml:lang="th">qrcode</keyword>
+    <keyword xml:lang="th">บาร์โค้ด</keyword>
+    <keyword xml:lang="th">สแกนคิวอาร์โค้ด</keyword>
+    <keyword xml:lang="th">สแกนบาร์โค้ด</keyword>
+    <keyword xml:lang="th">อ่านคิวอาร์โค้ด</keyword>
+    <keyword xml:lang="tr">barcode</keyword>
+    <keyword xml:lang="tr">barkod</keyword>
+    <keyword xml:lang="tr">barkod okuyucu</keyword>
+    <keyword xml:lang="tr">qr code</keyword>
+    <keyword xml:lang="tr">qr kod okutma</keyword>
+    <keyword xml:lang="tr">qr kod okuyucu</keyword>
+    <keyword xml:lang="tr">qrcode</keyword>
+    <keyword xml:lang="uk">barcode</keyword>
+    <keyword xml:lang="uk">qr code</keyword>
+    <keyword xml:lang="uk">qr код</keyword>
+    <keyword xml:lang="uk">qrcode</keyword>
+    <keyword xml:lang="uk">сканер qr кодів</keyword>
+    <keyword xml:lang="uk">сканер штрихкодів</keyword>
+    <keyword xml:lang="uk">штрихкод</keyword>
+    <keyword xml:lang="vi">barcode</keyword>
+    <keyword xml:lang="vi">mã vạch</keyword>
+    <keyword xml:lang="vi">qr code</keyword>
+    <keyword xml:lang="vi">qrcode</keyword>
+    <keyword xml:lang="vi">quét mã qr</keyword>
+    <keyword xml:lang="vi">quét mã vạch</keyword>
+    <keyword xml:lang="vi">đọc mã qr</keyword>
+    <keyword xml:lang="zh-CN">barcode</keyword>
+    <keyword xml:lang="zh-CN">qr code</keyword>
+    <keyword xml:lang="zh-CN">qrcode</keyword>
+    <keyword xml:lang="zh-CN">二维码扫描器</keyword>
+    <keyword xml:lang="zh-CN">扫描二维码</keyword>
+    <keyword xml:lang="zh-CN">条形码</keyword>
+    <keyword xml:lang="zh-CN">条形码扫描器</keyword>
+    <keyword xml:lang="zh-TW">barcode</keyword>
+    <keyword xml:lang="zh-TW">qr code</keyword>
+    <keyword xml:lang="zh-TW">qr code 掃描器</keyword>
+    <keyword xml:lang="zh-TW">qrcode</keyword>
+    <keyword xml:lang="zh-TW">掃描 qr code</keyword>
+    <keyword xml:lang="zh-TW">條碼</keyword>
+    <keyword xml:lang="zh-TW">條碼掃描器</keyword>
+  </keywords>
   <provides>
     <binary>qrscan</binary>
   </provides>
   <content_rating type="oars-1.1"/>
   <releases>
-    <release version="0.14.1" date="2026-12-22">
-      <url type="details">https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/releases/tag/v0.14.1</url>
+    <release version="0.14.2" date="2026-12-24">
+      <url type="details">https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/releases/tag/v0.14.2</url>
     </release>
   </releases>
 </component>
