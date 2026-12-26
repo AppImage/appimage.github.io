@@ -2,7 +2,7 @@
 <component type="console-application">
   <id>com.qrcode_ai.qrcode_barcode_scanner</id>
   <metadata_license>CC0-1.0</metadata_license>
-  <project_license>MIT AND Apache-2.0</project_license>
+  <project_license>MIT AND Apache-2.0 AND ISC</project_license>
   <name>QR Code &amp; Barcode Scanner</name>
   <name xml:lang="af">QR-kodeskandeerder en strepieskodeleser</name>
   <name xml:lang="ar">ماسح رمز QR والباركود</name>
@@ -521,8 +521,8 @@
   </provides>
   <content_rating type="oars-1.1"/>
   <releases>
-    <release version="0.14.2" date="2026-12-24">
-      <url type="details">https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/releases/tag/v0.14.2</url>
+    <release version="0.15.0" date="2026-12-26">
+      <url type="details">https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/releases/tag/v0.15.0</url>
     </release>
   </releases>
 </component>
