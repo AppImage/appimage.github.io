@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>io.github.sanketsudake.cines</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>Apache-2.0</project_license>
+  <name>CINES</name>
+  <summary>Play chess offline, solve puzzles and review games</summary>
+  <developer id="io.github.sanketsudake">
+    <name>Sanket Sudake</name>
+  </developer>
+  <description>
+    <p>Play chess on one computer with a friend or choose one of four computer levels.
+    Set a clock for each player or take as much time as you need.
+    Resume a saved game with the time you had left.</p>
+    <p>Practise checkmate in one or two moves in a daily puzzle.
+    Step through a recorded game, draw arrows on the board and compare your moves with alternatives.
+    Open and save games in PGN format.</p>
+  </description>
+  <launchable type="desktop-id">io.github.sanketsudake.cines.desktop</launchable>
+  <provides>
+    <binary>cines</binary>
+  </provides>
+  <url type="homepage">https://github.com/sanketsudake/CINES</url>
+  <url type="bugtracker">https://github.com/sanketsudake/CINES/issues</url>
+  <url type="vcs-browser">https://github.com/sanketsudake/CINES</url>
+  <screenshots>
+    <screenshot type="default">
+      <image>https://raw.githubusercontent.com/sanketsudake/CINES/master/screenshot/desktop.png</image>
+      <caption>Review the Ruy Lopez opening on the board and in the move list</caption>
+    </screenshot>
+    <screenshot>
+      <image>https://raw.githubusercontent.com/sanketsudake/CINES/master/screenshot/analysis.png</image>
+      <caption>Find a blunder and compare the played move with the best move found</caption>
+    </screenshot>
+  </screenshots>
+  <content_rating type="oars-1.1"/>
+  <releases>
+    <release version="1.9.0" date="2026-12-26">
+      <description>
+        <p>Play with the keyboard, set custom clocks, resign or offer a draw in a two-player game.</p>
+      </description>
+    </release>
+    <release version="1.8.0" date="2026-12-26">
+      <description>
+        <p>Edit annotated PGN games, replay variations, search 3,865 opening lines and set up positions.</p>
+      </description>
+    </release>
+    <release version="1.7.0" date="2026-12-26">
+      <description>
+        <p>Practise 1,200 offline puzzles by theme and level, and track your daily streak.</p>
+      </description>
+    </release>
+    <release version="1.6.0" date="2026-12-26">
+      <description>
+        <p>Review a game offline with an evaluation graph, estimated accuracy and suggested moves.</p>
+      </description>
+    </release>
+    <release version="1.5.2" date="2026-12-26">
+      <description>
+        <p>Restores macOS 12 support and includes the Visual C++ runtime on Windows.</p>
+      </description>
+    </release>
+    <release version="1.5.1" date="2026-12-26">
+      <description>
+        <p>Fixes saved games, clock results, move review and capture displays.</p>
+      </description>
+    </release>
+    <release version="1.5.0" date="2026-12-25">
+      <description>
+        <p>Adds daily offline puzzles and local statistics.</p>
+      </description>
+    </release>
+  </releases>
+</component>
