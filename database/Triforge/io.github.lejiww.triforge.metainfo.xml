@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>io.github.lejiww.triforge</id>
+  <name>Triforge</name>
+  <summary>Play A Link to the Past from your own copy, with mods</summary>
+  <developer id="io.github.lejiww"><name>Lejiww</name></developer>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>MIT</project_license>
+  <description>
+    <p>Triforge plays The Legend of Zelda: A Link to the Past from your own copy of the game. It holds nothing of the original game: you give your ROM, and Triforge makes the game data from it on your computer.</p>
+    <ul>
+      <li>Profiles, each with its own mods, game files and options</li>
+      <li>Mods to install from the launcher</li>
+      <li>Widescreen, smooth motion and HD effects, each to turn on or off</li>
+      <li>The GD Editor, to make games of your own without writing code</li>
+    </ul>
+    <p>Triforge is not affiliated with Nintendo.</p>
+  </description>
+  <launchable type="desktop-id">io.github.lejiww.triforge.desktop</launchable>
+  <categories><category>Game</category></categories>
+  <url type="homepage">https://github.com/Lejiww/Triforge</url>
+  <url type="bugtracker">https://github.com/Lejiww/Triforge/issues</url>
+  <content_rating type="oars-1.1">
+    <content_attribute id="violence-fantasy">mild</content_attribute>
+  </content_rating>
+  <releases><release version="1.0.3" date="2026-12-25"/></releases>
+</component>

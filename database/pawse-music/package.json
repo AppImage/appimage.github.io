@@ -1,0 +1,20 @@
+{
+  "name": "pawse-desktop",
+  "productName": "Pawse",
+  "version": "1.17.9",
+  "private": true,
+  "description": "Pawse for Mac, Windows and Linux",
+  "author": "thenetaji",
+  "license": "GPL-3.0-or-later",
+  "homepage": "https://github.com/thenetaji/pawse-music",
+  "type": "module",
+  "main": "src/main.mjs",
+  "desktopName": "pawse.desktop",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/thenetaji/pawse-music.git"
+  },
+  "dependencies": {
+    "electron-updater": "^6.8.11"
+  }
+}

@@ -8,7 +8,7 @@ Icon=schneidi
 Terminal=false
 Categories=AudioVideo;Video;AudioVideoEditing;
 MimeType=application/x-schneidi;
-X-AppImage-Version=0.24.0
+X-AppImage-Version=0.28.0
 
 [AppImageHub]
 # Dear upstream developer, please include update information in your AppImage

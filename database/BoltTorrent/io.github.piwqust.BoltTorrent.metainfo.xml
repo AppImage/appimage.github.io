@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- What software centres show. build-packages.sh fills in 2.8.0 and 2026-12-23. -->
+<component type="desktop-application">
+  <id>io.github.piwqust.BoltTorrent</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-3.0-or-later</project_license>
+  <name>BoltTorrent</name>
+  <summary>Download and seed torrents</summary>
+  <summary xml:lang="ru">Скачивает и раздаёт торренты</summary>
+  <description>
+    <p>A fast BitTorrent client in a window of its own. It downloads what you drop on it: .torrent files, magnet links and plain links to files.</p>
+    <p xml:lang="ru">Быстрый торрент-клиент со своим окном. Скачивает то, что вы в него бросили: файлы .torrent, магнет-ссылки и обычные ссылки на файлы.</p>
+    <ul>
+      <li>Search over many sites at once, and new episodes by RSS</li>
+      <li xml:lang="ru">Поиск сразу по многим сайтам и новые серии из RSS</li>
+      <li>Limits for speed and ratio, a schedule, categories and tags</li>
+      <li xml:lang="ru">Ограничения скорости и рейтинга, расписание, категории и метки</li>
+      <li>Seeding through a VPN adapter, and nothing past it</li>
+      <li xml:lang="ru">Раздача через адаптер VPN и ничего мимо него</li>
+      <li>Your torrents come over from qBittorrent in one go</li>
+      <li xml:lang="ru">Торренты из qBittorrent переносятся за один раз</li>
+    </ul>
+  </description>
+  <launchable type="desktop-id">bolttorrent.desktop</launchable>
+  <icon type="stock">bolttorrent</icon>
+  <developer id="io.github.piwqust">
+    <name>Piwqust</name>
+  </developer>
+  <url type="homepage">https://github.com/Piwqust/BoltTorrent</url>
+  <url type="bugtracker">https://github.com/Piwqust/BoltTorrent/issues</url>
+  <url type="help">https://github.com/Piwqust/BoltTorrent/blob/main/docs/FEATURES.md</url>
+  <url type="vcs-browser">https://github.com/Piwqust/BoltTorrent</url>
+  <categories>
+    <category>Network</category>
+    <category>FileTransfer</category>
+    <category>P2P</category>
+  </categories>
+  <provides>
+    <binary>bolttorrent</binary>
+    <mediatype>application/x-bittorrent</mediatype>
+    <mediatype>x-scheme-handler/magnet</mediatype>
+  </provides>
+  <supports>
+    <control>pointing</control>
+    <control>keyboard</control>
+  </supports>
+  <content_rating type="oars-1.1"/>
+  <releases>
+    <release version="2.8.0" date="2026-12-23">
+      <url>https://github.com/Piwqust/BoltTorrent/releases/tag/v2.8.0</url>
+    </release>
+  </releases>
+</component>

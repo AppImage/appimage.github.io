@@ -1,0 +1,24 @@
+[Desktop Entry]
+Type=Application
+Name=Ettin Edit
+GenericName=Text Editor
+Comment=Edit text and source code files
+Exec=ettin-edit %F
+Icon=ettin-edit
+Terminal=false
+Categories=Utility;TextEditor;Development;
+MimeType=text/plain;text/x-csrc;text/x-chdr;text/x-c++src;text/x-python;text/x-rust;text/xml;application/xml;application/json;text/csv;text/markdown;text/html;text/css;application/javascript;application/x-shellscript;
+StartupWMClass=ettin-edit
+Keywords=text;editor;code;notepad;
+X-AppImage-Version=2.9.0
+
+[AppImageHub]
+X-AppImage-UpdateInformation=gh-releases-zsync|Tharkis|Ettin-Edit|latest|ettin-edit-*-x86_64.AppImage.zsync
+X-AppImage-Signature=directory '/home/runner/.gnupg' created keybox '/home/runner/.gnupg/pubring.kbx' created [don't know]: invalid packet (ctb=0a) no signature found the signature could not be verified. Please remember that the signature file (.sig or .asc) should be the first file given on the command line. 
+X-AppImage-Type=2
+X-AppImage-Architecture=x86_64
+X-AppImage-Libc=host
+X-AppImage-Runtime=static
+X-AppImage-Self-Contained=false
+X-AppImage-Glibc-Required=GLIBC_2.35
+X-AppImage-Payload-License=MIT

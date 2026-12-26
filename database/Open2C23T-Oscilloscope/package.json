@@ -1,0 +1,13 @@
+{
+  "name": "open2c23t-oscilloscope",
+  "productName": "Open2C23T-Oscilloscope",
+  "version": "1.7.0",
+  "description": "Open2C23T-Oscilloscope — Desktop Studio, Android Companion & Custom Firmware for the FNIRSI 2C23T Handheld Oscilloscope, Multimeter & DDS Function Generator",
+  "desktopName": "Open2C23T-Oscilloscope",
+  "main": "src/main.js",
+  "author": "Daddelgreis74",
+  "license": "MIT",
+  "dependencies": {
+    "serialport": "^13.0.0"
+  }
+}

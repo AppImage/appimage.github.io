@@ -9,9 +9,11 @@
 #
 # Usage: code/health-report.sh [--label]
 #   --label  Also set/remove the needs-maintainer label on the open pull
-#            requests (exactly on: auto-discovered and passed (screenshot-ok),
-#            or manual-check-needed, or a contributor's pull request that passed
-#            but was not merged; never on error-labeled or bot-handled ones).
+#            requests (exactly on: auto-discovered and passed (screenshot-ok) that
+#            a label keeps from the nightly merge (merge-labeled.yml), or
+#            manual-check-needed, or a contributor's pull request that passed more
+#            than a day ago but was not merged; never on error-labeled or
+#            bot-handled ones).
 #   Prints the report to stdout. Needs GH_TOKEN; PAT (optional) is only tested.
 
 set -uo pipefail
@@ -31,7 +33,7 @@ while [ "$PAGE" -le 100 ] ; do
   api "repos/$REPO/pulls?state=open&per_page=100&page=$PAGE" > "$WORKDIR/page.json" 2>/dev/null || break
   [ "$(jq 'length' "$WORKDIR/page.json" 2>/dev/null || echo 0)" -gt 0 ] || break
   jq -c '.[] | {n:.number, created:.created_at[0:10], user:.user.login, assoc:.author_association,
-                fork:(.head.repo.full_name != "'"$REPO"'"), ref:.head.ref, labels:[.labels[].name]}' "$WORKDIR/page.json" >> "$WORKDIR/prs.jsonl"
+                fork:(.head.repo.full_name != "'"$REPO"'"), ref:.head.ref, passed1d:((.updated_at|fromdateiso8601) < (now - 86400)), labels:[.labels[].name]}' "$WORKDIR/page.json" >> "$WORKDIR/prs.jsonl"
   PAGE=$((PAGE + 1))
 done
 TOTAL=$(wc -l < "$WORKDIR/prs.jsonl")
@@ -39,7 +41,6 @@ has() { jq -r --arg l "$1" 'select(.labels | index($l)) | .n' "$WORKDIR/prs.json
 count() { grep -c . || true ; }
 
 N_DISC=$(has auto-discovered | count)
-N_DISC_OK=$(jq -r 'select((.labels|index("auto-discovered")) and (.labels|index("screenshot-ok"))) | .n' "$WORKDIR/prs.jsonl" | count)
 N_MANUAL=$(has manual-check-needed | count)
 N_ERR=$(jq -r 'select([.labels[]|select(startswith("error-"))]|length > 0) | .n' "$WORKDIR/prs.jsonl" | count)
 N_DISC_ERR=$(jq -r 'select((.labels|index("auto-discovered")) and ([.labels[]|select(startswith("error-"))]|length > 0)) | .n' "$WORKDIR/prs.jsonl" | count)
@@ -48,9 +49,12 @@ N_RETEST=$(jq -r 'select(.ref|startswith("retest/")) | .n' "$WORKDIR/prs.jsonl" 
 # Contributors' pull requests (from forks, not bots) that passed cleanly but are
 # still open: auto-merge did not take them (first-time contributor, or a changed
 # first line); a maintainer decides
-jq -r 'select(.fork and (.labels|index("screenshot-ok")) and (.labels|index("auto-discovered")|not) and (.labels|index("manual-check-needed")|not) and (.labels|index("do-not-merge")|not)) | .n' "$WORKDIR/prs.jsonl" > "$WORKDIR/contrib-ok.txt"
+jq -r 'select(.fork and .passed1d and (.labels|index("screenshot-ok")) and (.labels|index("auto-discovered")|not) and (.labels|index("manual-check-needed")|not) and (.labels|index("do-not-merge")|not)) | .n' "$WORKDIR/prs.jsonl" > "$WORKDIR/contrib-ok.txt"
 N_CONTRIB_OK=$(count < "$WORKDIR/contrib-ok.txt")
-jq -r 'select((.labels|index("auto-discovered")) and (.labels|index("screenshot-ok")) and (.labels|index("manual-check-needed")|not)) | .n' "$WORKDIR/prs.jsonl" > "$WORKDIR/disc-ok.txt"
+# Auto-discovered ones that passed are merged by the nightly run (merge-labeled.yml), unless
+# a label keeps them from it: only those are blocked on a maintainer
+jq -r 'select((.labels|index("auto-discovered")) and (.labels|index("screenshot-ok")) and (.labels|index("manual-check-needed")|not) and ((.labels|index("not-upstream")) or (.labels|index("repackaged")) or (.labels|index("suspicious-stars")))) | .n' "$WORKDIR/prs.jsonl" > "$WORKDIR/disc-ok.txt"
+N_DISC_OK=$(count < "$WORKDIR/disc-ok.txt")
 has manual-check-needed > "$WORKDIR/manual.txt"
 { cat "$WORKDIR/contrib-ok.txt" "$WORKDIR/disc-ok.txt" "$WORKDIR/manual.txt" ; } | sort -un > "$WORKDIR/needs.txt"
 N_NEEDS=$(count < "$WORKDIR/needs.txt")
@@ -124,7 +128,7 @@ cat <<EOT
 
 ### Needs a maintainer: $N_NEEDS pull requests$LABEL_NOTE
 
-- **[$N_DISC_OK auto-discovered and passed]($Q+label%3Aauto-discovered+label%3Ascreenshot-ok)**: merge, or close
+- **[$N_DISC_OK auto-discovered and passed, but kept from the nightly merge]($Q+label%3Aauto-discovered+label%3Ascreenshot-ok+label%3Anot-upstream)** by a label (\`not-upstream\`, \`repackaged\`, \`suspicious-stars\`): merge, or close
 - **[$N_CONTRIB_OK from contributors, passed but not merged]($Q+label%3Ascreenshot-ok+-label%3Aauto-discovered)**: first-time contributors or a changed download location; merge, or close
 - **[$N_MANUAL flagged \`manual-check-needed\`]($Q+label%3Amanual-check-needed)**: a changed owner, a suspicious name or star count, or an author who says a \`not-upstream\` label is wrong
 

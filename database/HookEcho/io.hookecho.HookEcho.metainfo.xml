@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  AppStream metadata. Software centres (GNOME Software, KDE Discover) show nothing useful for an
+  app without this file, and Flathub rejects one that has no summary, description or screenshots
+  entry — so it lives here rather than in any one packaging format's directory, and the AppImage,
+  Flatpak and Snap builds all install this same copy.
+-->
+<component type="desktop-application">
+  <id>io.hookecho.HookEcho</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-3.0-only</project_license>
+  <name>HookEcho</name>
+  <summary>Advanced NEXRAD weather radar viewer</summary>
+
+  <description>
+    <p>
+      A desktop radar viewer that talks straight to the public NEXRAD, MRMS, HRRR and NWS feeds
+      from your own machine: no account, no hosted service, no telemetry.
+    </p>
+    <p>
+      Level 2 volumes at every tilt with dual-polarization products, storm-relative velocity and
+      dealiasing; the national MRMS mosaic, rotation tracks, hail and flash-flood layers; warnings,
+      storm reports, spotters and surface observations over an interactive basemap; Skew-T
+      soundings with severe composite parameters; archive playback to 1991; and offline chase
+      packs for when the data connection is the thing that fails.
+    </p>
+  </description>
+
+  <developer id="io.hookecho">
+    <name>David May</name>
+  </developer>
+
+  <!--
+    Flathub requires at least one screenshot, fetched over https at build time — so these point at
+    the current screenshot gallery on main so the listing reflects the shipped layout and warning
+    styling instead of retaining images pinned to an old beta.
+  -->
+  <screenshots>
+    <screenshot type="default">
+      <image>https://raw.githubusercontent.com/d4vid87/hookecho/main/docs/shots/alltilts.jpg</image>
+      <caption>Four-product analysis: reflectivity, storm-relative velocity, CC and ZDR</caption>
+    </screenshot>
+    <screenshot>
+      <image>https://raw.githubusercontent.com/d4vid87/hookecho/main/docs/shots/mosaic.jpg</image>
+      <caption>The national MRMS mosaic</caption>
+    </screenshot>
+    <screenshot>
+      <image>https://raw.githubusercontent.com/d4vid87/hookecho/main/docs/shots/alerts.jpg</image>
+      <caption>Archived tornado warning bulletin for the May 20, 2013 Moore storm</caption>
+    </screenshot>
+    <screenshot>
+      <image>https://raw.githubusercontent.com/d4vid87/hookecho/main/docs/shots/hrrr.jpg</image>
+      <caption>HRRR one-hour forecast, valid November 11, 2026 at 18:00 UTC</caption>
+    </screenshot>
+  </screenshots>
+
+  <launchable type="desktop-id">hookecho.desktop</launchable>
+  <url type="homepage">https://hookecho.io</url>
+  <url type="bugtracker">https://github.com/d4vid87/hookecho/issues</url>
+
+  <provides>
+    <binary>hookecho</binary>
+  </provides>
+
+  <categories>
+    <category>Science</category>
+    <category>Geoscience</category>
+    <category>Education</category>
+  </categories>
+
+  <keywords>
+    <keyword>weather</keyword>
+    <keyword>radar</keyword>
+    <keyword>nexrad</keyword>
+    <keyword>storm</keyword>
+    <keyword>forecast</keyword>
+  </keywords>
+
+  <content_rating type="oars-1.1"/>
+
+  <releases>
+    <release version="0.12.0" date="2026-11-11" type="stable"/>
+    <release version="0.12.0~beta.2" date="2026-08-30" type="development"/>
+    <release version="0.12.0~beta.1" date="2026-08-26" type="development"/>
+    <release version="0.11.0" date="2026-08-25"/>
+    <release version="0.10.0" date="2026-08-14"/>
+    <release version="0.9.0" date="2026-08-11"/>
+    <release version="0.8.0" date="2026-08-09"/>
+    <release version="0.7.0" date="2026-08-09"/>
+  </releases>
+</component>

@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- What app stores on Linux show about MARATONE. desktop/appimage.cjs puts it
+     into the AppImage, with the version and the day of the build. -->
+<component type="desktop-application">
+  <id>io.github.yasneg616.maratone</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <name>MARATONE</name>
+  <summary>Music player for NetEase Cloud Music, QQ Music and your own files</summary>
+  <summary xml:lang="zh_CN">播放网易云音乐、QQ 音乐和本机歌曲的音乐播放器</summary>
+  <summary xml:lang="zh_TW">播放網易雲音樂、QQ 音樂和本機歌曲的音樂播放器</summary>
+  <summary xml:lang="ja">NetEase、QQ Music、手元のファイルに対応する音楽プレーヤー</summary>
+  <summary xml:lang="ko">NetEase, QQ Music, 내 파일을 재생하는 음악 플레이어</summary>
+  <developer id="io.github.yasneg616">
+    <name>yasneg616</name>
+  </developer>
+  <description>
+    <p>MARATONE is an independent music player. It plays songs from NetEase Cloud Music and QQ Music, and the music folders on this computer. Each service keeps its own recommendations, history and playback position.</p>
+    <p xml:lang="zh_CN">MARATONE 是一款独立音乐播放器，可以播放网易云音乐、QQ 音乐和本机文件夹里的歌曲。每个音乐服务单独保留推荐、最近播放和续播位置。</p>
+    <p xml:lang="zh_TW">MARATONE 是一款獨立音樂播放器，可以播放網易雲音樂、QQ 音樂和本機資料夾裡的歌曲。每個音樂服務各自保留推薦、最近播放和續播位置。</p>
+    <p xml:lang="ja">MARATONE は独立した音楽プレーヤーです。NetEase Cloud Music、QQ Music、このコンピューターのフォルダーにある曲を再生できます。おすすめ、履歴、再生位置はサービスごとに保存されます。</p>
+    <p xml:lang="ko">MARATONE은 독립 음악 플레이어입니다. NetEase Cloud Music, QQ Music, 이 컴퓨터의 폴더에 있는 곡을 재생합니다. 추천, 최근 재생, 재생 위치는 서비스마다 따로 저장됩니다.</p>
+    <p>The Linux version is still being tested and is not stable.</p>
+    <p xml:lang="zh_CN">Linux 版仍在测试，尚不稳定。</p>
+    <p xml:lang="zh_TW">Linux 版仍在測試，尚不穩定。</p>
+    <p xml:lang="ja">Linux 版はテスト中で、まだ安定していません。</p>
+    <p xml:lang="ko">Linux 버전은 아직 테스트 중이며 안정적이지 않습니다.</p>
+  </description>
+  <launchable type="desktop-id">io.github.yasneg616.maratone.desktop</launchable>
+  <url type="homepage">https://github.com/yasneg616/maratone</url>
+  <url type="bugtracker">https://github.com/yasneg616/maratone/issues</url>
+  <screenshots>
+    <screenshot type="default">
+      <caption>The deck, playing a built-in track</caption>
+      <image>https://raw.githubusercontent.com/yasneg616/maratone/main/design/deck.jpg</image>
+    </screenshot>
+    <screenshot>
+      <caption>Orbit view</caption>
+      <image>https://raw.githubusercontent.com/yasneg616/maratone/main/design/ring.jpg</image>
+    </screenshot>
+    <screenshot>
+      <caption>Immersive mode</caption>
+      <image>https://raw.githubusercontent.com/yasneg616/maratone/main/design/immersive.jpg</image>
+    </screenshot>
+  </screenshots>
+  <releases>
+    <release version="0.7.0" date="2026-12-22"/>
+  </releases>
+</component>

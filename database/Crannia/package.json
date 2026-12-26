@@ -1,0 +1,20 @@
+{
+  "name": "crannia-gui",
+  "desktopName": "crannia-gui",
+  "private": true,
+  "version": "1.2.0",
+  "description": "Crannia desktop GUI",
+  "author": "Crannia",
+  "license": "Apache-2.0",
+  "main": "apps/desktop/main.cjs",
+  "workspaces": [
+    "packages/*"
+  ],
+  "dependencies": {
+    "dompurify": "^3.4.17",
+    "lucide-react": "^1.52.0",
+    "mermaid": "^12.2.0",
+    "react": "^19.3.0",
+    "react-dom": "^19.3.0"
+  }
+}

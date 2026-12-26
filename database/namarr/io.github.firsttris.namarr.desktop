@@ -1,0 +1,25 @@
+[Desktop Entry]
+Type=Application
+Name=namarr
+GenericName=Media Renamer
+GenericName[de]=Medien-Umbenenner
+Comment=Rename movies, series, anime and music with a preview and undo
+Comment[de]=Filme, Serien, Anime und Musik umbenennen, mit Vorschau und Rückgängig
+Exec=namarr
+Icon=namarr
+Terminal=false
+Categories=AudioVideo;Utility;
+Keywords=renamer;rename;media;movies;series;anime;music;TMDB;TheTVDB;AniDB;Plex;Jellyfin;Kodi;FileBot;ReNamer;
+Keywords[de]=Umbenennen;Renamer;Medien;Filme;Serien;Anime;Musik;TMDB;TheTVDB;AniDB;Plex;Jellyfin;Kodi;FileBot;ReNamer;
+StartupWMClass=namarr
+
+[AppImageHub]
+X-AppImage-UpdateInformation=gh-releases-zsync|firsttris|namarr|latest|namarr-x86_64.AppImage.zsync
+X-AppImage-Signature=directory '/home/runner/.gnupg' created keybox '/home/runner/.gnupg/pubring.kbx' created [don't know]: invalid packet (ctb=0a) no signature found the signature could not be verified. Please remember that the signature file (.sig or .asc) should be the first file given on the command line. 
+X-AppImage-Type=2
+X-AppImage-Architecture=x86_64
+X-AppImage-Libc=host
+X-AppImage-Runtime=static
+X-AppImage-Self-Contained=false
+X-AppImage-Glibc-Required=GLIBC_2.17
+X-AppImage-Payload-License=AGPL-3.0

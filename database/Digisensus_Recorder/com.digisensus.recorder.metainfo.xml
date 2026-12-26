@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>com.digisensus.recorder</id>
+  <name>Digisensus Recorder</name>
+  <summary>Call recorder with AI meeting notes</summary>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-3.0-only</project_license>
+  <developer id="com.digisensus">
+    <name>Digisensus</name>
+  </developer>
+  <description>
+    <p>Digisensus Recorder records Zoom, Google Meet, Microsoft Teams, Slack, Discord and other calls with no bot joining the meeting. It starts when a call starts and stops when you hang up, and the recordings stay on your computer.</p>
+    <p>When you want them, it adds transcripts that show who said what, with the speakers in a meeting told apart and named, and AI meeting notes with the decisions and action items.</p>
+    <ul>
+      <li>Records one program's sound and your microphone, as separate channels</li>
+      <li>Transcripts in 100 languages, free on your first 3 calls with no sign-up</li>
+      <li>Works with your own AI server or cloud key, or with no AI at all</li>
+      <li>Every call in a searchable library, with your notes and tags</li>
+      <li>A command-line tool and MCP server for AI agents, off until you turn them on</li>
+    </ul>
+  </description>
+  <launchable type="desktop-id">com.digisensus.recorder.desktop</launchable>
+  <url type="homepage">https://digisensus.com/call-recorder-mac/</url>
+  <url type="bugtracker">https://github.com/Digisensus/digisensus-recorder-linux/issues</url>
+  <categories>
+    <category>AudioVideo</category>
+    <category>Audio</category>
+    <category>Recorder</category>
+  </categories>
+  <provides>
+    <binary>digisensus-recorder</binary>
+  </provides>
+  <content_rating type="oars-1.1">
+    <content_attribute id="social-info">intense</content_attribute>
+  </content_rating>
+  <screenshots>
+    <screenshot type="default">
+      <caption>A day of recorded calls, with the meeting notes of one of them</caption>
+      <image>https://raw.githubusercontent.com/Digisensus/digisensus-recorder-linux/v1.6.0/docs/screenshots/main-day.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>A transcript that shows who said what</caption>
+      <image>https://raw.githubusercontent.com/Digisensus/digisensus-recorder-linux/v1.6.0/docs/screenshots/main-transcript.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>Search inside a transcript</caption>
+      <image>https://raw.githubusercontent.com/Digisensus/digisensus-recorder-linux/v1.6.0/docs/screenshots/transcript-search.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>Free transcripts on the first 3 calls, with no sign-up</caption>
+      <image>https://raw.githubusercontent.com/Digisensus/digisensus-recorder-linux/v1.6.0/docs/screenshots/free-calls.png</image>
+    </screenshot>
+  </screenshots>
+  <releases>
+    <release version="1.6.1" date="2026-12-02">
+      <description>
+        <p>The AppImage carries its description and screenshots for software catalogues, and its file is named by processor (x86_64, aarch64). A copy installed by a package reports which one, and leaves updating to it.</p>
+      </description>
+    </release>
+    <release version="1.6.0" date="2026-12-01">
+      <description>
+        <p>The first release of Digisensus Recorder for Linux.</p>
+      </description>
+    </release>
+  </releases>
+</component>

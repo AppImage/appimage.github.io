@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- AppStream data of the AppImage (V101a); tools/bauen.sh fills in version and date. Named .appdata.xml:
+     appimagetool and appdir-lint.sh of AppImageHub only look for that name (V101a1). -->
+<component type="desktop-application">
+  <id>de.systemtraymenu.app</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>LicenseRef-proprietary=https://hofknecht.eu/terms.html</project_license>
+  <name>SystemTrayMenu</name>
+  <summary>Your folders as a fast menu in the system tray</summary>
+  <summary xml:lang="de">Deine Ordner als schnelles Menü im Infobereich</summary>
+  <developer id="eu.hofknecht">
+    <name>Markus Hofknecht</name>
+  </developer>
+  <description>
+    <p>SystemTrayMenu shows a folder and its subfolders as a menu from the system tray. Open files, programs and
+      links with a click or a key press, search by typing, drag and drop entries. The same menu runs on Windows,
+      macOS and Linux; a folder in the cloud gives every computer the same entries.</p>
+    <p>Free to try for 14 days, then a one-time license.</p>
+    <p>The tray icon needs a StatusNotifier tray: KDE Plasma, or GNOME with the AppIndicator extension.</p>
+    <p xml:lang="de">SystemTrayMenu zeigt einen Ordner samt Unterordnern als Menü aus dem Infobereich. Dateien, Programme und
+      Links öffnen sich per Klick oder Tastendruck, Tippen sucht, Einträge lassen sich ziehen und ablegen. Dasselbe
+      Menü läuft unter Windows, macOS und Linux; ein Ordner in der Cloud gibt allen Rechnern dieselben Einträge.</p>
+    <p xml:lang="de">14 Tage kostenlos testen, dann eine einmalige Lizenz.</p>
+    <p xml:lang="de">Das Symbol braucht einen Infobereich für StatusNotifier: KDE Plasma oder GNOME mit der Erweiterung AppIndicator.</p>
+  </description>
+  <launchable type="desktop-id">de.systemtraymenu.app.desktop</launchable>
+  <url type="homepage">https://hofknecht.eu/systemtraymenu/</url>
+  <url type="help">https://hofknecht.eu/systemtraymenu/hilfe/</url>
+  <screenshots>
+    <screenshot type="default">
+      <caption>The menu with three levels open</caption>
+      <image>https://hofknecht.eu/systemtraymenu/img/link-vorschau-en.jpg</image>
+    </screenshot>
+  </screenshots>
+  <categories>
+    <category>Utility</category>
+  </categories>
+  <content_rating type="oars-1.1"/>
+  <releases>
+    <release version="3.2.0" date="2026-12-01"/>
+  </releases>
+</component>

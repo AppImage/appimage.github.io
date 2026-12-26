@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>io.github.mijocecr.RaidUtil</id>
+
+  <name>RAID Util</name>
+  <summary>A simple and modern GUI for managing RAID</summary>
+
+  <developer id="io.github.mijocecr">
+    <name>Miguel Cerrato</name>
+  </developer>
+
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>MIT</project_license>
+
+  <description>
+    <p>
+      RAID Util is a graphical and terminal application to create, manage and
+      monitor software RAID arrays on Linux. It handles disks, arrays, events
+      and persistence, and also works headless through its numbered CLI.
+    </p>
+  </description>
+
+  <launchable type="desktop-id">io.github.mijocecr.RaidUtil.desktop</launchable>
+
+  <url type="homepage">https://github.com/mijocecr/raid-util</url>
+  <url type="bugtracker">https://github.com/mijocecr/raid-util/issues</url>
+
+  <provides>
+    <binary>RAID-Util</binary>
+  </provides>
+
+  <categories>
+    <category>Utility</category>
+  </categories>
+
+  <screenshots>
+    <screenshot type="default">
+      <image>https://raw.githubusercontent.com/mijocecr/mijocecr/main/assets/raid-util.png</image>
+      <caption>RAID Util main window</caption>
+    </screenshot>
+  </screenshots>
+
+  <releases>
+    <release version="3.0.7" date="2026-12-22"/>
+    <release version="3.0.6" date="2026-12-09"/>
+    <release version="3.0.5" date="2026-12-09"/>
+    <release version="3.0.4" date="2026-12-08"/>
+    <release version="3.0.3" date="2026-12-06"/>
+    <release version="3.0.2" date="2026-12-04"/>
+    <release version="3.0.1" date="2026-11-27"/>
+    <release version="3.0.0" date="2026-11-03"/>
+  </releases>
+
+  <content_rating type="oars-1.1"/>
+</component>

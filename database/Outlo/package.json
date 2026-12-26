@@ -1,0 +1,16 @@
+{
+  "name": "outlo",
+  "productName": "Outlo Mail",
+  "version": "1.0.0",
+  "description": "Mail client for the Linux desktop. Works with Outlook.com, Microsoft 365, Gmail and IMAP accounts.",
+  "license": "GPL-3.0-only",
+  "author": "SiroxCW <75880834+SiroxCW@users.noreply.github.com>",
+  "homepage": "https://github.com/SiroxCW/Outlo",
+  "repository": "github:SiroxCW/Outlo",
+  "private": true,
+  "main": "./out/main/index.js",
+  "desktopName": "outlo.desktop",
+  "engines": {
+    "node": ">=22.12"
+  }
+}

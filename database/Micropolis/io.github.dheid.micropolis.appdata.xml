@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- AppStream metadata of the Linux packages, completed by packaging/package.sh -->
+<component type="desktop-application">
+  <id>io.github.dheid.micropolis</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-3.0-only</project_license>
+  <name>Micropolis</name>
+  <summary>Open source city simulation</summary>
+  <developer id="io.github.dheid">
+    <name>Daniel Heid</name>
+  </developer>
+  <description>
+    <p>
+Zone land, lay roads and power lines, balance the budget and keep your
+citizens content while your town grows into a metropolis. Fire, flood,
+earthquake, tornado and a very large lizard are all part of the job.
+    </p>
+    <p>
+Micropolis is free software, continuing the Java version of the GPL release
+of the classic city-building game. It includes its own Java runtime.
+    </p>
+  </description>
+  <launchable type="desktop-id">io.github.dheid.micropolis.desktop</launchable>
+  <icon type="stock">io.github.dheid.micropolis</icon>
+  <categories>
+    <category>Game</category>
+    <category>Simulation</category>
+  </categories>
+  <url type="homepage">https://github.com/dheid/micropolis</url>
+  <url type="bugtracker">https://github.com/dheid/micropolis/issues</url>
+  <url type="vcs-browser">https://github.com/dheid/micropolis</url>
+  <screenshots>
+    <screenshot type="default">
+      <caption>A grown city in the classic mode</caption>
+      <image type="source" width="1280" height="720">https://raw.githubusercontent.com/dheid/micropolis/main/packaging/screenshots/city.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>Traffic density on the overview map</caption>
+      <image type="source" width="1280" height="720">https://raw.githubusercontent.com/dheid/micropolis/main/packaging/screenshots/overlay.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>Taxes and funding in the budget</caption>
+      <image type="source" width="1280" height="720">https://raw.githubusercontent.com/dheid/micropolis/main/packaging/screenshots/budget.png</image>
+    </screenshot>
+  </screenshots>
+  <content_rating type="oars-1.1">
+    <content_attribute id="violence-fantasy">mild</content_attribute>
+  </content_rating>
+  <releases>
+    <release version="2.7.0" date="2026-12-16"/>
+  </releases>
+</component>

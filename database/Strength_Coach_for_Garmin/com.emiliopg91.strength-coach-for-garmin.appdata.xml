@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>com.emiliopg91.strength-coach-for-garmin</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-3.0-or-later</project_license>
+
+  <name>Strength Coach for Garmin</name>
+  <summary>Sync your devices and track your strength training</summary>
+  <summary xml:lang="es">Sincroniza tus dispositivos y sigue tu entrenamiento de fuerza</summary>
+  <developer id="io.github.emiliopg91">
+    <name>Emiliopg91</name>
+  </developer>
+
+  <description>
+    <p>Plug in your Garmin watch and your activities are imported, analyzed and turned into your next workout, which goes back to the watch. It works offline and keeps your data in a local file.</p>
+    <p xml:lang="es">Conecta tu reloj Garmin y tus actividades se importan, se analizan y se convierten en tu próximo entrenamiento, que vuelve al reloj. Funciona sin conexión y guarda tus datos en un fichero local.</p>
+    <ul>
+      <li>Progression suggestions from a rep range and a weight increment per exercise</li>
+      <li xml:lang="es">Sugerencias de progresión según un rango de repeticiones y un incremento de peso por ejercicio</li>
+      <li>Personal records, estimated 1RM and history of every exercise</li>
+      <li xml:lang="es">Récords personales, 1RM estimado e historial de cada ejercicio</li>
+      <li>Workout editor and planning calendar</li>
+      <li xml:lang="es">Editor de entrenamientos y calendario de planificación</li>
+      <li>Heart rate, laps and GPS map of cardio activities</li>
+      <li xml:lang="es">Frecuencia cardíaca, vueltas y mapa GPS de las actividades de cardio</li>
+      <li>Optional sync with Garmin Connect</li>
+      <li xml:lang="es">Sincronización opcional con Garmin Connect</li>
+    </ul>
+    <p>This is an independent, unofficial project, not affiliated with or endorsed by Garmin Ltd. or its subsidiaries.</p>
+    <p xml:lang="es">Este es un proyecto independiente y no oficial, sin relación con Garmin Ltd. ni sus filiales ni respaldo por su parte.</p>
+  </description>
+
+  <launchable type="desktop-id">Strength Coach for Garmin.desktop</launchable>
+  <icon type="stock">strength-coach-for-garmin</icon>
+  <categories>
+    <category>Utility</category>
+  </categories>
+  <keywords>
+    <keyword>fitness</keyword>
+    <keyword>gym</keyword>
+    <keyword>strength</keyword>
+    <keyword>workout</keyword>
+  </keywords>
+
+  <url type="homepage">https://github.com/Emiliopg91/strength-coach-for-garmin</url>
+  <url type="bugtracker">https://github.com/Emiliopg91/strength-coach-for-garmin/issues</url>
+  <url type="vcs-browser">https://github.com/Emiliopg91/strength-coach-for-garmin</url>
+
+  <screenshots>
+    <screenshot type="default">
+      <caption>Training status, last activity and next planned workout</caption>
+      <image>https://raw.githubusercontent.com/Emiliopg91/strength-coach-for-garmin/main/resources/screenshots/screenshot1.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>Muscles worked, heart rate and sets of a strength activity</caption>
+      <image>https://raw.githubusercontent.com/Emiliopg91/strength-coach-for-garmin/main/resources/screenshots/screenshot3.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>Workouts and planning calendar</caption>
+      <image>https://raw.githubusercontent.com/Emiliopg91/strength-coach-for-garmin/main/resources/screenshots/screenshot5.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>Progression suggestion of an exercise</caption>
+      <image>https://raw.githubusercontent.com/Emiliopg91/strength-coach-for-garmin/main/resources/screenshots/screenshot7.png</image>
+    </screenshot>
+  </screenshots>
+
+  <content_rating type="oars-1.1" />
+</component>

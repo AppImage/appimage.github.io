@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>com.nielsver.tacx_desktop</id>
+  <name>Voortly Ride</name>
+  <summary>Ride virtual routes and train with a Bluetooth indoor trainer</summary>
+  <summary xml:lang="nl">Fiets virtuele routes en train met een Bluetooth-fietstrainer</summary>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>MIT</project_license>
+  <developer id="com.voortly">
+    <name>Voortly</name>
+  </developer>
+  <description>
+    <p>Explore a coastal circuit, climb through a volcano or follow a structured workout. Four short offline demos let you try the controls without a trainer or account.</p>
+    <p>For a recorded ride, sign in with a free Voortly account and connect a compatible Bluetooth smart trainer. You can choose a 3D route or a data-only view.</p>
+    <ul>
+      <li>Plan four weeks of training and track your progress</li>
+      <li>Compare solo and group times or race a shared recording</li>
+      <li>Save a FIT or TCX file for your training log</li>
+    </ul>
+  </description>
+  <launchable type="desktop-id">com.nielsver.tacx_desktop.desktop</launchable>
+  <url type="homepage">https://voortly.com/ride</url>
+  <url type="help">https://voortly.com/ride/help</url>
+  <content_rating type="oars-1.1">
+    <content_attribute id="social-info">mild</content_attribute>
+  </content_rating>
+  <screenshots>
+    <screenshot type="default">
+      <caption>Explore a virtual route with your ride data on screen</caption>
+      <image>https://voortly.com/ride/media/ride.webp</image>
+    </screenshot>
+  </screenshots>
+  <releases>
+    <release version="0.8.0" date="2026-12-23">
+      <description><p>Plan your training, compare lap times and ride against shared performances offline.</p></description>
+    </release>
+  </releases>
+</component>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>com.sylas.desktop</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>LicenseRef-proprietary</project_license>
+  <name>Sylas</name>
+  <summary>The Company OS for humans and AI</summary>
+  <description>
+    <p>Sylas brings your team, company knowledge, and AI together in one workspace built on regular files and open formats you own and control.</p>
+  </description>
+  <launchable type="desktop-id">Sylas.desktop</launchable>
+  <url type="homepage">https://getsylas.com</url>
+</component>

@@ -1,0 +1,18 @@
+{
+  "name": "sans-ai-desktop",
+  "productName": "Sans AI Desktop",
+  "version": "1.3.0",
+  "description": "The machine resistant font. Obscure your words for social, the web or PDF.",
+  "homepage": "https://www.rmit.edu.au/about/schools-colleges/media-and-communication/industry/sans-ai",
+  "main": "electron/main.js",
+  "desktopName": "sans-ai-desktop.desktop",
+  "author": {
+    "name": "Alvaro Manzanas",
+    "email": "contact@amanzanas.com"
+  },
+  "license": "GPL-3.0",
+  "private": true,
+  "engines": {
+    "node": ">=22"
+  }
+}

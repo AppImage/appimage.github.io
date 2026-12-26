@@ -1,0 +1,10 @@
+{
+  "name": "vesper-desktop",
+  "productName": "Vesper",
+  "version": "0.58.1",
+  "private": true,
+  "description": "Vesper desktop app: an AI agent for your folders and documents.",
+  "author": "Karim Masmoudi",
+  "homepage": "https://github.com/Kernel-Hunter/vesper",
+  "main": "dist/main.js"
+}

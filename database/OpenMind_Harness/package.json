@@ -1,0 +1,12 @@
+{
+  "name": "openmind-harness-desktop",
+  "version": "0.1.0",
+  "private": true,
+  "description": "OpenMind Harness desktop shell for Windows and Linux",
+  "main": "main.cjs",
+  "homepage": "https://github.com/tjcrims0nx/openmind-harness",
+  "author": {
+    "name": "Cerberus AI",
+    "email": "tjcrims0n420@gmail.com"
+  }
+}

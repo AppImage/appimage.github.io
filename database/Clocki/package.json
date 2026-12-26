@@ -1,0 +1,16 @@
+{
+  "name": "clocki",
+  "version": "1.2.1",
+  "description": "Minimal floating work timer overlay",
+  "author": {
+    "name": "Masih Moafi",
+    "email": "hi@masihmoafi.com"
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/MasihMoafi/clocki",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/MasihMoafi/clocki.git"
+  },
+  "main": "dist/main.js"
+}

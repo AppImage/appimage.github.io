@@ -1,0 +1,35 @@
+{
+  "name": "copycraft",
+  "private": true,
+  "version": "0.4.0",
+  "type": "module",
+  "main": "electron/main.cjs",
+  "desktopName": "copycraft.desktop",
+  "description": "CopyCraft 字帖工坊 — 支持 Web、macOS、Windows 与 Linux 的字帖生成器",
+  "author": "CopyCraft",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/niyongsheng/CopyCraft.git"
+  },
+  "homepage": "https://copycraft.looplooptech.com/",
+  "bugs": {
+    "url": "https://github.com/niyongsheng/CopyCraft/issues"
+  },
+  "dependencies": {
+    "@aptabase/electron": "^0.3.1",
+    "@aptabase/web": "^0.5.0",
+    "docx": "^9.13.0",
+    "electron-updater": "^6.8.11",
+    "hanzi-writer": "^3.7.0",
+    "html2canvas": "^1.4.1",
+    "jspdf": "^4.2.1",
+    "lucide-react": "^0.468.0",
+    "pinyin-pro": "^3.26.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "react-markdown": "^10.1.0",
+    "remark-gfm": "^4.0.1",
+    "zustand": "^5.0.2"
+  }
+}

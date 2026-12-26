@@ -1,0 +1,24 @@
+{
+  "name": "podhours-desktop",
+  "version": "3.2.0",
+  "private": true,
+  "license": "SEE LICENSE IN LICENSE",
+  "description": "Private listening reports for Windows and Linux",
+  "author": "PodHours",
+  "desktopName": "dev.daipai.podhours.desktop",
+  "main": "main.cjs",
+  "overrides": {
+    "tar": "^8.1.8",
+    "@electron/asar": "^4.3.4",
+    "temp": {
+      "rimraf": "^6.1.4"
+    },
+    "minimatch": "^11.0.12",
+    "dir-compare": {
+      "minimatch": "^3.1.5"
+    },
+    "filelist": {
+      "minimatch": "^5.1.8"
+    }
+  }
+}

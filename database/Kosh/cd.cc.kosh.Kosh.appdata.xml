@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>cd.cc.kosh.Kosh</id>
+  <name>Kosh</name>
+  <summary>Native GPU-accelerated multi-database IDE</summary>
+  <developer id="cd.kosh">
+    <name>Amit Anand</name>
+  </developer>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>Apache-2.0</project_license>
+  <url type="homepage">https://kosh.cc.cd</url>
+  <url type="bugtracker">https://github.com/koshdb/kosh/issues</url>
+  <url type="vcs-browser">https://github.com/koshdb/kosh</url>
+  <url type="help">https://kosh.cc.cd/docs</url>
+  <launchable type="desktop-id">cd.cc.kosh.Kosh.desktop</launchable>
+  <provides>
+    <binary>kosh</binary>
+  </provides>
+  <categories>
+    <category>Development</category>
+    <category>Database</category>
+  </categories>
+  <keywords>
+    <keyword>sql</keyword>
+    <keyword>database</keyword>
+    <keyword>postgresql</keyword>
+    <keyword>mysql</keyword>
+    <keyword>sqlite</keyword>
+    <keyword>mongodb</keyword>
+    <keyword>redis</keyword>
+    <keyword>duckdb</keyword>
+    <keyword>clickhouse</keyword>
+  </keywords>
+  <branding>
+    <color type="primary" scheme_preference="light">#2563EB</color>
+    <color type="primary" scheme_preference="dark">#0F172A</color>
+  </branding>
+  <content_rating type="oars-1.1" />
+  <description>
+    <p>
+      Kosh is a fast, native, memory-efficient multi-database client built with Rust and GPUI.
+      It supports PostgreSQL, MySQL, MariaDB, SQLite, libSQL/Turso, DuckDB, MongoDB, Redis, Valkey,
+      ClickHouse, and SQL Server, plus Pure-Rust Rhai extensions and out-of-process driver plugins.
+    </p>
+    <p>
+      Features include multi-cell inline grid editing, staged transactional SQL diffs, schema-aware
+      autocomplete, server WHERE filtering, transposed record views, encrypted local credential vaulting
+      with SHA-256-CTR + HMAC-SHA256, and full keyboard navigation.
+    </p>
+  </description>
+  <screenshots>
+    <screenshot type="default">
+      <image width="1440" height="900">https://kosh.cc.cd/screenshots/kosh-workspace.png</image>
+      <caption>Multi-database workspace with virtualized schema explorer, SQL console, and foreign-key data grid</caption>
+    </screenshot>
+    <screenshot>
+      <image width="1440" height="900">https://kosh.cc.cd/screenshots/kosh-table-where.png</image>
+      <caption>Table browser with typed columns, server WHERE filter bar, and relation navigation</caption>
+    </screenshot>
+    <screenshot>
+      <image width="1440" height="900">https://kosh.cc.cd/screenshots/kosh-studio.png</image>
+      <caption>Hierarchical UI and Theme Studio with customizable keymaps, presets, and DataGrid type styles</caption>
+    </screenshot>
+  </screenshots>
+  <releases>
+    <release version="0.6.2" date="2026-12-22">
+      <description>
+        <p>MySQL and MariaDB share one session per server by default. New logins pause when the server is full. Restored layouts keep their keyboard shortcuts.</p>
+      </description>
+    </release>
+    <release version="0.6.1" date="2026-12-22">
+      <description>
+        <p>Manage shared sessions, install database drivers and browse the marketplace. Linux gains an X11 software renderer.</p>
+      </description>
+    </release>
+    <release version="0.5.7" date="2026-12-17">
+      <description>
+        <p>Restore tabs offline, reuse sessions across schema refreshes and release idle MySQL and MariaDB browsing connections. Cached results now share memory until edited.</p>
+      </description>
+    </release>
+    <release version="0.5.4" date="2026-12-16">
+      <description>
+        <ul>
+          <li>Compiled Linux AppImage, Debian, and RPM releases on Ubuntu 22.04 LTS baseline (glibc 2.35+) for broad Linux distribution compatibility.</li>
+          <li>Completed AppStream 1.0 metadata, Flathub offline Rust packaging, Windows MSIX bundle, Chocolatey .nupkg, multi-file Winget manifest, Scoop bucket, and Homebrew Tap automation.</li>
+        </ul>
+      </description>
+    </release>
+    <release version="0.5.3" date="2026-12-16">
+      <description>
+        <ul>
+          <li>Fixed virtualized Data Grid flex layout collapse and offset/limit paging parameters across normal, transposed, and JSON/Text viewers.</li>
+          <li>Saved connection and database targets in Query History with 1-click re-run, stabilized single-tab smart headers, and improved MySQL/MongoDB resilience.</li>
+        </ul>
+      </description>
+    </release>
+    <release version="0.5.2" date="2026-12-16" />
+    <release version="0.5.1" date="2026-12-15" />
+    <release version="0.4.1" date="2026-12-15" />
+    <release version="0.3.1" date="2026-12-11" />
+    <release version="0.2.1" date="2026-12-11" />
+  </releases>
+</component>

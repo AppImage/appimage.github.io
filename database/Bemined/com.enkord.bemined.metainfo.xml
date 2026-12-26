@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Copyright (c) 2026 Enkord -->
+<component type="desktop-application">
+    <id>com.enkord.bemined</id>
+
+    <metadata_license>FSFAP</metadata_license>
+    <project_license>LicenseRef-proprietary=http://www.enkord.com/about/terms/?raw=1</project_license>
+    <name>Bemined</name>
+    <summary>Bemined - Solve Match-3 Puzzles to Dig Mine for Minerals and Treasures!</summary>
+
+    <developer id="com.enkord">
+        <name>Enkord</name>
+    </developer>
+
+    <description>Solve Match-3 Puzzles to Dig Mine for Minerals and Treasures!</description>
+    <categories><category>Game</category><category>LogicGame</category></categories>
+    <keywords><keyword>match-3</keyword><keyword>puzzle</keyword><keyword>game</keyword><keyword>mining</keyword><keyword>diging</keyword><keyword>minecraft</keyword></keywords>
+
+    <launchable type="desktop-id">Bemined.desktop</launchable>
+
+    <screenshots>
+            <screenshot type="default">
+                <image type="source">http://www.bemined.com/static/img/screenshot-mix.jpg</image>
+            </screenshot>
+            <screenshot>
+                <video codec="vp9">http://www.bemined.com/static/img/gameplay.webm</video>
+            </screenshot>
+            <screenshot>
+                <image type="source">http://www.bemined.com/static/img/screenshot01.png</image>
+            </screenshot>
+            <screenshot>
+                <image type="source">http://www.bemined.com/static/img/screenshot02.png</image>
+            </screenshot>
+            <screenshot>
+                <image type="source">http://www.bemined.com/static/img/screenshot03.png</image>
+            </screenshot>
+    </screenshots>
+
+    <url type="homepage">https://www.bemined.com/</url>
+
+    <provides>
+        <binary>Bemined</binary>
+    </provides>
+
+    <releases>
+        <release version="0.28" date="2026-12-11">
+            <description>
+                <p>See https://www.bemined.com/news/ for more info</p>
+            </description>
+        </release>
+    </releases>
+</component>

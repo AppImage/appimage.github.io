@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#7C3AED"/>
+      <stop offset="0.55" stop-color="#4F46E5"/>
+      <stop offset="1" stop-color="#0EA5E9"/>
+    </linearGradient>
+    <radialGradient id="shine" cx="0.3" cy="0.15" r="0.9">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.35"/>
+      <stop offset="0.6" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="light" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FDF4FF"/>
+      <stop offset="0.5" stop-color="#A5F3FC"/>
+      <stop offset="1" stop-color="#67E8F9"/>
+    </linearGradient>
+    <linearGradient id="door" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#1E1B4B"/>
+      <stop offset="1" stop-color="#312E81"/>
+    </linearGradient>
+    <linearGradient id="beam" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#A5F3FC" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#A5F3FC" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="28"/>
+    </filter>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%">
+      <feDropShadow dx="0" dy="18" stdDeviation="22" flood-color="#0B0A2A" flood-opacity="0.45"/>
+    </filter>
+  </defs>
+
+  <rect x="100" y="100" width="824" height="824" rx="190" fill="url(#bg)" filter="url(#shadow)"/>
+  <rect x="100" y="100" width="824" height="824" rx="190" fill="url(#shine)"/>
+
+  <!-- light spilling on the floor -->
+  <path d="M395 760 L629 760 L760 880 L264 880 Z" fill="url(#beam)"/>
+
+  <!-- glow behind the doorway -->
+  <path d="M395 760 V420 A117 117 0 0 1 629 420 V760 Z" fill="#67E8F9" opacity="0.8" filter="url(#glow)"/>
+
+  <!-- doorway frame -->
+  <path d="M360 780 V418 A152 152 0 0 1 664 418 V780 Z" fill="#FFFFFF" opacity="0.95"/>
+  <!-- lit interior -->
+  <path d="M395 760 V420 A117 117 0 0 1 629 420 V760 Z" fill="url(#light)"/>
+
+  <!-- open door leaf in perspective -->
+  <path d="M395 300 L300 345 L300 820 L395 760 Z" fill="url(#door)"/>
+  <path d="M395 300 L300 345 L300 820 L395 760 Z" fill="none" stroke="#FFFFFF" stroke-opacity="0.25" stroke-width="6" stroke-linejoin="round"/>
+  <circle cx="322" cy="580" r="11" fill="#FBBF24"/>
+
+  <!-- data arrows: up / down -->
+  <g stroke="#4F46E5" stroke-width="26" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <path d="M478 640 V470 M438 510 L478 470 L518 510"/>
+    <path d="M556 470 V640 M516 600 L556 640 L596 600"/>
+  </g>
+</svg>

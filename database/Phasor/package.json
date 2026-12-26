@@ -1,0 +1,9 @@
+{
+  "name": "@phasor/desktop",
+  "version": "3.0.1",
+  "license": "GPL-3.0-or-later",
+  "description": "Phasor - Local-first cross-platform multi-agent orchestration workbench",
+  "author": "Phasor Contributors <dev@phasor.app>",
+  "homepage": "https://github.com/emo-xiaoyu/Phasor",
+  "main": "./dist/main/index.js"
+}

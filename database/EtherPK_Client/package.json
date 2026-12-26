@@ -1,0 +1,15 @@
+{
+  "name": "etherpk",
+  "version": "1.1.2",
+  "license": "Elastic-2.0",
+  "private": true,
+  "description": "Notes, journals and tasks",
+  "type": "module",
+  "main": "dist/main.cjs",
+  "author": {
+    "name": "App Software Ltd",
+    "url": "https://www.appsoftware.com"
+  },
+  "desktopName": "etherpk.desktop",
+  "homepage": "https://etherpk.com"
+}

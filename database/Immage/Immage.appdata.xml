@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>app.immage.Immage</id>
+  <launchable type="desktop-id">Immage.desktop</launchable>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-3.0-or-later</project_license>
+  <name>Immage</name>
+  <summary>A raw photo editor with familiar panels and sliders</summary>
+  <description>
+    <p>Immage is a raw photo editor with familiar panels, sliders and shortcuts, powered by darktable. It is for photographers who want a straightforward editing workflow, sensible defaults and photos organized in folders rather than an editor's catalog.</p>
+    <p>A personal, non-commercial project. All builds are alpha, so bugs are expected.</p>
+  </description>
+  <url type="homepage">https://github.com/Rhettus/immage</url>
+  <url type="bugtracker">https://github.com/Rhettus/immage/issues</url>
+  <developer_name>Immage authors</developer_name>
+  <categories>
+    <category>Graphics</category>
+    <category>Photography</category>
+  </categories>
+  <content_rating type="oars-1.1"/>
+</component>

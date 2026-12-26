@@ -1,0 +1,23 @@
+{
+  "name": "@percho/desktop",
+  "version": "0.7.13",
+  "private": true,
+  "description": "Desktop GUI for the Pi coding agent",
+  "author": "Jaxton07",
+  "license": "MIT",
+  "type": "module",
+  "main": "./out/main/index.js",
+  "dependencies": {
+    "@earendil-works/pi-ai": "1.10.0",
+    "@earendil-works/pi-coding-agent": "1.10.0",
+    "@percho/backend": "*",
+    "@percho/shared": "*",
+    "electron-updater": "^6.8.9",
+    "esbuild": "0.25.12",
+    "qrcode": "^1.5.4",
+    "stream-markdown-parser": "^1.1.4"
+  },
+  "releaseChannel": "stable",
+  "perchoBuildCommit": "38f8e28d14cc254e137aaca2b0e490dcedcd4926",
+  "productName": "Percho"
+}

@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>com.jcharnesslabs.harnesslab</id>
+  <name>JC Harness Lab</name>
+  <summary>Wire harness and PCB design with real connectors</summary>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>LicenseRef-proprietary</project_license>
+  <developer id="com.jcharnesslabs">
+    <name>JC Software Foundry</name>
+  </developer>
+  <description>
+    <p>JC Harness Lab is a desktop design tool for wire harnesses and printed circuit boards, built for harness shops, equipment makers and the engineers and technicians who document their wiring.</p>
+    <p>You draw with real connectors and Harness Lab writes the paperwork for you. The library holds 177 connector families rebuilt from the makers' drawings, including Deutsch DT and DTM, AMPSEAL, Molex, TE, Aptiv Metri-Pack, JST, Anderson and M12. As you wire, the pinout tables, wire list, cut list and bill of materials fill themselves in.</p>
+    <ul>
+      <li>Loom Studio draws the harness the way it is built: coverings, tees, splices, breakouts and ring terminals</li>
+      <li>3D Route lays the harness on a 3D model of your machine and sends real lengths back to the drawing</li>
+      <li>System view plugs several harnesses together and traces every circuit end to end</li>
+      <li>Test Sim powers the harness up to show current, voltage drop and faults</li>
+      <li>Schematics, PCB layout and routing in the same app</li>
+    </ul>
+    <p>This is the free demo: parts per drawing and exports are limited, and exports are watermarked. It unlocks to the full version from inside the app. Works fully offline.</p>
+  </description>
+  <launchable type="desktop-id">jc-harnesslab.desktop</launchable>
+  <url type="homepage">https://jcharnesslabs.com</url>
+  <url type="help">https://jcharnesslabs.com/support</url>
+  <screenshots>
+    <screenshot type="default">
+      <caption>3D Route: lay the harness on the machine</caption>
+      <image>https://jcharnesslabs.com/ft/appstream/route-machine.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>The connector library</caption>
+      <image>https://jcharnesslabs.com/ft/appstream/connectors.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>System view: harnesses plugged together</caption>
+      <image>https://jcharnesslabs.com/ft/appstream/system-view.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>Company part numbers on the BOM</caption>
+      <image>https://jcharnesslabs.com/ft/appstream/part-numbers.png</image>
+    </screenshot>
+  </screenshots>
+  <categories>
+    <category>Development</category>
+    <category>Engineering</category>
+    <category>Electronics</category>
+  </categories>
+  <keywords>
+    <keyword>harness</keyword>
+    <keyword>wiring</keyword>
+    <keyword>PCB</keyword>
+    <keyword>schematic</keyword>
+    <keyword>connector</keyword>
+  </keywords>
+  <content_rating type="oars-1.1"/>
+  <releases>
+    <release version="8.6.0" date="2026-12-09"/>
+  </releases>
+</component>

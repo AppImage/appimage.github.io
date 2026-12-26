@@ -1,0 +1,20 @@
+{
+  "name": "pilothouse",
+  "version": "1.14.0",
+  "description": "Pilothouse: a desktop cockpit for macOS, Windows and Linux with tabbed embedded terminals for Claude Code, Codex and other terminal AI agents",
+  "main": "dist-electron/main.js",
+  "author": "Ali Emre Sarıbıyık (aemresrbyk) <https://github.com/aemresrbyk>",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/aemresrbyk/pilothouse.git"
+  },
+  "bugs": {
+    "url": "https://github.com/aemresrbyk/pilothouse/issues"
+  },
+  "homepage": "https://usepilothouse.com",
+  "license": "MIT",
+  "dependencies": {
+    "electron-updater": "^6.8.11",
+    "node-pty": "^1.1.0"
+  }
+}

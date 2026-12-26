@@ -1,0 +1,33 @@
+{
+  "name": "videocull",
+  "version": "2.7.0",
+  "description": "High-performance video culling tool for managing large video collections",
+  "author": "StippieDot",
+  "license": "AGPL-3.0-only",
+  "main": "electron/bootstrap.js",
+  "desktopName": "videocull.desktop",
+  "devEngines": {
+    "packageManager": {
+      "name": "npm",
+      "version": ">=11.19.0"
+    }
+  },
+  "allowScripts": {
+    "better-sqlite3": false,
+    "electron-winstaller@5.4.0": true
+  },
+  "dependencies": {
+    "@videojs/react": "^10.5.0",
+    "better-sqlite3": "^13.2.0",
+    "electron-log": "^5.4.4",
+    "electron-updater": "^6.8.11",
+    "lucide-react": "^1.77.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-window": "^2.5.3",
+    "zustand": "^5.1.0"
+  },
+  "overrides": {
+    "follow-redirects": "^1.16.0"
+  }
+}

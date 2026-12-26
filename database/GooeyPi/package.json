@@ -1,0 +1,36 @@
+{
+  "name": "gooeypi",
+  "version": "1.1.21",
+  "private": true,
+  "description": "A desktop workspace for Pi, OMP, and Prime Agent",
+  "main": "out/main/index.js",
+  "desktopName": "gooeypi.desktop",
+  "author": {
+    "name": "GooeyPi contributors",
+    "email": "42459108+am-will@users.noreply.github.com"
+  },
+  "homepage": "https://github.com/am-will/gooey-pi",
+  "license": "MIT",
+  "type": "module",
+  "dependencies": {
+    "electron-updater": "^6.8.9",
+    "js-yaml": "^5.3.0",
+    "node-pty": "^1.1.0",
+    "prime-agent": "file:vendor/prime-agent-0.7.0-gooeypi.1.tgz",
+    "prime-agent-ai": "file:vendor/prime-agent-ai-0.7.0-gooeypi.1.tgz",
+    "rrule": "^2.8.1",
+    "zeromq": "^6.1.2"
+  },
+  "overrides": {
+    "@earendil-works/pi-agent-core": "file:vendor/prime-agent-core-0.7.0.tgz",
+    "@earendil-works/pi-ai": "$prime-agent-ai",
+    "@earendil-works/pi-tui": "file:vendor/prime-agent-tui-0.7.0.tgz",
+    "basic-ftp": "^6.2.3",
+    "extract-zip": "npm:@electron-internal/extract-zip@1.0.5"
+  },
+  "engines": {
+    "node": ">=24.15.0",
+    "npm": ">=12.0.2"
+  },
+  "packageManager": "npm@12.0.2"
+}

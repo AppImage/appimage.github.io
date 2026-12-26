@@ -1,0 +1,23 @@
+{
+  "name": "desktop",
+  "version": "1.0.25",
+  "description": "AI Music Studio - free, open-source music studio with local AI song and loop generation",
+  "homepage": "https://github.com/pierrecinema/ai-music-studio",
+  "author": "pierrecinema",
+  "private": true,
+  "main": "./out/main/index.js",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.30.0",
+    "electron-log": "^5.1.2",
+    "electron-updater": "^6.1.7",
+    "i18next": "^23.7.11",
+    "i18next-electron-fs-backend": "^3.0.1",
+    "nanoid": "^5.0.7",
+    "openai": "^4.26.0",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-i18next": "^14.0.1",
+    "tone": "^14.7.77",
+    "zustand": "^4.4.7"
+  }
+}

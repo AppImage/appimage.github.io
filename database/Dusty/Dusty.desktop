@@ -1,0 +1,33 @@
+[Desktop Entry]
+Type=Application
+Name=Dusty
+GenericName=CNC Milling
+GenericName[fr]=Fraisage CNC
+GenericName[es]=Fresado CNC
+GenericName[it]=Fresatura CNC
+GenericName[de]=CNC-Fräsen
+Comment=Design, prepare and run CNC milling jobs
+Comment[fr]=Dessiner, préparer l'usinage et piloter une fraiseuse CNC
+Comment[es]=Diseñar, preparar el mecanizado y controlar una fresadora CNC
+Comment[it]=Progettare, preparare la lavorazione e pilotare una fresatrice CNC
+Comment[de]=CNC-Fräsaufträge zeichnen, vorbereiten und ausführen
+Exec=dusty-desktop %F
+StartupWMClass=dusty-desktop
+Icon=dusty-desktop
+Terminal=false
+Categories=Graphics;Engineering;
+Keywords=CNC;router;milling;CAM;CAD;GRBL;G-code;toolpath;V-carving;SVG;DXF;fraisage;usinage;défonceuse;
+Keywords[es]=CNC;fresadora;fresado;mecanizado;CAM;CAD;GRBL;G-code;trayectoria;SVG;DXF;
+Keywords[it]=CNC;fresatrice;fresatura;lavorazione;CAM;CAD;GRBL;G-code;percorso;SVG;DXF;
+Keywords[de]=CNC;Fräse;Fräsen;Oberfräse;CAM;CAD;GRBL;G-Code;Werkzeugweg;SVG;DXF;
+MimeType=application/vnd.websolutis.dusty+zip
+
+[AppImageHub]
+X-AppImage-UpdateInformation=gh-releases-zsync|beber666|dusty-releases|latest|Dusty_*_amd64.AppImage.zsync
+X-AppImage-Signature=directory '/home/runner/.gnupg' created keybox '/home/runner/.gnupg/pubring.kbx' created [don't know]: invalid packet (ctb=0a) no signature found the signature could not be verified. Please remember that the signature file (.sig or .asc) should be the first file given on the command line. 
+X-AppImage-Type=2
+X-AppImage-Architecture=x86_64
+X-AppImage-Libc=host
+X-AppImage-Runtime=static
+X-AppImage-Self-Contained=false
+X-AppImage-Glibc-Required=GLIBC_2.35

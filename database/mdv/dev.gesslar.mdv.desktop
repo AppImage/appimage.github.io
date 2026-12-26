@@ -1,0 +1,27 @@
+[Desktop Entry]
+Type=Application
+Name=mdv
+GenericName=Markdown Viewer
+Comment=An offline Markdown viewer.
+Exec=mdv %F
+Icon=dev.gesslar.mdv
+Terminal=false
+Categories=Office;
+MimeType=text/markdown;
+# The compositor matches the running window to this launcher to show Icon= in
+# the dock/taskbar. On Wayland it matches the window's app_id — which Qt sets
+# from setDesktopFileName("dev.gesslar.mdv") (src/main.cpp), i.e. THIS file's
+# basename. StartupWMClass is the X11 fallback (the window's WM_CLASS); verify
+# on X11 if you run there.
+StartupWMClass=dev.gesslar.mdv
+StartupNotify=true
+
+[AppImageHub]
+X-AppImage-UpdateInformation=gh-releases-zsync|gesslar|mdv|latest|mdv-*-x86_64.AppImage.zsync
+X-AppImage-Signature=directory '/home/runner/.gnupg' created keybox '/home/runner/.gnupg/pubring.kbx' created Signature made Mon Dec 14 03:30:47 2026 UTC                using RSA key CB2E03959ADC73D754EBA1E450B7A915731D8FD4 Can't check signature: No public key 
+X-AppImage-Type=2
+X-AppImage-Architecture=x86_64
+X-AppImage-Libc=bundled
+X-AppImage-Runtime=static
+X-AppImage-Self-Contained=true
+X-AppImage-Payload-License=0BSD

@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- AppStream metadata (named .appdata.xml, which AppImageHub's lint looks for), put in the AppImage at usr/share/metainfo (tauri.conf.json bundle.linux.appimage.files).
+     AppImageHub and software centres read it; `appstreamcli validate` must pass (packaging/appimagehub/README.md).
+     The Linux build (scripts/linux/build-inside.sh) adds this version's release line. -->
+<component type="desktop-application">
+  <id>studio.hasso.app</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>LicenseRef-proprietary=https://hasso.studio/terms</project_license>
+  <name>hassō</name>
+  <summary>A free AI helper on your computer</summary>
+  <developer id="studio.hasso">
+    <name>Hasso Studio Ltd</name>
+  </developer>
+  <description>
+    <p>
+      hassō is a helper on your computer for everybody, above all people who find computers hard. Answer three short
+      questions (your name, its name, what you'd like help with) and it helps: with the computer itself, letters and
+      forms, questions, study, money at home, making things and a small business.
+    </p>
+    <p>
+      It is free to use, with no account, key or card. It thinks with free online models, or with a model on this
+      computer where one fits. It asks before it changes anything, and almost everything it changes can be undone.
+      Paid add-ons are optional and always show their price first.
+    </p>
+    <p>The Linux version is a beta.</p>
+  </description>
+  <launchable type="desktop-id">hasso.desktop</launchable>
+  <icon type="stock">hasso</icon>
+  <url type="homepage">https://hasso.studio</url>
+  <url type="help">https://hasso.studio/help</url>
+  <url type="bugtracker">https://github.com/hassocrew/hasso/issues</url>
+  <categories>
+    <category>Utility</category>
+  </categories>
+  <keywords>
+    <keyword>AI</keyword>
+    <keyword>assistant</keyword>
+    <keyword>helper</keyword>
+    <keyword>chat</keyword>
+  </keywords>
+  <provides>
+    <binary>hasso</binary>
+  </provides>
+  <supports>
+    <control>pointing</control>
+    <control>keyboard</control>
+  </supports>
+  <content_rating type="oars-1.1"/>
+  <releases>
+    <release version="0.12.48" date="2026-12-11"/>
+  </releases>
+</component>

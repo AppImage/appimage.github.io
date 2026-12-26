@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>io.github.colonelpanic8.freefall</id>
+  <name>Freefall</name>
+  <summary>Unofficial desktop client for OpenAI Skydive</summary>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>MIT</project_license>
+  <developer id="io.github.colonelpanic8">
+    <name>Ivan Malison</name>
+  </developer>
+  <description>
+    <p>
+      Freefall connects a Linux desktop directly to the Skydive WebRTC
+      protocol. It streams the screen as H.264 video and the microphone as
+      Opus audio, draws click-through ink annotations on the desktop, and
+      carries out keyboard, pointer and launcher actions.
+    </p>
+    <p>
+      It supports GNOME and KDE Plasma through the XDG desktop portals,
+      Hyprland, Sway, Niri and X11, and offers a floating control bar with
+      voice input and offline wake-word activation. A signed-in Codex account
+      with Skydive access is required to start a session.
+    </p>
+  </description>
+  <launchable type="desktop-id">freefall.desktop</launchable>
+  <provides>
+    <binary>freefall</binary>
+  </provides>
+  <recommends>
+    <control>pointing</control>
+    <control>keyboard</control>
+    <control>voice</control>
+  </recommends>
+  <url type="homepage">https://github.com/colonelpanic8/freefall</url>
+  <url type="bugtracker">https://github.com/colonelpanic8/freefall/issues</url>
+  <categories>
+    <category>Utility</category>
+  </categories>
+  <releases>
+    <release version="0.5.0" date="2026-12-15">
+      <description>
+        <p>Added a parent planner that directs Skydive from a dedicated session pane, and fixed ordering of wake-word microphone recovery events on Linux.</p>
+      </description>
+    </release>
+    <release version="0.4.2" date="2026-12-15">
+      <description>
+        <p>Fixed Linux release desktop/AppStream metadata validation on Ubuntu 22.04, Windows single-instance named-pipe reacquisition, and Linux CI APT setup.</p>
+      </description>
+    </release>
+    <release version="0.4.1" date="2026-12-15">
+      <description>
+        <p>Fixed post-merge Linux/Windows CI issues and added automatic AUR publishing with namcap-aligned packaging.</p>
+      </description>
+    </release>
+    <release version="0.4.0" date="2026-12-15">
+      <description>
+        <p>Added native OAuth sign-in, single-instance guard and system tray, audio device pickers with hot-plug recovery, interactive confirmation prompts, session context drawer, live overlay toggle, mic meter, in-bar diagnostics, raw RGB RTC fast-path, Windows WASAPI loopback, multi-monitor selection, DXGI capture and installer packaging, and Android pinch-to-zoom gestures.</p>
+      </description>
+    </release>
+    <release version="0.3.1" date="2026-12-15">
+      <description>
+        <p>Enabled microphone capture by default with an always-visible mic toggle, added standalone Android client and F-Droid publishing, and improved international fallback fonts.</p>
+      </description>
+    </release>
+    <release version="0.3.0" date="2026-12-15">
+      <description>
+        <p>Added XDG config.toml support, auto-saving desktop bar Settings menu, Niri support, X11 click-through ink overlay, and opt-in Linux system audio capture.</p>
+      </description>
+    </release>
+  </releases>
+  <content_rating type="oars-1.1"/>
+</component>

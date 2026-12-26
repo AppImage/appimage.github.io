@@ -1,0 +1,18 @@
+{
+  "name": "roomcurve",
+  "productName": "RoomCurve",
+  "version": "3.8.4",
+  "description": "Correzione acustica dell'audio del PC (livelli, ritardi, EQ, calibrazione automatica) con misure in più punti e curva X - Windows, Linux e macOS",
+  "main": "main.js",
+  "author": {
+    "name": "RoomCurve contributors",
+    "email": "363930293+orlandinialle12@users.noreply.github.com"
+  },
+  "license": "GPL-3.0-or-later",
+  "private": true,
+  "homepage": "https://github.com/orlandinialle12/RoomCurve",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/orlandinialle12/RoomCurve.git"
+  }
+}

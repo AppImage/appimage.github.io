@@ -74,9 +74,13 @@ HINTS=(
   "error-not-an-appimage"
   "The downloaded file is not an AppImage (maybe an HTML page). Please use a direct download link."
 
+  "^ERROR: Cannot read metadata from DwarFS"
+  "error-not-squashfs"
+  "The AppImage has only a DwarFS file system. appimage.github.io supports AppImages with a SquashFS file system and hybrid SquashFS/DwarFS AppImages; see https://github.com/pkgforge-dev/Anylinux-AppImages/pull/1066 on how to create one."
+
   "^ERROR: Could not mount the AppImage"
   "error-not-squashfs"
-  "The AppImage could not be mounted. appimage.github.io currently supports only AppImages with a SquashFS file system; other formats such as DwarFS (used, e.g., by uruntime and quick-sharun) are not supported yet."
+  "The AppImage could not be mounted. appimage.github.io supports AppImages with a SquashFS file system, and hybrid SquashFS/DwarFS AppImages (uruntime, quick-sharun), whose SquashFS part holds the desktop file and the icon (appimagetool 0.6.0 or later with SQUASHFS_METADATA_SIDECAR=1, the default of quick-sharun); AppImages with only a DwarFS file system are not supported."
 
   "^ERROR: File name "
   "error-filename"

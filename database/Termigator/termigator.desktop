@@ -1,0 +1,33 @@
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=Termigator
+GenericName=SSH launcher
+Comment=SSH bookmarks and favorite commands — embedded terminal (QTermWidget) or external Konsole
+Keywords=ssh;terminal;konsole;hosts;bookmarks;rdp;vnc;
+# Generic entry, no absolute paths. install.sh rewrites Exec/TryExec to the installed launcher
+# (arguments such as --toggle are kept); Icon is looked up in the icon theme (hicolor, installed by install.sh).
+Exec=termigator
+
+Icon=termigator
+Terminal=false
+StartupNotify=true
+StartupWMClass=termigator
+Categories=Network;Qt;
+Actions=toggle;
+X-AppImage-Version=0.11.2
+
+[Desktop Action toggle]
+Name=Show / hide Termigator
+Exec=termigator --toggle
+
+[AppImageHub]
+# Dear upstream developer, please include update information in your AppImage
+# (e.g., with appimagetool -u) so that users can easily update the AppImage
+X-AppImage-Signature=directory '/home/runner/.gnupg' created keybox '/home/runner/.gnupg/pubring.kbx' created [don't know]: invalid packet (ctb=0a) no signature found the signature could not be verified. Please remember that the signature file (.sig or .asc) should be the first file given on the command line. 
+X-AppImage-Type=2
+X-AppImage-Architecture=x86_64
+X-AppImage-Libc=bundled
+X-AppImage-Runtime=static
+X-AppImage-Self-Contained=true
+X-AppImage-Payload-License=MIT

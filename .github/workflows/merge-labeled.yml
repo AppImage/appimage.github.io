@@ -1,8 +1,8 @@
-# Merges every open pull request whose labels are EXACTLY "screenshot-ok" and
-# nothing else, or EXACTLY "auto-discovered" + "screenshot-ok" and nothing else.
-# ("auto-discovered" is the label auto-discovery adds; it is what is meant by
-# "auto-detected".) Any other label - error-*, manual-check-needed, do-not-merge,
-# not-upstream, opt-out, ... - excludes a pull request.
+# Merges every open pull request that has the label "screenshot-ok" and none of
+# these: any "error-*" label, "needs-maintainer" (a maintainer has to decide; set
+# weekly by code/health-report.sh), "manual-check-needed", "do-not-merge",
+# "opt-out", "not-upstream", "repackaged", "suspicious-stars", "invalid",
+# "wontfix". Other labels (auto-discovered, ...) do not matter.
 #
 # Started by hand. It keeps going until nothing eligible is left or it has merged
 # "max" pull requests (default 50), waiting for GitHub to compute each pull
@@ -73,14 +73,15 @@ jobs:
           [ "$MAX" -gt 0 ] 2>/dev/null || MAX=50
           echo "Up to $MAX pull request(s); dry_run=$DRY_RUN"
 
-          # Open PRs whose label set is a non-empty subset of
-          # {screenshot-ok, auto-discovered} that contains screenshot-ok.
+          # Open PRs with screenshot-ok and no label that keeps a PR from being merged
+          # by a bot: error-*, needs-maintainer and the others of the list above
           eligible() {
             gh pr list -R "$REPO" --state open --label screenshot-ok --limit 200 \
               --json number,labels \
-              --jq '.[] | ([.labels[].name] | sort) as $l
+              --jq '["needs-maintainer","manual-check-needed","do-not-merge","opt-out","not-upstream","repackaged","suspicious-stars","invalid","wontfix"] as $blocked
+                    | .[] | [.labels[].name] as $l
                     | select(($l | index("screenshot-ok"))
-                             and (($l - ["screenshot-ok","auto-discovered"]) | length == 0))
+                             and ([$l[] | select(startswith("error-") or (. as $x | $blocked | index($x)))] | length == 0))
                     | .number' 2>/dev/null || true
           }
 

@@ -1,0 +1,26 @@
+{
+  "name": "x21lab",
+  "version": "1.0.1",
+  "private": true,
+  "description": "x21Lab - poste de travail local : arborescence du projet, vue git, editeur leger, terminal, navigateur integre et agent IA",
+  "main": "./out/main/index.js",
+  "license": "UNLICENSED",
+  "author": "Swiss Core Tech Sàrl",
+  "homepage": "https://x21lab.com",
+  "desktopName": "x21lab.desktop",
+  "dependencies": {
+    "bytenode": "2.1.0",
+    "serialport": "^13.0.0"
+  },
+  "optionalDependencies": {
+    "node-pty": "^1.1.0"
+  },
+  "allowScripts": {
+    "electron@44.7.0": true,
+    "node-pty@1.1.0": true,
+    "esbuild@0.25.12": true,
+    "esbuild@0.28.2": true,
+    "@serialport/bindings-cpp@13.0.0": true,
+    "electron-winstaller@5.4.0": true
+  }
+}

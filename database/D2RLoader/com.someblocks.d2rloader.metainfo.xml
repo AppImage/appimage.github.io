@@ -1,0 +1,303 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>com.someblocks.d2rloader</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>MIT</project_license>
+  <name>D2RLoader</name>
+  <summary>Launch and manage several Diablo II: Resurrected accounts</summary>
+  <description>
+    <p>D2RLoader starts Diablo II: Resurrected for several Battle.net accounts at once, each in a
+      wineprefix of its own through umu and Proton. Steam accounts are handed to the Steam client.</p>
+    <p>It also shows the current terror zones and the Diablo Clone progress.</p>
+  </description>
+  <launchable type="desktop-id">com.someblocks.d2rloader.desktop</launchable>
+  <developer id="com.someblocks">
+    <name>Peter Justin</name>
+  </developer>
+  <url type="homepage">https://github.com/sh4nks/d2rloader</url>
+  <url type="bugtracker">https://github.com/sh4nks/d2rloader/issues</url>
+  <screenshots>
+    <screenshot type="default">
+      <caption>The accounts, with the terror zones below</caption>
+      <image>https://raw.githubusercontent.com/sh4nks/d2rloader/main/packaging/screenshot.png</image>
+    </screenshot>
+  </screenshots>
+  <provides>
+    <binary>d2rloader</binary>
+  </provides>
+  <content_rating type="oars-1.1" />
+  <releases>
+    <release version="2.0.2" date="2026-12-15">
+      <description>
+        <p>Added</p>
+        <ul>
+          <li>Add option to only allow one instance at a time via <code>Run Only One Instance</code>.</li>
+          <li>linux: Add option <code>Skip Intro With Native Clicks Only</code> to never skip the intro with a click from inside wine</li>
+        </ul>
+        <p>Changed</p>
+        <ul>
+          <li>linux: The application log says why <code>Skip Intro</code> could not click the game window natively</li>
+        </ul>
+        <p>Fixed</p>
+        <ul>
+          <li>linux: Fix the AppImage not starting on distributions with an older glibc or libwayland-client, like Ubuntu 24.04</li>
+          <li>linux: Fix the main window having no title (<code>WM_NAME</code>) on X11</li>
+        </ul>
+      </description>
+    </release>
+    <release version="2.0.1" date="2026-12-03">
+      <description>
+        <p>Fixed</p>
+        <ul>
+          <li>linux: Fix game windows always starting maximized and <code>Remember Window Position</code> not restoring their size and position</li>
+          <li>linux: Fix <code>Skip Intro</code> not working with Proton builds that name the game window after the Steam app (<code>steam_app_default</code>)</li>
+          <li>linux: Fix the AppImage having no <code>.DirIcon</code></li>
+        </ul>
+      </description>
+    </release>
+    <release version="2.0.0" date="2026-11-30">
+      <description>
+        <p>D2RLoader has been rewritten in C++ with Qt+Kirigami.</p>
+        <p>The first start imports the settings and accounts of D2RLoader 1.x. The old account settings are renamed to <code>accounts.json.bak</code>.</p>
+        <p>Added</p>
+        <ul>
+          <li>Launch Sequences - start a group of accounts with one click. The accounts are started one after another with a configurable (and optionally randomized) delay.</li>
+          <li>linux: Add option <code>Launch in Parallel</code> to start all accounts of a Launch Sequence at once</li>
+          <li>Loot Filters - keep a library of loot filters (<code>.fltr</code>) and choose one for each account. The filter is given to all characters of the account before the game starts.</li>
+          <li>Command line: start accounts with <code>--launch</code> and Launch Sequences with <code>--sequence</code>. <code>--minimized</code> starts D2RLoader hidden in the system tray or minimized. If D2RLoader is running already, it takes over the launch.</li>
+          <li>Add <code>--config-dir</code> to start D2RLoader with the settings, accounts, game settings and loot filters of another folder</li>
+          <li>Add option <code>Close to System Tray</code> to keep D2RLoader running in the system tray</li>
+          <li>Desktop notifications when the Terror Zone changes and when the Diablo Clone progress rises above a configurable threshold</li>
+          <li>The TZ/DC infos can be refreshed automatically in a configurable interval</li>
+          <li>The Diablo Clone tab can show more than one game mode</li>
+          <li>Add option <code>Window Title</code> to change the title of the game windows. <code>{name}</code>, <code>{region}</code> and <code>{server}</code> are replaced by the account's name, region and server. An account can have a title of its own.</li>
+          <li>Add option in <code>Account Settings -&gt; Environment Variables</code> to set environment variables for this account</li>
+          <li>The token field of an account accepts the whole Battle.net login URL and takes the token out of it</li>
+          <li>The info panel (TZ/DC/Log) and the menu bar can be hidden</li>
+          <li>linux: Add option <code>Remember Window Position</code> to put the game window of an account back where it was (KDE Plasma only)</li>
+          <li>linux: Add option <code>Skip Intro</code> to skip the intro videos (KDE Plasma only)</li>
+          <li>linux: Flatpak with UMU-Launcher bundled</li>
+          <li>linux: The AppImage can update itself (needs <code>appimageupdatetool</code> or appimage-integrator)</li>
+          <li>linux: Show an info while the WINEPREFIX is created or <code>umu-run</code> updates its environment</li>
+          <li>windows: Installer which needs no administrator rights</li>
+          <li>windows: Auto updater</li>
+        </ul>
+        <p>Changed</p>
+        <ul>
+          <li>windows: <code>handle.exe</code> and administrator rights are not needed anymore</li>
+          <li>windows: The configuration files are stored in <code>%LOCALAPPDATA%\d2rloader</code> instead of <code>%APPDATA%\d2rloader</code></li>
+          <li>linux: <code>wmctrl</code> is not needed anymore</li>
+          <li>The application settings are stored in <code>d2rloaderrc</code> instead of <code>settings.json</code></li>
+        </ul>
+        <p>Removed</p>
+        <ul>
+          <li>Plugin API</li>
+          <li>Region China</li>
+        </ul>
+      </description>
+    </release>
+    <release version="1.7.1" date="2026-10-30">
+      <description>
+        <p>Fixed</p>
+        <ul>
+          <li>Fix <code>Settings</code> menu not opening due to Qt being upgraded earlier</li>
+          <li>linux: Fix AppImage build. See appimage.github.io#4912.</li>
+        </ul>
+      </description>
+    </release>
+    <release version="1.7.0" date="2026-10-28">
+      <description>
+        <p>Added</p>
+        <ul>
+          <li>Add option in <code>Profile/Account Settings -&gt; Game Path</code> to use a different D2R installation for this profile. If left empty, the Game Path from <code>File -&gt; Settings</code> is used. (#35)</li>
+        </ul>
+        <p>Fixed</p>
+        <ul>
+          <li>windows: Fix <code>d2rloader.exe</code> failing to start when a different OpenSSL version is installed in <code>System32</code>. D2RLoader now uses the Windows-native TLS backend instead of the bundled OpenSSL. (#29) UNTESTED</li>
+          <li>linux: Fix a crash on startup when <code>wmctrl</code> is not installed. We are showing a warning now instead. (#39)</li>
+          <li>linux: Fix the AppImage not starting on systems where the libraries needed by Qt's xcb platform plugin (e.g. <code>libxcb-cursor</code>) are not installed</li>
+        </ul>
+      </description>
+    </release>
+    <release version="1.6.2" date="2026-04-17">
+      <description>
+        <p>Fixed</p>
+        <ul>
+          <li>linux: Fix default Proton version if PROTONPATH has not been set (UMU-Latest) (#28)</li>
+          <li>windows: Fix a possible permission error when making a backup of Settings.json (-&gt; Settings.json.bak)</li>
+        </ul>
+      </description>
+    </release>
+    <release version="1.6.1" date="2026-04-14">
+      <description>
+        <p>Fixed</p>
+        <ul>
+          <li>linux: Fix populating PROTONPATH in File -&gt; Settings. (#26)</li>
+        </ul>
+      </description>
+    </release>
+    <release version="1.6.0" date="2026-04-13">
+      <description>
+        <p>Added</p>
+        <p>This is a release which only contains Linux-related things.</p>
+        <p>Recently, Valve's Proton version got updated and it contains a bug which prevents one to maximize Windowed D2R instances (i.e. double click on title bar). I found out however, that GE-Proton allows one to resize D2R Windows freely... so I implemented those settings. See the UMU-Launcher README for a list of possible values.</p>
+        <ul>
+          <li>linux: Add option in <code>File -&gt; Settings -&gt; PROTONPATH</code> to set a default Proton version for all profiles.</li>
+          <li>linux: Add option in <code>Profile/Account Settings -&gt; PROTONPATH</code> to use a different Proton version for this profile.</li>
+        </ul>
+      </description>
+    </release>
+    <release version="1.5.2" date="2026-03-04">
+      <description>
+        <p>Fixed</p>
+        <ul>
+          <li>Fix update checker not working correctly</li>
+        </ul>
+      </description>
+    </release>
+    <release version="1.5.1" date="2026-03-04">
+      <description>
+        <p>Fixed</p>
+        <ul>
+          <li>linux: Fix typo in "address" param which prevent one to use the selected region</li>
+        </ul>
+      </description>
+    </release>
+    <release version="1.5.0" date="2026-03-02">
+      <description>
+        <p>Added</p>
+        <ul>
+          <li>DC/TZ Infos for all! Just hit "Refresh TZ/DC Info". If you don't have a D2Emu User/Token you can use the one from D2RLoader via my own D2Emu API wrapper.</li>
+          <li>Add 'Return of the Warlock' support for the TZ/DC info tabs (there is a small checkbox at the bottom)</li>
+          <li>Update checker - get notified when a new version is available. Can be disabled in the settings.</li>
+          <li>Experimental: Add support for launching D2R through Steam by selecting the 'Steam' Auth Method. However, note that only one instance can be run using this method. I have not tested this as I don't own the game on Steam.</li>
+          <li>Experimental: Add China to the regions.</li>
+        </ul>
+      </description>
+    </release>
+    <release version="1.4.0" date="2026-01-12">
+      <description>
+        <p>Added</p>
+        <ul>
+          <li>Linux: Switch from Lutris to umu-launcher. Lutris might still be useful to launch Battle.NET to keep D2R updated though</li>
+          <li>Linux: Implemented Token Authentication</li>
+        </ul>
+      </description>
+    </release>
+    <release version="1.3.6" date="2025-12-06">
+      <description>
+        <p>Fixed</p>
+        <ul>
+          <li>Fix crash in case 'wmctrl' doesn't work for some reason. See #6 for more information.</li>
+          <li>Don't log sensitive account information (i.e. email address) when logging whole objects</li>
+        </ul>
+      </description>
+    </release>
+    <release version="1.3.5" date="2025-09-30">
+      <description>
+        <p>Fixed</p>
+        <ul>
+          <li>Fix DC Info not working anymore due to "China" being added. Region China will be displayed as well now, but at the moment it is not possible to select this region as I don't know the battle.net server URI for it.</li>
+        </ul>
+      </description>
+    </release>
+    <release version="1.3.4" date="2025-08-27">
+      <description>
+        <p>Added</p>
+        <ul>
+          <li>Cloned profiles will have a counted unique name (Cloned, Cloned1, Cloned2, ...)</li>
+          <li>Ensure profile names are unique on input. If the profile name is not unique the WINEPREFIX cannot be reused and thus the profile not started</li>
+        </ul>
+      </description>
+    </release>
+    <release version="1.3.3" date="2025-08-26">
+      <description>
+        <p>Added</p>
+        <ul>
+          <li>AppImage for Linux</li>
+        </ul>
+        <p>Fixed</p>
+        <ul>
+          <li>Fix canceling the "Load Account Settings" Dialog</li>
+        </ul>
+      </description>
+    </release>
+    <release version="1.3.2" date="2025-04-14">
+      <description>
+        <p>Fixed</p>
+        <ul>
+          <li>Fix spacing of profile table</li>
+          <li>linux: Fix error message for token-based authentication (#3)</li>
+          <li>linux: Make 'gamemode' optional (#4)</li>
+        </ul>
+      </description>
+    </release>
+    <release version="1.3.1" date="2025-04-01">
+      <description>
+        <p>Fixed</p>
+        <ul>
+          <li>Include the 'imptools' code to make packaging on (Arch) Linux easier</li>
+        </ul>
+      </description>
+    </release>
+    <release version="1.3.0" date="2025-03-31">
+      <description>
+        <p>Added</p>
+        <ul>
+          <li>Plugin API - Its possible to hook into some parts of D2RLoader and extend it with plugins</li>
+          <li>Refactored UI to have all relevant components/widgets inside its appropriate layouts</li>
+        </ul>
+      </description>
+    </release>
+    <release version="1.2.1" date="2025-03-30">
+      <description>
+        <p>Added</p>
+        <ul>
+          <li>Linux: Window Titles are now renamed as well (this will only work as long as Proton/Wine uses X/XWayland)</li>
+          <li>D2RLoader will look for running D2R instances at startup if the app was closed while some D2R instances where still running</li>
+        </ul>
+        <p>Fixed</p>
+        <ul>
+          <li>Fix initial startup in case 'settings.json' is not available</li>
+          <li>Linux: Killing D2R instances now works correctly</li>
+          <li>Linux: Add 'wmctrl' to dependencies</li>
+        </ul>
+      </description>
+    </release>
+    <release version="1.2.0" date="2025-03-18">
+      <description>
+        <p>Added</p>
+        <ul>
+          <li>Linux: Add support for the Game Settings Switcher</li>
+          <li>Linux: Add PKGBUILD to install D2RLoader directly from AUR</li>
+        </ul>
+        <p>Fixed/Improved</p>
+        <ul>
+          <li>Improved the install and setup instructions</li>
+        </ul>
+      </description>
+    </release>
+    <release version="1.1.0" date="2025-03-11">
+      <description>
+        <p>Added</p>
+        <ul>
+          <li>Windows: Game Settings Switcher - Custom game settings for each profile</li>
+          <li>Windows: Download and set up <code>handle.exe</code> via a button (Account Settings -&gt; Download)</li>
+          <li>Added Advanced Settings (File -&gt; Settings) - Configure the D2Emu Token, Log Settings and the WINEPREFIX from within the App</li>
+        </ul>
+        <p>Fixed/Improved</p>
+        <ul>
+          <li>Windows: Suppress console window when running <code>handle.exe</code></li>
+          <li>Remove password from logs when using authentication method <code>Password</code></li>
+        </ul>
+      </description>
+    </release>
+    <release version="1.0.0" date="2025-02-21">
+      <description>
+        <ul>
+          <li>Initial release</li>
+        </ul>
+      </description>
+    </release>
+  </releases>
+</component>

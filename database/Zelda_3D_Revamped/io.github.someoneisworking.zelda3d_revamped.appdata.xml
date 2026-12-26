@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>io.github.someoneisworking.zelda3d_revamped</id>
+  <name>Zelda3D: Revamped</name>
+  <summary>Play Ocarina of Time 3D and Majora's Mask 3D on a PC</summary>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>MIT AND GPL-2.0-or-later</project_license>
+  <developer id="io.github.someoneisworking">
+    <name>SomeoneIsWorking</name>
+  </developer>
+  <description>
+    <p>Plays The Legend of Zelda: Ocarina of Time 3D and Majora's Mask 3D as PC games: one window, one screen, a
+      gamepad or keyboard and mouse, at 60 fps. The games are not included: the first start asks for the folder that
+      holds the player's own dumps, and sets everything else up.</p>
+  </description>
+  <launchable type="desktop-id">zelda3d-revamped.desktop</launchable>
+  <url type="homepage">https://github.com/SomeoneIsWorking/zelda3d-revamped</url>
+  <url type="bugtracker">https://github.com/SomeoneIsWorking/zelda3d-revamped/issues</url>
+  <provides>
+    <binary>zelda3d-revamped</binary>
+  </provides>
+  <categories>
+    <category>Game</category>
+  </categories>
+  <content_rating type="oars-1.1"/>
+</component>

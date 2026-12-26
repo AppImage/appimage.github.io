@@ -1,0 +1,17 @@
+{
+  "name": "noyau-desktop",
+  "productName": "Noyau",
+  "version": "0.313.1",
+  "description": "Noyau desktop app: a native window onto a Noyau server (this machine, WSL2 or remote).",
+  "license": "AGPL-3.0-only",
+  "author": "Noyau",
+  "homepage": "https://github.com/getnoyau/noyau#readme",
+  "private": true,
+  "type": "commonjs",
+  "main": "main.cjs",
+  "overrides": {
+    "tar": "^8.1.0",
+    "minimatch": "^11.0.10",
+    "glob": "^15.0.0"
+  }
+}

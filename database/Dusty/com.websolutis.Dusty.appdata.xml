@@ -1,0 +1,250 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Fiche AppStream de Dusty pour Linux (Snap Store, logithèques GNOME et KDE, dépôt Flatpak) ; texte repris de la fiche
+     Microsoft Store (docs/distribution/store/fiche.md). Captures prises sous Linux, publiées dans le dépôt public
+     beber666/dusty-releases. Vérification : appstreamcli validate (tools/linux/paquets-vps.sh). -->
+<component type="desktop-application">
+  <id>com.websolutis.Dusty</id>
+  <name>Dusty</name>
+  <summary>Design, prepare and run CNC milling jobs</summary>
+  <summary xml:lang="fr">Dessiner, préparer l'usinage et piloter une fraiseuse CNC</summary>
+  <summary xml:lang="es">Diseñar, preparar el mecanizado y controlar una fresadora CNC</summary>
+  <summary xml:lang="it">Progettare, preparare la lavorazione e pilotare una fresatrice CNC</summary>
+  <summary xml:lang="de">CNC-Fräsaufträge zeichnen, vorbereiten und ausführen</summary>
+  <developer id="com.websolutis">
+    <name>Websolutis</name>
+  </developer>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>LicenseRef-proprietary</project_license>
+  <description>
+    <p>Dusty prepares and runs the machining of your parts on a CNC router, from the first line to the last chip. Free, with no account, no subscription and no ads.</p>
+    <p xml:lang="fr">Dusty prépare et pilote l'usinage de vos pièces sur une fraiseuse CNC, du premier trait au dernier copeau. Gratuit, sans compte ni abonnement, sans publicité.</p>
+    <p xml:lang="es">Dusty prepara y controla el mecanizado de tus piezas en una fresadora CNC, del primer trazo a la última viruta. Gratuito, sin cuenta ni suscripción, sin publicidad.</p>
+    <p xml:lang="it">Dusty prepara e pilota la lavorazione dei tuoi pezzi su una fresatrice CNC, dal primo tratto all'ultimo truciolo. Gratuito, senza account né abbonamento, senza pubblicità.</p>
+    <p xml:lang="de">Dusty bereitet die Bearbeitung Ihrer Werkstücke auf einer CNC-Fräse vor und steuert sie, vom ersten Strich bis zum letzten Span. Kostenlos, ohne Konto, ohne Abo, ohne Werbung.</p>
+    <p>Design</p>
+    <p xml:lang="fr">Dessiner</p>
+    <p xml:lang="es">Dibujar</p>
+    <p xml:lang="it">Disegnare</p>
+    <p xml:lang="de">Zeichnen</p>
+    <ul>
+      <li>Shapes, text in your own fonts and single-line fonts, text on a path</li>
+      <li xml:lang="fr">Formes, texte avec vos polices et polices monotrait, texte sur un chemin</li>
+      <li xml:lang="es">Formas, texto con tus fuentes y fuentes de un solo trazo, texto sobre un trazado</li>
+      <li xml:lang="it">Forme, testo con i tuoi font e font a tratto singolo, testo su tracciato</li>
+      <li xml:lang="de">Formen, Text mit Ihren Schriften und Einstrichschriften, Text auf Pfad</li>
+      <li>Node editing, booleans, offsets, arrays, fillets, notches and dogbones</li>
+      <li xml:lang="fr">Édition des nœuds, booléens, décalages, tableaux, congés, encoches et dogbones</li>
+      <li xml:lang="es">Edición de nodos, booleanas, desfases, matrices, redondeos, muescas y dogbones</li>
+      <li xml:lang="it">Modifica dei nodi, booleane, offset, serie, raccordi, tacche e dogbone</li>
+      <li xml:lang="de">Knotenbearbeitung, boolesche Operationen, Versätze, Anordnungen, Abrundungen, Kerben und Dogbones</li>
+      <li>Imports SVG, DXF, PDF, AI, EPS and HPGL, and your existing projects; exports SVG, PDF and DXF</li>
+      <li xml:lang="fr">Importe SVG, DXF, PDF, AI, EPS et HPGL, et vos projets existants ; exporte en SVG, PDF et DXF</li>
+      <li xml:lang="es">Importa SVG, DXF, PDF, AI, EPS y HPGL, y tus proyectos existentes; exporta a SVG, PDF y DXF</li>
+      <li xml:lang="it">Importa SVG, DXF, PDF, AI, EPS e HPGL, e i tuoi progetti esistenti; esporta in SVG, PDF e DXF</li>
+      <li xml:lang="de">Importiert SVG, DXF, PDF, AI, EPS und HPGL sowie Ihre vorhandenen Projekte; exportiert SVG, PDF und DXF</li>
+    </ul>
+    <p>Prepare the toolpaths</p>
+    <p xml:lang="fr">Préparer l'usinage</p>
+    <p xml:lang="es">Preparar el mecanizado</p>
+    <p xml:lang="it">Preparare la lavorazione</p>
+    <p xml:lang="de">Bearbeitung vorbereiten</p>
+    <ul>
+      <li>Profile with tabs, pocket and rest machining, V-carving, chamfer, dogbone slot, drilling, boring, facing and surfacing</li>
+      <li xml:lang="fr">Profil avec tabs, poche et poche résiduelle, gravure en V, chanfrein, rainure à dégagements, perçage, alésage, surfaçage et dressage</li>
+      <li xml:lang="es">Contorneado con puentes, cajera y cajera residual, tallado en V, chaflán, ranura dogbone, taladrado, mandrinado, planeado y refrentado</li>
+      <li xml:lang="it">Contornatura con ponticelli, tasca e tasca residua, intaglio a V, smusso, scanalatura dogbone, foratura, alesatura, spianatura e sfacciatura</li>
+      <li xml:lang="de">Kontur mit Haltestegen, Tasche und Resttasche, V-Gravur, Fase, Dogbone-Nut, Bohren, Ausbohren, Planfräsen und Planen</li>
+      <li>Lead-ins and ramps, start point, machining order, tool changes</li>
+      <li xml:lang="fr">Entrées dans la matière, point de départ, ordre d'usinage, changements d'outil</li>
+      <li xml:lang="es">Entradas en el material, punto de partida, orden de mecanizado, cambios de herramienta</li>
+      <li xml:lang="it">Ingressi nel materiale, punto di partenza, ordine di lavorazione, cambi utensile</li>
+      <li xml:lang="de">Eintauchstrategien, Startpunkt, Bearbeitungsreihenfolge, Werkzeugwechsel</li>
+      <li>Tool library and feeds and speeds calculator</li>
+      <li xml:lang="fr">Bibliothèque d'outils et calculateur d'avances</li>
+      <li xml:lang="es">Biblioteca de herramientas y calculadora de avances</li>
+      <li xml:lang="it">Libreria utensili e calcolatore degli avanzamenti</li>
+      <li xml:lang="de">Werkzeugbibliothek und Vorschubrechner</li>
+    </ul>
+    <p>Check before you start</p>
+    <p xml:lang="fr">Vérifier avant de lancer</p>
+    <p xml:lang="es">Comprobar antes de lanzar</p>
+    <p xml:lang="it">Verificare prima di avviare</p>
+    <p xml:lang="de">Vor dem Start prüfen</p>
+    <ul>
+      <li>Toolpaths in top and 3D views, simulated machined part in 3D, estimated time</li>
+      <li xml:lang="fr">Parcours d'outil en vue de dessus et en 3D, pièce usinée simulée en 3D, durée estimée</li>
+      <li xml:lang="es">Trayectorias en vista superior y en 3D, pieza mecanizada simulada en 3D, tiempo estimado</li>
+      <li xml:lang="it">Percorsi utensile in vista dall'alto e in 3D, pezzo lavorato simulato in 3D, durata stimata</li>
+      <li xml:lang="de">Werkzeugwege in Draufsicht und 3D, in 3D simuliertes bearbeitetes Werkstück, geschätzte Dauer</li>
+      <li>Pre-flight check: machine travel, rapids through the material, work zero, leaving the stock, keep-out zones</li>
+      <li xml:lang="fr">Contrôle avant envoi : course de la machine, rapides dans la matière, zéro pièce, sortie du brut, zones interdites</li>
+      <li xml:lang="es">Comprobación previa: recorrido de la máquina, rápidos dentro del material, cero de pieza, salida del material en bruto, zonas prohibidas</li>
+      <li xml:lang="it">Controllo preliminare: corsa della macchina, rapidi nel materiale, zero pezzo, uscita dal grezzo, zone vietate</li>
+      <li xml:lang="de">Vorabprüfung: Verfahrweg der Maschine, Eilgänge im Material, Werkstücknullpunkt, Verlassen des Rohteils, Sperrzonen</li>
+    </ul>
+    <p>Run the machine</p>
+    <p xml:lang="fr">Piloter la machine</p>
+    <p xml:lang="es">Controlar la máquina</p>
+    <p xml:lang="it">Pilotare la macchina</p>
+    <p xml:lang="de">Die Maschine steuern</p>
+    <ul>
+      <li>GRBL, grblHAL and FluidNC over USB or the network; Duet, Smoothieware and Marlin; a catalog of 67 commercial machines</li>
+      <li xml:lang="fr">GRBL, grblHAL et FluidNC en USB ou en réseau ; Duet, Smoothieware et Marlin ; catalogue de 67 machines du commerce</li>
+      <li xml:lang="es">GRBL, grblHAL y FluidNC por USB o por red; Duet, Smoothieware y Marlin; catálogo de 67 máquinas comerciales</li>
+      <li xml:lang="it">GRBL, grblHAL e FluidNC via USB o in rete; Duet, Smoothieware e Marlin; catalogo di 67 macchine in commercio</li>
+      <li xml:lang="de">GRBL, grblHAL und FluidNC über USB oder Netzwerk; Duet, Smoothieware und Marlin; Katalog mit 67 handelsüblichen Maschinen</li>
+      <li>Homing, jogging, work zero, probing, tool length setter, framing and dry run</li>
+      <li xml:lang="fr">Prise d'origine, déplacements, zéro pièce, palpage, capteur de longueur d'outil, cadrage et essai à blanc</li>
+      <li xml:lang="es">Búsqueda de origen, desplazamientos, cero de pieza, palpado, sensor de longitud de herramienta, encuadre y prueba en vacío</li>
+      <li xml:lang="it">Ricerca dell'origine, spostamenti, zero pezzo, tastatura, sensore lunghezza utensile, inquadratura e prova a vuoto</li>
+      <li xml:lang="de">Referenzfahrt, Verfahren, Werkstücknullpunkt, Antasten, Werkzeuglängensensor, Umrahmung und Trockenlauf</li>
+      <li>Resume an interrupted job, saved positions and macros, console, job log, hour counter and maintenance reminders</li>
+      <li xml:lang="fr">Reprise d'un job interrompu, positions et macros, console, journal des usinages, compteur d'heures et rappels d'entretien</li>
+      <li xml:lang="es">Reanudación de un trabajo interrumpido, posiciones y macros, consola, registro de mecanizados, contador de horas y recordatorios de mantenimiento</li>
+      <li xml:lang="it">Ripresa di un lavoro interrotto, posizioni e macro, console, registro delle lavorazioni, contaore e promemoria di manutenzione</li>
+      <li xml:lang="de">Fortsetzen eines unterbrochenen Auftrags, Positionen und Makros, Konsole, Bearbeitungsprotokoll, Betriebsstundenzähler und Wartungserinnerungen</li>
+      <li>Hub mode: the machine connected to this computer shared with the other devices on your local network</li>
+      <li xml:lang="fr">Mode Hub : la machine reliée à cet ordinateur partagée avec les autres appareils du réseau local</li>
+      <li xml:lang="es">Modo Hub: la máquina conectada a este ordenador, compartida con los demás dispositivos de la red local</li>
+      <li xml:lang="it">Modalità Hub: la macchina collegata a questo computer condivisa con gli altri dispositivi della rete locale</li>
+      <li xml:lang="de">Hub-Modus: die an diesem Computer angeschlossene Maschine, mit den anderen Geräten im lokalen Netzwerk geteilt</li>
+      <li>STOP always in sight, confirmation before every spindle or job start</li>
+      <li xml:lang="fr">L'ARRÊT toujours visible, confirmation avant chaque démarrage de la broche ou de l'usinage</li>
+      <li xml:lang="es">PARAR siempre visible, confirmación antes de cada arranque del husillo o del mecanizado</li>
+      <li xml:lang="it">Lo STOP sempre visibile, conferma prima di ogni avvio del mandrino o della lavorazione</li>
+      <li xml:lang="de">STOPP immer sichtbar, Bestätigung vor jedem Start der Spindel oder der Bearbeitung</li>
+      <li>Built-in virtual CNC: try everything without a machine</li>
+      <li xml:lang="fr">CNC virtuelle intégrée : tout essayer sans machine</li>
+      <li xml:lang="es">CNC virtual integrada: pruébalo todo sin máquina</li>
+      <li xml:lang="it">CNC virtuale integrata: prova tutto senza macchina</li>
+      <li xml:lang="de">Integrierte virtuelle CNC: alles ohne Maschine ausprobieren</li>
+    </ul>
+    <p>G-code and getting started</p>
+    <p xml:lang="fr">G-code et prise en main</p>
+    <p xml:lang="es">G-code y primeros pasos</p>
+    <p xml:lang="it">G-code e primi passi</p>
+    <p xml:lang="de">G-Code und Einstieg</p>
+    <ul>
+      <li>14 flavors: GRBL, grblHAL, FluidNC, Mach3/Mach4, LinuxCNC, UCCNC, MASSO, Centroid, Duet, Marlin, Smoothieware…</li>
+      <li xml:lang="fr">14 saveurs : GRBL, grblHAL, FluidNC, Mach3/Mach4, LinuxCNC, UCCNC, MASSO, Centroid, Duet, Marlin, Smoothieware…</li>
+      <li xml:lang="es">14 dialectos: GRBL, grblHAL, FluidNC, Mach3/Mach4, LinuxCNC, UCCNC, MASSO, Centroid, Duet, Marlin, Smoothieware…</li>
+      <li xml:lang="it">14 dialetti: GRBL, grblHAL, FluidNC, Mach3/Mach4, LinuxCNC, UCCNC, MASSO, Centroid, Duet, Marlin, Smoothieware…</li>
+      <li xml:lang="de">14 Dialekte: GRBL, grblHAL, FluidNC, Mach3/Mach4, LinuxCNC, UCCNC, MASSO, Centroid, Duet, Marlin, Smoothieware…</li>
+      <li>Eight example projects ready to machine on a 3018-type CNC, with step-by-step tutorials</li>
+      <li xml:lang="fr">Huit projets d'exemple prêts à usiner sur une CNC de type 3018, avec leurs tutoriels pas à pas</li>
+      <li xml:lang="es">Ocho proyectos de ejemplo listos para mecanizar en una CNC tipo 3018, con sus tutoriales paso a paso</li>
+      <li xml:lang="it">Otto progetti di esempio pronti da lavorare su una CNC tipo 3018, con i loro tutorial passo passo</li>
+      <li xml:lang="de">Acht bearbeitungsfertige Beispielprojekte für eine CNC vom Typ 3018, mit Schritt-für-Schritt-Anleitungen</li>
+      <li>Built-in user guide in English, French, Spanish, Italian and German</li>
+      <li xml:lang="fr">Manuel intégré en français, anglais, espagnol, italien et allemand</li>
+      <li xml:lang="es">Manual integrado en francés, inglés, español, italiano y alemán</li>
+      <li xml:lang="it">Manuale integrato in francese, inglese, spagnolo, italiano e tedesco</li>
+      <li xml:lang="de">Integriertes Handbuch auf Französisch, Englisch, Spanisch, Italienisch und Deutsch</li>
+    </ul>
+    <p>Safety</p>
+    <p xml:lang="fr">Sécurité</p>
+    <p xml:lang="es">Seguridad</p>
+    <p xml:lang="it">Sicurezza</p>
+    <p xml:lang="de">Sicherheit</p>
+    <p>A CNC router is a machine tool: Dusty adds many safeguards, but always keep the machine's emergency stop within reach.</p>
+    <p xml:lang="fr">Une fraiseuse CNC est une machine-outil : Dusty multiplie les garde-fous, mais gardez toujours l'arrêt d'urgence de la machine à portée de main.</p>
+    <p xml:lang="es">Una fresadora CNC es una máquina herramienta: Dusty multiplica las protecciones, pero ten siempre a mano la parada de emergencia de la máquina.</p>
+    <p xml:lang="it">Una fresatrice CNC è una macchina utensile: Dusty moltiplica le protezioni, ma tieni sempre a portata di mano l'arresto di emergenza della macchina.</p>
+    <p xml:lang="de">Eine CNC-Fräse ist eine Werkzeugmaschine: Dusty bietet viele Schutzmechanismen, aber halten Sie den Not-Halt der Maschine immer in Reichweite.</p>
+    <p>USB machines: your account must be a member of the dialout group (sudo usermod -aG dialout $USER, then log out and back in).</p>
+    <p xml:lang="fr">Machines en USB : votre compte doit faire partie du groupe dialout (sudo usermod -aG dialout $USER, puis fermer et rouvrir la session).</p>
+    <p xml:lang="es">Máquinas por USB: tu cuenta debe pertenecer al grupo dialout (sudo usermod -aG dialout $USER, y luego cerrar y volver a abrir la sesión).</p>
+    <p xml:lang="it">Macchine via USB: il tuo account deve far parte del gruppo dialout (sudo usermod -aG dialout $USER, poi chiudi e riapri la sessione).</p>
+    <p xml:lang="de">Maschinen über USB: Ihr Konto muss zur Gruppe dialout gehören (sudo usermod -aG dialout $USER, dann ab- und wieder anmelden).</p>
+  </description>
+  <launchable type="desktop-id">Dusty.desktop</launchable>
+  <url type="homepage">https://dusty.websolutis.com/</url>
+  <url type="help">https://dusty.websolutis.com/support/</url>
+  <url type="contact">https://dusty.websolutis.com/support/</url>
+  <url type="bugtracker">https://dusty.websolutis.com/support/</url>
+  <categories>
+    <category>Graphics</category>
+    <category>Engineering</category>
+  </categories>
+  <keywords>
+    <keyword>CNC</keyword>
+    <keyword>router</keyword>
+    <keyword>milling</keyword>
+    <keyword>CAM</keyword>
+    <keyword>CAD</keyword>
+    <keyword>GRBL</keyword>
+    <keyword>G-code</keyword>
+    <keyword>toolpath</keyword>
+    <keyword>V-carving</keyword>
+    <keyword xml:lang="fr">fraisage</keyword>
+    <keyword xml:lang="es">fresado</keyword>
+    <keyword xml:lang="it">fresatura</keyword>
+    <keyword xml:lang="de">Fräsen</keyword>
+    <keyword xml:lang="fr">usinage</keyword>
+    <keyword xml:lang="es">mecanizado</keyword>
+    <keyword xml:lang="it">lavorazione</keyword>
+    <keyword xml:lang="de">Bearbeitung</keyword>
+    <keyword xml:lang="fr">défonceuse</keyword>
+    <keyword xml:lang="es">fresadora de mano</keyword>
+    <keyword xml:lang="it">rifilatore</keyword>
+    <keyword xml:lang="de">Oberfräse</keyword>
+  </keywords>
+  <screenshots>
+    <screenshot type="default">
+      <caption>Design your parts</caption>
+      <caption xml:lang="fr">Dessinez vos pièces</caption>
+      <caption xml:lang="es">Dibuja tus piezas</caption>
+      <caption xml:lang="it">Disegna i tuoi pezzi</caption>
+      <caption xml:lang="de">Zeichnen Sie Ihre Werkstücke</caption>
+      <image>https://raw.githubusercontent.com/beber666/dusty-releases/main/captures/linux-1.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>Machining operations and their toolpaths</caption>
+      <caption xml:lang="fr">Opérations d'usinage et leurs parcours d'outil</caption>
+      <caption xml:lang="es">Operaciones de mecanizado y sus trayectorias</caption>
+      <caption xml:lang="it">Operazioni di lavorazione e i loro percorsi utensile</caption>
+      <caption xml:lang="de">Bearbeitungsoperationen und ihre Werkzeugwege</caption>
+      <image>https://raw.githubusercontent.com/beber666/dusty-releases/main/captures/linux-2.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>The machined part simulated in 3D</caption>
+      <caption xml:lang="fr">La pièce usinée simulée en 3D</caption>
+      <caption xml:lang="es">La pieza mecanizada simulada en 3D</caption>
+      <caption xml:lang="it">Il pezzo lavorato simulato in 3D</caption>
+      <caption xml:lang="de">Das in 3D simulierte bearbeitete Werkstück</caption>
+      <image>https://raw.githubusercontent.com/beber666/dusty-releases/main/captures/linux-3.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>Run your CNC, or the built-in virtual CNC</caption>
+      <caption xml:lang="fr">Pilotez votre CNC, ou la CNC virtuelle intégrée</caption>
+      <caption xml:lang="es">Controla tu CNC, o la CNC virtual integrada</caption>
+      <caption xml:lang="it">Pilota la tua CNC, o la CNC virtuale integrata</caption>
+      <caption xml:lang="de">Steuern Sie Ihre CNC oder die integrierte virtuelle CNC</caption>
+      <image>https://raw.githubusercontent.com/beber666/dusty-releases/main/captures/linux-4.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>Example projects with their tutorials</caption>
+      <caption xml:lang="fr">Projets d'exemple et leurs tutoriels</caption>
+      <caption xml:lang="es">Proyectos de ejemplo y sus tutoriales</caption>
+      <caption xml:lang="it">Progetti di esempio e i loro tutorial</caption>
+      <caption xml:lang="de">Beispielprojekte und ihre Anleitungen</caption>
+      <image>https://raw.githubusercontent.com/beber666/dusty-releases/main/captures/linux-5.png</image>
+    </screenshot>
+  </screenshots>
+  <content_rating type="oars-1.1"/>
+  <supports>
+    <control>pointing</control>
+    <control>keyboard</control>
+  </supports>
+  <releases>
+    <release version="1.1.0" date="2026-10-31">
+      <description>
+        <p>New welcome screen and tour, keep-out zones, hour counter and maintenance reminders, macro shortcuts, Duet, Smoothieware and Marlin live control, Hub mode.</p>
+        <p xml:lang="fr">Nouvel écran d'accueil et présentation, zones interdites, compteur d'heures et rappels d'entretien, raccourcis des macros, pilotage Duet, Smoothieware et Marlin, mode Hub.</p>
+      </description>
+    </release>
+  </releases>
+  <provides>
+    <mediatype>application/vnd.websolutis.dusty+zip</mediatype>
+  </provides>
+</component>

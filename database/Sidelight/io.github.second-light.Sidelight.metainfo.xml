@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>io.github.second-light.Sidelight</id>
+  <name>Sidelight</name>
+  <summary>Sideload apps and keep them refreshed</summary>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-3.0-only</project_license>
+  <content_rating type="oars-1.1"/>
+  <developer id="io.github.second-light">
+    <name>Second Light</name>
+  </developer>
+  <supports>
+    <control>pointing</control>
+    <control>keyboard</control>
+    <control>touch</control>
+  </supports>
+  <url type="bugtracker">https://github.com/second-light/sidelight/issues</url>
+  <url type="contact">https://github.com/second-light/sidelight/issues</url>
+  <url type="homepage">https://github.com/second-light/sidelight</url>
+  <url type="vcs-browser">https://github.com/second-light/sidelight</url>
+  <url type="contribute">https://github.com/second-light/sidelight</url>
+  <description>
+    <p>
+      This app requires the <code>usbmuxd</code> package to be installed through your system's package manager. For most popular distributions of Linux, it should already be installed and running.
+    </p>
+    <p>
+      Free, open-source app for sideloading apps onto iPhone and iPad, and keeping them refreshed. Runs on macOS, Linux and Windows.
+    </p>
+  </description>
+  <launchable type="desktop-id">io.github.second-light.Sidelight.desktop</launchable>
+  <screenshots>
+    <screenshot type="default">
+      <image>https://raw.githubusercontent.com/second-light/sidelight/refs/heads/main/.github/images/install-dark.png</image>
+      <caption>Sidelight after importing an app.</caption>
+    </screenshot>
+    <screenshot>
+      <image>https://raw.githubusercontent.com/second-light/sidelight/refs/heads/main/.github/images/install-light.png</image>
+      <caption>Sidelight after importing an app, in light mode.</caption>
+    </screenshot>
+  </screenshots>
+  <branding>
+    <color type="primary" scheme_preference="light">#2c60d6</color>
+    <color type="primary" scheme_preference="dark">#2655c0</color>
+  </branding>
+  <releases>
+  </releases>
+</component>

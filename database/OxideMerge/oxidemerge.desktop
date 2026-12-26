@@ -1,0 +1,24 @@
+[Desktop Entry]
+Type=Application
+Name=OxideMerge
+GenericName=Diff and Merge Tool
+Comment=Compare and merge folders, text files, binary files, images and web pages
+Exec=oxidemerge %F
+Icon=oxidemerge
+Terminal=false
+StartupWMClass=oxidemerge
+Categories=Development;RevisionControl;
+Keywords=diff;merge;compare;folder;text;binary;image;conflict;winmerge;
+MimeType=inode/directory;text/plain;
+X-AppImage-Version=0.9.11
+
+[AppImageHub]
+X-AppImage-UpdateInformation=gh-releases-zsync|kuopinghsu|OxideMerge|latest|oxidemerge-*-linux-x64.AppImage.zsync
+X-AppImage-Signature=directory '/home/runner/.gnupg' created keybox '/home/runner/.gnupg/pubring.kbx' created [don't know]: invalid packet (ctb=0a) no signature found the signature could not be verified. Please remember that the signature file (.sig or .asc) should be the first file given on the command line. 
+X-AppImage-Type=2
+X-AppImage-Architecture=x86_64
+X-AppImage-Libc=host
+X-AppImage-Runtime=static
+X-AppImage-Self-Contained=false
+X-AppImage-Glibc-Required=GLIBC_2.28
+X-AppImage-Payload-License=MIT

@@ -1,0 +1,10 @@
+{
+  "name": "playhound",
+  "productName": "playhound",
+  "version": "2.4.8",
+  "description": "Audiovisual session engine and funscript video player with TCode/OSR device support",
+  "author": "playhound",
+  "private": true,
+  "type": "module",
+  "main": "desktop/main.mjs"
+}

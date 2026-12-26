@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>io.github.drewlius.refrain</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>MIT</project_license>
+  <name>Refrain</name>
+  <developer>
+    <name>Drewlius</name>
+  </developer>
+  <summary>Local-first music library and player</summary>
+  <description>
+    <p>
+      Refrain is a local-first music library and player for Linux. It plays
+      your own audio files with a ten-band equalizer, gapless playback, MPRIS
+      desktop integration, and optional DJ-style track announcements.
+    </p>
+    <p>
+      Playback and inference run locally. Refrain never deletes your audio
+      files.
+    </p>
+  </description>
+  <launchable type="desktop-id">refrain.desktop</launchable>
+  <url type="homepage">https://github.com/Drewlius/refrain</url>
+  <categories>
+    <category>AudioVideo</category>
+    <category>Audio</category>
+    <category>Player</category>
+    <category>Music</category>
+  </categories>
+  <keywords>
+    <keyword>music</keyword>
+    <keyword>player</keyword>
+    <keyword>library</keyword>
+    <keyword>equalizer</keyword>
+  </keywords>
+  <screenshots>
+    <screenshot type="default">
+      <image>https://raw.githubusercontent.com/Drewlius/refrain/main/data/refrain-albums.png</image>
+      <caption>Album grid</caption>
+    </screenshot>
+    <screenshot>
+      <image>https://raw.githubusercontent.com/Drewlius/refrain/main/data/refrain-tracks.png</image>
+      <caption>Track list</caption>
+    </screenshot>
+    <screenshot>
+      <image>https://raw.githubusercontent.com/Drewlius/refrain/main/data/refrain-equalizer.png</image>
+      <caption>Ten-band equalizer</caption>
+    </screenshot>
+    <screenshot>
+      <image>https://raw.githubusercontent.com/Drewlius/refrain/main/data/refrain-settings.png</image>
+      <caption>Settings</caption>
+    </screenshot>
+  </screenshots>
+  <content_rating type="oars-1.1"/>
+  <releases>
+    <release version="1.1.0" date="2026-12-17">
+      <description>
+        <p>AppImage release for Linux.</p>
+      </description>
+    </release>
+  </releases>
+</component>

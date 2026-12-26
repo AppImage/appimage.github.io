@@ -1,0 +1,31 @@
+{
+  "name": "cf-compass",
+  "desktopName": "cf-compass.desktop",
+  "version": "4.5.1",
+  "packageManager": "pnpm@11.19.0",
+  "private": true,
+  "author": {
+    "name": "CF Compass",
+    "email": "310603159+qeffg@users.noreply.github.com"
+  },
+  "license": "MIT",
+  "description": "A local-first training, review, and contest analysis companion for OI, ICPC, Codeforces, and competitive programmers.",
+  "homepage": "https://github.com/Binah-Dev/cf-compass#readme",
+  "bugs": {
+    "url": "https://github.com/Binah-Dev/cf-compass/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Binah-Dev/cf-compass.git"
+  },
+  "main": "electron/main.cjs",
+  "type": "module",
+  "dependencies": {
+    "electron-updater": "6.8.9",
+    "jsonc-parser": "3.3.1",
+    "katex": "0.16.22",
+    "lucide-react": "^0.468.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  }
+}

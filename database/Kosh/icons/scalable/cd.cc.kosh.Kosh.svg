@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="164" height="164" viewBox="0 0 164 164">
+  <defs>
+    <linearGradient id="bg" x1="18" y1="8" x2="146" y2="158" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#35445D"/>
+      <stop offset=".5" stop-color="#192638"/>
+      <stop offset="1" stop-color="#0B1220"/>
+    </linearGradient>
+
+    <linearGradient id="metal" x1="43" y1="25" x2="119" y2="148" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFFFF"/>
+      <stop offset=".22" stop-color="#E9EFF8"/>
+      <stop offset=".52" stop-color="#C4CFDE"/>
+      <stop offset=".78" stop-color="#AAB7C8"/>
+      <stop offset="1" stop-color="#E7EDF5"/>
+    </linearGradient>
+
+    <linearGradient id="depth" x1="40" y1="40" x2="135" y2="150" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#9EACC0"/>
+      <stop offset=".55" stop-color="#64758D"/>
+      <stop offset="1" stop-color="#35445A"/>
+    </linearGradient>
+
+    <linearGradient id="shine" x1="82" y1="26" x2="82" y2="83" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFFFF" stop-opacity=".38"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+
+    <path id="arch" fill-rule="evenodd" d="
+      M47 25
+      C25 25 10 42 10 64
+      C10 83 23 96 40 104
+      C49 108 53 116 54 125
+      C56 142 66 152 82 152
+      C98 152 108 142 110 125
+      C111 116 115 108 124 104
+      C141 96 154 83 154 64
+      C154 42 139 25 117 25
+      C107 25 101 33 98 45
+      C94 60 89 67 82 67
+      C75 67 70 60 66 45
+      C63 33 57 25 47 25 Z
+
+      M47 39
+      C33 39 22 50 22 64
+      C22 76 30 84 45 91
+      C59 98 65 106 67 123
+      C68 134 73 140 82 140
+      C91 140 96 134 97 123
+      C99 106 105 98 119 91
+      C134 84 142 76 142 64
+      C142 50 131 39 117 39
+      C114 39 112 43 109 50
+      C103 69 94 80 82 80
+      C70 80 61 69 55 50
+      C52 43 50 39 47 39 Z
+    "/>
+
+    <clipPath id="archClip">
+      <use href="#arch"/>
+    </clipPath>
+  </defs>
+
+  <rect width="164" height="164" rx="36" fill="url(#bg)"/>
+  <circle cx="82" cy="47" r="91" fill="#8DADE0" opacity=".055"/>
+
+  <g transform="translate(0 -6.5)">
+    <use href="#arch" fill="#080F1B" transform="translate(0 4)"/>
+    <use href="#arch" fill="url(#depth)" transform="translate(0 2)"/>
+    <use href="#arch" fill="url(#metal)"/>
+
+    <g clip-path="url(#archClip)">
+      <rect x="10" y="23" width="144" height="63" fill="url(#shine)"/>
+    </g>
+  </g>
+
+  <rect x=".75" y=".75" width="162.5" height="162.5" rx="36"
+        fill="none" stroke="#FFFFFF" stroke-opacity=".12" stroke-width="1.5"/>
+</svg>

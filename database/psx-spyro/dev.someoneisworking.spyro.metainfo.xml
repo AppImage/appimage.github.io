@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>dev.someoneisworking.spyro</id>
+  <name>Spyro Revamped Collection</name>
+  <summary>PC-native port of Spyro the Dragon, Spyro 2: Ripto's Rage! and Spyro: Year of the Dragon</summary>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>MIT</project_license>
+  <description>
+    <p>PC-native port of Spyro the Dragon, Spyro 2: Ripto's Rage! and Spyro: Year of the Dragon. The original game is not included: the first launch asks for the player's own disc image.</p>
+  </description>
+  <launchable type="desktop-id">dev.someoneisworking.spyro.desktop</launchable>
+  <provides>
+    <binary>spyro_port</binary>
+  </provides>
+  <categories>
+    <category>Game</category>
+    <category>ActionGame</category>
+  </categories>
+</component>

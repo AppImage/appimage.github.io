@@ -1,0 +1,18 @@
+{
+  "name": "@n8n-werk/desktop",
+  "version": "0.1.98",
+  "private": true,
+  "description": "n8n Werk, a coding agent for your repositories",
+  "author": "n8n-labs",
+  "main": "./out/main/index.js",
+  "dependencies": {
+    "@vscode/ripgrep": "^1.18.0",
+    "electron-updater": "^6.8.11",
+    "embedded-postgres": "17.12.0-beta.19",
+    "node-pty": "^1.1.0",
+    "playwright-core": "^1.66.0",
+    "sharp": "^0.35.6"
+  },
+  "desktopName": "n8n-werk.desktop",
+  "productName": "n8n Werk"
+}

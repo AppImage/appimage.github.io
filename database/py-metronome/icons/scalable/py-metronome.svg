@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- The icon of py-metronome: a pendulum caught at one end of its swing, a faint ghost at the other end and the arc
+     between them; under it, four beats, the first one accented. -->
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <rect x="8" y="8" width="240" height="240" rx="48" fill="#26394d"/>
+  <path d="M62 86 A96 96 0 0 1 194 86" fill="none" stroke="#3d5670" stroke-width="10" stroke-linecap="round"/>
+  <line x1="128" y1="176" x2="70" y2="96" stroke="#3d5670" stroke-width="10" stroke-linecap="round"/>
+  <line x1="128" y1="176" x2="186" y2="96" stroke="#fbe6cc" stroke-width="12" stroke-linecap="round"/>
+  <circle cx="165" cy="125" r="17" fill="#e8912d"/>
+  <circle cx="128" cy="176" r="12" fill="#fbe6cc"/>
+  <circle cx="74" cy="214" r="11" fill="#e8912d"/>
+  <circle cx="110" cy="214" r="8" fill="#fbe6cc"/>
+  <circle cx="146" cy="214" r="8" fill="#fbe6cc"/>
+  <circle cx="182" cy="214" r="8" fill="#fbe6cc"/>
+</svg>

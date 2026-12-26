@@ -1,0 +1,20 @@
+{
+  "name": "relief-forge",
+  "productName": "Relief Forge",
+  "desktopName": "relief-forge.desktop",
+  "version": "3.0.0",
+  "description": "Turn a picture into a carvable relief: height maps and STLs for CNC, laser, 3D printing and moulds.",
+  "main": "main.js",
+  "private": true,
+  "author": "SnazzyGaz",
+  "license": "SEE LICENSE IN ../LICENSE",
+  "homepage": "https://github.com/SnazzyGaz/Relief-Forge",
+  "dependencies": {
+    "electron-updater": "^6.8.11",
+    "onnxruntime-node": "1.30.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/SnazzyGaz/Relief-Forge.git"
+  }
+}

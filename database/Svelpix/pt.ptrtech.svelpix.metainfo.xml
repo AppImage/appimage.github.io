@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>pt.ptrtech.svelpix</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>Apache-2.0</project_license>
+  <name>Svelpix</name>
+  <summary>Less size. Same brilliance.</summary>
+  <developer id="pt.ptrtech">
+    <name>PTRTECH</name>
+  </developer>
+  <description>
+    <p>Svelpix makes JPEG photos smaller without visible quality loss, offline. For each
+    photo it first tries lossless rewrites, then re-encodings measured with the SSIMULACRA2
+    perceptual metric, and keeps the smallest result that passes the chosen profile.</p>
+    <ul>
+      <li>Originals are never modified unless you ask; replacing keeps a verified backup</li>
+      <li>Ultra HDR gain maps and Motion Photo videos are kept byte-for-byte</li>
+      <li>EXIF, ICC profiles and XMP are preserved</li>
+      <li>Lossless, maximum quality, balanced and maximum compression profiles</li>
+      <li>Desktop app, command line tool and local MCP server for AI agents</li>
+    </ul>
+  </description>
+  <launchable type="desktop-id">pt.ptrtech.svelpix.desktop</launchable>
+  <url type="homepage">https://github.com/sn4k3/Svelpix</url>
+  <url type="bugtracker">https://github.com/sn4k3/Svelpix/issues</url>
+  <url type="vcs-browser">https://github.com/sn4k3/Svelpix</url>
+  <screenshots>
+    <screenshot type="default">
+      <caption>Queue with profiles and output options</caption>
+      <image>https://raw.githubusercontent.com/sn4k3/Svelpix/main/media/svelpix-desktop-main.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>Queue after optimizing a batch of photos</caption>
+      <image>https://raw.githubusercontent.com/sn4k3/Svelpix/main/media/svelpix-desktop-optimize.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>Converting images to another format</caption>
+      <image>https://raw.githubusercontent.com/sn4k3/Svelpix/main/media/svelpix-desktop-convert2.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>Session and history statistics</caption>
+      <image>https://raw.githubusercontent.com/sn4k3/Svelpix/main/media/svelpix-desktop-statistics.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>Before and after comparison</caption>
+      <image>https://raw.githubusercontent.com/sn4k3/Svelpix/main/media/svelpix-desktop-compare1.jpg</image>
+    </screenshot>
+  </screenshots>
+  <content_rating type="oars-1.1"/>
+  <provides>
+    <binary>svelpix</binary>
+    <binary>svelpix-desktop</binary>
+  </provides>
+  <releases>
+    <release version="1.0.0" date="2026-12-23"/>
+  </releases>
+</component>

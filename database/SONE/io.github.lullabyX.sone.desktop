@@ -1,0 +1,23 @@
+[Desktop Entry]
+Name=SONE
+Comment=Native TIDAL client for Linux — modern UI, bit-perfect lossless FLAC and Hi-Res audio
+Categories=AudioVideo;Audio;Music;Player;
+Exec=sone %u
+MimeType=x-scheme-handler/tidal;
+Icon=io.github.lullabyX.sone
+Terminal=false
+Type=Application
+StartupWMClass=sone
+GenericName=TIDAL Music Client
+StartupNotify=true
+Keywords=tidal;streaming;player;music;hifi;hi-fi;audiophile;dac;alsa;pulseaudio;pipewire;replaygain;gapless;hi-res;scrobble;lastfm;listenbrainz;mpris;discord;miniplayer;lyrics;themes;dark mode;proxy;mcp;htpc;
+
+[AppImageHub]
+X-AppImage-UpdateInformation=gh-releases-zsync|lullabyX|sone|latest|SONE_*_x86_64.AppImage.zsync
+X-AppImage-Signature=directory '/home/runner/.gnupg' created keybox '/home/runner/.gnupg/pubring.kbx' created [don't know]: invalid packet (ctb=0a) no signature found the signature could not be verified. Please remember that the signature file (.sig or .asc) should be the first file given on the command line. 
+X-AppImage-Type=2
+X-AppImage-Architecture=x86_64
+X-AppImage-Libc=bundled
+X-AppImage-Runtime=static
+X-AppImage-Self-Contained=true
+X-AppImage-Payload-License=GPL-3.0

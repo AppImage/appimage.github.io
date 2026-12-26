@@ -1,0 +1,26 @@
+[Desktop Entry]
+Type=Application
+Name=Fluffel
+GenericName=Virtual Pet
+GenericName[de]=Virtuelles Haustier
+Comment=Raise your own little pixel pet, in real time
+Comment[de]=Zieh dein eigenes kleines Pixel-Haustier groß, in Echtzeit
+Exec=jsFluffel
+Icon=jsFluffel
+Terminal=false
+Categories=Game;Simulation;KidsGame;
+Keywords=pet;virtual pet;bunny;care;garden;farm;house;mini games;
+Keywords[de]=Haustier;Hase;Pflege;Garten;Bauernhof;Haus;Minispiele;
+StartupNotify=true
+StartupWMClass=jsFluffel
+X-AppImage-Version=1.3.1
+
+[AppImageHub]
+X-AppImage-UpdateInformation=zsync|https://www.budbrain.de/appimage/jsfluffel-x86_64.AppImage.zsync
+X-AppImage-Signature=directory '/home/runner/.gnupg' created keybox '/home/runner/.gnupg/pubring.kbx' created [don't know]: invalid packet (ctb=0a) no signature found the signature could not be verified. Please remember that the signature file (.sig or .asc) should be the first file given on the command line. 
+X-AppImage-Type=2
+X-AppImage-Architecture=x86_64
+X-AppImage-Libc=host
+X-AppImage-Runtime=static
+X-AppImage-Self-Contained=false
+X-AppImage-Glibc-Required=GLIBC_2.34

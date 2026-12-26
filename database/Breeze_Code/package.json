@@ -1,0 +1,21 @@
+{
+  "name": "breeze-code",
+  "private": true,
+  "version": "1.2.6",
+  "description": "Blazing Fast Muti Agent IDE",
+  "author": "itsphatto",
+  "license": "SEE LICENSE IN LICENSE",
+  "main": "src/main/main.js",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/itsphatto/BreezeCode.git"
+  },
+  "dependencies": {
+    "electron-updater": "^6.8.9",
+    "emmet": "^2.4.11",
+    "lib0": "^0.2.120",
+    "morphicons": "^2.0.0",
+    "y-protocols": "^1.0.7",
+    "yjs": "^13.6.33"
+  }
+}

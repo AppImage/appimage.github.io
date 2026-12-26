@@ -1,0 +1,11 @@
+{
+  "name": "@pocket-master/desktop",
+  "version": "2.2.1",
+  "private": true,
+  "description": "OpenSonicX as a desktop app: works offline and updates itself.",
+  "author": "Fernando Bona",
+  "homepage": "https://github.com/fgbona/OpenSonicX#readme",
+  "license": "MIT",
+  "type": "module",
+  "main": "dist/main.cjs"
+}

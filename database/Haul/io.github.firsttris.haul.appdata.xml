@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- AppStream metadata of the AppImage (release.yml), the basis of its entry in the AppImage catalog -->
+<component type="desktop-application">
+  <id>io.github.firsttris.haul</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>AGPL-3.0-only</project_license>
+  <name>Haul</name>
+  <summary>Download manager for file hosters, a JDownloader and pyLoad alternative</summary>
+  <description>
+    <p>
+      Haul downloads from file hosters such as Rapidgator, 1fichier, MEGA, ddownload or Gofile, extracts the archives
+      and sorts the files into one folder per package. Paste the links or send them from the browser; Haul shows the
+      progress live. Open source, one small program, and hoster plugins that an AI agent writes and repairs.
+    </p>
+    <ul>
+      <li>Parallel queue, segmented downloads, resume after restarts, retries and a bandwidth limit</li>
+      <li>Premium accounts and free downloads with waits; folder links resolved into their files; checksums verified</li>
+      <li>Simple captchas solved by Haul, others in your own browser; Cloudflare's check with Byparr or FlareSolverr</li>
+      <li>Link grabber with online check, package name, target folder and password before you start</li>
+      <li>Click'n'Load and a browser extension for Chrome and Firefox with "Send to Haul"</li>
+      <li>Videos from YouTube, Vimeo and the other sites yt-dlp supports, with SponsorBlock</li>
+      <li>Extracts RAR, 7z and ZIP with a password list that learns; 7-Zip and unrar come with the AppImage</li>
+      <li>Plugins in TypeScript that you can fix yourself, or let an agent write and repair</li>
+    </ul>
+    <p>
+      The AppImage runs Haul on your own computer, in its own window, with the downloads in your Downloads folder.
+      On a home server or NAS, Haul runs as a Docker container instead. In English, German and Simplified Chinese.
+    </p>
+  </description>
+  <launchable type="desktop-id">io.github.firsttris.haul.desktop</launchable>
+  <url type="homepage">https://github.com/firsttris/haul</url>
+  <url type="bugtracker">https://github.com/firsttris/haul/issues</url>
+  <url type="help">https://firsttris.github.io/haul/</url>
+  <developer id="io.github.firsttris">
+    <name>Tristan Teufel</name>
+  </developer>
+  <screenshots>
+    <screenshot type="default">
+      <caption>The download queue with packages, running downloads and a bandwidth limit</caption>
+      <image>https://raw.githubusercontent.com/firsttris/haul/main/docs/screenshot.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>The link grabber: online check, package name and files before the download</caption>
+      <image>https://raw.githubusercontent.com/firsttris/haul/main/docs/screenshot-collector.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>Finished downloads as they are on disk, with extract, move and delete</caption>
+      <image>https://raw.githubusercontent.com/firsttris/haul/main/docs/screenshot-done.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>Hoster accounts and plugins</caption>
+      <image>https://raw.githubusercontent.com/firsttris/haul/main/docs/screenshot-accounts.png</image>
+    </screenshot>
+  </screenshots>
+  <keywords>
+    <keyword>download manager</keyword>
+    <keyword>JDownloader</keyword>
+    <keyword>pyLoad</keyword>
+    <keyword>file hoster</keyword>
+    <keyword>Rapidgator</keyword>
+    <keyword>1fichier</keyword>
+    <keyword>MEGA</keyword>
+    <keyword>ddownload</keyword>
+    <keyword>Gofile</keyword>
+    <keyword>Click'n'Load</keyword>
+    <keyword>premium</keyword>
+    <keyword>debrid</keyword>
+    <keyword>extract</keyword>
+    <keyword>RAR</keyword>
+    <keyword>yt-dlp</keyword>
+    <keyword>Download-Manager</keyword>
+    <keyword>Filehoster</keyword>
+  </keywords>
+  <categories>
+    <category>Network</category>
+    <category>FileTransfer</category>
+  </categories>
+  <provides>
+    <binary>haul</binary>
+  </provides>
+  <content_rating type="oars-1.1"/>
+</component>

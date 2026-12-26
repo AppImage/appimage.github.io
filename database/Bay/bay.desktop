@@ -1,0 +1,35 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Bay
+GenericName=Web Browser
+Comment=Your tabs, finally in order
+Exec=bay %U
+Icon=bay
+Terminal=false
+StartupNotify=true
+StartupWMClass=Bay
+Categories=Network;WebBrowser;
+Keywords=web;browser;internet;tabs;
+MimeType=text/html;text/xml;application/xhtml+xml;application/xml;application/pdf;image/svg+xml;x-scheme-handler/http;x-scheme-handler/https;
+Actions=new-window;new-private-window;
+X-AppImage-Version=1.0.1
+
+[Desktop Action new-window]
+Name=New Window
+Exec=bay --new-window
+
+[Desktop Action new-private-window]
+Name=New Private Window
+Exec=bay --incognito
+
+[AppImageHub]
+X-AppImage-UpdateInformation=zsync|https://baybrowser.in/linux/Bay-x86_64.AppImage.zsync
+X-AppImage-Signature=directory '/home/runner/.gnupg' created keybox '/home/runner/.gnupg/pubring.kbx' created [don't know]: invalid packet (ctb=0a) no signature found the signature could not be verified. Please remember that the signature file (.sig or .asc) should be the first file given on the command line. 
+X-AppImage-Type=2
+X-AppImage-Architecture=x86_64
+X-AppImage-Libc=host
+X-AppImage-Runtime=static
+X-AppImage-Self-Contained=false
+X-AppImage-Glibc-Required=GLIBC_2.25
+X-AppImage-Payload-License=Apache-2.0

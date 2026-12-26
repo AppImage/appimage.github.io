@@ -1,0 +1,10 @@
+{
+  "name": "@deepwrite/desktop",
+  "version": "1.9.8",
+  "description": "DeepWrite local desktop writing client",
+  "private": true,
+  "type": "module",
+  "main": "out/main/index.js",
+  "homepage": "https://github.com/swjybky/deepwrite",
+  "desktopName": "DeepWrite"
+}

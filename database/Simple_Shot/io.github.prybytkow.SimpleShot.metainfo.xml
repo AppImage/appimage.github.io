@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>io.github.prybytkow.SimpleShot</id>
+  <name>Simple Shot</name>
+  <summary>Screen capture with annotations and instant upload</summary>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>MIT</project_license>
+  <developer id="io.github.prybytkow">
+    <name>Aliaksei Prybytkou</name>
+  </developer>
+  <description>
+    <p>
+      Simple Shot is a system-tray app for capturing a screen region, full monitor,
+      or window, then annotating and exporting the shot.
+    </p>
+    <p>
+      Draw rectangles, circles, arrows, text, and numbered markers; crop to common
+      aspect ratios; add a watermark; then save as PNG, JPEG, or WebP, copy to the
+      clipboard, or upload via SFTP, FTP, S3, or HTTP API.
+    </p>
+    <p>
+      Product photos can be sent straight into PrestaShop, OpenCart, and WooCommerce
+      catalogs through companion CMS modules. Global hotkeys, link history, upload
+      profiles, and ten UI languages are included.
+    </p>
+  </description>
+  <launchable type="desktop-id">simple-shot.desktop</launchable>
+  <url type="homepage">https://github.com/prybytkow/simple-shot</url>
+  <url type="bugtracker">https://github.com/prybytkow/simple-shot/issues</url>
+  <url type="vcs-browser">https://github.com/prybytkow/simple-shot</url>
+  <screenshots>
+    <screenshot type="default">
+      <caption>Region capture with annotation toolbar</caption>
+      <image>https://raw.githubusercontent.com/prybytkow/simple-shot/main/screenshots/annotate.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>Settings window</caption>
+      <image>https://raw.githubusercontent.com/prybytkow/simple-shot/main/screenshots/settings.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>System tray menu</caption>
+      <image>https://raw.githubusercontent.com/prybytkow/simple-shot/main/screenshots/tray.png</image>
+    </screenshot>
+  </screenshots>
+  <categories>
+    <category>Graphics</category>
+    <category>Utility</category>
+  </categories>
+  <keywords>
+    <keyword>screenshot</keyword>
+    <keyword>capture</keyword>
+    <keyword>annotate</keyword>
+    <keyword>upload</keyword>
+  </keywords>
+  <provides>
+    <binary>simple-shot</binary>
+  </provides>
+  <content_rating type="oars-1.1"/>
+  <releases>
+    <release version="1.0.11" date="2026-12-05"/>
+  </releases>
+</component>

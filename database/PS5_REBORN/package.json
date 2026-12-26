@@ -1,0 +1,12 @@
+{
+  "name": "@ps5-explorer/psn-app",
+  "version": "1.1.2",
+  "private": true,
+  "author": "Vintendo (MANCHILD TECHNOLOGIES)",
+  "description": "PS5 REBORN — native PSN features (messaging, voice, friends, Welcome Hub) for a jailbroken PS5, plus a Windows companion and local PS5 relay.",
+  "main": "dist/main.js",
+  "dependencies": {
+    "entities": "^6.0.1",
+    "fast-xml-parser": "^4.5.1"
+  }
+}

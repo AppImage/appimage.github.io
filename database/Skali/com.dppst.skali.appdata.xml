@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>com.dppst.skali</id>
+  <metadata_license>MIT</metadata_license>
+  <project_license>MIT</project_license>
+  <name>Skali</name>
+  <summary>Sovereign self-hosted video publisher for Cloudflare</summary>
+  <description>
+    <p>
+      Skali is an open-source, self-hosted video platform running on your own
+      Cloudflare account (Workers, D1, and private R2) with zero egress fees,
+      zero trackers, and zero cookie banners.
+    </p>
+    <p>
+      The Skali desktop application encodes videos locally into adaptive HLS
+      using hardware or CPU FFmpeg acceleration, imports channels from YouTube,
+      uploads directly to your private R2 bucket, and handles 1-click deployment,
+      updates, and rollback of your Cloudflare instance.
+    </p>
+  </description>
+  <launchable type="desktop-id">skali.desktop</launchable>
+  <url type="homepage">https://skali.dppst.com</url>
+  <url type="bugtracker">https://github.com/toorop/skali/issues</url>
+  <url type="vcs-browser">https://github.com/toorop/skali</url>
+  <developer id="com.dppst">
+    <name>Stéphane Depierrepont</name>
+  </developer>
+  <categories>
+    <category>AudioVideo</category>
+    <category>Video</category>
+  </categories>
+  <screenshots>
+    <screenshot type="default">
+      <caption>Local HLS encoding and direct Cloudflare R2 publishing queue</caption>
+      <image>https://raw.githubusercontent.com/toorop/skali/main/assets/screenshots/desktop-queue.jpg</image>
+    </screenshot>
+    <screenshot>
+      <caption>1-click Cloudflare Workers, D1, and R2 instance deployment</caption>
+      <image>https://raw.githubusercontent.com/toorop/skali/main/assets/screenshots/desktop-deploy.jpg</image>
+    </screenshot>
+  </screenshots>
+  <provides>
+    <binary>skali-desktop</binary>
+    <binary>skali</binary>
+  </provides>
+  <content_rating type="oars-1.1" />
+</component>

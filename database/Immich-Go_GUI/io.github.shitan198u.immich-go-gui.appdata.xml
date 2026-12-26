@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>io.github.shitan198u.immich-go-gui</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>MIT</project_license>
+  <name>Immich-Go GUI</name>
+  <summary>Desktop GUI for immich-go bulk media operations</summary>
+  <description>
+    <p>
+      Immich-Go GUI is an unofficial, user-friendly graphical interface for the immich-go CLI tool. It simplifies uploading, archiving, and organizing photos and videos on your Immich server.
+    </p>
+    <p>
+      Whether you are migrating from Google Photos with Takeout archives, uploading local folders, Apple Photos, or archiving your Immich server, this tool provides a native, robust interface to manage tasks without touching the terminal.
+    </p>
+    <ul>
+      <li>Upload from local folders, Google Photos Takeout archives, Apple Photos, and more.</li>
+      <li>Archive photos and metadata from your Immich server.</li>
+      <li>Organize assets and manage RAW+JPEG/HEIC+JPEG stacking automatically.</li>
+      <li>Extensive filtering options for dates, albums, tags, and camera models.</li>
+    </ul>
+  </description>
+  <launchable type="desktop-id">immich-go-gui.desktop</launchable>
+  <developer id="io.github.shitan198u">
+    <name>shitan198u</name>
+  </developer>
+  <developer_name>shitan198u</developer_name>
+  <url type="homepage">https://github.com/shitan198u/immich-go-gui</url>
+  <url type="bugtracker">https://github.com/shitan198u/immich-go-gui/issues</url>
+  <url type="vcs-browser">https://github.com/shitan198u/immich-go-gui</url>
+  <icon type="stock">immich-go-gui</icon>
+  <categories>
+    <category>Utility</category>
+  </categories>
+  <keywords>
+    <keyword>photo</keyword>
+    <keyword>backup</keyword>
+    <keyword>immich</keyword>
+    <keyword>uploader</keyword>
+    <keyword>sync</keyword>
+  </keywords>
+  <provides>
+    <binary>Immich-Go-GUI</binary>
+  </provides>
+  <content_rating type="oars-1.1"/>
+</component>

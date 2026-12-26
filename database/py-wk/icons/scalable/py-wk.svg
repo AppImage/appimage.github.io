@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <title>py-wk</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0.35" y2="1">
+      <stop offset="0" stop-color="#2f8a80"/><stop offset="1" stop-color="#123c3b"/>
+    </linearGradient>
+    <linearGradient id="sheen" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity=".22"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect x="16" y="16" width="224" height="224" rx="50" fill="url(#bg)"/>
+  <path d="M66 17h124a49 49 0 0 1 49 49v26H17V66a49 49 0 0 1 49-49z" fill="url(#sheen)"/>
+  <rect x="16.75" y="16.75" width="222.5" height="222.5" rx="49.25" fill="none" stroke="#0b2a29" stroke-width="1.5"/>
+  <g fill="none" stroke="#f3e9d2" stroke-width="14">
+    <path d="M70 60H50v136h20"/><path d="M186 60h20v136h-20"/>
+  </g>
+  <line x1="74" y1="80" x2="74" y2="102" stroke="#f5b53d" stroke-width="10" stroke-linecap="round"/>
+  <g fill="none" stroke="#ffffff" stroke-width="12" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M84 126v62"/><circle cx="100" cy="143" r="16"/>
+    <polyline points="122,82 138,168 155,114 172,168 188,82"/>
+  </g>
+</svg>

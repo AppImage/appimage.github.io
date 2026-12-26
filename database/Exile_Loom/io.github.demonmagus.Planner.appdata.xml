@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>io.github.demonmagus.Planner</id>
+  <name>Exile Loom</name>
+  <summary>Plan, compare, and refine Path of Exile 2 builds offline</summary>
+  <description>
+    <p>Exile Loom is an unofficial desktop workbench for Path of Exile 2 planning: builds and equipment, gem links and damage components, the passive tree with route comparison, the codex with patch handling, a crafting workbench, and loot-filter editing — all local, with sourced data and no account required.</p>
+    <p>It ships an optional local MCP server so an agent can propose builds and loot-filter changes for owner approval.</p>
+  </description>
+  <launchable type="desktop-id">io.github.demonmagus.Planner.desktop</launchable>
+  <metadata_license>MIT</metadata_license>
+  <project_license>MIT</project_license>
+  <content_rating type="oars-1.1"/>
+  <releases>
+    <release version="0.4.0" date="2026-12-24"/>
+    <release version="0.3.1" date="2026-12-23"/>
+    <release version="0.3.0" date="2026-12-21"/>
+    <release version="0.2.0" date="2026-12-21"/>
+    <release version="0.1.0" date="2026-12-18"/>
+  </releases>
+  <url type="homepage">https://github.com/Clarke-Projects/exile-loom</url>
+</component>

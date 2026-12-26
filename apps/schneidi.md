@@ -31,7 +31,7 @@ desktop:
     Terminal: false
     Categories: AudioVideo
     MimeType: application/x-schneidi
-    X-AppImage-Version: 0.24.0
+    X-AppImage-Version: 0.28.0
   AppImageHub:
     X-AppImage-Signature: 'directory ''/home/runner/.gnupg'' created keybox ''/home/runner/.gnupg/pubring.kbx''
       created [don''t know]: invalid packet (ctb=0a) no signature found the signature

@@ -1,0 +1,27 @@
+[Desktop Entry]
+Type=Application
+Name=SOLIDSO
+GenericName=3D CAD
+Comment=Parametric 3D CAD: sketch, constrain, extrude, and change a parameter to rebuild
+Exec=solidso %f
+TryExec=solidso
+Icon=de.solidtechnics.solidso
+Terminal=false
+StartupNotify=true
+StartupWMClass=de.solidtechnics.solidso
+Categories=Graphics;3DGraphics;Engineering;
+Keywords=cad;3d;parametric;sketch;step;stl;modelling;modeling;
+MimeType=application/x-solidso-part;application/x-solidso-assembly;application/x-solidso-drawing;application/x-solidso-settings;model/step;model/iges;model/stl;model/3mf;
+# Releases before 0.8 used this desktop id; launchers keep pinned entries across the rename.
+X-Flatpak-RenamedFrom=ai.storyteller.solvecraft.desktop;
+X-AppImage-Version=2.0.8
+
+[AppImageHub]
+X-AppImage-UpdateInformation=zsync|https://www.solidso.com/downloads/solidso-latest-x86_64.AppImage.zsync
+X-AppImage-Signature=directory '/home/runner/.gnupg' created keybox '/home/runner/.gnupg/pubring.kbx' created [don't know]: invalid packet (ctb=0a) no signature found the signature could not be verified. Please remember that the signature file (.sig or .asc) should be the first file given on the command line. 
+X-AppImage-Type=2
+X-AppImage-Architecture=x86_64
+X-AppImage-Libc=host
+X-AppImage-Runtime=static
+X-AppImage-Self-Contained=false
+X-AppImage-Glibc-Required=GLIBC_2.35

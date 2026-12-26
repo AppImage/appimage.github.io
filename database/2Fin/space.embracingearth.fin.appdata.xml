@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  AppStream metadata for 2Fin on Linux. Packaged into the AppImage at
+  usr/share/metainfo/ by linux.extraFiles in desktop/electron-builder.yml.
+  AppImageHub's lint (appdir-lint.sh) reads it and runs
+  `appstreamcli validate-tree` on the AppDir; GNOME Software and KDE Discover
+  show the summary and description from it.
+
+  The id is the appId (electron-builder.yml), the launchable is the desktop
+  file electron-builder writes (<executableName>.desktop = 2fin.desktop).
+  Say only what ships: these lines repeat ai2fin.com/download.
+-->
+<component type="desktop-application">
+  <id>space.embracingearth.fin</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>LicenseRef-proprietary</project_license>
+
+  <name>2Fin</name>
+  <summary>Budgets, bills and sorted transactions, kept on your own computer</summary>
+  <developer id="com.ai2fin">
+    <name>AI2FIN PTY LTD</name>
+  </developer>
+
+  <description>
+    <p>
+      2Fin keeps your money records in a folder on your own computer, so the app works without a connection.
+    </p>
+    <p>
+      It sorts your transactions, tracks your bills and budgets, and helps Australian sole traders prepare their BAS
+      for them to check and lodge. Fin, the app's assistant, answers questions about your money through a privacy
+      relay that masks account and card numbers first, or through your own provider key.
+    </p>
+    <p>
+      Free to start, with paid plans.
+    </p>
+  </description>
+
+  <launchable type="desktop-id">2fin.desktop</launchable>
+
+  <url type="homepage">https://ai2fin.com</url>
+  <url type="help">https://ai2fin.com/download</url>
+
+  <categories>
+    <category>Office</category>
+    <category>Finance</category>
+  </categories>
+
+  <content_rating type="oars-1.1"/>
+</component>

@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>com.meserico.gogosql</id>
+
+  <name>GoGoSql</name>
+  <summary>Multi-dialect SQL IDE</summary>
+  <summary xml:lang="it">IDE SQL multi-dialetto</summary>
+  <summary xml:lang="es">IDE SQL multidialecto</summary>
+  <summary xml:lang="fr">EDI SQL multi-dialecte</summary>
+  <summary xml:lang="de">Multi-Dialekt-SQL-IDE</summary>
+
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-3.0-or-later</project_license>
+
+  <description>
+    <p>
+      GoGoSql is a SQL workbench for several database engines at once: PostgreSQL, MySQL and
+      MariaDB, SQL Server, Oracle, SQLite, DuckDB, and anything reachable through ODBC.
+    </p>
+    <p>Its window holds everything the work needs, side by side:</p>
+    <ul>
+      <li>An editor with highlighting and completion, and the results underneath</li>
+      <li>A catalogue of the connected databases, with the design of a table or a view</li>
+      <li>Editors for views and stored routines, saved straight back to the database</li>
+      <li>Import and export in several formats, with a history that repeats them</li>
+      <li>A visual query builder for the queries nobody wants to type</li>
+    </ul>
+    <p>The interface speaks English, Italian, Spanish, French and German.</p>
+  </description>
+
+  <developer id="com.meserico">
+    <name>meserico</name>
+  </developer>
+
+  <url type="homepage">https://github.com/meserico/gogosql</url>
+  <url type="bugtracker">https://github.com/meserico/gogosql/issues</url>
+
+  <launchable type="desktop-id">com.meserico.gogosql.desktop</launchable>
+
+  <categories>
+    <category>Development</category>
+    <category>Database</category>
+  </categories>
+
+  <supports>
+    <control>pointing</control>
+    <control>keyboard</control>
+  </supports>
+
+  <requires>
+    <display_length compare="ge">960</display_length>
+  </requires>
+
+  <screenshots>
+    <screenshot type="default">
+      <caption>The main window</caption>
+      <image>https://raw.githubusercontent.com/meserico/gogosql/main/docs/screenshots/01-main-window.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>The SQL editor and its results</caption>
+      <image>https://raw.githubusercontent.com/meserico/gogosql/main/docs/screenshots/02-sql-editor.png</image>
+    </screenshot>
+  </screenshots>
+
+  <content_rating type="oars-1.1" />
+
+  <releases>
+    <release version="0.9.2" date="2026-12-10" />
+    <release version="0.9.1" date="2026-12-10" />
+    <release version="0.9.0" date="2026-12-09" />
+    <release version="0.8.0" date="2026-12-09" />
+    <release version="0.7.0" date="2026-12-09" />
+    <release version="0.6.0" date="2026-12-09" />
+    <release version="0.5.0" date="2026-12-07" />
+    <release version="0.1.13" date="2026-09-21">
+      <description>
+        <p>The first release packaged for Linux.</p>
+      </description>
+    </release>
+  </releases>
+</component>

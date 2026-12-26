@@ -1,0 +1,44 @@
+{
+  "name": "algorand-studio",
+  "description": "Graphic IDE for Algorand smart contract development",
+  "version": "0.3.0",
+  "author": {
+    "name": "Algorand Studio",
+    "email": "phil.li@obsidians.io",
+    "url": "https://obsidians.io"
+  },
+  "license": "GPL-3.0",
+  "private": true,
+  "homepage": "./",
+  "main": "build/main/index.js",
+  "engines": {
+    "node": "12"
+  },
+  "dependencies": {
+    "algosdk": "1.7.2",
+    "fs-extra": "^8.1.0",
+    "keytar": "^5.6.0",
+    "monaco-ace-tokenizer": "^0.2.0",
+    "node-pty": "^0.9.0",
+    "node-sass": "^4.14.1",
+    "strip-ansi": "^6.0.0",
+    "trash": "^6.0.0"
+  },
+  "workspaces": [
+    "../electron-components/packages/*",
+    "../algorand-components/packages/*"
+  ],
+  "browserslist": {
+    "production": [
+      ">0.2%",
+      "not dead",
+      "not ie <= 11",
+      "not op_mini all"
+    ],
+    "development": [
+      "last 1 chrome version",
+      "last 1 firefox version",
+      "last 1 safari version"
+    ]
+  }
+}

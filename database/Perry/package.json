@@ -1,0 +1,22 @@
+{
+  "name": "perry-desktop",
+  "productName": "Perry",
+  "private": true,
+  "description": "Perry on your desktop: your assistant, your to-dos and your meeting notes.",
+  "type": "module",
+  "main": "packaged.js",
+  "packageManager": "pnpm@10.33.0",
+  "dependencies": {
+    "@huggingface/transformers": "4.3.2",
+    "electron-updater": "6.8.11",
+    "uiohook-napi": "1.5.5"
+  },
+  "version": "1.0.0-nightly.556",
+  "author": {
+    "name": "Perry",
+    "email": "noreply@github.com"
+  },
+  "homepage": "https://github.com/TheM1N9/perry",
+  "license": "MIT",
+  "desktopName": "perry-desktop.desktop"
+}

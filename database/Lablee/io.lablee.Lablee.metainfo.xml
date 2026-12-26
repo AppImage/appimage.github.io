@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>io.lablee.Lablee</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>MIT</project_license>
+  <name>Lablee</name>
+  <summary>Image annotation for detection, segmentation, oriented boxes and 3D cuboids</summary>
+  <description>
+    <p>Lablee creates datasets for object detection, oriented object detection, 3D cuboid detection, instance segmentation and combined detection plus segmentation. It reads and writes YOLO, Pascal VOC, DOTA and COCO formats, with customizable hotkeys and light, dark and system themes.</p>
+  </description>
+  <url type="homepage">https://github.com/eulercodes/Lablee</url>
+  <url type="bugtracker">https://github.com/eulercodes/Lablee/issues</url>
+  <launchable type="desktop-id">io.lablee.Lablee.desktop</launchable>
+  <provides><binary>lablee</binary></provides>
+  <categories><category>Graphics</category></categories>
+  <content_rating type="oars-1.1"/>
+  <releases><release version="0.1.23" date="2026-12-13"/><release version="0.1.22" date="2026-12-11"/><release version="0.1.0" date="2026-12-07"/></releases>
+</component>

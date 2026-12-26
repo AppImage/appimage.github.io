@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>com.timostein.tpdf</id>
+  <name>tpdf</name>
+  <summary>View and edit PDF documents</summary>
+  <metadata_license>MIT</metadata_license>
+  <project_license>MIT</project_license>
+  <description>
+    <p>Open PDF documents, annotate pages, fill in forms and save your changes.
+    Text recognition adds a searchable text layer to scanned documents.</p>
+  </description>
+  <launchable type="desktop-id">tpdf.desktop</launchable>
+  <url type="homepage">https://github.com/tstone-1/tpdf</url>
+  <provides><binary>tpdf</binary></provides>
+  <content_rating type="oars-1.1"/>
+</component>

@@ -1,0 +1,188 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Copyright 2026 Thomaz Reis <thor27@gmail.com> -->
+<component type="desktop-application">
+  <id>io.github.thor27.video-cut</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-3.0-or-later</project_license>
+  <name>Video Cut</name>
+  <summary>Fast, lightweight video editor to cut, merge, crop, and rotate clips</summary>
+
+  <description>
+    <p>
+      Video Cut is an easy-to-use, fast, and lightweight video editor inspired by macOS
+      QuickTime and Preview. It lets you cut and merge videos, add images with audio
+      soundtracks, crop, and rotate clips on an intuitive filmstrip timeline with
+      multi-format export.
+    </p>
+    <p>Key highlights include:</p>
+    <ul>
+      <li>Frame-accurate video cutting, slicing, and trimming</li>
+      <li>Merge multiple videos and images into a single timeline</li>
+      <li>Interactive crop tool with aspect ratio presets (16:9, 9:16, 1:1, 4:3, 3:4, 21:9, 9:21)</li>
+      <li>Rotate (90° CW/CCW) and flip (horizontal/vertical) clips</li>
+      <li>Import photos and graphics with customizable duration and optional background soundtrack</li>
+      <li>Drag-and-drop segment reordering with smooth undo and redo history</li>
+      <li>Desktop clipboard copy &amp; paste integration for clips and images</li>
+      <li>Fast export with standard MP4 or advanced options (containers, codecs, CRF quality, speed presets)</li>
+    </ul>
+  </description>
+
+  <launchable type="desktop-id">io.github.thor27.video-cut.desktop</launchable>
+
+  <developer id="io.github.thomaz">
+    <name>Thomaz Reis</name>
+  </developer>
+
+  <url type="homepage">https://github.com/thor27/video-cut</url>
+  <url type="bugtracker">https://github.com/thor27/video-cut/issues</url>
+  <url type="vcs-browser">https://github.com/thor27/video-cut</url>
+
+  <screenshots>
+    <screenshot type="default">
+      <caption>Main application window with multi-segment filmstrip timeline</caption>
+      <image type="source">https://raw.githubusercontent.com/thor27/video-cut/v0.2.0/screenshot.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>Crop and rotate dialog with aspect ratio presets and rule-of-thirds grid</caption>
+      <image type="source">https://raw.githubusercontent.com/thor27/video-cut/243deffe0a548f4c837a8a9a31e2132f25888b46/screenshot_crop_rotate.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>Image segment import dialog with duration presets and soundtrack audio</caption>
+      <image type="source">https://raw.githubusercontent.com/thor27/video-cut/243deffe0a548f4c837a8a9a31e2132f25888b46/screenshot_image_import.png</image>
+    </screenshot>
+  </screenshots>
+
+  <releases>
+    <release version="0.7.0" date="2026-11-26">
+      <url type="details">https://github.com/thor27/video-cut/releases/tag/v0.7.0</url>
+      <description>
+        <p>Highlights of version 0.7.0:</p>
+        <ul>
+          <li>Smart FFmpeg Resolution &amp; Source Selection: automatic engine resolution favoring hardware acceleration without degraded codec support, with user-selectable source modes (Auto, Container, System, Manual) in System Health &amp; Setup</li>
+          <li>System Health &amp; Diagnostics: comprehensive healthcheck interface with GPU hardware acceleration overview (VA-API, NVENC, QSV, Vulkan), multimedia codecs matrix, and automated distro package installation / upgrade fixers</li>
+          <li>First-Time Health Alert: modal diagnostic notification on startup when essential video editing dependencies are missing or misconfigured</li>
+          <li>Native File Associations: one-click registration and removal of .vcut project file associations</li>
+          <li>Diagnostic Error Dialog: detailed modal error dialog with copyable output and log details on FFmpeg export or conversion failures</li>
+          <li>Overlay Word Wrapping Parity: identical multi-line text wrapping between timeline preview canvases and exported videos at any resolution</li>
+          <li>AppImage Hardening: bundled self-contained Python runtime and GStreamer playback plugins, isolated GIO modules, and resolved playback seek race conditions</li>
+        </ul>
+      </description>
+    </release>
+    <release version="0.6.1" date="2026-11-19">
+      <url type="details">https://github.com/thor27/video-cut/releases/tag/v0.6.1</url>
+      <description>
+        <p>Highlights of version 0.6.1:</p>
+        <ul>
+          <li>Fully Self-Contained AppImage: bundled glibc loader and core C runtime along with recursive GTK4, Libadwaita, and GStreamer shared libraries, ensuring reliable operation on older LTS distributions and catalog runners (Ubuntu 22.04 LTS)</li>
+          <li>AppImage Display Detection: automated Wayland and X11 display socket fallback for sandboxed and headless environments</li>
+          <li>Bundled GSettings Schemas: compiled GTK4 and Libadwaita schemas inside AppImage</li>
+          <li>Packaging Stability: hardened build scripts and restored library paths</li>
+        </ul>
+      </description>
+    </release>
+    <release version="0.6.0" date="2026-11-19">
+      <url type="details">https://github.com/thor27/video-cut/releases/tag/v0.6.0</url>
+      <description>
+        <p>Highlights of version 0.6.0:</p>
+        <ul>
+          <li>Lossless Video Cutting: instant stream copy export (-c copy) without re-encoding, preserving 100% original quality</li>
+          <li>Keyframe Snapping &amp; Stepping: "Stick to Keyframe" toggle button, magnetic timeline snapping, and keyboard navigation (comma/period)</li>
+          <li>Accurate Seek Compensation: fixes FFmpeg demuxer seek heuristics to ensure exact GOP/keyframe start boundaries</li>
+          <li>Project Persistence: save and restore keyframe timestamps and keyframe snap settings in .vcut project files</li>
+          <li>Dynamic Background Thumbnail Refinement: progressive background generation and smooth pulsating placeholders when clips are enlarged</li>
+          <li>Standalone Packaging Hardening: self-contained FFmpeg/FFprobe binaries in AppImage and Snap, with complete GTK4 and Libadwaita typelibs</li>
+          <li>Enhanced Player &amp; Undo Stability: full undo/redo integration for keyframe snapping and robust player pipeline teardown</li>
+        </ul>
+      </description>
+    </release>
+    <release version="0.5.1" date="2026-11-15">
+      <url type="details">https://github.com/thor27/video-cut/releases/tag/v0.5.1</url>
+      <description>
+        <p>Release v0.5.1: automated Flatpak bundle creation in CI, release workflows, and packaging improvements.</p>
+      </description>
+    </release>
+    <release version="0.5.0" date="2026-11-13">
+      <url type="details">https://github.com/thor27/video-cut/releases/tag/v0.5.0</url>
+      <description>
+        <p>Highlights of version 0.5.0:</p>
+        <ul>
+          <li>Project Save &amp; Load (.vcut): full project persistence and restoring with cuts, rotations, and overlays</li>
+          <li>Missing Media Detection: interactive relinking dialog when source files are moved or renamed</li>
+          <li>Recent Projects: quick access to recent projects from the header bar menu and the start screen</li>
+          <li>Multi-Segment Support: Ctrl+Click, Shift+Click, and Ctrl+A / Select All for timeline clips</li>
+          <li>Bulk Operations: batch Crop &amp; Rotate, bulk overlay assignment, multi-copy, multi-cut, and multi-delete</li>
+          <li>SVG Image Import: import scalable vector graphics (SVG) as video segments with audio soundtracks</li>
+          <li>Enhanced Safety &amp; Dialogs: customizable prompt before closing unsaved work or switching projects</li>
+          <li>Upgraded packaging and runtime support across Debian, AppImage, Snap, and Flatpak (GNOME 51)</li>
+        </ul>
+      </description>
+    </release>
+    <release version="0.4.0" date="2026-11-07">
+      <url type="details">https://github.com/thor27/video-cut/releases/tag/v0.4.0</url>
+      <description>
+        <p>Highlights of version 0.4.0:</p>
+        <ul>
+          <li>Interactive Video Overlay Editor: add text, shapes, media, and audio overlays to video segments</li>
+          <li>Text overlays: font family selector, multiline text, size, color, bold, italic, and horizontal/vertical alignment</li>
+          <li>Shape overlays: rectangles and circles with configurable fill color, border color, border width, and corner radius</li>
+          <li>Media overlays: import images (PNG, JPEG, WebP), SVG vectors, animated GIFs, and PIP video clips</li>
+          <li>Audio overlays: volume control, timeline synchronization, and live audio playback during editing</li>
+          <li>Multi-element selection: Ctrl+Click, Shift+Click, and rubberband marquee drag selection</li>
+          <li>Bulk transformation: move, resize, align (left/center/right, top/middle/bottom), and distribute selected elements</li>
+          <li>Universal overlay clipboard: cut, copy, paste, duplicate, and select all with context menu and keyboard shortcuts</li>
+          <li>Undo and Redo history: seamless undo/redo for all overlay modifications and transformations</li>
+          <li>High-performance Cairo and FFmpeg export pipeline with static layer caching and audio mixing</li>
+        </ul>
+      </description>
+    </release>
+    <release version="0.3.0" date="2026-10-27">
+      <url type="details">https://github.com/thor27/video-cut/releases/tag/v0.3.0</url>
+      <description>
+        <p>Highlights of version 0.3.0:</p>
+        <ul>
+          <li>Official Flatpak distribution support targeting the GNOME 49 runtime</li>
+          <li>Instant Crop &amp; Rotate dialog opening (&lt; 20ms) with progressive background frame loading</li>
+          <li>Dual-mode full-quality preview frame (direct player capture or keyframe thumbnail)</li>
+          <li>Ultra-fast Cairo ARGB32 image surface creation via direct NumPy memory mapping (16ms vs 226ms)</li>
+          <li>Non-blocking asynchronous image import with reusable ProgressModal dialog</li>
+          <li>Modular ClipboardController architecture and automated benchmark test suite</li>
+          <li>Enhanced About window with community links, issue tracker, and project metadata</li>
+          <li>64-bit architecture restrictions and DirectFB exclusions for Snap packages</li>
+        </ul>
+      </description>
+    </release>
+    <release version="0.2.0" date="2026-10-24">
+      <url type="details">https://github.com/thor27/video-cut/releases/tag/v0.2.0</url>
+      <description>
+        <p>Highlights of version 0.2.0:</p>
+        <ul>
+          <li>Desktop Drag &amp; Drop: drag videos and photos directly from file managers into the editor</li>
+          <li>Clipboard integration: copy and paste video clips and image files directly across apps</li>
+          <li>Crop &amp; Rotate enhancements: added 3:4 and 9:21 presets with auto-inversion upon rotation</li>
+          <li>Dedicated fullscreen mode toggle button and keyboard shortcut (F11)</li>
+          <li>Export redesign with prominent primary action and advanced settings popover</li>
+          <li>Image import duration presets (1s, 3s, 5s, 10s) and preserved source image stems</li>
+          <li>Audio and playback continuity improvements across segment transitions</li>
+        </ul>
+      </description>
+    </release>
+    <release version="0.1.1" date="2026-10-19">
+      <url type="details">https://github.com/thor27/video-cut/releases/tag/v0.1.1</url>
+      <description>
+        <p>Bug fixes and usability refinements across Linux desktop environments and packages.</p>
+      </description>
+    </release>
+  </releases>
+
+  <branding>
+    <color type="primary" scheme_preference="light">#e66100</color>
+    <color type="primary" scheme_preference="dark">#ff7800</color>
+  </branding>
+
+  <content_rating type="oars-1.1" />
+
+  <provides>
+    <binary>video-cut</binary>
+    <mediatype>application/x-video-cut</mediatype>
+  </provides>
+</component>

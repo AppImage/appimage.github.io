@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Copyright (c) 2026 Josef Sejrek / Budbrain Software -->
+<component type="desktop-application">
+  <id>de.budbrain.jsFluffel</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>LicenseRef-proprietary</project_license>
+  <name>Fluffel</name>
+  <summary>Raise your own little pixel pet, in real time</summary>
+  <summary xml:lang="de">Zieh dein eigenes kleines Pixel-Haustier groß, in Echtzeit</summary>
+  <description>
+    <p>Every egg hatches into a surprise: a bunny, a little bear, a kitten, a tiny dragon or a lamb, each with its own colours and character. Feed it, bathe it, cuddle it, and watch it grow up day by day, in real time.</p>
+    <p xml:lang="de">Aus jedem Ei schlüpft eine Überraschung: ein Hase, ein Bärchen, ein Kätzchen, ein kleiner Drache oder ein Schäfchen, jedes mit eigenen Farben und eigenem Charakter. Füttere es, bade es, schmuse mit ihm und sieh zu, wie es Tag für Tag groß wird, in Echtzeit.</p>
+    <ul>
+      <li>A whole house to furnish, with a kitchen, a garden, an orchard and a field</li>
+      <li xml:lang="de">Ein ganzes Haus zum Einrichten, mit Küche, Garten, Obstgarten und Feld</li>
+      <li>Forests where you plant trees, fell them and build furniture from the wood</li>
+      <li xml:lang="de">Wälder zum Bäumepflanzen und Holzfällen, Möbel aus dem eigenen Holz</li>
+      <li>Cook, sew and do woodwork, and get better at it the more you practise</li>
+      <li xml:lang="de">Kochen, Schneidern und Möbelbau – mit jeder Übung wird man besser</li>
+      <li>Hens, cows, pigs, goats and angora bunnies in the cellar</li>
+      <li xml:lang="de">Hühner, Kühe, Schweine, Ziegen und Angorahasen im Keller</li>
+      <li>Mini games to win food, coins, furniture and clothes</li>
+      <li xml:lang="de">Minispiele für Futter, Münzen, Möbel und Kleidung</li>
+      <li>Visitors, a sweetheart and a family that grows</li>
+      <li xml:lang="de">Besuch, ein Schatz und eine Familie, die wächst</li>
+      <li>Weather and seasons that follow the real clock</li>
+      <li xml:lang="de">Wetter und Jahreszeiten nach der echten Uhr</li>
+    </ul>
+  </description>
+  <launchable type="desktop-id">de.budbrain.jsFluffel.desktop</launchable>
+  <url type="homepage">https://www.budbrain.de</url>
+  <developer id="de.budbrain">
+    <name>Budbrain Software</name>
+  </developer>
+  <!-- <url type="contact"> nimmt KEIN mailto: — appstreamcli verwirft sonst die ganze Datei -->
+  <url type="contact">https://www.budbrain.de/kontakt.html</url>
+  <content_rating type="oars-1.1"/>
+
+  <!-- Ohne <screenshots> nimmt AppImageHub selbst eines auf. Die URLs zeigen auf
+       die Bilder der Website (website-software/generate-site.sh, dieselben
+       Dateien wie dist/screenshots/, deutsch); optimize-images.py laesst genau
+       diese Dateien auf dem Server stehen, weil sie hier genannt sind. -->
+  <screenshots>
+    <screenshot type="default">
+      <caption>Your pet at home, warmly dressed for winter</caption>
+      <caption xml:lang="de">Dein Haustier zu Hause, warm angezogen für den Winter</caption>
+      <image>https://www.budbrain.de/budbrain-software/images/linux/fluffel-1-room.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>Grow vegetables and flowers in the garden</caption>
+      <caption xml:lang="de">Gemüse und Blumen im Garten ziehen</caption>
+      <image>https://www.budbrain.de/budbrain-software/images/linux/fluffel-2-garden.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>Dress up your pet in the wardrobe</caption>
+      <caption xml:lang="de">Im Kleiderschrank wird dein Haustier angezogen</caption>
+      <image>https://www.budbrain.de/budbrain-software/images/linux/fluffel-3-wardrobe.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>Mini games to win food and coins</caption>
+      <caption xml:lang="de">Minispiele für Futter und Münzen</caption>
+      <image>https://www.budbrain.de/budbrain-software/images/linux/fluffel-4-minigames.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>A sweetheart moves in, and an egg lies in the nest</caption>
+      <caption xml:lang="de">Ein Schatz zieht ein, und im Nest liegt ein Ei</caption>
+      <image>https://www.budbrain.de/budbrain-software/images/linux/fluffel-5-family.png</image>
+    </screenshot>
+  </screenshots>
+  <releases>
+    <release version="1.3.1" date="2026-12-02">
+      <description>
+        <ul>
+          <li>New: a mine where moles dig out a storeroom.</li>
+          <li>New: a pony stable, feeding your pets, new decorations to win, a livelier sky.</li>
+          <li>Small improvements and bug fixes.</li>
+        </ul>
+      </description>
+    </release>
+    <release version="1.3.0" date="2026-11-30">
+      <description>
+        <ul>
+          <li>New: an elevator and an upstairs with attic rooms and a balcony.</li>
+          <li>New: effects list, cheesy dishes, furniture outdoors, bigger stacks.</li>
+          <li>Small improvements and bug fixes.</li>
+        </ul>
+      </description>
+    </release>
+    <release version="1.2.9" date="2026-11-28">
+      <description>
+        <ul>
+          <li>New: garlic soup, and visitors run from the smell.</li>
+          <li>Rocking horse and rocking chair now really rock.</li>
+          <li>Small improvements and many fixes.</li>
+        </ul>
+      </description>
+    </release>
+    <release version="1.2.8" date="2026-11-25">
+      <description>
+        <ul>
+          <li>New: an auction house at the computer desk.</li>
+          <li>Build sofas, chairs, tables and a glass cabinet.</li>
+          <li>New: dollhouse, doll, vanity table and more ways to play.</li>
+        </ul>
+      </description>
+    </release>
+    <release version="1.2.7" date="2026-11-24">
+      <description>
+        <ul>
+          <li>New dogs: dachshund, malamute and shepherd.</li>
+          <li>New: the parents' house, lamps, toys and a basketball hoop.</li>
+          <li>Your little one talks, rides pets and gets up to more mischief.</li>
+        </ul>
+      </description>
+    </release>
+    <release version="1.2.6" date="2026-11-19">
+      <description>
+        <p>Everything looks better: light and shadow, lamplight in the evening, a glass shower, mirrors and shiny floors, and leaves and fireflies outside. Every animal and every object has its own sound. The barn gets a billy goat, lanterns and young animals that grow up first, and eggs left lying in the hen house hatch into chicks.</p>
+      </description>
+    </release>
+    <release version="1.2.5" date="2026-11-15">
+      <description>
+        <p>Rats move into the house: they gnaw holes and nibble at eggs and crumbs — catch them alive in traps from the octopus and set them free in the forest. On Market Street the tortoise opens a juice bar whose juices let a need drop more slowly for two days. Barns get dirty and need mucking out, a feeding trough takes hay from your own field, and food left too long spoils in the fridge. A beaver lives in the forest, birds visit the garden, angora rabbits come in several colours, and every pet has been redrawn with a walk of its own.</p>
+      </description>
+    </release>
+    <release version="1.2.4" date="2026-11-15">
+      <description>
+        <p>Two forests to the left of the orchard: plant oak, birch, spruce and maple, let them grow and fell them properly — the logs become furniture at the new workbench. Fridges and freezers can be upgraded for more space, and a pantry shelf holds everything that needs no cooling. Three new minigames, cooking and tailoring all the way to level 99, every fruit tree and berry bush looks different, and sport and play now affect your pet. Plays better with touch and on wide screens.</p>
+      </description>
+    </release>
+    <release version="1.2.3" date="2026-11-13">
+      <description>
+        <p>Next door to the porch lies Market Street with the octopus's trading post: she buys your harvest, eggs, milk, cooking and tailoring and pays more the more often you sell to her. A rooster now joins the hens, now and then a fox sneaks into the henhouse, and surplus animals can be sold in the shop. Floors and walls now look right on wide screens.</p>
+      </description>
+    </release>
+    <release version="1.2.2" date="2026-11-11">
+      <description>
+        <p>Angora rabbits and goats move into the cellar: goat milk becomes cheese and new recipes, and the wool turns into scarves, hats and sweaters at the new loom. Christmas decorations in the shop, a family book with visits from Mum and Dad, and little ones can go to bed at any time.</p>
+      </description>
+    </release>
+    <release version="1.2.1" date="2026-11-09">
+      <description>
+        <p>Bug fixes and improvements that make the game run more smoothly.</p>
+      </description>
+    </release>
+    <release version="1.2.0" date="2026-11-09">
+      <description>
+        <p>A whole farm to grow: orchard, berry garden and a vegetable patch full of new recipes.</p>
+        <ul>
+          <li>Choose whether your pet is a boy or a girl, and find the right sweetheart.</li>
+          <li>Cooking and gardening now go all the way to level 99.</li>
+          <li>Apple, pear, cherry, orange and more trees, new berry bushes and 17 vegetables.</li>
+          <li>About 60 new recipes, from tomato soup and pizza to a garden feast.</li>
+          <li>Finish all ten daily quests for a golden chest full of coins.</li>
+          <li>Your food really sits in the fridge, and a freezer holds even more.</li>
+          <li>Your pet stays awake much longer before getting tired.</li>
+        </ul>
+      </description>
+    </release>
+    <release version="1.1.0" date="2026-11-08">
+      <description>
+        <p>Your barn, garden and kitchen grow, and there is something new to do every day.</p>
+        <ul>
+          <li>Eggs, milk cans and truffles wait in the barn, collected with a click.</li>
+          <li>13 new recipes with eggs, milk and berries, plus berry bushes in the garden.</li>
+          <li>Ten random quests every day: collect, make, sell and earn a few coins.</li>
+          <li>Gym equipment, trips to the toilet and shelves for small things.</li>
+        </ul>
+      </description>
+    </release>
+    <release version="1.0.0" date="2026-11-06">
+      <description><p>First release.</p></description>
+    </release>
+  </releases>
+</component>

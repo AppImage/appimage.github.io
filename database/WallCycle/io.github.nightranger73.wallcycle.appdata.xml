@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>io.github.nightranger73.wallcycle</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>Apache-2.0</project_license>
+  <name>WallCycle</name>
+  <summary>Multi-monitor desktop wallpaper slideshow with live overlays and online galleries</summary>
+  <description>
+    <p>WallCycle is a cross-platform desktop wallpaper manager and slideshow engine featuring smooth transitions, real-time date, time, and tag or description overlays, luminance filtering, orientation-aware multi-monitor matching, and built-in online wallpaper galleries.</p>
+  </description>
+  <launchable type="desktop-id">wallcycle.desktop</launchable>
+  <url type="homepage">https://github.com/nightranger73/WallCycle</url>
+  <url type="bugtracker">https://github.com/nightranger73/WallCycle/issues</url>
+  <developer_name>nightranger73</developer_name>
+  <provides>
+    <binary>wallcycle</binary>
+  </provides>
+  <content_rating type="oars-1.1" />
+  <releases>
+    <release version="0.7.5" date="2026-12-09"/>
+  </releases>
+</component>

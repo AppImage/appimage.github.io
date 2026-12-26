@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Hexagon Call - Copyright (c) 2026 Jurandir Moratelli (@JJMoratelli). Licenca GNU GPL 3 ou posterior.
+     A ficha do app nas lojas de AppImage (AppImageHub): vai dentro da AppImage, em usr/share/metainfo
+     (pacote/linux.sh, pelo bundle.linux.appimage.files do tauri.conf.json). Os prints sao os de docs/telas/en,
+     feitos por ferramentas/telas/tira.sh. A cada versao, uma <release> nova no topo. -->
+<component type="desktop-application">
+  <id>org.jj.HexagonCall</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-3.0-or-later</project_license>
+  <name>Hexagon Call</name>
+  <summary>SIP softphone for calls and messages over your extension</summary>
+  <summary xml:lang="pt-BR">Telefone SIP para ligações e mensagens pelo ramal</summary>
+  <developer id="io.github.jmoratelli">
+    <name>Jurandir Moratelli</name>
+  </developer>
+  <description>
+    <p>
+      Hexagon Call is a desktop SIP softphone for company PBXs (made and tested with Asterisk). It registers your
+      extension, makes and takes calls, exchanges messages with other extensions and shows who is free.
+    </p>
+    <p xml:lang="pt-BR">
+      O Hexagon Call é um telefone SIP para o computador, feito para o PBX da empresa (feito e testado com o Asterisk). Ele registra o seu ramal, faz e recebe ligações, troca mensagens com os outros ramais e mostra quem está livre.
+    </p>
+    <ul>
+      <li>Calls with hold, mute, keypad tones, blind transfer and transfer after talking first</li>
+      <li xml:lang="pt-BR">Ligações com espera, mudo, tons do teclado, transferência direta e com consulta</li>
+      <li>Two calls at once and a three-way conference mixed in the app</li>
+      <li xml:lang="pt-BR">Duas ligações ao mesmo tempo e conferência a três misturada no próprio app</li>
+      <li>Missed calls in the tray and the taskbar, with repeated ones grouped in a single row</li>
+      <li xml:lang="pt-BR">Perdidas na bandeja e na barra de tarefas, com as repetidas numa linha só</li>
+      <li>Live call quality, echo cancellation, noise reduction and call recording</li>
+      <li xml:lang="pt-BR">Qualidade da ligação ao vivo, cancelamento de eco, redução de ruído e gravação</li>
+      <li>Extensions with presence and favorites, and messages over SIP</li>
+      <li xml:lang="pt-BR">Ramais com presença e favoritos, e mensagens pelo SIP</li>
+      <li>Auto-answer, do not disturb, several accounts and updates that install themselves</li>
+      <li xml:lang="pt-BR">Atender sozinho, não perturbe, várias contas e atualização sozinha</li>
+    </ul>
+    <p>
+      The interface follows the system language: English, or Portuguese when the system is in Portuguese.
+    </p>
+    <p xml:lang="pt-BR">
+      A tela segue o idioma do sistema: português, ou inglês quando o sistema está em outro idioma.
+    </p>
+  </description>
+  <launchable type="desktop-id">Hexagon Call.desktop</launchable>
+  <url type="homepage">https://github.com/JMoratelli/HexagonCall</url>
+  <url type="bugtracker">https://github.com/JMoratelli/HexagonCall/issues</url>
+  <url type="vcs-browser">https://github.com/JMoratelli/HexagonCall</url>
+  <categories>
+    <category>Network</category>
+    <category>Telephony</category>
+  </categories>
+  <keywords>
+    <keyword>SIP</keyword>
+    <keyword>VoIP</keyword>
+    <keyword>softphone</keyword>
+    <keyword>Asterisk</keyword>
+    <keyword>PBX</keyword>
+  </keywords>
+  <screenshots>
+    <screenshot type="default">
+      <caption>Recent calls and the keypad</caption>
+      <image>https://raw.githubusercontent.com/JMoratelli/HexagonCall/main/docs/telas/en/chamadas.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>A call with the quality bars, and a second call on hold</caption>
+      <image>https://raw.githubusercontent.com/JMoratelli/HexagonCall/main/docs/telas/en/ligacao.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>An incoming call</caption>
+      <image>https://raw.githubusercontent.com/JMoratelli/HexagonCall/main/docs/telas/en/chegando.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>Extensions with presence and favorites</caption>
+      <image>https://raw.githubusercontent.com/JMoratelli/HexagonCall/main/docs/telas/en/ramais.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>Settings, in the dark theme</caption>
+      <image>https://raw.githubusercontent.com/JMoratelli/HexagonCall/main/docs/telas/en/ajustes.png</image>
+    </screenshot>
+  </screenshots>
+  <content_rating type="oars-1.1"/>
+  <releases>
+    <release version="1.4.0" date="2026-11-28">
+      <description>
+        <p>Two calls, transfer after talking first, three-way conference, auto-answer, favorites, the ringtone output and the interface in English.</p>
+      </description>
+    </release>
+  </releases>
+</component>

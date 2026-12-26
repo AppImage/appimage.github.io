@@ -1,0 +1,48 @@
+---
+layout: app
+
+permalink: /Serpent/
+description: "An open-source digital asset manager for creative professionals."
+license: "MIT"
+
+icons:
+  - Serpent/icons/1024x1024/serpent.png
+
+screenshots:
+  - Serpent/screenshot.png
+
+authors:
+  - name: "dolag233"
+    url: "https://github.com/dolag233"
+
+links:
+  - type: GitHub
+    url: dolag233/Serpent
+  - type: Download
+    url: https://github.com/dolag233/Serpent/releases
+
+desktop:
+  Desktop Entry:
+    Type: Application
+    Name: Serpent
+    Comment: An open-source digital asset manager for creative professionals.
+    Exec: AppRun %U
+    Icon: serpent
+    Categories: Graphics
+    StartupWMClass: Serpent
+    Terminal: false
+  AppImageHub:
+    X-AppImage-Signature: 'directory ''/home/runner/.gnupg'' created keybox ''/home/runner/.gnupg/pubring.kbx''
+      created [don''t know]: invalid packet (ctb=0a) no signature found the signature
+      could not be verified. Please remember that the signature file (.sig or .asc)
+      should be the first file given on the command line.'
+    X-AppImage-Type: 2
+    X-AppImage-Architecture: x86_64
+    X-AppImage-Libc: host
+    X-AppImage-Runtime: static
+    X-AppImage-Self-Contained: false
+    X-AppImage-Glibc-Required: GLIBC_2.35
+    X-AppImage-Payload-License: MIT
+
+electron: {"name":"serpent","productName":"Serpent","version":"0.3.12","description":"An open-source digital asset manager for creative professionals.","author":"dolag233","license":"MIT","private":true,"main":".vite/build/main.js","engines":{"node":">=24 <25"},"scripts":{"start":"node scripts/dev-start.mjs","prestart":"node scripts/ensure-native.mjs && node scripts/patch-dev-electron-name.mjs","start:forge":"electron-forge start","start:multi":"node scripts/dev-start.mjs --multi","prepackage":"node scripts/media-binaries.mjs ensure && node scripts/verify-ufbx-wasm.mjs","package":"electron-forge package","verify:package":"node scripts/verify-package.mjs","rebuild:native":"node scripts/rebuild-native.mjs","media:acquire":"node scripts/media-binaries.mjs acquire","media:ensure":"node scripts/media-binaries.mjs ensure","media:manifest":"node scripts/media-binaries.mjs manifest","media:verify":"node scripts/media-binaries.mjs verify","extension:build":"node scripts/build-extension.mjs","extension:verify":"node scripts/build-extension.mjs","premake":"node scripts/media-binaries.mjs ensure && node scripts/verify-ufbx-wasm.mjs","make":"electron-forge make","make:appimage":"node scripts/make-appimage.mjs","make:appimage:docker":"bash scripts/appimage-docker.sh","make:inno":"node scripts/inno-build.mjs","lint":"eslint .","typecheck":"tsc --noEmit && tsc -p tsconfig.extension.json","test":"node scripts/run-vitest-with-electron.mjs run --exclude tests/worker/search-performance.test.ts","pretest":"node scripts/ensure-native.mjs","test:unit":"vitest run --config vitest.config.ts tests/unit","test:worker":"node scripts/run-vitest-with-electron.mjs run --config vitest.config.ts tests/worker","pretest:worker":"node scripts/ensure-native.mjs","test:library-availability":"node scripts/run-vitest-with-electron.mjs run --config vitest.config.ts tests/worker/library-availability.test.ts tests/worker/library-schema-readonly.test.ts tests/worker/database-recovery.test.ts tests/worker/schema-failure.test.ts tests/worker/schema-compatibility.test.ts tests/worker/schema-downgrade-chain.test.ts tests/worker/schema-lenient-read.test.ts tests/worker/migration-discipline.test.ts tests/worker/library-service.test.ts","pretest:library-availability":"node scripts/ensure-native.mjs","test:perf:search":"node scripts/run-vitest-with-electron.mjs run --config vitest.config.ts tests/worker/search-performance.test.ts","test:perf:media-tasks":"node scripts/run-media-task-performance.mjs","test:perf:palette":"node scripts/run-palette-benchmark.mjs","test:perf:navigation":"node scripts/run-navigation-benchmark.mjs","large-library:generate":"node scripts/generate-large-library.mjs","test:perf:large-library":"node scripts/run-large-library-performance.mjs","test:e2e:large-library-benchmark":"node scripts/run-large-library-e2e-benchmark.mjs","test:e2e":"node scripts/run-e2e.mjs tests/e2e/library-lifecycle.test.ts tests/e2e/browse-feedback.test.ts tests/e2e/critical-confirmation.test.ts tests/e2e/asset-ingestion.test.ts tests/e2e/process-lifecycle.test.ts tests/e2e/file-operation-process-recovery.test.ts tests/e2e/linked-folders.test.ts tests/e2e/organization-search-trash.test.ts tests/e2e/organization-metadata-persistence.test.ts tests/e2e/collection-folder-hierarchy-regressions.test.ts tests/e2e/media-preview.test.ts tests/e2e/tiff-image-preview.test.ts tests/e2e/linked-navigation-preview.test.ts tests/e2e/media-video-playback.test.ts tests/e2e/asset-pagination.test.ts tests/e2e/desktop-ingestion.test.ts tests/e2e/managed-move.test.ts tests/e2e/browsing-preferences.test.ts tests/e2e/trash-relink-flow.test.ts tests/e2e/context-menu.test.ts tests/e2e/selection-marquee.test.ts tests/e2e/shell-navigation.test.ts tests/e2e/library-recent.test.ts tests/e2e/folder-context-menu.test.ts tests/e2e/workspace-tabs.test.ts tests/e2e/asset-rename.test.ts tests/e2e/folder-recursive-scope.test.ts tests/e2e/windows-typography.test.ts tests/e2e/tag-management.test.ts tests/e2e/automation-script-rating.test.ts tests/e2e/plugin-management.test.ts tests/e2e/plugin-standard-host-activation.test.ts tests/e2e/plugin-trusted-host-activation.test.ts tests/e2e/library-switch-handle-release.test.ts tests/e2e/nav-pane-background.test.ts tests/e2e/workspace-tab-history.test.ts tests/e2e/workspace-scroll-restore.test.ts tests/e2e/semantic-sqlite-lifecycle.test.ts","test:e2e:isolated":"node scripts/run-e2e-isolated.mjs tests/e2e/library-lifecycle.test.ts tests/e2e/browse-feedback.test.ts tests/e2e/asset-ingestion.test.ts tests/e2e/process-lifecycle.test.ts tests/e2e/file-operation-process-recovery.test.ts tests/e2e/linked-folders.test.ts tests/e2e/organization-search-trash.test.ts tests/e2e/organization-metadata-persistence.test.ts tests/e2e/collection-folder-hierarchy-regressions.test.ts tests/e2e/media-preview.test.ts tests/e2e/tiff-image-preview.test.ts tests/e2e/linked-navigation-preview.test.ts tests/e2e/media-video-playback.test.ts tests/e2e/asset-pagination.test.ts tests/e2e/desktop-ingestion.test.ts tests/e2e/managed-move.test.ts tests/e2e/browsing-preferences.test.ts tests/e2e/trash-relink-flow.test.ts tests/e2e/context-menu.test.ts tests/e2e/selection-marquee.test.ts tests/e2e/shell-navigation.test.ts tests/e2e/library-recent.test.ts tests/e2e/folder-context-menu.test.ts tests/e2e/workspace-tabs.test.ts tests/e2e/asset-rename.test.ts tests/e2e/folder-recursive-scope.test.ts tests/e2e/windows-typography.test.ts tests/e2e/tag-management.test.ts tests/e2e/automation-script-rating.test.ts tests/e2e/plugin-management.test.ts tests/e2e/plugin-standard-host-activation.test.ts tests/e2e/plugin-trusted-host-activation.test.ts tests/e2e/library-switch-handle-release.test.ts tests/e2e/nav-pane-background.test.ts tests/e2e/semantic-sqlite-lifecycle.test.ts","pretest:perf:search":"node scripts/ensure-native.mjs","pretest:e2e":"node scripts/ensure-native.mjs","pretest:e2e:isolated":"node scripts/ensure-native.mjs","test:e2e:packaged":"playwright test tests/e2e/packaged-startup.test.ts","verify:mainline":"node scripts/verify-mainline.mjs","release:verify":"node scripts/release/pipeline.mjs verify","release:media":"node scripts/release/pipeline.mjs media","release:package":"node scripts/release/pipeline.mjs package","release:e2e:packaged":"node scripts/release/pipeline.mjs e2e","release:make":"node scripts/release/pipeline.mjs make","release:checksums":"node scripts/release/pipeline.mjs checksums","release:local":"node scripts/release/pipeline.mjs all","test:watch":"node scripts/run-vitest-with-electron.mjs --config vitest.config.ts","icons:generate":"node scripts/generate-app-icons.mjs","ticket":"node scripts/ticket.mjs","install:git-hooks":"node scripts/install-git-hooks.mjs","test:e2e:shortcuts":"node scripts/run-e2e.mjs tests/e2e/custom-shortcuts.test.ts tests/e2e/custom-shortcut-runtime.test.ts","pretest:e2e:shortcuts":"node scripts/ensure-native.mjs"},"dependencies":{"@fontsource-variable/noto-sans-sc":"5.2.10","@fontsource/ibm-plex-mono":"5.2.7","@janhapke/sharp-electron":"^0.35.3-electron.1","@modelcontextprotocol/sdk":"^1.30.0","@napi-rs/canvas":"^1.0.7","@types/adm-zip":"^0.5.8","@types/archiver":"^8.0.0","adm-zip":"^0.6.0","archiver":"^8.0.0","better-sqlite3":"12.11.1","chardet":"^2.2.0","exifr":"^7.1.3","harmonyos-sans-sc-webfont-splitted":"^1.1.0","ignore":"7.0.6","koffi":"^3.1.5","libarchive-wasm":"^1.2.0","pdfjs-dist":"^6.2.108","quickjs-emscripten":"0.32.0","react":"19.2.7","react-dom":"19.2.7","sharp":"^0.35.3","sqlite-vec":"0.1.9","three":"^0.185.1","typescript":"6.0.3","yauzl":"3.4.0","zod":"4.4.3"},"devDependencies":{"@electron-forge/cli":"7.11.2","@electron-forge/maker-dmg":"7.11.2","@electron-forge/maker-zip":"7.11.2","@electron-forge/plugin-auto-unpack-natives":"7.11.2","@electron-forge/plugin-vite":"7.11.2","@electron/rebuild":"^3.7.0","@eslint/js":"10.0.1","@playwright/test":"1.61.1","@types/node":"26.1.1","@types/react":"19.2.17","@types/react-dom":"19.2.3","@types/three":"^0.185.4","@types/yauzl":"3.4.0","@vitejs/plugin-react":"6.0.3","electron":"43.1.0","eslint":"10.7.0","eslint-plugin-react-hooks":"7.1.1","globals":"17.7.0","happy-dom":"^20.0.11","hls.js":"^1.7.4","to-ico":"^1.1.5","typescript-eslint":"8.63.0","vite":"8.1.4","vitest":"4.1.10"}}
+---

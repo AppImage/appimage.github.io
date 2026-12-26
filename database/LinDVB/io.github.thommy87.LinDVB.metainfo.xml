@@ -1,0 +1,850 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>io.github.thommy87.LinDVB</id>
+  <name>LinDVB</name>
+  <summary>Watch and record TV and radio</summary>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-2.0-or-later</project_license>
+  <description>
+    <p>LinDVB is a digital TV and radio app. It plays and records satellite, cable,
+    terrestrial and internet TV and radio using the Linux DVB API and GStreamer. It has
+    timeshift, timer and series recordings, a programme guide, teletext, HbbTV, several
+    tuners at once including Unicable/JESS, channel search and a channel editor.</p>
+  </description>
+  <developer id="io.github.thommy87">
+    <name>thommy87</name>
+  </developer>
+  <screenshots>
+    <screenshot type="default">
+      <image>https://raw.githubusercontent.com/thommy87/LinDVB/main/docs/screenshots/01-live-tv-osd.png</image>
+      <caption>Live TV with programme information</caption>
+    </screenshot>
+    <screenshot>
+      <image>https://raw.githubusercontent.com/thommy87/LinDVB/main/docs/screenshots/04-epg-tv-guide.png</image>
+      <caption>TV guide</caption>
+    </screenshot>
+    <screenshot>
+      <image>https://raw.githubusercontent.com/thommy87/LinDVB/main/docs/screenshots/05-timers.png</image>
+      <caption>Timer and series recordings</caption>
+    </screenshot>
+    <screenshot>
+      <image>https://raw.githubusercontent.com/thommy87/LinDVB/main/docs/screenshots/06-channel-search.png</image>
+      <caption>Channel search</caption>
+    </screenshot>
+    <screenshot>
+      <image>https://raw.githubusercontent.com/thommy87/LinDVB/main/docs/screenshots/08-timeshift.png</image>
+      <caption>Timeshift</caption>
+    </screenshot>
+  </screenshots>
+  <categories>
+    <category>AudioVideo</category>
+    <category>TV</category>
+  </categories>
+  <launchable type="desktop-id">io.github.thommy87.LinDVB.desktop</launchable>
+  <url type="homepage">https://github.com/thommy87/LinDVB</url>
+  <url type="bugtracker">https://github.com/thommy87/LinDVB/issues</url>
+  <url type="vcs-browser">https://github.com/thommy87/LinDVB</url>
+  <provides>
+    <binary>lindvb</binary>
+  </provides>
+  <supports>
+    <control>pointing</control>
+    <control>keyboard</control>
+  </supports>
+  <requires>
+    <display_length compare="ge">768</display_length>
+  </requires>
+  <branding>
+    <color type="primary" scheme_preference="light">#a9d3e6</color>
+    <color type="primary" scheme_preference="dark">#0f2d39</color>
+  </branding>
+  <content_rating type="oars-1.1"/>
+  <releases>
+    <release version="0.25.0" date="2026-12-13">
+      <description>
+        <p>Programme guide</p>
+        <ul>
+          <li>Programme Magazine: a new tab that lays out one broadcast day of four or six channels like a printed TV listings magazine, in European, US and Japanese styles, with logos, genre plaques, symbols and the whole day from 5.00 to 5.00</li>
+          <li>Critics' ratings from TMDB, TheTVDB and OMDb for films and series that have none in the guide</li>
+          <li>Day and month names follow the language chosen in LinDVB</li>
+          <li>Stricter matching of IPTV channels to internet guide channels: word by word, country codes in any position, and the playlist's own guide first</li>
+          <li>Internet guides load in the background, and removing one no longer stops the window</li>
+          <li>The stored guide is read in the background at start and written only when it changed, so the window no longer freezes for seconds at start and quit</li>
+          <li>Match IPTV Channels: the guide channel list has its own search field and no longer collapses while typing or scrolling; a new assignment shows at once</li>
+        </ul>
+        <p>Playback and reception</p>
+        <ul>
+          <li>Widevine-protected MPEG-DASH channels play, timeshift and record, using the Widevine module of an installed browser or one downloaded after asking; a licence that comes without the needed key is fetched again</li>
+          <li>IPTV import accepts MPEG-DASH manifests (.mpd) from a file or a web address</li>
+          <li>Signal diagnostics: spectrum display, dish alignment aid and reception log</li>
+          <li>Remote controls: a Preferences category of their own, kernel rc-core receivers read directly, lircd and key learning</li>
+        </ul>
+        <p>Recording</p>
+        <ul>
+          <li>Picture and sound of MP4 and MKV recordings start together; previews are no longer green or grey</li>
+          <li>Subtitles are written once to the .srt of a recording, and the subtitle menu of a playing recording no longer offers the last channel's tracks</li>
+          <li>Manual recordings get the details of the programme on air, not the next one</li>
+        </ul>
+        <p>Radio</p>
+        <ul>
+          <li>Mandala (futura) visualisation with transparent, overlapping rings</li>
+        </ul>
+        <p>Plugins</p>
+        <ul>
+          <li>Plugin API 1.1: stream observers and filters, audio and video effects, GPU shaders for visualisations and guide sources, with a developer guide and examples</li>
+        </ul>
+        <p>Fixes</p>
+        <ul>
+          <li>Two crashes fixed: changing an internet guide's playlist link in Preferences, and switching to full screen by double click</li>
+          <li>A stream the server refuses (HTTP 403) is reported as such instead of playing from an empty buffer</li>
+          <li>OK in Preferences no longer reloads RadioDNS and the whole guide when nothing about them changed</li>
+          <li>A second LinDVB started at the same time no longer deletes the guide file the first one is writing</li>
+          <li>lindvb --import FILE works again</li>
+          <li>Adding a favourite keeps the channel list's position and selection</li>
+          <li>Security hardening from SonarCloud findings</li>
+        </ul>
+        <p>Packages</p>
+        <ul>
+          <li>MetaInfo with release notes and a shorter summary, preparing a Flathub submission</li>
+        </ul>
+      </description>
+    </release>
+    <release version="0.24.0" date="2026-12-06">
+      <description>
+        <p>Radio</p>
+        <ul>
+          <li>Internet radio playlists have a place of their own in Preferences &gt; Internet &gt; Radio, apart from IPTV, and station lists can be chosen by country or genre</li>
+          <li>Programme guide and logos for radio stations from RadioDNS, with a community list of servers that keeps itself current, and programme data of broadcasters without RadioDNS (ORF, SRG, BBC, RAI, ČRo, NPO)</li>
+          <li>The song on air of the ANTENNE BAYERN stations</li>
+          <li>Many new visualisations: six retro styles of the 1960s and 1970s, Resonance, Kaleidoscope, Tile flight, Wave and Ray wreath, (futura) and (opus) styles, spirograph figures and a stripe equalizer, with the fonts Jost and Josefin Sans bundled</li>
+          <li>Better places for station logo, name, time and song info in the radio tower, stripe fan, clocks, spirograph and tile flight; clock hands always in front</li>
+        </ul>
+        <p>Recording and programme guide</p>
+        <ul>
+          <li>The programme details of the guide show "● Rec" for a programme a timer records, with the series symbol for a series recording</li>
+          <li>The Record button of the programme details can take a recording back: it cancels a planned timer, skips one episode of a series, or stops a running recording after asking. The whole series can be cancelled from its menu</li>
+          <li>The status bar names the channel being recorded; a click lists all running recordings to switch to or stop them. The REC button also stops recordings by timer</li>
+          <li>Deleting a series also removes its single timers</li>
+          <li>Timer recordings of internet streams in MP4 play again</li>
+          <li>Clean XMLTV markup in the guide</li>
+        </ul>
+        <p>Reception</p>
+        <ul>
+          <li>HDHomeRun network tuners for antenna and cable</li>
+          <li>Encrypted channels are descrambled again (OSCam, software CA)</li>
+          <li>The channel list shows each channel's reception as its symbol</li>
+          <li>DVB-I: ARD sound tracks are recognised by their segment names</li>
+          <li>Scan tables updated to dtv-scan-tables of 2026-11-24</li>
+        </ul>
+        <p>Playback and display</p>
+        <ul>
+          <li>A light on-screen display, selectable apart from the colour scheme</li>
+          <li>A CC symbol for closed captions, which are shown like the other subtitles; redrawn subtitle and clear speech symbols</li>
+          <li>Track menus: the selection mark in its own column, the text aligned</li>
+          <li>Timeshift: one delivery table, profiles with "Standard" as the default and a steady time limit; the lean buffer keeps only the tracks that play</li>
+        </ul>
+        <p>Packages and languages</p>
+        <ul>
+          <li>Snap: the DVB interface connects automatically; only shutdown after recording needs "snap connect"</li>
+          <li>AppImage: brings libva and libasound along for systems that don't have them</li>
+          <li>Hindi: the whole interface is translated</li>
+        </ul>
+        <p>Fixes</p>
+        <ul>
+          <li>Importing a web page instead of a channel list no longer crashes</li>
+        </ul>
+      </description>
+    </release>
+    <release version="0.23.0" date="2026-11-28">
+      <description>
+        <p>Subtitles</p>
+        <ul>
+          <li>LinDVB loads and draws the WebVTT subtitles of HLS channels itself, so picture and sound no longer wait for them</li>
+          <li>Closed captions (CEA-608 and CEA-708) are drawn by LinDVB, as on a TV and in time with their frame. Channels with CEA-608 captions only offer them too</li>
+          <li>HLS channels keep their timeshift with subtitles switched on: the subtitles go into the timeshift buffer. This is on by default (Preferences &gt; Timeshift)</li>
+          <li>Recordings keep the subtitles of HLS channels: an MKV recording gets a text track, a TS recording a .srt file beside it, in time with the picture</li>
+          <li>DASH subtitles picked during playback come at once</li>
+        </ul>
+        <p>Sound and programme features</p>
+        <ul>
+          <li>New symbols in the on-screen display: original language (two rings) and clear speech (the subtitle ear with a level meter, for sound tracks such as "Klare Sprache")</li>
+          <li>The programme details of the guide show what a programme offers, with the same symbols: black and white, HD, 4:3, mono, stereo, 5.1, original language, clear speech, audio description, subtitles and sign language, as the broadcast guide, XMLTV or DVB-I signal them</li>
+          <li>A preferred audio language and a choice for audio description during playback</li>
+          <li>3sat: every sound of the playlist once, by name, with audio description</li>
+        </ul>
+        <p>Timeshift</p>
+        <ul>
+          <li>Timeshift is a switch of its own in Preferences &gt; Timeshift (on by default), and the buffer (memory or disk) a choice beside it. Switching timeshift on again switches the subtitles in the buffer on again</li>
+          <li>The buffer starts again when the muxer fails on its first output</li>
+        </ul>
+        <p>Updates</p>
+        <ul>
+          <li>LinDVB tells you about a new version where nothing else updates it: the AppImage, the .deb and the Flatpak bundle of a release ask GitHub once a day and show a link in the status bar. The About dialog names the package and the state, and Preferences &gt; General &gt; Updates switches it off. The Snap, Flathub and AUR packages are updated by their package managers and do not ask</li>
+          <li>The first page of the preferences is now "General", with the sections "Appearance" and "Updates". Where LinDVB does not look for new versions itself, the switch is greyed out and says why</li>
+        </ul>
+        <p>DVB-I</p>
+        <ul>
+          <li>The country list of DVB-I, with a question before the country changes, and an HbbTV country of its own. Further lists are added beside the country's list</li>
+          <li>A refused stream switches to another instance of the channel instead of going direct, and subtitles can come from the broadcast instance</li>
+        </ul>
+        <p>Fixes</p>
+        <ul>
+          <li>Every channel change left files open, which crashed LinDVB after many changes</li>
+          <li>New installations start in the desktop's light or dark look</li>
+          <li>3sat HD starts reliably, and NDR's sound language no longer trips the muxer</li>
+        </ul>
+        <p>Quality</p>
+        <ul>
+          <li>New parts first ran in the shadow beside the old ones and were compared before they took over: the track catalogue, one state model for all sources, and the subtitle renderers for teletext, DVB subtitles, closed captions and text cues</li>
+          <li>Channel analysis shows what the closed captions in the video carry</li>
+          <li>The debug mode logs more for picture and graphics problems: open files, live pipelines, graphics buffers, and a VA-API test (--va-test)</li>
+        </ul>
+      </description>
+    </release>
+    <release version="0.22.1" date="2026-11-23">
+      <description>
+        <p>Fixes</p>
+        <ul>
+          <li>The preferences open again. In 0.22.0 they did not open at all, in any package</li>
+          <li>HLS channels with several sounds start with the playlist's default sound (e.g. "TV Ton" instead of "Klare Sprache"), even when its track arrives after the others</li>
+        </ul>
+        <p>Quality</p>
+        <ul>
+          <li>Every pull request now opens each of the app's windows with all their pages, and a lint check reports undefined names in the code before it is merged</li>
+        </ul>
+      </description>
+    </release>
+    <release version="0.22.0" date="2026-11-23">
+      <description>
+        <p>Subtitles and sound of internet channels</p>
+        <ul>
+          <li>HLS subtitle and audio renditions: extra languages and "Klare Sprache" (ARD-alpha) are offered and play, with timeshift too. Subtitles are off by default, and "Off" really switches them off</li>
+          <li>Closed captions (CEA-708) are offered only when the video carries them, and they are now actually drawn, more smoothly</li>
+          <li>Text subtitles (WebVTT, TTML, SRT) are drawn in the Snap, the .deb and the AppImage: they now bring the text overlay</li>
+          <li>The sound menu names AAC, MP2 and MP3 instead of "MPEG" and marks audio description by its language, its name or the playlist's description</li>
+          <li>Tracks no longer show twice in the menus, and PBS channels no longer loop between subtitles on and off</li>
+        </ul>
+        <p>Internet TV</p>
+        <ul>
+          <li>PBS streams no longer stall in the timeshift buffer, and HLS playlists that the server sends gzip-compressed play</li>
+          <li>A stream that stops delivering is opened again after 20 seconds, instead of only at the start</li>
+          <li>DVB-I channels with timeshift get every sound of a DASH stream and their HbbTV from the service list (ONE HD)</li>
+          <li>Channel analysis measures internet channels too, from the timeshift buffer</li>
+        </ul>
+        <p>Programme guide</p>
+        <ul>
+          <li>Preferences &gt; EPG keeps a list of internet guides (XMLTV) from web addresses and files: add, update, rename and remove them</li>
+          <li>IPTV playlists imported from the main menu are remembered under Preferences &gt; Internet &gt; Your lists</li>
+          <li>Busy cable networks that send the whole schedule on one PID show the guide of the tuned transponder again</li>
+        </ul>
+        <p>Interface</p>
+        <ul>
+          <li>The channel list scrolls to the tuned channel, is never empty at the start and its rows no longer change height</li>
+          <li>Switching between TV, radio, favourites and recordings clears the search</li>
+          <li>Recordings and screenshots go into the desktop's own Videos and Pictures folders. The recording, screenshot and timeshift folders have a button that opens the folder chooser</li>
+        </ul>
+        <p>Snap</p>
+        <ul>
+          <li>Recordings and screenshots go into your real ~/Videos and ~/Pictures. Before, they went into ~/snap/lindvb/&lt;revision&gt;, which snapd deletes with old revisions. Recordings already made there still show in the recordings list. Moving them to ~/Videos/LinDVB keeps them for good</li>
+        </ul>
+        <p>AppImage</p>
+        <ul>
+          <li>The AppImage brings its own glibc, so it runs on Ubuntu 22.04 too</li>
+        </ul>
+        <p>Quality</p>
+        <ul>
+          <li>A regression net of tests for streams, timeshift, subtitles and extra audio, and a check that measures the player's CPU, memory, threads and open files on every pull request</li>
+        </ul>
+      </description>
+    </release>
+    <release version="0.21.0" date="2026-11-19">
+      <description>
+        <p>Languages</p>
+        <ul>
+          <li>Albanian (Shqip): the whole interface is translated; HbbTV applications and XMLTV guides get the Albanian language code too</li>
+        </ul>
+        <p>Snap</p>
+        <ul>
+          <li>Internet TV and radio play again in the snap on desktops with xdg-desktop-portal (e.g. GNOME): the proxy lookup through the portal was refused, so every HTTP and HTTPS stream failed at once. 0.20.2 in the stable channel is affected</li>
+        </ul>
+        <p>AppImage</p>
+        <ul>
+          <li>The AppImage now brings the GStreamer plugins for the loudness meter, for AAC and subtitles in MP4/MKV recordings and for closed captions (CEA-708)</li>
+        </ul>
+        <p>Flatpak</p>
+        <ul>
+          <li>Closed captions (CEA-608/708) show in the Flatpak too: it now brings the closed caption plugin</li>
+        </ul>
+        <p>Quality</p>
+        <ul>
+          <li>lindvb --self-check checks the proxy lookup, listens to the decoded sound (a silent stream fails) and plays an HTTPS HLS stream through the timeshift buffer as an IPTV channel plays</li>
+        </ul>
+      </description>
+    </release>
+    <release version="0.20.2" date="2026-11-19">
+      <description>
+        <p>Fixes</p>
+        <ul>
+          <li>Programme descriptions that a channel splits into several parts keep the spaces between the parts again (0.20.1 showed e.g. "Teil einsund zwei")</li>
+          <li>Programme guide entries without a defined start time (NVOD references) are left out again</li>
+        </ul>
+      </description>
+    </release>
+    <release version="0.20.1" date="2026-11-19">
+      <description>
+        <p>Fixes</p>
+        <ul>
+          <li>LinDVB no longer crashes right after tuning a channel ("free(): double free detected in tcache 2" / "malloc(): unaligned tcache chunk detected"). Reading the genre from the programme guide through GStreamer's MPEG-TS library freed memory twice. The guide is now read from the raw stream, so genres from the broadcast guide show up again</li>
+          <li>Tuners whose drivers only report the newer DVB API v5 statistics (e.g. Digital Devices cards with Sony CXD28xx demodulators) show real signal, SNR, BER and error figures instead of random values</li>
+          <li>The virtual tuner (vidtv) is recognised on Linux 7.0</li>
+        </ul>
+        <p>Snap</p>
+        <ul>
+          <li>Internet TV over HTTPS plays in the snap: it now brings the TLS backend that GStreamer needs</li>
+          <li>HbbTV works in the snap: it now brings WebKitGTK 6</li>
+        </ul>
+        <p>Quality</p>
+        <ul>
+          <li>lindvb --self-check also plays an HTTPS HLS stream and loads a page in WebKit</li>
+        </ul>
+      </description>
+    </release>
+    <release version="0.20.0" date="2026-11-19">
+      <description>
+        <p>Symbols</p>
+        <ul>
+          <li>Audio description is shown with the audio description symbol (the crossed-out eye of the German "Hörfilm" logo) instead of the text "AD": in the on-screen display, the programme guide lists and details, and the audio tables of the stream analysis. The symbol follows the light and dark theme</li>
+          <li>New symbol for programmes in black and white in the on-screen display</li>
+        </ul>
+        <p>Quality</p>
+        <ul>
+          <li>A channel-logo test no longer fails now and then because of the order the background loader picked up the logos</li>
+        </ul>
+      </description>
+    </release>
+    <release version="0.19.2" date="2026-11-19">
+      <description>
+        <p>Snap</p>
+        <ul>
+          <li>H.264 and the other libav decoders work in the snap: the GStreamer libav plugin did not load, because two libraries it needs (BLAS and LAPACK) were not on the snap's library path, and LinDVB reported "avdec_h264" as missing</li>
+          <li>PulseAudio output in the snap no longer depends on a library the 0.19.1 clean-up step had removed</li>
+        </ul>
+        <p>Quality</p>
+        <ul>
+          <li>New lindvb --self-check: starts GTK, looks for the GStreamer elements live TV needs and plays a short H.264/MPEG audio test stream. Every package (AppImage, Flatpak, .deb, AUR, Snap) is now installed and checked this way before it is released</li>
+          <li>The snap goes to the candidate channel after Canonical's build passed the check on amd64 and arm64; stable follows only after it was tried by hand</li>
+        </ul>
+      </description>
+    </release>
+    <release version="0.19.1" date="2026-11-19">
+      <description>
+        <p>Snap</p>
+        <ul>
+          <li>The snap starts again. 0.19.0 stopped at once with "libharfbuzz-subset.so.0: undefined symbol: hb_free": older copies of HarfBuzz, Pango, GLib and other libraries from Ubuntu 24.04 came into the snap with the GStreamer packages and were loaded instead of the newer ones from the GNOME runtime (gnome-46-2404). The snap now leaves out every library the GNOME runtime already provides</li>
+        </ul>
+        <p>Other</p>
+        <ul>
+          <li>THIRD-PARTY-NOTICES names the projects whose user interface inspired LinDVB</li>
+        </ul>
+      </description>
+    </release>
+    <release version="0.19.0" date="2026-11-19">
+      <description>
+        <p>Channel list</p>
+        <ul>
+          <li>The filter, group and tag dropdowns become a filter in four linked steps, each offering only what suits the steps before it: source (satellite, cable, terrestrial, internet streams, DVB-I, each Tvheadend server), area, filter (free to air / encrypted, picture quality, Tvheadend tags) and sort order. A button resets the steps and the search; the choices are kept for TV and radio separately, and the settings of older versions are taken over</li>
+          <li>Step 2 shows the satellites of an orbital position below it and the channels of a terrestrial region ("K 23 · 490 MHz"); ticking a position stands for all its satellites</li>
+          <li>ATSC and ISDB-T channels numbered like "7.1" sit under their station ("7 · WABC") and are labelled on their 6 MHz raster ("RF 14 · 473 MHz"); DTMB channels by frequency. ISDB-T services for phones (1seg) are a quality of their own</li>
+          <li>Picture quality (UHD, HD, SD) no longer goes by the channel name alone: a channel remembers the picture size seen while watching it, before that its DVB service type counts (from the channel search, enigma2 lamedb, Tvheadend and the SDT while the channel plays)</li>
+          <li>Favourites get a tab of their own: the channel list has TV, Radio, Favourites and Recordings tabs, shown as symbols; Ctrl+D opens the favourites. The tab shows one favourites list in its own order, TV and radio together, with a list choice and a button that opens it in the channel editor</li>
+          <li>The "Picture quality" sort is now called "Video resolution"</li>
+        </ul>
+        <p>Tvheadend</p>
+        <ul>
+          <li>The channel tags have a choice of their own, and the values of the other sorts come from the channels shown, not from the whole channel list</li>
+          <li>The networks of the channels (satellite positions, cable or antenna networks) are read over HTSP (port 9982, no admin rights needed) and offered in step 2 of the list filter</li>
+          <li>Channel lists are fetched again at the start after a day, and after an update of LinDVB, so channels stored by an older version get their tags</li>
+          <li>The now/next in the on-screen display no longer sticks to the first channel watched when the server gives every channel the same service id</li>
+        </ul>
+        <p>Reception</p>
+        <ul>
+          <li>DiSEqC 1.1: up to 16 satellites per tuner, with a 1.1 switch or uncommitted switches alone or in front of 1.0 switches (Preferences › Tuners › DiSEqC switch). The channel search shows how many satellites a tuner's reception path tells apart, and Unicable II / JESS positions above 4 can be chosen now</li>
+        </ul>
+        <p>Playback</p>
+        <ul>
+          <li>Timeshift: choose off, in memory (RAM, in /dev/shm, at most half of the RAM) or on disk (as before). The size field shows how long the buffer lasts, and buffers left behind by a crash are removed at start</li>
+          <li>Timeshift for internet radio: pause, jump back and keep the buffer as a recording, with the song titles shown at the place they ran</li>
+          <li>Audio passthrough: Dolby Digital (AC-3), Dolby Digital Plus (E-AC-3) and DTS go undecoded over HDMI or S/PDIF to an AV receiver, through PulseAudio / PipeWire or straight to an ALSA device (Preferences › Playback › Audio passthrough)</li>
+          <li>"Keep Timeshift as Recording" works again</li>
+        </ul>
+        <p>On-screen display and programme guide</p>
+        <ul>
+          <li>The on-screen display gets a technical row: where the channel comes from (DVB-S/S2, DVB-C, DVB-T/T2, ATSC, ISDB-T, DTMB, SAT&gt;IP, Tvheadend, DVB-I, IPTV), resolution (SD 576i, HD 1080i, UHD 2160p), 16:9 or 4:3, HDR, the sound on offer (mono, stereo, 5.1, 7.1, codec, languages, audio description), subtitles, a symbol for programmes in black and white and the minutes left</li>
+          <li>The programme details show the whole description, which scrolls on its own below the title; the divider position is remembered</li>
+        </ul>
+        <p>HbbTV</p>
+        <ul>
+          <li>While an application runs it gets the keys ahead of a focused button or the channel list, so Enter and the arrows reach the teletext and the media libraries instead of pressing the TXT or HbbTV button again</li>
+          <li>The teletext of ARD's launcher stays open instead of closing right after it starts</li>
+          <li>Double-click toggles full screen again over an application, and no text cursor shows over the picture</li>
+        </ul>
+        <p>Internet and DVB-I</p>
+        <ul>
+          <li>DVB-I services of ARD (ARD alpha, BR Fernsehen, tagesschau24, Radio Bremen) that failed with "Forbidden (403)" play: stream requests identify as an HbbTV terminal and follow the gateway's redirects</li>
+          <li>A refused stream names the server that refused it ("… refused the stream (HTTP 403)") instead of "Internal data stream error"</li>
+          <li>Preferences › Internet: the IPTV section comes first, DVB-I last</li>
+        </ul>
+        <p>Bug reports and feedback</p>
+        <ul>
+          <li>Debug mode (Preferences › Debug): writes ~/.cache/lindvb/debug.log for bug reports, with versions, tuning, playback, recordings, HbbTV and errors, and without passwords, PINs or your user name; buttons to open the folder, save a copy and delete the log. It takes in the HbbTV diagnostic log</li>
+          <li>The About dialog has a Feedback section with the mail address and the GitHub issues and discussions</li>
+        </ul>
+        <p>Languages</p>
+        <ul>
+          <li>Armenian and Thai translations; LinDVB now speaks 34 languages</li>
+        </ul>
+      </description>
+    </release>
+    <release version="0.18.0" date="2026-11-14">
+      <description>
+        <p>HbbTV</p>
+        <ul>
+          <li>Teletext links of the HbbTV launcher start the right application, and the application now loads automatically when a channel starts if you want it to: off by default, and 1.5 s after a zap so zapping through channels loads no pages</li>
+          <li>HLS and DASH videos in HbbTV applications play instead of staying black; a video that fails says so in the status bar</li>
+        </ul>
+        <p>Programme guide</p>
+        <ul>
+          <li>Clearer programme details: Watch, Record and Remind Me as buttons, a larger title, channel, time, genre and age as chips, and a description with Show more / Show less</li>
+          <li>Fixed column widths that no longer jump while scrolling and are remembered; Per Channel shows the channel focused in Now / Next</li>
+        </ul>
+        <p>Playback</p>
+        <ul>
+          <li>Anamorphic SD channels (16:9 at 720x576) keep their shape in the software video output used by the AppImage and the snap</li>
+          <li>Space is play / pause only, even when a button has the keyboard focus</li>
+        </ul>
+        <p>Channels</p>
+        <ul>
+          <li>Tvheadend: channel tags become groups instead of the picture quality (HDTV, SDTV), and a channel with several tags is listed under each of them</li>
+        </ul>
+        <p>Interface</p>
+        <ul>
+          <li>Preferences: titles and hints above the fields where rows hold several entries (IPTV servers, station logos)</li>
+          <li>The main menu is shorter: the view and playback items live in the gear menu</li>
+        </ul>
+        <p>Languages</p>
+        <ul>
+          <li>Georgian, traditional Chinese and simplified Chinese translations</li>
+        </ul>
+      </description>
+    </release>
+    <release version="0.17.0" date="2026-11-12">
+      <description>
+        <p>Internet TV</p>
+        <ul>
+          <li>Timeshift for internet channels: M3U, Xtream, DVB-I and multicast channels now go through the same timeshift buffer as a tuner, so pause, jump back, "Keep Timeshift as Recording" and recordings with teletext and EPG data work for them too. HLS and DASH still switch quality with the connection; the buffer keeps what arrived. Preferences &gt; Playback &gt; Timeshift can keep them on the best quality instead</li>
+          <li>Broken connections of internet and Tvheadend streams are opened again after a few seconds, for up to three minutes</li>
+          <li>Catch-up: "Watch from the Start" in the programme guide plays programmes of the last days from the provider's archive, for M3U lists with catchup attributes and Xtream Codes servers with an archive</li>
+          <li>Tvheadend servers as a channel source: channels, channel tags as groups, logos and the programme guide, with streams through LinDVB's own timeshift buffer, recordings, teletext and HbbTV (Preferences &gt; Internet &gt; IPTV &gt; Tvheadend)</li>
+        </ul>
+        <p>Channels</p>
+        <ul>
+          <li>Channel list filter by source: satellite, cable, terrestrial, IPTV and DiSEqC port</li>
+          <li>Channel editor: favourites lists beside the full channel list, your own channel order, drag and drop, and clearer DVB-I source names</li>
+          <li>Export: choose the channels (all, TV, radio, shown, one favourites list) and the format, including LinDVB .json</li>
+        </ul>
+        <p>Preferences</p>
+        <ul>
+          <li>The tuner preferences are split into Hardware Tuners and SAT&gt;IP</li>
+        </ul>
+        <p>Languages</p>
+        <ul>
+          <li>Japanese translation</li>
+        </ul>
+        <p>Packaging</p>
+        <ul>
+          <li>Snap: built by Canonical for amd64 and arm64 and only promoted at a release</li>
+        </ul>
+      </description>
+    </release>
+    <release version="0.16.0" date="2026-11-10">
+      <description>
+        <p>Channels</p>
+        <ul>
+          <li>Add channels from a single frequency: Preferences &gt; Channels &gt; Add Channels opens a dialog to tune one frequency by hand. Choose the tuner (only the ones present) and the reception type, enter the frequency and, as needed, satellite and DiSEqC port (preset from the channel search), polarisation, symbol rate, system, modulation, FEC, bandwidth or PLP; for satellites a transponder of the list can be picked to fill the fields. Lock, signal level and quality are shown while tuning</li>
+          <li>The channels found are compared with the channel list for this transponder only: unchanged (grey), changed (orange, with what changed), new (green) and no longer broadcast (red). Each line has a tick, and Save adds, updates and removes the ticked ones</li>
+        </ul>
+        <p>Visualisations</p>
+        <ul>
+          <li>With "Draw on the graphics card" off, supernova, occasus solis and aurora borealis now follow the music as their OpenGL versions do</li>
+        </ul>
+        <p>Changes</p>
+        <ul>
+          <li>The plain GOOM visualisation is removed; Goom HD stays, and a saved choice of GOOM switches to it</li>
+        </ul>
+        <p>Fixes</p>
+        <ul>
+          <li>Channel search: a search of single transponders no longer adds the frequencies the network announces</li>
+        </ul>
+      </description>
+    </release>
+    <release version="0.15.0" date="2026-11-10">
+      <description>
+        <p>IPTV</p>
+        <ul>
+          <li>M3U lists in m3u_plus / m3u8_plus form are imported reliably: lists that start with a byte order mark (common for Xtream get.php downloads), lists without the #EXTM3U header and files called .m3uplus, .m3u8plus, .m3u_plus or .m3u8_plus no longer end with "no channels"</li>
+          <li>Each imported list has its own name: new lists are named after the server and user (Xtream) or the host instead of "get" or "index", and a "Rename" button in Preferences &gt; Internet &gt; IPTV changes the name, which is also the list's channel group</li>
+          <li>Xtream Codes: choose MPEG-TS or HLS streams; films and series of the list are left out, only the live channels are imported</li>
+          <li>Channel names with commas are no longer cut off; #EXTGRP groups and url|User-Agent=… addresses are understood</li>
+        </ul>
+        <p>Channel search</p>
+        <ul>
+          <li>Search satellites one by one: tick the positions to search, the others keep their settings</li>
+          <li>While searching, the lock, signal level and quality (C/N) are shown, also for SAT&gt;IP tuners</li>
+          <li>Transponder editor per satellite position: search single transponders, add, change or remove them; the changed list is kept and used instead of the bundled one</li>
+        </ul>
+        <p>Start</p>
+        <ul>
+          <li>Preferences &gt; Channels &gt; At start: the last channel watched, the first channel of the list, a chosen channel, or no channel (black screen)</li>
+        </ul>
+        <p>Changes</p>
+        <ul>
+          <li>projectM is taken out until libprojectM and gst-projectm are fixed; it stayed black, showed fragments or froze on many systems. GOOM stays; a saved choice of projectM falls back to the default visualisation</li>
+        </ul>
+        <p>Fixes</p>
+        <ul>
+          <li>Channel search: circular polarisation is written as LEFT / RIGHT in scan files; it was written as VERTICAL, which gave the wrong LNB voltage for L</li>
+          <li>A startup channel that makes the receiver fail no longer locks LinDVB at every start</li>
+        </ul>
+      </description>
+    </release>
+    <release version="0.14.0" date="2026-11-10">
+      <description>
+        <p>SAT&gt;IP</p>
+        <ul>
+          <li>Network tuners: LinDVB receives from SAT&gt;IP servers (SAT&gt;IP boxes and LNBs, minisatip, FRITZ!Box Cable, Octopus NET). Each server tuner works like a local one for live TV, timeshift, recordings, EPG, HbbTV and channel analysis</li>
+          <li>Preferences &gt; Tuners: search the network or add a server by address, with UDP or TCP per server; SAT&gt;IP servers also appear in the channel search</li>
+        </ul>
+        <p>Channel search</p>
+        <ul>
+          <li>Newer transponder lists from Tvheadend's copy of dtv-scan-tables: 5754 tables instead of 3987, including new DVB-T2 lists for Germany, the Netherlands, Italy, Croatia and Poland and new cable lists. They are updated monthly</li>
+        </ul>
+        <p>More distributions</p>
+        <ul>
+          <li>The Flatpak uses the GNOME 51 runtime and now includes the projectM visualisations; the codecs come from the runtime's codecs extension</li>
+          <li>On systems older than the AppImage supports (glibc below 2.39, e.g. Debian 12, Ubuntu 22.04), the AppImage stops with a clear message that points to the Flatpak</li>
+          <li>At start LinDVB checks for GTK 4.10 and the GStreamer plugins it needs, and shows the install command for your distribution when something is missing</li>
+          <li>README: which package fits which distribution</li>
+        </ul>
+        <p>Fixes</p>
+        <ul>
+          <li>projectM: the visualisation fills the whole picture instead of showing a fragment, nothing or garbage on some drivers</li>
+        </ul>
+      </description>
+    </release>
+    <release version="0.13.0" date="2026-11-09">
+      <description>
+        <p>Channel search</p>
+        <ul>
+          <li>The current transponder lists of dtv-scan-tables are built in (commit 97129f5, June 2025), so the search works on every distribution and in the AppImage, Snap and Flatpak without extra packages</li>
+          <li>The dialog shows only what the tuner receives. Satellite: orbital positions with a DiSEqC port each (one position covers every satellite there, e.g. 19.2°E for Astra 1KR, 1L, 1M, 1N) and the LNB. Cable: country and provider. Terrestrial, ATSC and ISDB-T: country and region. No LNB or DiSEqC for cable and terrestrial tuners</li>
+          <li>Blind scan over all frequencies of the region's channel raster, for countries without a list</li>
+          <li>Several satellite positions behind a DiSEqC switch in one search, also on single-cable (Unicable/JESS) tuners</li>
+          <li>DVBViewer channel lists keep their DiSEqC ports</li>
+        </ul>
+        <p>Channels and tuners</p>
+        <ul>
+          <li>Favourites: any number of named lists, each sorted freely</li>
+          <li>Picons: download only the logos of your channels, and find logos named after the channel, like "Bayern 3.png"</li>
+          <li>Smooth scrolling in very large channel lists</li>
+          <li>Tuner settings: a switch for the shared antenna cable, and Unicable details only when a standard is chosen</li>
+          <li>Sorting by category</li>
+        </ul>
+        <p>Interface</p>
+        <ul>
+          <li>Recording timers: cleaner, better structured layout</li>
+          <li>DVB-I settings: the privacy notice opens in its own window, no overlapping text</li>
+          <li>Preferences use the full width in every language and scroll from the top</li>
+        </ul>
+        <p>Fixes</p>
+        <ul>
+          <li>CA certificates in the AppImage</li>
+        </ul>
+      </description>
+    </release>
+    <release version="0.12.0" date="2026-11-09">
+      <description>
+        <p>Watching and recording</p>
+        <ul>
+          <li>Watch another channel of the same transponder while a recording runs on that tuner, with HbbTV for the channel you watch</li>
+          <li>Preferred audio format: stereo, AC-3 or E-AC-3</li>
+          <li>Record with options: choose format and tracks for one recording</li>
+          <li>Recordings can keep all streams of the channel, with a cleaned PAT</li>
+          <li>Timers: general settings or options of their own, for the whole series or only the next recording</li>
+          <li>Internet streams (HLS) start on a good quality instead of climbing through every variant, and only stop to buffer when less than 3 seconds are left</li>
+        </ul>
+        <p>Channels and tuners</p>
+        <ul>
+          <li>Channel list sorting by number, name, provider, transponder or picture quality</li>
+          <li>The preferences have separate Tuners, Channels and HbbTV pages. Tuners show the name of the card or stick (e.g. "TerraTec Cinergy S2 PCIe Dual"), can get your own name, and combined tuners can be set to the socket they are connected to. Each satellite tuner has its own LNB</li>
+          <li>Picons: logos named by service reference or SNP name are found in the logo folder and shown in the channel list too</li>
+          <li>IPTV: a table of the imported lists with update and remove, single HLS streams, tvg-logo, Xtream Codes login</li>
+          <li>Own DVB-I service list addresses for any country</li>
+        </ul>
+        <p>Interface</p>
+        <ul>
+          <li>Colour scheme: dark, light or the same as the system</li>
+          <li>New preferences page for the OSD and visualisations, subtitle font, keyboard shortcuts, teletext button, reworked menu and timer window</li>
+          <li>Smoother projectM visualisation</li>
+          <li>Persian translation, right to left</li>
+        </ul>
+        <p>Fixes</p>
+        <ul>
+          <li>Screen saver, Video Off on internet channels, HbbTV button, channel analysis layout and the bit rate of internet radio</li>
+        </ul>
+        <p>Tools</p>
+        <ul>
+          <li>tools/hls-diagnose.py measures dropouts of an internet stream</li>
+        </ul>
+      </description>
+    </release>
+    <release version="0.11.0" date="2026-11-07">
+      <description>
+        <p>DVB-I by country</p>
+        <ul>
+          <li>The DVB-I settings (Preferences ▸ Internet) have a country choice. Each country brings its own registry, region and preferred languages, and shows a privacy notice only where its profile asks for one; the settings of each country are kept and come back when you switch to it again</li>
+          <li>Germany: the DTVP profile as before, with privacy notice and postcode or nationwide list</li>
+          <li>Italy (HD Forum Italia UHD Book 2.2): the Italian registry with TargetCountry=ITA, regione from a list (19 regions and the autonomous provinces of Trento and Bolzano) with an optional CAP that suggests it, channels without a number in the Main Overflow 850–999, Italian channel names first</li>
+          <li>New Zealand (Freeview NextGen): Freeview region, optional postcode, broadcast and internet channels merged with the broadcast copy first</li>
+          <li>Lists with subscription packages: choose the package whose channel numbers are used</li>
+          <li>The automatic daily update of the DVB-I list can be switched off</li>
+          <li>The registry addresses can be changed in the settings</li>
+          <li>HbbTV applications are told the DVB-I country, and the youth protection steps follow it (Germany 6/12/16, Italy PIN from 14 and 18, New Zealand 13/16)</li>
+        </ul>
+      </description>
+    </release>
+    <release version="0.10.0" date="2026-11-07">
+      <description>
+        <p>Channel list</p>
+        <ul>
+          <li>The channel list filter (for example Favourites) and the group come back at the next start, with the last channel selected in the list</li>
+        </ul>
+        <p>Channel editor</p>
+        <ul>
+          <li>Every row of the channel list in the editor has a favourite switch; the switch in the details pane is gone</li>
+          <li>Edits to several channels are all kept and applied together with one click on the checkmark (Ctrl+S). Before, selecting another channel dropped the edits of the previous one, so only one channel got saved. Edited channels are marked with ✎ and the window title counts them; closing the editor with edits left asks whether to apply or discard them</li>
+          <li>Just looking at a channel no longer changes values the editor's lists cannot show, such as an unusual modulation</li>
+          <li>Moving a channel up or down keeps it selected, also with a filter</li>
+        </ul>
+      </description>
+    </release>
+    <release version="0.9.0" date="2026-11-06">
+      <description>
+        <p>Several tuners at once</p>
+        <ul>
+          <li>Preferences ▸ Tuner and Channels lists every tuner found, with its reception types (DVB-S/S2, DVB-C, DVB-T/T2, ...). Each tuner can be switched on or off, gets a priority and can have an LNB of its own</li>
+          <li>A channel only goes to a tuner that can receive it: a satellite channel no longer lands on a cable tuner</li>
+          <li>Channels on the same transponder share one tuner, so a recording and live TV of another channel on that transponder need only one tuner</li>
+          <li>Tuners on one antenna cable (loop-through or a splitter) get the same cable name and then only use one band and polarisation at a time</li>
+          <li>Without any tuner settings, LinDVB now uses every tuner it finds, not only the first one</li>
+        </ul>
+        <p>Unicable and JESS</p>
+        <ul>
+          <li>Single-cable systems: Unicable I (EN 50494, 8 user bands) and Unicable II / JESS (EN 50607, 32 user bands, 64 satellite positions), set per tuner with user band, frequency and an optional PIN, and templates of common devices</li>
+          <li>LinDVB tunes these tuners itself and sends the command again when there is no signal, for when another receiver on the cable sent at the same moment</li>
+          <li>The channel search works on single-cable tuners too</li>
+        </ul>
+        <p>Channel analysis</p>
+        <ul>
+          <li>A new Channel Analysis window (right click on a channel, or the main menu) with seven pages: signal margin, C/N, level and BER curves, error timeline, dish alignment tone, every PID with bit rate and continuity errors, PCR jitter, transponder occupancy, video and audio formats with EBU R 128 loudness, SI tables with a decoded tree and hex view, encryption and HbbTV applications. Internet channels show server, HLS/DASH variants and buffer. It can compare two channels and export the results</li>
+        </ul>
+        <p>Other changes</p>
+        <ul>
+          <li>The LinDVB logo shows faintly in the empty player while nothing plays</li>
+          <li>Releases also contain an Ubuntu/Debian .deb and a Python source package</li>
+          <li>README and feature list cleaned up: LinDVB is now described as a digital TV and radio app</li>
+        </ul>
+      </description>
+    </release>
+    <release version="0.8.1" date="2026-11-05">
+      <description>
+        <p>New logo</p>
+        <ul>
+          <li>LinDVB has a new logo: a beige L with a blue play button and radio waves on a dark rounded square. It is the app icon in the AppImage, Flatpak and Snap (sizes 16 to 512 px plus SVG), the window icon, and the logo in the About dialog</li>
+          <li>The README on GitHub shows the logo; the original artwork and a black-and-white version are in data/logo</li>
+        </ul>
+      </description>
+    </release>
+    <release version="0.8.0" date="2026-11-05">
+      <description>
+        <p>Hardware video decoding</p>
+        <ul>
+          <li>Preferences ▸ Playback ▸ Video decoding: Automatic uses the graphics card when it can (VA-API for Intel and AMD, then NVDEC for NVIDIA, then V4L2 on ARM boards) and decodes in software otherwise; VA-API, NVDEC, Vulkan Video, V4L2 or software can also be chosen by hand. The page shows the graphics card decoders found and the decoder playing now</li>
+          <li>When a graphics card decoder fails (a driver bug), LinDVB switches it off for the session and plays on with the next decoder, finally in software</li>
+          <li>With VA-API, deinterlacing runs on the graphics card as well</li>
+          <li>The AppImage now includes the hardware decoder plugins and uses the system's VA-API, NVIDIA and Vulkan drivers</li>
+        </ul>
+      </description>
+    </release>
+    <release version="0.7.0" date="2026-11-04">
+      <description>
+        <p>Programme guide</p>
+        <ul>
+          <li>Several EPG sources per channel are merged instead of replacing each other: broadcast EIT, provider EPG (MediaHighway / Freesat), DVB-I content guide and XMLTV</li>
+          <li>Automatic mode: now and next come from the broadcast, further ahead the most complete source wins, gaps are filled from the other sources, no programme appears twice, and missing details are borrowed from the same programme in another source</li>
+          <li>Preferences ▸ EPG ▸ Advanced: a custom order of the sources, for all channels or per channel</li>
+        </ul>
+        <p>On-screen info</p>
+        <ul>
+          <li>A slim quality bar at the top of the channel info: empty without signal, then red, orange, yellow or green. DVB channels use lock, SNR, signal level and uncorrected blocks of the tuner; internet channels show the state of the stream (buffer fill, recent stalls)</li>
+        </ul>
+      </description>
+    </release>
+    <release version="0.6.0" date="2026-11-04">
+      <description>
+        <p>HbbTV 2.0.4 (red button)</p>
+        <ul>
+          <li>Interactive services of the channels start from the broadcast signalling (AIT), with the red button, the colour keys and the key sets apps ask for</li>
+          <li>Apps run in a WebKitGTK browser over the video and get the OIPF objects of HbbTV 2.0.4: the broadcast video in a window of its own, channel list and channel change, audio and subtitle tracks, configuration and capabilities</li>
+          <li>Videos of the media libraries play inside LinDVB, MPEG-DASH included, with a choice of audio language, audio description and EBU-TT-D subtitles</li>
+          <li>Apps and files can come from the broadcast itself (DSM-CC object carousel, dvb:// URLs), and apps can react to stream events, for example to quiz questions during a show</li>
+          <li>The TXT key (Ctrl+Shift+T) opens the channel's digital teletext where there is one</li>
+          <li>Youth protection: an age limit and a PIN in the settings. Apps and videos rated above the limit only start after the PIN is entered, and apps cannot switch the protection off</li>
+          <li>DVB-I internet channels get HbbTV too: the service list links the applications (XML AIT or app page), and services that are an application of their own appear in the channel list</li>
+          <li>Companion screens: apps can talk to apps on a phone or tablet (app to app, DIAL) and keep their videos in sync with the TV (CSS-CII, CSS-WC, CSS-TS). These network services are off until you switch them on in the settings</li>
+          <li>Encrypted videos (Widevine, PlayReady, Marlin) cannot play because LinDVB has no DRM. A notice now says so, instead of the app hanging</li>
+          <li>The AppImage now includes WebKitGTK, so HbbTV works without extra packages</li>
+          <li>On desktops where WebKit's sandbox cannot start (Ubuntu 24.04 with its default user namespace restriction), HbbTV switches off and says why</li>
+        </ul>
+        <p>About and licences</p>
+        <ul>
+          <li>About dialog with credits, THIRD-PARTY-NOTICES and licence files in the AppImage</li>
+        </ul>
+      </description>
+    </release>
+    <release version="0.5.0" date="2026-11-03">
+      <description>
+        <p>Radio visualisations</p>
+        <ul>
+          <li>Three new painted scenes, drawn entirely on the graphics card: Supernova (modern), Occasus solis (modern) and Aurora borealis (modern)</li>
+          <li>Every movement in them comes from the music: they drift with quiet music, surge forward on the beat and stand still in silence</li>
+          <li>Supernova: veils of glowing gas are born in the white core and drift outwards; their strength and colours come from the music at their birth. When the music stops the veils thin out, a last flash fills the screen and a single star is left twinkling</li>
+          <li>Occasus solis: a sunset with rays turning around the sun and clouds grown from the music drifting from left to right; clouds cast shafts of light. When the music stops the clouds dissolve, the rays fade and the sun sets</li>
+          <li>Aurora borealis: a band of northern lights over snowy mountains that are grown from the music and scroll from right to left. When the music stops the aurora fades, the stars dim and the mountains sink away</li>
+        </ul>
+      </description>
+    </release>
+    <release version="0.4.1" date="2026-11-03">
+      <description>
+        <p>Radio visualisations</p>
+        <ul>
+          <li>projectM works on Wayland desktops: it no longer fails with "Subclass failed to initialize" and a black screen, and the music no longer stops</li>
+          <li>If a visualisation cannot start, the music keeps playing, Goom HD takes over and the status bar says why</li>
+          <li>projectM is one entry with a submenu: all presets shuffled, or a single category (Dancer, Fractal, …) or subfolder</li>
+          <li>The names of the visualisations are translated</li>
+          <li>The AppImage uses the stable libprojectM 4.1.8</li>
+        </ul>
+        <p>Preferences</p>
+        <ul>
+          <li>The Tuner and LNB page is now called Tuner and Channels; the Recording page has its own translation</li>
+        </ul>
+        <p>Plugins</p>
+        <ul>
+          <li>The Plugins window shows your plugin folder with an Open Plugin Folder button instead of internal paths</li>
+          <li>Plugins can offer choices for a visualisation in a submenu (add_visualizer(..., choices=…))</li>
+        </ul>
+      </description>
+    </release>
+    <release version="0.4.0" date="2026-11-03">
+      <description>
+        <p>Radio visualisations</p>
+        <ul>
+          <li>projectM (MilkDrop) is included in the AppImage, with about 9,800 presets and the MilkDrop textures; it appears in the visualisation picker without installing anything</li>
+          <li>projectM presets are found again when gst-projectm is installed on the system</li>
+          <li>Goom HD: the ball of the amulette and crystal modes is shown completely, with a margin at the top and bottom; tentacles, scope lines and fireworks are drawn smoothly</li>
+        </ul>
+        <p>Preferences</p>
+        <ul>
+          <li>Tuner and LNB has a Channels section with the channel search and the channel editor / favourites</li>
+          <li>New Internet page: DVB-I setup and import of one or more M3U / IPTV channel lists</li>
+          <li>The TV menu is tidier; Shift+Ctrl+S and Shift+Ctrl+E still open the channel search and editor</li>
+        </ul>
+      </description>
+    </release>
+    <release version="0.3.0" date="2026-11-03">
+      <description>
+        <p>Languages</p>
+        <ul>
+          <li>The interface is translatable and follows the desktop language; it can also be chosen in Preferences</li>
+          <li>Translations for all 24 official EU languages, plus Arabic (right to left), Russian and Ukrainian</li>
+        </ul>
+        <p>TV systems</p>
+        <ul>
+          <li>ATSC: programme guide from PSIP, virtual channel numbers (e.g. 7.1) and closed captions (CEA-608/708)</li>
+          <li>ISDB-T, DTMB and US cable channel lists are scanned with the right delivery system</li>
+        </ul>
+        <p>Recordings and guide</p>
+        <ul>
+          <li>Recordings tab as a library: details, previews and continue watching</li>
+          <li>Reminders for programmes in the guide, and export of the guide as XMLTV</li>
+        </ul>
+        <p>Player and desktop</p>
+        <ul>
+          <li>Picture in picture and a channel mosaic for internet channels</li>
+          <li>Media keys and desktop media controls (MPRIS), plus script hooks for your own automations</li>
+        </ul>
+        <p>Testing</p>
+        <ul>
+          <li>Channel search, tuning and EPG are tested with the kernel's virtual tuner vidtv</li>
+        </ul>
+      </description>
+    </release>
+    <release version="0.2.0" date="2026-11-03">
+      <description>
+        <p>DVB-I (internet TV with a DVB channel list)</p>
+        <ul>
+          <li>Channel list from the DVB-I service list registry</li>
+          <li>Programme guide from the DVB-I content guide, ahead of XMLTV, with cropped channel logos</li>
+          <li>Failover between service instances, direct satellite tuning, CI+ and encrypted instances, pop-up channels, TTML subtitles and a softcam setup guide</li>
+        </ul>
+        <p>Radio and visualisations</p>
+        <ul>
+          <li>TV and radio are separate lists, and the last channel of each is remembered</li>
+          <li>Radio visualisations, now drawn on the GPU, including Goom HD with the original GOOM logic and a hang watchdog</li>
+          <li>New visualisations: light ribbons and pulsar</li>
+          <li>Visualisation picker button with a sine wave icon in the control bar</li>
+          <li>Station logo, album cover, song title and clock over the visualisation</li>
+        </ul>
+        <p>Recording</p>
+        <ul>
+          <li>Full recording timer dialog with TS, MPG, MP4 and MKV formats and extra streams</li>
+          <li>Recording format and audio track options in Preferences, timers and instant recordings</li>
+          <li>Recordings tab next to TV and Radio in the channel list</li>
+          <li>HLS/DASH internet streams record with picture and sound in every format</li>
+        </ul>
+        <p>Programme guide (EPG)</p>
+        <ul>
+          <li>Provider EPG for MediaHighway and Freesat, and XMLTV channel matching</li>
+          <li>EPG settings have their own page in Preferences</li>
+          <li>The guide preselects and scrolls to the playing channel in every view</li>
+        </ul>
+        <p>Player and interface</p>
+        <ul>
+          <li>Redesigned player with a minimal dark look and one blue accent colour throughout</li>
+          <li>Teletext button next to the guide button in the header bar</li>
+          <li>Extended info bar and fixed A/V sync on HLS streams</li>
+        </ul>
+        <p>Conditional access and plugins</p>
+        <ul>
+          <li>Plugin system and conditional access for your own channels</li>
+          <li>CAM menu, teletext subtitles and plugin switches</li>
+        </ul>
+        <p>Packaging</p>
+        <ul>
+          <li>Install notes in the release and README, including how to install the unsigned snap</li>
+        </ul>
+      </description>
+    </release>
+    <release version="0.1.1" date="2026-10-31"/>
+    <release version="0.1.0" date="2026-10-31"/>
+  </releases>
+</component>

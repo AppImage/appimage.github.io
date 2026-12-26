@@ -1,0 +1,46 @@
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=WallCycle
+Comment=Desktop wallpaper slideshow with real-time Date & Time overlay, luminance filter, and multi-monitor support
+Exec=wallcycle
+Icon=wallcycle
+Terminal=false
+Categories=Utility;DesktopSettings;GTK;
+StartupNotify=false
+Actions=Next;Previous;TogglePause;Favorite;Blacklist;Info;
+
+[Desktop Action Next]
+Name=Next Wallpaper
+Exec=wallcycle --next
+
+[Desktop Action Previous]
+Name=Previous Wallpaper
+Exec=wallcycle --previous
+
+[Desktop Action TogglePause]
+Name=Pause / Resume Slideshow
+Exec=wallcycle --toggle-pause
+
+[Desktop Action Favorite]
+Name=Save Current to Favorites
+Exec=wallcycle --favorite
+
+[Desktop Action Blacklist]
+Name=Blacklist Current Wallpaper
+Exec=wallcycle --blacklist
+
+[Desktop Action Info]
+Name=Open Info on WallHaven.cc
+Exec=wallcycle --info
+
+[AppImageHub]
+X-AppImage-UpdateInformation=gh-releases-zsync|nightranger73|WallCycle|latest|WallCycle-*-x86_64.AppImage.zsync
+X-AppImage-Signature=directory '/home/runner/.gnupg' created keybox '/home/runner/.gnupg/pubring.kbx' created [don't know]: invalid packet (ctb=0a) no signature found the signature could not be verified. Please remember that the signature file (.sig or .asc) should be the first file given on the command line. 
+X-AppImage-Type=2
+X-AppImage-Architecture=x86_64
+X-AppImage-Libc=host
+X-AppImage-Runtime=static
+X-AppImage-Self-Contained=false
+X-AppImage-Glibc-Required=GLIBC_2.35
+X-AppImage-Payload-License=CC0-1.0

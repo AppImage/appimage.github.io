@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>dev.someoneisworking.tekken3</id>
+  <name>Tekken 3 Revamped</name>
+  <summary>PC-native port of Tekken 3</summary>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>MIT</project_license>
+  <description>
+    <p>PC-native port of Tekken 3. The original game is not included: the first launch asks for the player's own disc image.</p>
+  </description>
+  <launchable type="desktop-id">dev.someoneisworking.tekken3.desktop</launchable>
+  <provides>
+    <binary>tekken3_port</binary>
+  </provides>
+  <categories>
+    <category>Game</category>
+    <category>ActionGame</category>
+  </categories>
+</component>

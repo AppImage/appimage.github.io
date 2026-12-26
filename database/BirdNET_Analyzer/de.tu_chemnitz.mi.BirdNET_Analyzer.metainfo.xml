@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>de.tu_chemnitz.mi.BirdNET_Analyzer</id>
+  <name>BirdNET-Analyzer</name>
+  <summary>Identify bird sounds in audio recordings with BirdNET</summary>
+  <metadata_license>MIT</metadata_license>
+  <project_license>MIT</project_license>
+  <developer id="de.tu-chemnitz.mi">
+    <name>BirdNET Team</name>
+  </developer>
+  <description>
+    <p>
+      BirdNET-Analyzer runs the BirdNET bird sound recognition models on your own
+      recordings: batch analysis of folders of audio files, species lists by
+      location and date, segment extraction and review, custom classifier training,
+      embeddings and similarity search.
+    </p>
+  </description>
+  <launchable type="desktop-id">birdnet-analyzer.desktop</launchable>
+  <url type="homepage">https://birdnet.cornell.edu/birdnet</url>
+  <url type="bugtracker">https://github.com/birdnet-team/BirdNET-Analyzer/issues</url>
+  <url type="help">https://birdnet-team.github.io/BirdNET-Analyzer/</url>
+  <content_rating type="oars-1.1"/>
+</component>

@@ -1,0 +1,16 @@
+{
+  "name": "trilium",
+  "main": "entry.mjs",
+  "version": "0.108.0",
+  "author": {
+    "name": "Trilium Notes Team",
+    "email": "contact@eliandoran.me",
+    "url": "https://triliumnotes.org"
+  },
+  "license": "AGPL-3.0-or-later",
+  "description": "Build your personal knowledge base with Trilium Notes",
+  "dependencies": {
+    "better-sqlite3": "13.2.0"
+  },
+  "config": {}
+}

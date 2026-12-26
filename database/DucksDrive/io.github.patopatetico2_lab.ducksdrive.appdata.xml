@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>io.github.patopatetico2_lab.ducksdrive</id>
+  <name>DucksDrive</name>
+  <summary>Lightweight Linux system tray client for Rclone FUSE mounts</summary>
+  <summary xml:lang="pt">Cliente leve de bandeja do sistema para montagens FUSE do Rclone no Linux</summary>
+  <summary xml:lang="pt_BR">Cliente leve de bandeja do sistema para montagens FUSE do Rclone no Linux</summary>
+
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>MIT</project_license>
+
+  <developer_name>Patopatetico2-lab</developer_name>
+
+  <description>
+    <p>
+      DucksDrive is a modern, lightweight Python (PySide6/Qt6) desktop client and GUI for mounting and managing cloud storage and remote drives via Rclone and FUSE3 on Linux. It brings the Windows Google Drive for Desktop and RaiDrive experience to Linux with a native system tray icon, a floating transfer status panel, and seamless file manager sidebar integration.
+    </p>
+    <p xml:lang="pt">
+      O DucksDrive é um cliente desktop moderno e leve em Python (PySide6/Qt6) para montar e gerir armazenamento na nuvem e unidades remotas via Rclone e FUSE3 no Linux. Traz a experiência do Google Drive para Desktop e RaiDrive para o Linux, com ícone na bandeja do sistema, painel flutuante de transferências em tempo real e integração automática na barra lateral do gestor de ficheiros.
+    </p>
+    <p xml:lang="pt_BR">
+      O DucksDrive é um cliente desktop moderno e leve em Python (PySide6/Qt6) para montar e gerenciar armazenamento na nuvem e unidades remotas via Rclone e FUSE3 no Linux. Traz a experiência do Google Drive para Desktop e RaiDrive para o Linux, com ícone na bandeja do sistema, painel flutuante de transferências em tempo real e integração automática na barra lateral do gerenciador de arquivos.
+    </p>
+    <ul>
+      <li>Floating transfer panel with cloud storage quota, 1-click pause/resume or reconnect, per-file progress bars, transfer speed (MB/s), ETA, and a rolling speed chart.</li>
+      <li xml:lang="pt_BR">Painel flutuante com quota da nuvem, botão de pausar/retomar ou reconectar com 1 clique, progresso por arquivo, velocidade (MB/s), ETA e gráfico de velocidade em tempo real.</li>
+      <li>Supports OAuth providers (Google Drive, OneDrive, Dropbox, Box, pCloud), Proton Drive, Backblaze B2, SMB/Samba NAS, S3/R2/Wasabi/MinIO, WebDAV, Mega, FTP/SFTP, and end-to-end encrypted vaults (rclone crypt).</li>
+      <li xml:lang="pt_BR">Suporte a provedores OAuth (Google Drive, OneDrive, Dropbox, Box, pCloud), Proton Drive, Backblaze B2, SMB/Samba NAS, S3/R2/Wasabi/MinIO, WebDAV, Mega, FTP/SFTP e cofres criptografados ponta-a-ponta (rclone crypt).</li>
+      <li>Live bandwidth limiting (--bwlimit), SSD VFS cache usage meter and 1-click cache cleaner, sleep/wake auto-reconnect, Dark/Light/Auto theme, and Dolphin/Nautilus context menus &amp; sidebar integration.</li>
+      <li xml:lang="pt_BR">Controle de banda em tempo real (--bwlimit), medidor e limpeza de cache VFS no SSD, reconexão pós-suspensão, tema Claro/Escuro/Automático, atalhos na barra lateral e menu de contexto no Dolphin/Nautilus.</li>
+    </ul>
+  </description>
+
+  <launchable type="desktop-id">io.github.patopatetico2_lab.ducksdrive.desktop</launchable>
+
+  <url type="homepage">https://patopatetico2-lab.github.io/ducksdrive/</url>
+  <url type="bugtracker">https://github.com/Patopatetico2-lab/ducksdrive/issues</url>
+
+  <categories>
+    <category>Network</category>
+    <category>FileTools</category>
+  </categories>
+
+  <keywords>
+    <keyword>rclone</keyword>
+    <keyword>cloud</keyword>
+    <keyword>fuse</keyword>
+    <keyword>google drive</keyword>
+    <keyword>onedrive</keyword>
+    <keyword>nextcloud</keyword>
+    <keyword>webdav</keyword>
+    <keyword>s3</keyword>
+  </keywords>
+
+  <screenshots>
+    <screenshot type="default">
+      <caption>Floating transfer panel actively syncing files</caption>
+      <caption xml:lang="pt_BR">Painel flutuante sincronizando arquivos em tempo real</caption>
+      <image>https://raw.githubusercontent.com/Patopatetico2-lab/ducksdrive/v1.1.4/docs/assets/status-popup-active.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>Floating status panel when connected and idle</caption>
+      <caption xml:lang="pt_BR">Painel de status conectado e ocioso</caption>
+      <image>https://raw.githubusercontent.com/Patopatetico2-lab/ducksdrive/v1.1.4/docs/assets/status-popup-idle.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>Performance, VFS SSD cache, and system settings dialog</caption>
+      <caption xml:lang="pt_BR">Janela de configurações de desempenho, cache SSD VFS e sistema</caption>
+      <image>https://raw.githubusercontent.com/Patopatetico2-lab/ducksdrive/v1.1.4/docs/assets/settings-dialog.png</image>
+    </screenshot>
+  </screenshots>
+
+  <content_rating type="oars-1.1" />
+
+  <releases>
+    <release version="1.1.4" date="2026-12-01">
+      <description>
+        <p>Multi-cloud stability, end-to-end encryption, native desktop polish, and bucket/subpath mounting: per-remote bucket/subfolder mount path for S3/R2/B2/SMB/SFTP/WebDAV, optional Google Drive OAuth Client ID/Secret in new cloud wizard with non-blocking updates, full rclone.conf password validation and one-click encryption/decryption in GUI, native KDE Dolphin &amp; GNOME Nautilus context menu actions (Copy Shareable Link for files &amp; folders / Open on Web), QtDBus bundled in AppImage &amp; .deb for sleep/wake reconnect, aggregated multi-mount sync indicator, false-positive API throttling fix at 99-100%, per-remote log collection and stronger diagnostic sanitization.</p>
+      </description>
+    </release>
+    <release version="1.1.2" date="2026-11-19">
+      <description>
+        <p>Dolphin responsiveness, autostart reliability, and transfer/download acceleration: 24h directory cache with 16M read-ahead and adaptive Google Drive pacer for instant Dolphin browsing, native multi-stream FUSE downloads (--vfs-read-chunk-streams 4) and selectable performance profiles (Balanced, Large Downloads/Streaming, Safe Upload), built-in Parallel Turbo Transfer modal (rclone copy --transfers N --multi-thread-streams 4), direct Google Drive custom OAuth Client ID and Client Secret configuration in Cloud Settings, asymmetric Upload:Download bandwidth limits, real-time instantaneous transfer speed with upload/download direction indicators and API rate-limit detection, configurable SSD VFS cache retention (--vfs-cache-max-age), and hardened XDG/systemd autostart across KDE Plasma 6, GNOME, AppImage, and Flatpak.</p>
+      </description>
+    </release>
+    <release version="1.1.1" date="2026-11-17">
+      <description>
+        <p>Bug fixes, performance optimizations, and UI redesign: redesigned transfer status popup and settings dialog with aligned cards and clear action hierarchy, eliminated duplicate mount notifications and tray log entries, non-blocking per-remote VFS refresh, preserved pause state and remote names across multi-mount switches, global keyring support via RCLONE_PASSWORD_COMMAND, direct mtime-cached rclone.conf reading, reduced RC telemetry polling overhead, provider-tuned mount chunk sizes, complete English translations, and fixed Flatpak CI release build.</p>
+      </description>
+    </release>
+    <release version="1.1.0" date="2026-11-08">
+      <description>
+        <p>Security and performance hardening: dedicated per-remote Unix Domain Sockets with cryptographically random session authentication replacing open TCP ports, systemd/logind delay inhibitor lock preventing system shutdown and sleep while VFS writeback uploads are pending, Linux desktop Secret Service / Keyring integration for encrypted rclone configs via --password-command, real-time VFS SSD cache meter with 1-click inactive cache cleaner (vfs/forget), on-the-fly bandwidth limit dropdown selector, and multi-format release packaging pipeline (.deb, .pkg.tar.zst, AppImage, Flatpak).</p>
+      </description>
+    </release>
+    <release version="1.0.9" date="2026-11-08">
+      <description>
+        <p>Simultaneous multi-cloud mounting (Multi-Mount) with per-remote daemons and dynamic RC ports, integrated real-time diagnostic log viewer with log-level filtering and clipboard export, per-remote custom mount paths and flags (including --drive-shared-with-me and read-only overrides), native desktop notifications via D-Bus and notify-send, GNOME Wayland fallback Window Mode, automated CI and Debian package generation.</p>
+      </description>
+    </release>
+    <release version="1.0.8" date="2026-11-04">
+      <description>
+        <p>Recent files history in floating panel via core/transferred, VFS write-back upload queue data loss prevention, OAuth connectivity diagnostic and reconnect flow, quota caching and transient retry, bilateral bandwidth pausing, and VFS refresh directory cache action.</p>
+      </description>
+    </release>
+    <release version="1.0.7" date="2026-10-29">
+      <description>
+        <p>Global Light/Dark theme propagation across all dialogs and menus, 1-click Reconnect button in the floating panel when offline, unified cloud management submenu, and VFS cache mode guard.</p>
+      </description>
+    </release>
+    <release version="1.0.6" date="2026-10-27">
+      <description>
+        <p>Added Dark/Light/Auto theme support, SSD VFS cache usage meter and cleaner, live bandwidth limit updates via Rclone RC, and last_remote persistence.</p>
+      </description>
+    </release>
+  </releases>
+</component>

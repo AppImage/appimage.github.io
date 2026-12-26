@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- AppStream metadata, shipped in the AppImage as usr/share/metainfo/Keybund.appdata.xml (the
+     name follows the desktop entry Tauri writes); the AppImage catalog (appimage.github.io) takes
+     its description, screenshots and links from here. -->
+<component type="desktop-application">
+  <id>io.github.firsttris.keybund</id>
+  <name>Keybund</name>
+  <summary>The right SSH key and Git identity, automatically</summary>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-3.0-only</project_license>
+  <developer id="io.github.firsttris">
+    <name>Tristan Teufel</name>
+  </developer>
+  <description>
+    <p>
+      Keybund is an SSH key manager for anyone with more than one GitHub, GitLab or Bitbucket
+      account, a key per client or a handful of servers: one key per account, per client and per
+      server, and the right Git e-mail per folder.
+    </p>
+    <p>
+      It writes plain OpenSSH and Git configuration (Include, includeIf, core.sshCommand) and gets
+      out of the way: no agent, no daemon, nothing that has to keep running. Terminal, IDE and cron
+      jobs pick the right key without Keybund.
+    </p>
+    <ul>
+      <li>Create Ed25519 keys or take over the ones in ~/.ssh, including existing Host blocks</li>
+      <li>Git folders and accounts: every repository below a folder pushes with its key and commits with its e-mail</li>
+      <li>Servers: ssh, scp, rsync and sftp use the right key; "add key" works like ssh-copy-id</li>
+      <li>A connection test in plain words, and "Which key?" asks Git and ssh what they really use</li>
+      <li>A doctor with one-click fixes, commit signing with the SSH key, clone and archive</li>
+    </ul>
+    <p>
+      Private keys are never read, passphrases never touch the command line, and host keys are
+      confirmed before the first connection. Desktop app and command line, in English and German.
+    </p>
+  </description>
+  <screenshots>
+    <screenshot type="default">
+      <caption>A key and where it is used: Git folders, accounts and servers</caption>
+      <image>https://raw.githubusercontent.com/firsttris/keybund/main/docs/screenshot-key.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>All keys at a glance</caption>
+      <image>https://raw.githubusercontent.com/firsttris/keybund/main/docs/screenshot-home.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>The doctor checks the SSH and Git setup, with one-click fixes</caption>
+      <image>https://raw.githubusercontent.com/firsttris/keybund/main/docs/screenshot-doctor.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>Cloning into the right folder with the right key</caption>
+      <image>https://raw.githubusercontent.com/firsttris/keybund/main/docs/screenshot-clone.png</image>
+    </screenshot>
+  </screenshots>
+  <launchable type="desktop-id">Keybund.desktop</launchable>
+  <url type="homepage">https://firsttris.github.io/keybund/</url>
+  <url type="bugtracker">https://github.com/firsttris/keybund/issues</url>
+  <url type="vcs-browser">https://github.com/firsttris/keybund</url>
+  <keywords>
+    <keyword>SSH</keyword>
+    <keyword>SSH key</keyword>
+    <keyword>Git</keyword>
+    <keyword>GitHub</keyword>
+    <keyword>GitLab</keyword>
+    <keyword>Bitbucket</keyword>
+    <keyword>Git identity</keyword>
+    <keyword>includeIf</keyword>
+    <keyword>ssh-keygen</keyword>
+    <keyword>ssh-copy-id</keyword>
+    <keyword>known_hosts</keyword>
+    <keyword>commit signing</keyword>
+  </keywords>
+  <categories>
+    <category>Development</category>
+  </categories>
+  <provides>
+    <binary>keybund-app</binary>
+  </provides>
+  <content_rating type="oars-1.1"/>
+</component>

@@ -1,0 +1,21 @@
+[Desktop Entry]
+Categories=Development;
+Comment=Visualizador read-only de arquivos de texto e código
+Exec=ProgViewer %F
+StartupWMClass=ProgViewer
+Icon=ProgViewer
+Name=ProgViewer
+Terminal=false
+Type=Application
+MimeType=text/plain;text/markdown;text/x-rst;text/x-tex;text/x-bibtex;application/geo+json;application/x-yaml;application/yaml;application/toml;text/csv;text/tab-separated-values;application/xhtml+xml;text/css;text/x-scss;text/x-sass;text/javascript;application/javascript;text/x-genie;text/vnd.trolltech.linguist;text/x-python;application/x-ruby;application/x-php;text/x-go;text/rust;text/x-java;text/x-kotlin;text/x-scala;text/x-groovy;text/x-lua;application/x-perl;text/x-tcl;text/tcl;text/x-erlang;text/x-haskell;text/x-literate-haskell;text/x-ocaml;text/x-csrc;text/x-chdr;text/x-c++src;text/x-c++hdr;text/x-csharp;text/x-objcsrc;text/x-troff-mm;text/x-dsrc;text/x-verilog;text/x-vala;application/x-shellscript;application/x-awk;text/x-makefile;text/x-cmake;text/x-gradle;text/x-sql;application/sql;application/gml+xml;text/x-fortran;text/x-cobol;text/x-pascal;text/x-adasrc;text/x-vhdl;text/x-svsrc;text/vbscript;text/x-log;text/x-patch;application/pgp-keys;application/x-ipynb+json;application/json;application/xml;text/xml;text/html;image/svg+xml
+
+[AppImageHub]
+# Dear upstream developer, please include update information in your AppImage
+# (e.g., with appimagetool -u) so that users can easily update the AppImage
+X-AppImage-Signature=directory '/home/runner/.gnupg' created keybox '/home/runner/.gnupg/pubring.kbx' created [don't know]: invalid packet (ctb=0a) no signature found the signature could not be verified. Please remember that the signature file (.sig or .asc) should be the first file given on the command line. 
+X-AppImage-Type=2
+X-AppImage-Architecture=x86_64
+X-AppImage-Libc=host
+X-AppImage-Runtime=static
+X-AppImage-Self-Contained=false
+X-AppImage-Glibc-Required=GLIBC_2.35

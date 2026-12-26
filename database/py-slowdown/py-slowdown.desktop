@@ -1,0 +1,29 @@
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=py-slowdown
+GenericName=Music practice player
+GenericName[es]=Reproductor para practicar música
+Comment=Play audio slower or faster without changing its pitch, with a waveform and bookmarks
+Comment[es]=Reproducir audio más lento o más rápido sin cambiar su altura, con forma de onda y marcadores
+Keywords=audio;slow down;speed;tempo;time stretch;waveform;bookmarks;music;practice;
+Keywords[es]=audio;ralentizar;velocidad;tempo;forma de onda;marcadores;música;práctica;
+Categories=AudioVideo;Audio;Player;
+Icon=py-slowdown
+Exec=py-slowdown %f
+MimeType=audio/mpeg;audio/mp4;audio/x-m4a;audio/aac;audio/flac;audio/x-flac;audio/wav;audio/x-wav;audio/ogg;audio/opus;audio/x-aiff;audio/x-ms-wma;video/mp4;video/x-matroska;video/webm;application/x-py-slowdown;
+Terminal=false
+StartupNotify=true
+StartupWMClass=py-slowdown
+
+[AppImageHub]
+# Dear upstream developer, please include update information in your AppImage
+# (e.g., with appimagetool -u) so that users can easily update the AppImage
+X-AppImage-Signature=directory '/home/runner/.gnupg' created keybox '/home/runner/.gnupg/pubring.kbx' created [don't know]: invalid packet (ctb=0a) no signature found the signature could not be verified. Please remember that the signature file (.sig or .asc) should be the first file given on the command line. 
+X-AppImage-Type=2
+X-AppImage-Architecture=x86_64
+X-AppImage-Libc=host
+X-AppImage-Runtime=static
+X-AppImage-Self-Contained=false
+X-AppImage-Glibc-Required=GLIBC_2.34
+X-AppImage-Payload-License=GPL-3.0

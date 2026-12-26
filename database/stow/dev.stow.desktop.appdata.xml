@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>dev.stow.desktop</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>MIT</project_license>
+  <name>Stow</name>
+  <summary>Offline USB-C backup and restore companion for Android</summary>
+  <description>
+    <p>
+      Stow is a private, offline, zero-cloud backup and restore companion for Android phones.
+      Connect your Android device over USB-C to stream smart-compressed, byte-resumable,
+      SHA-256 verified backups directly to Linux, macOS, or Windows with zero temporary
+      archive storage used on the phone.
+    </p>
+  </description>
+  <launchable type="desktop-id">dev.stow.desktop.desktop</launchable>
+  <url type="homepage">https://github.com/the-geeky-couldron/stow</url>
+  <url type="bugtracker">https://github.com/the-geeky-couldron/stow/issues</url>
+  <developer id="io.github.the-geeky-couldron">
+    <name>The Geeky Couldron</name>
+  </developer>
+  <screenshots>
+    <screenshot type="default">
+      <caption>Stow USB-C Desktop Companion</caption>
+      <image>https://raw.githubusercontent.com/the-geeky-couldron/stow/main/docs/media/stow-desktop-preview.png</image>
+    </screenshot>
+  </screenshots>
+  <categories>
+    <category>Utility</category>
+    <category>Archiving</category>
+  </categories>
+  <content_rating type="oars-1.1" />
+</component>

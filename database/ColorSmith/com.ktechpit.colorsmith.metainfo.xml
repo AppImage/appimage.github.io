@@ -1,0 +1,184 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>com.ktechpit.colorsmith</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-3.0-or-later</project_license>
+  <name>ColorSmith</name>
+  <summary>Color picker and palette maker</summary>
+
+  <developer id="com.ktechpit">
+    <name>Keshav Bhatt</name>
+  </developer>
+
+  <description>
+    <p>ColorSmith is a <em>color picker</em> and <em>color palette</em> manager for the Linux desktop. Pick a color from the screen, read its <em>hex color code</em> or RGB, HSL, HSV and CMYK values, build a palette, generate a CSS gradient and check the contrast of text, all in one small app for designers, web developers and digital artists.</p>
+    <p>Color picker and eyedropper</p>
+    <ul>
+      <li><em>Screen color picker</em>: take the color of any pixel on the screen, on desktops that offer it, such as GNOME and KDE Plasma</li>
+      <li><em>Color plane</em>: a large hue and saturation plane with a brightness slider beside it</li>
+      <li><em>RGB sliders</em> with number fields for red, green, blue and alpha, for transparent colors too</li>
+      <li><em>Fine steps from the keyboard</em>: change a value by 1, 5, 10 or 25</li>
+      <li><em>Before and after</em>: compare the color you started from with the one you have now</li>
+      <li><em>Random color</em> generator, for when you need an idea</li>
+    </ul>
+    <p>Color converter for hex, RGB, HSL, HSV and CMYK</p>
+    <ul>
+      <li><em>HEX, RGB, RGBA, HSL, HSLA, HSV and CMYK</em>: see the same color in each format and copy it with one click</li>
+      <li><em>Paste any color code</em>: the format is recognised by itself, so hex to RGB or RGB to CMYK takes one paste</li>
+    </ul>
+    <p>Color palette generator</p>
+    <ul>
+      <li><em>Palette from an image</em>: extract the main colors of a photo or a design, as many as you ask for</li>
+      <li><em>Your own color schemes</em>: create, rename and switch between as many palettes as you like</li>
+      <li><em>List or grid view</em>: names, HEX, RGB and HSL codes to copy, and the text color that reads best on each</li>
+      <li><em>Find and order</em> colors by name, code, hue or lightness, and drag them into place</li>
+      <li><em>CSS variables</em>: copy a whole palette for your stylesheet, or as plain codes</li>
+      <li><em>Recently picked colors</em>: the last 24 are kept for you</li>
+      <li><em>HTML color names</em>: the standard web colors, ready as a palette</li>
+      <li><em>Import and export</em> palettes as plain text files</li>
+    </ul>
+    <p>CSS gradient generator</p>
+    <ul>
+      <li><em>Linear and radial gradients</em> with as many color stops as you need, at any angle</li>
+      <li><em>Copy the CSS code</em>, one line that every current browser reads</li>
+      <li><em>SVG and PNG export</em>, the image in the size you choose</li>
+      <li><em>Live preview</em>, also full screen, and random gradients to start from</li>
+    </ul>
+    <p>Contrast checker for accessibility</p>
+    <ul>
+      <li><em>WCAG contrast ratio</em> of a text color on a background color, as you change them</li>
+      <li><em>AA and AAA</em> results for normal and large text, with a preview of both</li>
+      <li><em>Hue, saturation and lightness sliders</em> to nudge a color until it passes</li>
+    </ul>
+    <p>Made for daily design work</p>
+    <ul>
+      <li><em>Keyboard shortcuts</em> for picking, copying and opening every tool; Ctrl+K lists them</li>
+      <li><em>Picks up where you left</em>: the last color, palette, format and window size are remembered</li>
+      <li><em>Light and dark</em>, following your desktop or as you choose, with larger text if you like</li>
+    </ul>
+  </description>
+
+  <launchable type="desktop-id">com.ktechpit.colorsmith.desktop</launchable>
+
+  <branding>
+    <color type="primary" scheme_preference="light">#6A7CFF</color>
+    <color type="primary" scheme_preference="dark">#4B4FD9</color>
+  </branding>
+
+  <screenshots>
+    <screenshot type="default">
+      <caption>Color picker with sliders, a color plane and a palette as a list</caption>
+      <image type="source" width="1800" height="1230">https://raw.githubusercontent.com/keshavbhatt/ColorSmith/main/dist/screenshots/store/01-color-picker.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>Contrast checker with WCAG AA and AAA results</caption>
+      <image type="source" width="1800" height="960">https://raw.githubusercontent.com/keshavbhatt/ColorSmith/main/dist/screenshots/store/02-contrast-checker.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>Gradient maker with a live preview, CSS, SVG and image export</caption>
+      <image type="source" width="1800" height="1080">https://raw.githubusercontent.com/keshavbhatt/ColorSmith/main/dist/screenshots/store/03-gradient-maker.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>A palette for a website as a grid, in the dark theme</caption>
+      <image type="source" width="1800" height="960">https://raw.githubusercontent.com/keshavbhatt/ColorSmith/main/dist/screenshots/store/04-palettes.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>A radial gradient with four color stops</caption>
+      <image type="source" width="1800" height="1080">https://raw.githubusercontent.com/keshavbhatt/ColorSmith/main/dist/screenshots/store/05-radial-gradient.png</image>
+    </screenshot>
+  </screenshots>
+
+  <url type="homepage">https://ktechpit.com/USS/public/product.php?slug=colorsmith</url>
+  <url type="bugtracker">https://github.com/keshavbhatt/ColorSmith/issues</url>
+  <url type="vcs-browser">https://github.com/keshavbhatt/ColorSmith</url>
+  <url type="donation">https://www.paypal.com/paypalme/keshavnrj/11</url>
+  <url type="contact">https://ktechpit.com/USS/public/contact.php</url>
+
+  <provides>
+    <binary>colorsmith</binary>
+  </provides>
+
+  <categories>
+    <category>Graphics</category>
+    <category>Utility</category>
+  </categories>
+
+  <keywords>
+    <keyword>color</keyword>
+    <keyword>picker</keyword>
+    <keyword>palette</keyword>
+    <keyword>eyedropper</keyword>
+    <keyword>gradient</keyword>
+    <keyword>hex</keyword>
+    <keyword>rgb</keyword>
+    <keyword>hsl</keyword>
+    <keyword>hsv</keyword>
+    <keyword>cmyk</keyword>
+    <keyword>css</keyword>
+    <keyword>contrast</keyword>
+    <keyword>wcag</keyword>
+    <keyword>accessibility</keyword>
+    <keyword>colour</keyword>
+    <keyword>color picker</keyword>
+    <keyword>color palette</keyword>
+    <keyword>web design</keyword>
+  </keywords>
+
+  <releases>
+    <release version="1.2.0" date="2026-12-25">
+      <description>
+        <p>A new look, light and dark, a list view for palettes, and screen picking that tells you when it cannot work.</p>
+        <ul>
+          <li>Palettes as a list, with names, codes to copy and the text color that reads best on each color</li>
+          <li>Find a color by name or code, order a palette by hue, lightness or name, and drag colors to move them</li>
+          <li>Copy a whole palette as codes or CSS variables</li>
+          <li>The Gradient maker and the Contrast checker open in the main window and take colors from your palettes</li>
+          <li>Undo after removing a color or a palette</li>
+          <li>Settings for the theme and the size of text and controls</li>
+          <li>Opening a palette file makes a new palette and no longer erases the open one</li>
+          <li>The red, green, blue and opacity sliders show the color you get at every place on them</li>
+          <li>Pick color says so when the desktop cannot pick from the screen, instead of doing nothing</li>
+          <li>HSL, HSV and CMYK codes are exact, pasted and copied</li>
+        </ul>
+      </description>
+    </release>
+    <release version="1.1.0" date="2026-02-09">
+      <description>
+        <p>Major update with professional accessibility tools and workflow enhancements</p>
+        <ul>
+          <li>WCAG-compliant Color Contrast Checker with AA/AAA testing</li>
+          <li>Visual HSL gradient sliders for intuitive color adjustments</li>
+          <li>Smart paste detection that automatically converts color formats</li>
+          <li>Hover-to-enlarge color preview for better visualization</li>
+          <li>Original color comparison to track modifications</li>
+          <li>Keyboard Shortcuts dialog (Ctrl+K) for quick reference</li>
+          <li>Context menu on palette swatches to copy or remove colors</li>
+          <li>Screen picker integration in Gradient Maker and Contrast Checker</li>
+          <li>Resizable panels with persistent sizing preferences</li>
+          <li>Streamlined toolbar design without borders</li>
+          <li>Quick access to source code from About dialog</li>
+        </ul>
+      </description>
+    </release>
+    <release version="1.0.0" date="2026-01-27">
+      <description>
+        <p>Initial release of ColorSmith with comprehensive color management features</p>
+        <ul>
+          <li>Screen color picker with system-wide color capture</li>
+          <li>Support for HEX, RGB, RGBA, HSL, HSLA, HSV, and CMYK color formats</li>
+          <li>Interactive HSV color plane with brightness adjustment</li>
+          <li>Gradient generator with linear and radial gradients</li>
+          <li>CSS, SVG, and PNG export for gradients</li>
+          <li>Palette management with import/export functionality</li>
+          <li>Image-to-palette extraction using K-means clustering</li>
+          <li>Random color and gradient generation</li>
+          <li>Recently picked colors history (24 colors)</li>
+          <li>Comprehensive keyboard shortcuts</li>
+          <li>Settings persistence for window geometry and last color</li>
+        </ul>
+      </description>
+    </release>
+  </releases>
+
+  <content_rating type="oars-1.1" />
+</component>

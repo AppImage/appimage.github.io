@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>io.github.devvsid.LeafFlasher</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>Apache-2.0</project_license>
+  <name>Leaf Flasher PC</name>
+  <summary>Flash Android ROMs, payload.bin OTAs, partitions, and ADB Sideload ZIPs</summary>
+  <description><p>Open-source Windows and Linux desktop ROM, payload.bin, partition .img, and ADB Sideload flasher with bundled Google Platform Tools and 35-language UI support.</p></description>
+  <url type="homepage">https://github.com/devvsid/LeafFlasher-PC</url>
+  <launchable type="desktop-id">leafflasher.desktop</launchable>
+</component>

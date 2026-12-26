@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>io.github.sarperarikan.AccessiMindReader</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-2.0-or-later</project_license>
+  <name>AccessiMind Reader</name>
+  <developer id="io.github.sarperarikan"><name>AccessiMind</name></developer>
+  <summary>Read the Linux desktop with speech and braille</summary>
+  <summary xml:lang="tr">Linux masaüstünü konuşma ve Braille ile okuyun</summary>
+  <description>
+    <p>Explore windows, controls and documents with keyboard commands and TouchWiz gestures. This preview includes the eSpeak NG synthesizer and an English and Turkish guide.</p>
+    <p xml:lang="tr">Klavye komutları ve TouchWiz hareketleriyle pencereleri, denetimleri ve belgeleri keşfedin. Bu ön sürüm eSpeak NG seslendiricisini ve Türkçe ve İngilizce kılavuzu içerir.</p>
+    <p>Use an X11 desktop with AT-SPI, D-Bus, audio and unprivileged user namespaces. Wayland shortcuts require the separately installed linda-keyd service.</p>
+    <p xml:lang="tr">AT-SPI, D-Bus, ses ve ayrıcalıksız kullanıcı ad alanlarını destekleyen bir X11 masaüstü kullanın. Wayland kısayolları ayrıca kurulan linda-keyd hizmetini gerektirir.</p>
+  </description>
+  <launchable type="desktop-id">AccessiMind_Reader.desktop</launchable>
+  <url type="homepage">https://github.com/sarperarikan/AccessiMind-OS/tree/main/src/reader-standalone</url>
+  <url type="bugtracker">https://github.com/sarperarikan/AccessiMind-OS/issues</url>
+  <url type="help">https://sarperarikan.github.io/AccessiMind-OS/TouchWiz-en.html</url>
+  <releases>
+    <release version="1.1.4-3" type="development" date="2026-12-23"/>
+  </releases>
+  <content_rating type="oars-1.1"/>
+</component>

@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>io.github.supermedo.gowc_pc</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>LicenseRef-proprietary</project_license>
+  <name>God of War Collection</name>
+  <summary>Linux and Steam Deck launcher for God of War Collection PC</summary>
+  <developer id="io.github.supermedo">
+    <name>Supermedo</name>
+  </developer>
+  <launchable type="desktop-id">io.github.supermedo.gowc_pc.desktop</launchable>
+  <description>
+    <p>
+      Linux and Steam Deck desktop launcher for God of War Collection PC, a native
+      decompiled PC port of God of War and God of War II from the PlayStation 3
+      God of War Collection.
+    </p>
+    <p>
+      No PlayStation 3 disc files or extracted game data are included. You must
+      provide your own legally obtained PS3 God of War Collection disc dump (a
+      folder containing PS3_GAME or a decrypted .iso image, US disc BCUS98229).
+    </p>
+    <p>
+      The launcher validates your game copy, syncs port updates without touching
+      your saves or settings, launches the games using Proton-GE or Proton-CachyOS
+      (easily installed and managed via ProtonPlus), creates Steam shortcuts for
+      Desktop and Steam Deck Gaming Mode, and supports automatic zsync delta
+      updates through Gear Lever.
+    </p>
+  </description>
+  <url type="homepage">https://github.com/Supermedo/gowc-pc</url>
+  <url type="bugtracker">https://github.com/Supermedo/gowc-pc/issues</url>
+  <url type="vcs-browser">https://github.com/Supermedo/gowc-pc</url>
+  <provides>
+    <binary>gowc-launcher</binary>
+  </provides>
+  <supports>
+    <control>pointing</control>
+    <control>keyboard</control>
+    <control>gamepad</control>
+  </supports>
+  <content_rating type="oars-1.1" />
+  <releases>
+    <release version="0.1.5" date="2026-04-01">
+      <description>
+        <p>Initial Linux and Steam Deck AppImage release with Proton-GE/Proton-CachyOS detection, Steam shortcut management, and Gear Lever zsync updates.</p>
+      </description>
+    </release>
+  </releases>
+</component>

@@ -1,0 +1,24 @@
+{
+  "name": "mas-scorer",
+  "version": "3.2.0",
+  "description": "SAS Micro Analytic Score Module Scorer Application",
+  "type": "module",
+  "main": "electron/dist/main.js",
+  "dependencies": {
+    "@dagrejs/dagre": "^3.1.4",
+    "@sassoftware/sas-auth-browser": "^0.2.0",
+    "@xyflow/react": "^12.12.1",
+    "axios": "^1.6.0",
+    "electron-store": "^8.2.0",
+    "hyparquet": "^1.33.2",
+    "prismjs": "^1.30.0",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-router-dom": "^7.12.0",
+    "read-excel-file": "^5.8.7"
+  },
+  "allowScripts": {
+    "esbuild@0.27.2": true,
+    "electron-winstaller": false
+  }
+}

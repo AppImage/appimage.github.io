@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>io.github.Fourques.InputBridge</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-3.0-or-later</project_license>
+  <name>InputBridge</name>
+  <summary>Share a keyboard, mouse and clipboard between computers</summary>
+  <summary xml:lang="zh-CN">在多台电脑之间共享键鼠与剪贴板</summary>
+  <description>
+    <p>Move your pointer to the next screen and keep typing. Copy text, images and folders between paired computers on your local network.</p>
+    <p>On Linux, use an X11 session. Drag files between Nautilus and Finder on a Mac. Windows supports file transfer through copy and paste.</p>
+  </description>
+  <launchable type="desktop-id">io.github.Fourques.InputBridge.desktop</launchable>
+  <url type="homepage">https://fourques.github.io/InputBridge/</url>
+  <url type="bugtracker">https://github.com/Fourques/InputBridge/issues</url>
+  <provides><binary>inputbridge</binary></provides>
+  <developer id="io.github.Fourques"><name>Fourques</name></developer>
+  <content_rating type="oars-1.1"/>
+  <releases><release version="0.2.2" date="2026-12-21"/></releases>
+  <screenshots><screenshot type="default">
+    <caption>Arrange a Linux workstation and a Mac</caption>
+    <image>https://fourques.github.io/InputBridge/workspace-en.png</image>
+  </screenshot></screenshots>
+</component>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>net.meskatech.gnobbi</id>
+  <name>Gnobbi</name>
+  <summary>Matrix chat client</summary>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>MIT OR Apache-2.0</project_license>
+  <description>
+    <p>Gnobbi is an open source Matrix client written in Rust. It talks directly to your homeserver, with no gateways or middle services.</p>
+    <p>You can stay signed in to several accounts at once, and encrypted chats use the official Matrix Rust SDK.</p>
+  </description>
+  <url type="homepage">https://gnobbi.chat</url>
+  <launchable type="desktop-id">net.meskatech.gnobbi.desktop</launchable>
+</component>

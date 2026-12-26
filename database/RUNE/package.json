@@ -1,0 +1,19 @@
+{
+  "name": "rune-desktop",
+  "productName": "Rune",
+  "version": "1.3.5",
+  "description": "Rune: wardriving with Sigil boards, Flippers, SDRs and LoRa",
+  "main": "main.js",
+  "author": {
+    "name": "Baph0Mau5",
+    "email": "316056130+Baph0Mau5@users.noreply.github.com"
+  },
+  "license": "MIT",
+  "allowScripts": {
+    "electron@45.3.1": true
+  },
+  "dependencies": {
+    "dbus-next": "^0.10.2"
+  },
+  "homepage": "https://github.com/Baph0Mau5/rune"
+}

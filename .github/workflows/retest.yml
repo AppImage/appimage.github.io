@@ -56,6 +56,7 @@ jobs:
           ref: master
           sparse-checkout: |
             code/upstream-owner.sh
+            code/upstream-member.sh
             code/repo-url-for-entry.sh
             code/fetch-releases.sh
             code/find-appimage.sh
@@ -80,13 +81,12 @@ jobs:
             SHA=$(gh api "repos/$REPO/pulls/$PR" --jq .head.sha)
             for FILE in $(gh api --paginate "repos/$REPO/pulls/$PR/files" --jq '.[] | select(.filename | startswith("data/")) | select(.status != "removed") | .filename' | head -n 5) ; do
               URL=$(gh api -H "Accept: application/vnd.github.raw" "repos/$REPO/contents/$FILE?ref=$SHA" 2>/dev/null | head -n 1)
-              OWNER=$(bash code/upstream-owner.sh "$URL")
-              [ -n "$OWNER" ] && [ "$(lc "$OWNER")" = "$(lc "$COMMENTER")" ] && ALLOWED=true
+              bash code/upstream-member.sh "$URL" "$COMMENTER" >/dev/null && ALLOWED=true
             done
           fi
           if [ "$ALLOWED" != true ] ; then
             react confused
-            reply "\`/retest\` can be used by the author of this pull request, by the GitHub account the AppImage comes from, and by maintainers."
+            reply "\`/retest\` can be used by the author of this pull request, by the GitHub account the AppImage comes from (for an organization: its public members, or the top committers of the repository), and by maintainers."
             exit 0
           fi
           react eyes

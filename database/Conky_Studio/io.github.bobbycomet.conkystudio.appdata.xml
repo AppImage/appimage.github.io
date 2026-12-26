@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>io.github.bobbycomet.conkystudio</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-3.0-only</project_license>
+
+  <name>Conky Studio</name>
+  <summary>Design Conky desktop HUDs with nodes</summary>
+  <summary xml:lang="ru">Конструктор HUD для Conky на узлах</summary>
+
+  <developer id="io.github.bobbycomet">
+    <name>Bobby Comet</name>
+  </developer>
+
+  <description>
+    <p>
+      Conky Studio is a visual editor for Conky desktop HUDs. You connect data
+      sources, logic and visuals on a node canvas, and Studio turns the graph
+      into an ordinary Conky theme (conky.conf, render.lua, start.sh) that runs
+      without Studio.
+    </p>
+    <p xml:lang="ru">
+      Conky Studio — визуальный редактор HUD для рабочего стола на Conky. На
+      холсте вы соединяете узлы — источники данных, логику и оформление, — а
+      Studio превращает схему в обычную тему Conky (conky.conf, render.lua,
+      start.sh), которой сам Studio для работы уже не нужен.
+    </p>
+    <p>
+      Live preview runs a real Conky process and rebuilds it as you edit, so
+      what you see is what you ship.
+    </p>
+    <p xml:lang="ru">
+      Живой предпросмотр запускает настоящий Conky и пересобирает тему прямо
+      по ходу правки: что видите, то и получите.
+    </p>
+    <ul>
+      <li>Node editor with sources, logic and visuals, and 98+ built-in nodes</li>
+      <li xml:lang="ru">Редактор узлов: источники, логика и оформление, больше 98 встроенных узлов</li>
+      <li>Position Stage to place elements by dragging, Scale % to resize a whole HUD</li>
+      <li xml:lang="ru">Расстановка элементов мышью и «Масштаб %» для всего HUD сразу</li>
+      <li>Multi-window and multi-monitor projects</li>
+      <li xml:lang="ru">Проекты на несколько окон и мониторов</li>
+      <li>Portable .cstudio projects with their assets and fonts</li>
+      <li xml:lang="ru">Переносимые проекты .cstudio вместе с картинками и шрифтами</li>
+      <li>Theme Wizard with Simple, Full and Showcase starting points</li>
+      <li xml:lang="ru">Мастер тем с заготовками «Простая», «Полная» и «Витрина»</li>
+      <li>Theme Manager to start, stop, install, duplicate and export themes, including ones made without Studio</li>
+      <li xml:lang="ru">Менеджер тем: запуск, остановка, установка, копирование и экспорт, в том числе тем, сделанных без Studio</li>
+      <li>Importer that turns existing Conky themes into editable graphs</li>
+      <li xml:lang="ru">Импорт готовых тем Conky в редактируемые схемы</li>
+      <li>Community theme and plugin catalogs, plus a tool to turn custom Lua into plugins</li>
+      <li xml:lang="ru">Каталоги тем и модулей от сообщества и инструмент, превращающий свой Lua-код в модуль</li>
+    </ul>
+    <p>
+      Conky Studio needs Conky built with Lua and Cairo support. It is an
+      independent project, not affiliated with the Conky project.
+    </p>
+    <p xml:lang="ru">
+      Для работы нужен Conky с поддержкой Lua и Cairo. Conky Studio — независимый
+      проект, он не связан с разработчиками Conky.
+    </p>
+  </description>
+
+  <launchable type="desktop-id">io.github.bobbycomet.conkystudio.desktop</launchable>
+  <provides>
+    <binary>conky-studio</binary>
+    <mediatype>application/x-conkystudio-project</mediatype>
+  </provides>
+
+  <categories>
+    <category>Utility</category>
+    <category>Graphics</category>
+  </categories>
+
+  <keywords>
+    <keyword>conky</keyword>
+    <keyword>hud</keyword>
+    <keyword>widget</keyword>
+    <keyword>theme</keyword>
+    <keyword>lua</keyword>
+    <keyword>cairo</keyword>
+  </keywords>
+
+  <url type="homepage">https://github.com/bobbycomet/Conky-Studio</url>
+  <url type="bugtracker">https://github.com/bobbycomet/Conky-Studio/issues</url>
+  <url type="help">https://github.com/bobbycomet/Conky-Studio/wiki</url>
+
+  <screenshots>
+    <screenshot type="default">
+      <caption>The node editor</caption>
+      <caption xml:lang="ru">Редактор узлов</caption>
+      <image>https://raw.githubusercontent.com/bobbycomet/Conky-Studio/v1.1.3.1/screenshots/studio.png</image>
+    </screenshot>
+    <screenshot type="default">
+      <caption>The node editor</caption>
+      <caption xml:lang="ru">Редактор узлов</caption>
+      <image>https://raw.githubusercontent.com/bobbycomet/Conky-Studio/v1.1.3/screenshots/studio.png</image>
+    </screenshot>
+    <screenshot type="default">
+      <caption>The node editor</caption>
+      <caption xml:lang="ru">Редактор узлов</caption>
+      <image>https://raw.githubusercontent.com/bobbycomet/Conky-Studio/v1.1.2.2/screenshots/studio.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>Live preview runs a real Conky process</caption>
+      <caption xml:lang="ru">Живой предпросмотр в настоящем Conky</caption>
+      <image>https://raw.githubusercontent.com/bobbycomet/Conky-Studio/v1.1.2.2/screenshots/live_preview.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>The theme manager</caption>
+      <caption xml:lang="ru">Менеджер тем</caption>
+      <image>https://raw.githubusercontent.com/bobbycomet/Conky-Studio/v1.1.2.2/screenshots/theme_manager.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>A starter theme from the Theme Wizard</caption>
+      <caption xml:lang="ru">Тема-заготовка из мастера тем</caption>
+      <image>https://raw.githubusercontent.com/bobbycomet/Conky-Studio/v1.1.2.2/screenshots/starter_theme_gamer.png</image>
+    </screenshot>
+  </screenshots>
+
+  <content_rating type="oars-1.1"/>
+
+  <releases>
+    <release version="1.1.3.1" date="2026-11-29">
+      <url type="details">https://github.com/bobbycomet/Conky-Studio/releases/tag/v1.1.3</url>
+    </release>
+    <release version="1.1.3" date="2026-11-29">
+      <url type="details">https://github.com/bobbycomet/Conky-Studio/releases/tag/v1.1.3</url>
+    </release>
+    <release version="1.1.2.3" date="2026-11-28">
+      <url type="details">https://github.com/bobbycomet/Conky-Studio/releases/tag/v1.1.2.3</url>
+    </release>
+    <release version="1.1.2.2" date="2026-11-28">
+      <url type="details">https://github.com/bobbycomet/Conky-Studio/releases/tag/v1.1.2.2</url>
+    </release>
+    <release version="1.1.2.1" date="2026-11-28">
+      <url type="details">https://github.com/bobbycomet/Conky-Studio/releases/tag/v1.1.2.1</url>
+    </release>
+    <release version="1.1.2" date="2026-11-25">
+      <url type="details">https://github.com/bobbycomet/Conky-Studio/releases/tag/v1.1.2</url>
+    </release>
+    <release version="1.1.1.2" date="2026-11-04">
+      <url type="details">https://github.com/bobbycomet/Conky-Studio/releases/tag/v1.1.1.2</url>
+    </release>
+    <release version="1.1.1.1" date="2026-10-29">
+      <url type="details">https://github.com/bobbycomet/Conky-Studio/releases/tag/v1.1.1.1</url>
+    </release>
+  </releases>
+</component>

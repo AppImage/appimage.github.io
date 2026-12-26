@@ -80,6 +80,82 @@
   </provides>
   <content_rating type="oars-1.1"/>
   <releases>
+    <release version="1.0.2" date="2026-12-12">
+      <description>
+        <ul>
+          <li>Hotkeys: on X11 Archtoys waits for its hotkeys instead of looking every 50 ms (20 wakeups a second at idle, now none), and a press is seen at once</li>
+          <li>FancyZones: the Snap Assistant on KDE Plasma 6 while Shift is held, and on X11 drags are followed by events (no wakeups until a drag)</li>
+          <li>Text Extractor, Screen Ruler: on X11 the screen is taken straight from memory, never through a picture file in /tmp</li>
+          <li>Text Extractor: asks the package manager about a Tesseract update once a day, not at every start</li>
+          <li>Updates: the release notes come in sections (Features, Fixes, Pull requests and more), on GitHub and in the update window</li>
+          <li>CI: GNOME's late overview no longer takes the clicks (the GNOME X11 failure), every wait gives a busy machine more time, and FancyZones on X11 and the Snap Assistant on KDE are checked</li>
+          <li>CI: the benchmark compares three releases, also on GNOME and KDE Plasma (Wayland), all machines at once, with new rows (text capture, the hotkey, FancyZones on, disk writes, 2 minutes idle, a full history) and fewer runs dropped as outliers</li>
+          <li>README: the Snap Assistant on KDE Plasma 6, and the roadmap</li>
+        </ul>
+      </description>
+    </release>
+    <release version="1.0.1" date="2026-12-10">
+      <description>
+        <ul>
+          <li>Slint 1.19 (PR #62): copying on Wayland works again, the window keeps its smallest size on every show, and big buffers give their memory back</li>
+          <li>Updates: the memory of GitHub's answer goes back to the system after each check</li>
+          <li>Text history: the key comes from getrandom and the tests use random keys (CodeQL)</li>
+          <li>Text Extractor: Find font and Search again open the font finder again</li>
+          <li>Color Picker: Compare checks against white and black (click one to change it), the formats drag smoothly, and the card's gradient goes lighter in light mode</li>
+          <li>Awake: the tray window opens above the panel and grows upward</li>
+          <li>FancyZones: the Snap Assistant works on KDE Plasma, and the X11 watcher sleeps while FancyZones is off</li>
+          <li>CI: the close check waits for the X server (the X11 flake), and Compare and five closes in a row are checked</li>
+          <li>CI: each automation reuses one issue, and the GNOME check runs at 17:12 UTC on the 3rd</li>
+          <li>Dependabot: skips blocking 1.7.0 (its idle threads wake every 500 ms), the lock file keeps 1.6.2 until a fixed release</li>
+          <li>CI: the benchmark's leak line says how many picks it made</li>
+          <li>README: FancyZones, Compare against white and black, and a shorter roadmap (only what is next)</li>
+          <li>Security: serde_json 1.0.157 (RUSTSEC-2026-0649 and two more), and the quick-xml ignores go (Slint 1.19 brings 0.41)</li>
+          <li>Screenshot to clipboard: switching it on also turns on images in Plasma's clipboard history (Meta+V), never off again</li>
+          <li>Window: it keeps its smallest size when it comes back from the tray on Wayland (Slint makes it again without its limits), set by Slint itself, nothing done to the shown window</li>
+          <li>Awake: the tray window stays where it opened when a length is clicked (it climbed to the top on Plasma 6)</li>
+          <li>FancyZones: the Snap Assistant can be switched off, and on KDE Plasma (Wayland) it waits for v1.0.2 (with Shift), so KWin's own tiles and previews work as before</li>
+          <li>CI: the window keeps its smallest size after a close, and on KDE a dragged window shows nothing of Archtoys</li>
+          <li>README: the Snap Assistant on GNOME and X11, on KDE Plasma in v1.0.2</li>
+          <li>CI: an empty answer from a KWin script is seen at once, so the Plasma 5 window checks no longer run out of time</li>
+        </ul>
+      </description>
+    </release>
+    <release version="1.0.0" date="2026-12-04">
+      <description>
+        <ul>
+          <li>KDE: the frozen screen keeps the Archtoys window when Minimize on pick is off (#54)</li>
+          <li>CI: the benchmark checks memory over 50 runs, 4K captures and the Screen Ruler's speed, and runs on GNOME too (#55)</li>
+          <li>CI: the GNOME X11 checks run again</li>
+          <li>GNOME: the helper extension is only offered on GNOME 46 and newer</li>
+          <li>Updates: the update dialog shows what's new in the release (#53), and Check now still works while GitHub's API is limiting requests</li>
+          <li>Find the font: Google fonts download without asking GitHub's API, which allows 60 asks an hour (once used up, the guesses weren't drawn and Check now failed)</li>
+          <li>Text Extractor: the history and its pictures are encrypted on disk, and every entry keeps its picture for 30 days</li>
+          <li>Image Resizer: pictures are recognized by what they are, not their name, and the Custom window says what happens to each file</li>
+          <li>Screen Ruler: a measured box can be moved and resized, also with Ctrl + arrows (#56)</li>
+          <li>Color Picker: the scroll wheel zooms the magnifier and a middle click resets it</li>
+          <li>FancyZones (off until switched on): cut each screen into zones, hold Shift while dragging a window to drop it on one, use the Snap Assistant at the top of the screen or Win + arrow keys (KDE Plasma uses KWin's own tiles)</li>
+          <li>The new look: a sidebar, new fonts and icons, and every page redesigned in light and dark</li>
+          <li>README: New look in place</li>
+          <li>Color Picker: a search button beside the hotkey opens the color search, as Ctrl+F does</li>
+          <li>CI: the checks click the Screenshot switch where Home has it now, and the saved window size is above v1.0.0's smallest</li>
+          <li>Frozen screen: waits for GNOME on X11 to make the window full screen, instead of giving up while it's still under the top bar</li>
+          <li>CI: the app runs without an input method, so a dead ibus can't swallow the close button's message</li>
+          <li>Release: the Flatpak sources job pushes to main with the deploy key, like the release commit does</li>
+          <li>Release: a failing Flatpak sources job opens an issue, and a test keeps every release job in the report</li>
+          <li>Color Picker: a quick Esc tap cancels a pick on X11 (it was missed, and the magnifier stayed on the screen)</li>
+          <li>CI: each click waits until the window is shown and stays put, and the input method setting is gone again</li>
+        </ul>
+      </description>
+    </release>
+    <release version="0.9.4" date="2026-12-02">
+      <description>
+        <ul>
+          <li>GNOME: the Archtoys helper, and captures without the mouse pointer on KDE and GNOME</li>
+          <li>CI: GNOME (Wayland, and with the helper), Awake and Image Resizer checks, and a GNOME check every 3 months</li>
+          <li>CI: the release benchmark runs on two machines and leaves out runs far from the others</li>
+        </ul>
+      </description>
+    </release>
     <release version="0.9.3" date="2026-11-27">
       <description>
         <ul>

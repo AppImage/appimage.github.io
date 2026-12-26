@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>io.github.tohrumeow.osuwave</id>
+  <metadata_license>MIT</metadata_license>
+  <project_license>MIT</project_license>
+  <name>osu!wave</name>
+  <summary>Play music from local osu! beatmaps</summary>
+  <description>
+    <p>Browse the music in your osu!stable and osu!lazer libraries, build playlists and queue tracks for playback. This independent community player uses the beatmaps you already have on disk.</p>
+  </description>
+  <launchable type="desktop-id">osu-wave.desktop</launchable>
+  <url type="homepage">https://tohrumeow.github.io/osu-wave/</url>
+  <url type="bugtracker">https://github.com/tohrumeow/osu-wave/issues</url>
+  <screenshots>
+    <screenshot type="default">
+      <image type="source" width="1160" height="760">https://raw.githubusercontent.com/tohrumeow/osu-wave/v2.0/docs/release-v2.0-en.png</image>
+      <caption>Playing absolute by nuphory with the upcoming tracks in the queue</caption>
+    </screenshot>
+  </screenshots>
+  <releases>
+    <release version="2.0.0" date="2026-12-17"/>
+  </releases>
+</component>

@@ -1,0 +1,15 @@
+{
+  "name": "kontomate",
+  "productName": "KontoMate",
+  "version": "0.1.2",
+  "description": "Free, open-source personal finance and investment tracker that keeps your data on your own computer.",
+  "author": "HadesFlow",
+  "license": "MIT",
+  "homepage": "https://kontomate.com",
+  "type": "module",
+  "main": "dist-electron/main.mjs",
+  "dependencies": {
+    "@electric-sql/pglite": "^0.2.17",
+    "electron-updater": "^6.8.11"
+  }
+}

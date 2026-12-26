@@ -1,0 +1,365 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- SPDX-License-Identifier: CC0-1.0
+     Copyright (C) 2026 Mateus Rocha de Paula and the OxiGuitar contributors
+     OxiGuitar's AppStream metainfo: what software centres (GNOME Software,
+     KDE Discover) and the AppImage catalog show about it. Installed in
+     /usr/share/metainfo by the .deb, the .rpm and the AppImage
+     (scripts/package/linux.sh). Each release adds a <release> at the top of
+     <releases>; the release workflow checks that the newest one is the
+     version being released. -->
+<component type="desktop-application">
+  <id>io.github.mateusrdp.OxiGuitar</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-3.0-or-later AND GPL-3.0-only</project_license>
+  <name>OxiGuitar</name>
+  <summary>View, edit and play guitar tablature and scores</summary>
+  <developer id="io.github.mateusrdp">
+    <name>Mateus Rocha de Paula</name>
+  </developer>
+  <description>
+    <p>
+      OxiGuitar opens Guitar Pro files (.gp, .gpx, .gp5, .gp4 and .gp3) and
+      shows them as standard notation and tablature, in four layouts, with
+      any set of tracks together. It edits and saves them, exports them to
+      PDF, and plays them, with a cursor on the beat being heard.
+    </p>
+    <ul>
+      <li>Playback from the caret or a selection, with loop, count-in, metronome, speed from 25 to 200 % and a mixer for every track</li>
+      <li>Your system's General MIDI sound set out of the box, and better sounds you add: SoundFont (SF2, SF3, DLS) and SFZ instruments with recorded guitars, basses and drums</li>
+      <li>Note entry and editing with Guitar Pro 8's keys: effects, chords, lyrics, tracks, tunings and transposition</li>
+      <li>Every file format, sound and audio output is a plugin, and anyone can write one</li>
+    </ul>
+    <p>
+      No telemetry: OxiGuitar never uploads anything and downloads nothing.
+    </p>
+  </description>
+  <launchable type="desktop-id">io.github.mateusrdp.OxiGuitar.desktop</launchable>
+  <url type="homepage">https://github.com/mateusrdp/oxiguitar</url>
+  <url type="bugtracker">https://github.com/mateusrdp/oxiguitar/issues</url>
+  <url type="help">https://mateusrdp.github.io/oxiguitar/</url>
+  <url type="vcs-browser">https://github.com/mateusrdp/oxiguitar</url>
+  <url type="contribute">https://github.com/mateusrdp/oxiguitar/blob/develop/CONTRIBUTING.md</url>
+  <url type="donation">https://www.paypal.com/donate/?business=4QYDZY4RP8V8L&amp;no_recurring=0&amp;currency_code=AUD</url>
+  <screenshots>
+    <screenshot type="default">
+      <caption>Playing an eight-track song, with the cursor on the beat being heard and each track's mixer</caption>
+      <image type="source" width="1280" height="800">https://raw.githubusercontent.com/mateusrdp/oxiguitar/main/docs/readme/playing.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>Editing a bend on the tablature, with the palette of tools and the Inspector</caption>
+      <image type="source" width="1280" height="800">https://raw.githubusercontent.com/mateusrdp/oxiguitar/main/docs/readme/editing.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>The light interface, with lyrics under a melody</caption>
+      <image type="source" width="1280" height="800">https://raw.githubusercontent.com/mateusrdp/oxiguitar/main/docs/readme/light.png</image>
+    </screenshot>
+  </screenshots>
+  <categories>
+    <category>AudioVideo</category>
+    <category>Audio</category>
+    <category>Music</category>
+  </categories>
+  <keywords>
+    <keyword>guitar</keyword>
+    <keyword>tab</keyword>
+    <keyword>tablature</keyword>
+    <keyword>score</keyword>
+    <keyword>notation</keyword>
+    <keyword>Guitar Pro</keyword>
+  </keywords>
+  <provides>
+    <binary>oxiguitar</binary>
+    <binary>oxiguitar-cli</binary>
+    <mediatype>application/x-gtp</mediatype>
+  </provides>
+  <supports>
+    <control>keyboard</control>
+    <control>pointing</control>
+  </supports>
+  <requires>
+    <display_length compare="ge">768</display_length>
+  </requires>
+  <branding>
+    <color type="primary" scheme_preference="light">#8fd1a8</color>
+    <color type="primary" scheme_preference="dark">#2a7247</color>
+  </branding>
+  <content_rating type="oars-1.1"/>
+  <releases>
+    <release version="0.29.3" date="2026-12-12" type="development">
+      <description>
+        <p>The AppImage can be updated with AppImageUpdate and similar tools, which download only what changed: it carries update information pointing at the newest release on GitHub (betas included), and each release has a .zsync file beside each AppImage. The AppImage catalog asked for it. OxiGuitar itself ...</p>
+      </description>
+      <url>https://github.com/mateusrdp/oxiguitar/releases/tag/v0.29.3</url>
+    </release>
+    <release version="0.29.2" date="2026-12-07" type="development">
+      <description>
+        <p>Power Tab files open through the new Power Tab plugin (#384), a package of its own (oxiguitar-powertab, github.com/mateusrdp/oxiguitar-powertab), which reads the .ptb files of Power Tab Editor 1.0 to 1.7 that Ultimate Guitar and other sites host, and saves them. The .deb and .rpm suggest it beside ...</p>
+      </description>
+      <url>https://github.com/mateusrdp/oxiguitar/releases/tag/v0.29.2</url>
+    </release>
+    <release version="0.29.0" date="2026-12-06" type="development">
+      <description>
+        <p>Plugins declare where their manual is (oxiguitar-ai#29). A manifest's new manual key gives the web address of the plugin's manual, and plugins can ask OxiGuitar what is installed: OxiGuitar itself and every plugin in use, each with its version, description, homepage and manual (Host::packages). The ...</p>
+      </description>
+      <url>https://github.com/mateusrdp/oxiguitar/releases/tag/v0.29.0</url>
+    </release>
+    <release version="0.28.0" date="2026-12-06" type="development">
+      <description>
+        <p>Settings &gt; Viewer &gt; Show bar numbers (#378): All, First of row (as before, the default) or None. Saved in settings.json; PDFs follow it too.</p>
+      </description>
+      <url>https://github.com/mateusrdp/oxiguitar/releases/tag/v0.28.0</url>
+    </release>
+    <release version="0.27.1" date="2026-12-02" type="development">
+      <description>
+        <p>A palm mute on one note of a chord mutes the whole chord when played (oxiguitar-midi#51). The picking hand both strikes and mutes, so it can't mute one string of a strum. A chord with only its root marked used to play the other notes ringing free, so they drowned out the muted root. Every note a ...</p>
+      </description>
+      <url>https://github.com/mateusrdp/oxiguitar/releases/tag/v0.27.1</url>
+    </release>
+    <release version="0.27.0" date="2026-12-01" type="development">
+      <description>
+        <p>Automation: every editing feature as a tool other plugins and the command line run (oxiguitar-ai#26). New core tools palette (any palette item, put on or taken off exactly where asked: "palm-mute every open low E of the Rhythm track"), song, track, bar, beat and note, beside Transpose, Find ...</p>
+      </description>
+      <url>https://github.com/mateusrdp/oxiguitar/releases/tag/v0.27.0</url>
+    </release>
+    <release version="0.26.2" date="2026-12-01" type="development">
+      <description>
+        <p>The toolbar is back on the left (#368): only the Player row is centred.</p>
+      </description>
+      <url>https://github.com/mateusrdp/oxiguitar/releases/tag/v0.26.2</url>
+    </release>
+    <release version="0.26.1" date="2026-12-01" type="development">
+      <description>
+        <p>The score text (#367): View → Settings… → Viewer lists the Song tab's fields and the section names. A tickbox shows or hides each on the page (Notices and Instructions, new on the page, start hidden), and each has its own font (any installed font, or the bundled Noto Sans, which now comes in bold, ...</p>
+      </description>
+      <url>https://github.com/mateusrdp/oxiguitar/releases/tag/v0.26.1</url>
+    </release>
+    <release version="0.26.0" date="2026-11-30" type="development">
+      <description>
+        <p>Plugin interface 3.1: how a note is struck (#364; the SDK crates are at 3.1.0). Instruments hear each note's stroke direction, right-hand finger, and whether the stroke kept its direction on a ringing string (restrike) or onto another string (glide), as new bits of a note's flags. The timeline sets ...</p>
+      </description>
+      <url>https://github.com/mateusrdp/oxiguitar/releases/tag/v0.26.0</url>
+    </release>
+    <release version="0.25.2" date="2026-11-30" type="development">
+      <description>
+        <p>The plugin contract's real-time check waits the whole limit before it calls a render stuck; it could give up a fraction of a millisecond early (poll(2) counts whole milliseconds), which failed rendersthatneverendarestuck on an ARM64 runner.</p>
+      </description>
+      <url>https://github.com/mateusrdp/oxiguitar/releases/tag/v0.25.2</url>
+    </release>
+    <release version="0.25.1" date="2026-11-30" type="development">
+      <description>
+        <p>A plugin's panel fills its area and follows it as the window or the area is resized; it was only as large as its component's preferred size (oxiguitar-ai#19, where the AI chat was as narrow as its New Chat button).</p>
+      </description>
+      <url>https://github.com/mateusrdp/oxiguitar/releases/tag/v0.25.1</url>
+    </release>
+    <release version="0.25.0" date="2026-11-29" type="development">
+      <description>
+        <p>Plugin interface 3.0 (#358, ADR 0016; the SDK crates are at 3.0.0): one version of every message, type and table, with nothing kept for older plugins. The score version 2 is the only score (oxiguitarplugin::score), with plain fields where it had extension lists; one Read, Write, Tool (with ...</p>
+      </description>
+      <url>https://github.com/mateusrdp/oxiguitar/releases/tag/v0.25.0</url>
+    </release>
+    <release version="0.24.0" date="2026-11-29" type="development">
+      <description>
+        <p>Plugin interface 2.0 (#346, ADR 0015; the SDK crates are at 2.0.0): interface 1.16 without the plugin UI OxiGuitar drew itself. A plugin's UI is its own .slint file: windows, panels, Track-tab sections and an export's options. Plugins built for interface 1 no longer load, and Tools → Plugins says ...</p>
+      </description>
+      <url>https://github.com/mateusrdp/oxiguitar/releases/tag/v0.24.0</url>
+    </release>
+    <release version="0.23.0" date="2026-11-25" type="development">
+      <description>
+        <p>Plugin files are archives (#347, ADR 0014). An .oxp file is now an uncompressed tar archive: manifest.json first, the plugin's library second (plugin.so, plugin.dll or plugin.dylib), then any files it ships (its .slint files, pictures, data). OxiGuitar reads only the manifest at start, and the ...</p>
+      </description>
+      <url>https://github.com/mateusrdp/oxiguitar/releases/tag/v0.23.0</url>
+    </release>
+    <release version="0.22.0" date="2026-11-24" type="development">
+      <description>
+        <p>Plugins write their UI in Slint (#346, plugin interface 1.15): a plugin hands over a .slint file, and OxiGuitar compiles it with Slint's interpreter and runs it with its own Slint, widgets, fonts and light or dark colours, so the core draws nothing of a plugin's and a plugin carries no widget code. ...</p>
+      </description>
+      <url>https://github.com/mateusrdp/oxiguitar/releases/tag/v0.22.0</url>
+    </release>
+    <release version="0.21.9" date="2026-11-24" type="development">
+      <description>
+        <p>apt is stopped only when it is stuck, never for being slow (24 Nov 2026: the v0.21.8 packages' AppImage job failed three times on a 185 kB/s mirror although each try had downloaded more). scripts/apt-install.sh watches the bytes in apt's download folders and stops apt only when they have not grown ...</p>
+      </description>
+      <url>https://github.com/mateusrdp/oxiguitar/releases/tag/v0.21.9</url>
+    </release>
+    <release version="0.21.8" date="2026-11-24" type="development">
+      <description>
+        <p>The menus are shorter (#339): Edit keeps Undo, Redo, Select All and the clipboard, and the beat, bar and track commands are in a Beat, a Bar and a Track submenu. Chord, Text, Type Lyrics and Custom N-tuplet left Edit, as the palette has them (their keys work as before). Transpose Selection… and ...</p>
+      </description>
+      <url>https://github.com/mateusrdp/oxiguitar/releases/tag/v0.21.8</url>
+    </release>
+    <release version="0.21.7" date="2026-11-23" type="development">
+      <description>
+        <p>The manual's introduction explains the ideas behind OxiGuitar (tablature and notation, plugins, sound sets, the .oxg file), its pages on tracks, tools, saving and plugins have screenshots, and it has a Credits page. ARCHITECTURE.md says what the core can't do yet, what is left out on purpose and ...</p>
+      </description>
+      <url>https://github.com/mateusrdp/oxiguitar/releases/tag/v0.21.7</url>
+    </release>
+    <release version="0.21.6" date="2026-11-22" type="development">
+      <description>
+        <p>Every test with one command (mateusrdp/oxiguitar#273): scripts/test-all.py builds and runs all of this repository's tests on your own corpus (--corpus DIR or OXIGUITARCORPUS), with a progress bar, a summary to paste into an issue and a log to diagnose from. The manual has a Features page naming the ...</p>
+      </description>
+      <url>https://github.com/mateusrdp/oxiguitar/releases/tag/v0.21.6</url>
+    </release>
+    <release version="0.21.5" date="2026-11-20" type="development">
+      <description>
+        <p>Plugin interface 1.14 (the SDK crates are at 1.14.0; for #227, a chat with a language model as a plugin of its own): everything is generic, and the core holds nothing of the plugin. A plugin can draw controls of its own on a surface, a drawing at the window's scale that is told its size and takes ...</p>
+      </description>
+      <url>https://github.com/mateusrdp/oxiguitar/releases/tag/v0.21.5</url>
+    </release>
+    <release version="0.21.4" date="2026-11-20" type="development">
+      <description>
+        <p>Plugin interface 1.13 (the SDK crates are at 1.13.0; for #240, audio played along with the score as a plugin): a plugin that draws on the page is told when each of its places and every bar are played, and a drawing can run on from its box for some seconds of the music, across beats, bars and ...</p>
+      </description>
+      <url>https://github.com/mateusrdp/oxiguitar/releases/tag/v0.21.4</url>
+    </release>
+    <release version="0.21.3" date="2026-11-19" type="development">
+      <description>
+        <p>Plugin interface 1.12 (the SDK crates are at 1.12.0; #294): a plugin that plays the notes its own way is also given the track's General MIDI program, each staff's tuning and capo (so it knows each note's fret), and the track's settings for it, as its track-dialog section keeps them. The request ...</p>
+      </description>
+      <url>https://github.com/mateusrdp/oxiguitar/releases/tag/v0.21.3</url>
+    </release>
+    <release version="0.21.2" date="2026-11-19" type="development">
+      <description>
+        <p>One File → Export Audio… for every audio format (#313): the export dialog has a Format list with every format the installed plugins export to, and starts with the one picked last. Under it are the picked format's own choices (bit depth, rate, bitrate), from its plugin; Export… keeps them, Cancel ...</p>
+      </description>
+      <url>https://github.com/mateusrdp/oxiguitar/releases/tag/v0.21.2</url>
+    </release>
+    <release version="0.21.1" date="2026-11-17" type="development">
+      <description>
+        <p>Plugin interface 1.10 (the SDK crates are at 1.10.0; ADR 0012): the core knows no shared folder's name. The two that interface 1.3 named, soundfonts and nam (SharedFolder, Folders::shared), are retired: a plugin asks for its shared folders by name (host.folder, interface 1.8). Older plugins still ...</p>
+      </description>
+      <url>https://github.com/mateusrdp/oxiguitar/releases/tag/v0.21.1</url>
+    </release>
+    <release version="0.21.0" date="2026-11-17" type="development">
+      <description>
+        <p>The core owns nothing of a plugin (Mateus, 17 Nov 2026; ADR 0012; oxiguitar-midi#19): a plugin shows its settings in a dialog of its own, with OK and Cancel, opened from its menu entry (the MIDI plugin's Plugins → MIDI Sound Sets…, the WAV plugin's Plugins → WAV Export Settings…, once they are ...</p>
+      </description>
+      <url>https://github.com/mateusrdp/oxiguitar/releases/tag/v0.21.0</url>
+    </release>
+    <release version="0.20.1" date="2026-11-17" type="development">
+      <description>
+        <p>Drum entry (docs/parity.md, gap 1; docs/design/drums.md): drum tracks can be written. On the drum staff, move the caret to a line or space and press Enter for the drum the kit puts there, or 1 to 9 for the others sharing it (snare, side stick, electric snare, hand clap; closed and open hi-hat), as ...</p>
+      </description>
+      <url>https://github.com/mateusrdp/oxiguitar/releases/tag/v0.20.1</url>
+    </release>
+    <release version="0.20.0" date="2026-11-16" type="development">
+      <description>
+        <p>Plugins own their tools: plugin interface 1.8 (#293, #250). A plugin can now, with no change to OxiGuitar:</p>
+      </description>
+      <url>https://github.com/mateusrdp/oxiguitar/releases/tag/v0.20.0</url>
+    </release>
+    <release version="0.19.2" date="2026-11-15" type="development">
+      <description>
+        <p>Harmonize… (#235): chords found for the music and written above the caret's track with their diagrams, as one step for Undo (Tools → Harmonize…, or right-click on the page). The caret's track is the melody; by default the other tracks but drums are heard too, as the accompaniment, whose notes and ...</p>
+      </description>
+      <url>https://github.com/mateusrdp/oxiguitar/releases/tag/v0.19.2</url>
+    </release>
+    <release version="0.19.1" date="2026-11-11" type="development">
+      <description>
+        <p>Drag-to-select beats on the score canvas (#262): click and drag to select a range of beats — the selection updates in real-time. Same (track, staff, voice) produces beat-level selection; crossing boundaries produces bar-level selection.</p>
+      </description>
+      <url>https://github.com/mateusrdp/oxiguitar/releases/tag/v0.19.1</url>
+    </release>
+    <release version="0.19.0" date="2026-11-11" type="development">
+      <description>
+        <p>Bar colour picker now works on all bars (#272): the colour swatches in the Bar tab sidebar apply to every bar, and muting still greys out voices correctly — mutefrom now converts both Paint::Ink and Paint::Custom to Paint::Muted.</p>
+      </description>
+      <url>https://github.com/mateusrdp/oxiguitar/releases/tag/v0.19.0</url>
+    </release>
+    <release version="0.18.0" date="2026-11-09" type="development">
+      <description>
+        <p>Plugin interface 1.7: format plugins can recognise XML files by their first element (xmlroot), wherever the declaration, comments and document type leave it, and ZIP containers by their root file's first element (containerroot), as compressed MusicXML (.mxl) and MuseScore's .mscz need (#223). The ...</p>
+      </description>
+      <url>https://github.com/mateusrdp/oxiguitar/releases/tag/v0.18.0</url>
+    </release>
+    <release version="0.17.0" date="2026-11-08" type="development">
+      <description>
+        <p>The rest of the palette works (v0.17, docs/design/palette.md): every notation tool that said "comes in M5" now edits the score, on the caret's note or beat or on every one selected, each one step for Undo. Slurs (Legato), crescendo and decrescendo hairpins, 8va, 8vb, 15ma and 15mb lines, and ...</p>
+      </description>
+      <url>https://github.com/mateusrdp/oxiguitar/releases/tag/v0.17.0</url>
+    </release>
+    <release version="0.16.0" date="2026-11-08" type="development">
+      <description>
+        <p>Fit Bars to Time Signature… (#222): after changing a song's time signature, fits the bars that no longer add up, in every track, as one step for Undo (Tools for the whole song, or right-click on the page for the selected bars). Re-bar lets the music flow across the bar lines: notes keep their ...</p>
+      </description>
+      <url>https://github.com/mateusrdp/oxiguitar/releases/tag/v0.16.0</url>
+    </release>
+    <release version="0.15.0" date="2026-11-08" type="development">
+      <description>
+        <p>Find Fingering (#157): a string and fret for every note of the selection (right-click on the page, or Edit → Find Fingering for Selection), a track (right-click on its name) or every track (Tools), as one step for Undo. It searches the whole passage for the way through it that asks least of the ...</p>
+      </description>
+      <url>https://github.com/mateusrdp/oxiguitar/releases/tag/v0.15.0</url>
+    </release>
+    <release version="0.14.0" date="2026-11-08" type="development">
+      <description>
+        <p>A track's sections in the Track tab work while the song plays (#232, from oxiguitar-eq#7): the equalizer's bands and mode and the amp's Input and Output change the sound as you move them, gliding there so nothing clicks, with the equalizer 0.2 and the amp plugin 0.3. The change is saved beside the ...</p>
+      </description>
+      <url>https://github.com/mateusrdp/oxiguitar/releases/tag/v0.14.0</url>
+    </release>
+    <release version="0.13.2" date="2026-11-07" type="development">
+      <description>
+        <p>The MIDI plugin's settings drop-down lists reach the window's edge and follow it when it is resized, so long option strings are never cut off.</p>
+      </description>
+      <url>https://github.com/mateusrdp/oxiguitar/releases/tag/v0.13.2</url>
+    </release>
+    <release version="0.13.1" date="2026-11-04" type="development">
+      <description>
+        <p>A plugin's settings window opens twice as large (960 by 640), and its drop-down lists stretch to the window's edge and follow it when it is resized, in the settings window and in the panels that show a plugin's tab. The names of sounds are long and were cut short by drop-downs as wide as their ...</p>
+      </description>
+      <url>https://github.com/mateusrdp/oxiguitar/releases/tag/v0.13.1</url>
+    </release>
+    <release version="0.13.0" date="2026-11-04" type="development">
+      <description>
+        <p>Publishing a release tells the package repositories and the Homebrew tap by itself (publish.yml, #226, as each plugin's does), so the apt and dnf repositories and the tap follow without running their workflows by hand.</p>
+      </description>
+      <url>https://github.com/mateusrdp/oxiguitar/releases/tag/v0.13.0</url>
+    </release>
+    <release version="0.12.1" date="2026-11-03" type="development">
+      <description>
+        <p>The apt and dnf packages also recommend the ALSA and PipeWire audio output plugins, so OxiGuitar has a way to play sound once installed.</p>
+      </description>
+      <url>https://github.com/mateusrdp/oxiguitar/releases/tag/v0.12.1</url>
+    </release>
+    <release version="0.12.0" date="2026-11-02" type="development">
+      <description>
+        <p>The plugins move to repositories and packages of their own: OxiGuitar itself no longer carries them, and the apt and dnf packages recommend the Guitar Pro and MIDI plugins.</p>
+      </description>
+      <url>https://github.com/mateusrdp/oxiguitar/releases/tag/v0.12.0</url>
+    </release>
+    <release version="0.11.0" date="2026-11-01" type="development">
+      <description>
+        <p>Amp models (NAM) and WAV export, the sound plugin renamed MIDI, dialogs that say what is missing, and the plugin interface frozen at 1.4 before the plugins move to repositories of their own.</p>
+      </description>
+      <url>https://github.com/mateusrdp/oxiguitar/releases/tag/v0.11.0</url>
+    </release>
+    <release version="0.10.0" date="2026-10-26" type="development">
+      <description>
+        <p>Recorded guitars, basses and drums: SFZ instruments play in the sound plugin, picked per role in its settings.</p>
+      </description>
+      <url>https://github.com/mateusrdp/oxiguitar/releases/tag/v0.10.0</url>
+    </release>
+    <release version="0.9.0" date="2026-10-26" type="development">
+      <description>
+        <p>The player: transport, cursor, loop, count-in, metronome, speed and mixer, with SoundFont sound sets.</p>
+      </description>
+      <url>https://github.com/mateusrdp/oxiguitar/releases/tag/v0.9.0</url>
+    </release>
+    <release version="0.5.0" date="2026-10-21" type="development">
+      <description>
+        <p>The editor: note entry, effects, chords, lyrics, tracks, transposition, and saving Guitar Pro files.</p>
+      </description>
+      <url>https://github.com/mateusrdp/oxiguitar/releases/tag/v0.5.0</url>
+    </release>
+    <release version="0.2.0" date="2026-10-19" type="development">
+      <description>
+        <p>Plugins: every file format is a plugin, with a plugin manager and a developer guide.</p>
+      </description>
+      <url>https://github.com/mateusrdp/oxiguitar/releases/tag/v0.2.0</url>
+    </release>
+    <release version="0.1.0" date="2026-10-17" type="development">
+      <description>
+        <p>The viewer: Guitar Pro files as notation and tablature, four layouts, PDF export.</p>
+      </description>
+      <url>https://github.com/mateusrdp/oxiguitar/releases/tag/v0.1.0</url>
+    </release>
+  </releases>
+</component>

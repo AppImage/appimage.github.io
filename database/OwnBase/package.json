@@ -1,0 +1,18 @@
+{
+  "name": "OwnBase",
+  "version": "0.2.0-alpha.71",
+  "private": true,
+  "type": "module",
+  "main": "./out/main/index.js",
+  "description": "OwnBase — self-hosted team chat",
+  "author": "OwnBase contributors",
+  "homepage": "https://ownbase.site",
+  "dependencies": {
+    "@fastify/cors": "^11.4.3",
+    "bonjour-service": "^1.3.0",
+    "electron-updater": "^6.8.11",
+    "fastify": "^5.12.8",
+    "ws": "^8.23.0",
+    "zod": "^4.6.7"
+  }
+}
