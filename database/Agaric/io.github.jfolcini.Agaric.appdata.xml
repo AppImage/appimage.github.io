@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  AppStream MetaInfo of the AppImage: scripts/fix-appimage-icons.sh ships it
+  as usr/share/metainfo/io.github.jfolcini.Agaric.appdata.xml, and the
+  AppImageHub page (https://appimage.github.io/Agaric/) is built from it.
+-->
+<component type="desktop-application">
+  <id>io.github.jfolcini.Agaric</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-3.0-or-later</project_license>
+
+  <name>Agaric</name>
+  <summary>Notes, a daily journal and tasks, kept on your own devices</summary>
+
+  <description>
+    <p>
+      Agaric is a note-taking app for one person and their own devices.
+      Write in today's page, turn a line into a task, link it to another
+      page, and find it again later. Everything is kept in a database on
+      your computer. There is no account, no server and no cloud copy.
+    </p>
+    <p>
+      It is for someone who thinks in outlines, keeps a daily journal,
+      tracks tasks beside their notes, and wants a phone and a computer to
+      hold the same notes without a subscription.
+    </p>
+    <p>What you can do:</p>
+    <ul>
+      <li>Journal: a page for each day, shown as a day, a week, a month or one continuous stream.</li>
+      <li>Outline: every paragraph, heading or task is a block that nests, folds and drags.</li>
+      <li>Tasks: states, priorities, due dates and repeats, and an Agenda that gathers the tasks of every page.</li>
+      <li>Links and tags: they survive a rename, every page lists what links to it, and a graph shows how pages connect.</li>
+      <li>Search: find words in every note, and narrow the results by tag, task state or date.</li>
+      <li>Sync: pair your devices once, and they sync directly over your own network while Agaric is open on both.</li>
+      <li>Yours to keep: Markdown import and export, no telemetry and no ads.</li>
+    </ul>
+    <p>
+      What it does not do: there is no cloud copy, no iPhone app and no
+      sharing with other people. Agaric also runs on Android, Windows and
+      macOS.
+    </p>
+  </description>
+
+  <launchable type="desktop-id">Agaric.desktop</launchable>
+
+  <url type="homepage">https://github.com/jfolcini/agaric</url>
+  <url type="bugtracker">https://github.com/jfolcini/agaric/issues</url>
+  <url type="vcs-browser">https://github.com/jfolcini/agaric</url>
+
+  <developer id="io.github.jfolcini">
+    <name>jfolcini</name>
+  </developer>
+
+  <!--
+    scripts/bump-version.sh points these at each release's tag, so a
+    release's page keeps its own images.
+  -->
+  <screenshots>
+    <screenshot type="default">
+      <caption>Today's page, with the tasks of every other page beside it</caption>
+      <image>https://raw.githubusercontent.com/jfolcini/agaric/1.1.0/packaging/appimagehub/screenshots/journal.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>A page: headings, nested blocks, tasks with dates, a tip and a table</caption>
+      <image>https://raw.githubusercontent.com/jfolcini/agaric/1.1.0/packaging/appimagehub/screenshots/page.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>The Agenda gathers the open tasks of every page, day by day</caption>
+      <image>https://raw.githubusercontent.com/jfolcini/agaric/1.1.0/packaging/appimagehub/screenshots/agenda.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>The week in seven columns, each day with its first words and its tasks</caption>
+      <image>https://raw.githubusercontent.com/jfolcini/agaric/1.1.0/packaging/appimagehub/screenshots/week.png</image>
+    </screenshot>
+  </screenshots>
+
+  <!-- scripts/bump-version.sh adds one <release> per release. -->
+  <releases>
+    <release version="1.1.0" date="2026-12-26"/>
+    <release version="1.0.12" date="2026-12-21"/>
+    <release version="1.0.11" date="2026-12-21"/>
+    <release version="1.0.10" date="2026-12-15"/>
+    <release version="1.0.9" date="2026-12-12"/>
+    <release version="1.0.8" date="2026-12-10"/>
+    <release version="1.0.7" date="2026-12-10"/>
+    <release version="1.0.6" date="2026-12-10"/>
+    <release version="1.0.5" date="2026-12-09"/>
+    <release version="1.0.4" date="2026-12-07"/>
+    <release version="1.0.3" date="2026-12-04"/>
+    <release version="1.0.2" date="2026-12-04"/>
+    <release version="1.0.1" date="2026-12-02"/>
+    <release version="1.0.0" date="2026-11-30"/>
+    <release version="0.27.0" date="2026-11-27"/>
+    <release version="0.26.0" date="2026-11-19"/>
+    <release version="0.25.0" date="2026-11-17"/>
+    <release version="0.24.0" date="2026-11-14"/>
+    <release version="0.23.0" date="2026-11-06"/>
+  </releases>
+
+  <content_rating type="oars-1.1"/>
+
+  <categories>
+    <category>Office</category>
+    <category>WordProcessor</category>
+    <category>Utility</category>
+  </categories>
+
+  <keywords>
+    <keyword>outliner</keyword>
+    <keyword>notes</keyword>
+    <keyword>tasks</keyword>
+    <keyword>journal</keyword>
+    <keyword>knowledge-base</keyword>
+    <keyword>local-first</keyword>
+    <keyword>markdown</keyword>
+  </keywords>
+</component>
