@@ -73,6 +73,9 @@
   <content_rating type="oars-1.1"/>
 
   <releases>
+    <release version="1.10.0" date="2026-12-26">
+      <url type="details">https://github.com/iagodpassos/libremerge/releases/tag/v1.10.0</url>
+    </release>
     <release version="1.9.0" date="2026-12-18">
       <url type="details">https://github.com/iagodpassos/libremerge/releases/tag/v1.9.0</url>
     </release>

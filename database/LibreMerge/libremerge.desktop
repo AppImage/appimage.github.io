@@ -28,7 +28,7 @@ Keywords[fr]=diff;merge;comparer;fusionner;winmerge;
 Keywords[pt_BR]=diff;merge;comparar;mesclar;winmerge;
 Keywords[zh_CN]=diff;merge;比较;合并;差异;winmerge;
 StartupWMClass=libremerge
-X-AppImage-Version=1.9.0
+X-AppImage-Version=1.10.0
 
 [AppImageHub]
 # Dear upstream developer, please include update information in your AppImage
