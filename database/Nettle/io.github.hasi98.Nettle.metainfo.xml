@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- SPDX-License-Identifier: GPL-3.0-or-later -->
+<component type="desktop-application">
+  <id>io.github.hasi98.Nettle</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-3.0-or-later</project_license>
+  <name>Nettle</name>
+  <summary>See and control your network traffic, per app</summary>
+  <developer id="io.github.hasi98">
+    <name>Nettle Contributors</name>
+  </developer>
+  <description>
+    <p>Nettle shows which apps use your network, how much, and what they connect to.</p>
+    <ul>
+      <li>Live speeds and connections for every app</li>
+      <li>Open ports, with the program and service behind them</li>
+      <li>History by app, host, country, network and port</li>
+      <li>Blocking and speed limits for each app</li>
+      <li>Alerts for new apps, unusual traffic, new devices and your data plan</li>
+    </ul>
+    <p>The app needs the Nettle service, which is in the package nettle-monitor.</p>
+  </description>
+  <launchable type="desktop-id">nettle-monitor-gui.desktop</launchable>
+  <provides>
+    <binary>nettle-gui</binary>
+  </provides>
+  <url type="homepage">https://github.com/hasi98/nettle</url>
+  <url type="bugtracker">https://github.com/hasi98/nettle/issues</url>
+  <categories>
+    <category>Network</category>
+    <category>Monitor</category>
+  </categories>
+  <content_rating type="oars-1.1"/>
+  <releases>
+    <release version="0.2.0" date="2026-12-26"/>
+  </releases>
+</component>
