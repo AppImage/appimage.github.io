@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>dev.bdg.beat-data-generator</id>
+
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-3.0-only</project_license>
+
+  <name>Beat Data Generator</name>
+  <summary>Music beat-marker editor</summary>
+
+  <description>
+    <p>
+      Beat Data Generator is a beat-marker editor for music. Place beat markers, BPM change points and notes on a waveform timeline, then generate the beat data needed by rhythm games and other software from one project.
+    </p>
+    <p>
+      It features real-time waveform rendering, automatic BPM and beat analysis, BPM tempo maps, variable playback speed, metronome presets, loops, and timestamp or CMX3600 EDL export.
+    </p>
+  </description>
+
+  <launchable type="desktop-id">beat-data-generator.desktop</launchable>
+
+  <url type="homepage">https://github.com/BUGJI/beat_data_generator</url>
+  <url type="bugtracker">https://github.com/BUGJI/beat_data_generator/issues</url>
+
+  <developer id="io.github.bugji">
+    <name>BUGJI</name>
+  </developer>
+
+  <categories>
+    <category>AudioVideo</category>
+    <category>Audio</category>
+  </categories>
+
+  <screenshots>
+    <screenshot type="default">
+      <caption>Editing beat markers on the main window</caption>
+      <image type="source" width="1920" height="1080">https://raw.githubusercontent.com/BUGJI/beat_data_generator/dev/docs/screenshots/main.png</image>
+    </screenshot>
+  </screenshots>
+
+  <releases>
+    <release version="0.3.20" date="2026-12-27"/>
+  </releases>
+
+  <provides>
+    <binary>beat-data-generator</binary>
+  </provides>
+
+  <content_rating type="oars-1.1"/>
+</component>
