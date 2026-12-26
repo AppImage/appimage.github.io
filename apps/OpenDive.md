@@ -7,9 +7,8 @@ license: "MIT"
 
 icons:
   - OpenDive/icons/1024x1024/opendive.png
-
 screenshots:
-  - OpenDive/screenshot.png
+- https://raw.githubusercontent.com/elreco/opendive/main/docs/screenshots/appimage.png
 
 authors:
   - name: "elreco"
@@ -29,7 +28,7 @@ desktop:
     Type: Application
     Icon: opendive
     StartupWMClass: OpenDive
-    X-AppImage-Version: 1.11.12
+    X-AppImage-Version: 1.11.16
     Comment: Control your desktop by voice or text
     Categories: Utility
   AppImageHub:
@@ -45,5 +44,5 @@ desktop:
     X-AppImage-Glibc-Required: GLIBC_2.30
     X-AppImage-Payload-License: MIT
 
-electron: {"name":"opendive","productName":"OpenDive","version":"1.11.12","private":true,"description":"Control your desktop by voice or text","author":"elreco and OpenDive contributors","main":"app/main.js","bin":{"opendive":"bin/opendive.cjs"},"dependencies":{"@google/genai":"3.11.0","@modelcontextprotocol/sdk":"1.32.2","@tesseract.js-data/eng":"1.0.0","@trycua/cua-driver":"0.82.1","electron-updater":"6.8.11","eventsource-parser":"3.1.1","koffi":"^3.5.0","marked":"18.4.1","openai":"7.76.0","tesseract-wasm":"0.11.0","ws":"^8.23.2","zod":"4.6.7"},"license":"MIT","repository":{"type":"git","url":"git+https://github.com/elreco/opendive.git"},"homepage":"https://github.com/elreco/opendive","bugs":{"url":"https://github.com/elreco/opendive/issues"},"engines":{"node":">=22.13.0"},"overrides":{"@electron/asar":"$@electron/asar","tar":"8.1.8","minimatch@>=7":"11.0.13","semver@7":"7.8.6","plist":"5.0.1"}}
+electron: {"name":"opendive","productName":"OpenDive","version":"1.11.16","private":true,"description":"Control your desktop by voice or text","author":"elreco and OpenDive contributors","main":"app/main.js","bin":{"opendive":"bin/opendive.cjs"},"dependencies":{"@google/genai":"3.11.0","@modelcontextprotocol/sdk":"1.32.2","@tesseract.js-data/eng":"1.0.0","@trycua/cua-driver":"0.86.0","electron-updater":"6.8.11","eventsource-parser":"3.1.1","koffi":"^3.5.0","marked":"18.4.1","openai":"7.76.0","tesseract-wasm":"0.11.0","ws":"^8.23.2","zod":"4.6.7"},"license":"MIT","repository":{"type":"git","url":"git+https://github.com/elreco/opendive.git"},"homepage":"https://github.com/elreco/opendive","bugs":{"url":"https://github.com/elreco/opendive/issues"},"engines":{"node":">=22.13.0"},"overrides":{"@electron/asar":"$@electron/asar","tar":"8.1.8","minimatch@>=7":"11.0.13","semver@7":"7.8.6","plist":"5.0.1"}}
 ---
