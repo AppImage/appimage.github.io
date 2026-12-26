@@ -1,6 +1,6 @@
 [Desktop Entry]
 Categories=Office;
-Exec=agaric
+Exec=agaric %U
 StartupWMClass=agaric
 Icon=agaric
 Name=Agaric

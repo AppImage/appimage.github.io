@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>io.github.adam_bouafia.DustPan</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-3.0-or-later</project_license>
+  <name>DustPan</name>
+  <summary>Clean, speed up and look after your Linux system</summary>
+  <developer id="io.github.adam_bouafia">
+    <name>Adam Bouafia</name>
+  </developer>
+  <description>
+    <p>
+      DustPan is an all-in-one maintenance app for the Linux desktop. It finds junk files,
+      cleans browsers, manages startup apps, keeps software up to date and helps you find
+      what fills your disk, in one window.
+    </p>
+    <ul>
+      <li>Health Check: one score for junk, privacy, updates, issues, startup and free space</li>
+      <li>Custom Clean: system caches, logs, the trash, 11 browsers, Electron apps and developer caches</li>
+      <li>Fix issues: broken launchers, dead links, stale file associations, leftover app data</li>
+      <li>Startup: login apps, user and system services, cron jobs and boot time</li>
+      <li>Performance: put background apps to sleep and wake them again</li>
+      <li>Software Updater for system packages, Flatpak, Snap and firmware</li>
+      <li>Uninstaller with leftover search</li>
+      <li>Disk Analyzer and Duplicate Finder</li>
+      <li>Drive Wiper, snapshot manager and system information with drive health</li>
+      <li>Scheduled and automatic cleaning</li>
+    </ul>
+    <p>
+      Items that change system files ask for your password once per run, through polkit.
+    </p>
+  </description>
+  <screenshots>
+    <screenshot type="default">
+      <image>https://raw.githubusercontent.com/adam-bouafia/dustpan/main/docs/screenshots/01-health.png</image>
+      <caption>Health Check: one score and the problems behind it</caption>
+    </screenshot>
+    <screenshot>
+      <image>https://raw.githubusercontent.com/adam-bouafia/dustpan/main/docs/screenshots/02-custom-clean.png</image>
+      <caption>Custom Clean: pick what to clean, with sizes</caption>
+    </screenshot>
+    <screenshot>
+      <image>https://raw.githubusercontent.com/adam-bouafia/dustpan/main/docs/screenshots/03-fix-issues.png</image>
+      <caption>Fix Issues: broken launchers, dead links and login apps</caption>
+    </screenshot>
+    <screenshot>
+      <image>https://raw.githubusercontent.com/adam-bouafia/dustpan/main/docs/screenshots/04-updates.png</image>
+      <caption>Updates for system packages and firmware</caption>
+    </screenshot>
+    <screenshot>
+      <image>https://raw.githubusercontent.com/adam-bouafia/dustpan/main/docs/screenshots/05-duplicates.png</image>
+      <caption>Duplicates: keep one copy, move the rest to the trash</caption>
+    </screenshot>
+    <screenshot>
+      <image>https://raw.githubusercontent.com/adam-bouafia/dustpan/main/docs/screenshots/06-settings.png</image>
+      <caption>Settings: exclusions and cookies to keep</caption>
+    </screenshot>
+    <screenshot>
+      <image>https://raw.githubusercontent.com/adam-bouafia/dustpan/main/docs/screenshots/07-health-dark.png</image>
+      <caption>Health Check in the dark style</caption>
+    </screenshot>
+  </screenshots>
+  <branding>
+    <color type="primary" scheme_preference="light">#a3cff2</color>
+    <color type="primary" scheme_preference="dark">#0d3d6b</color>
+  </branding>
+  <launchable type="desktop-id">io.github.adam_bouafia.DustPan.desktop</launchable>
+  <url type="homepage">https://github.com/adam-bouafia/dustpan</url>
+  <url type="bugtracker">https://github.com/adam-bouafia/dustpan/issues</url>
+  <url type="vcs-browser">https://github.com/adam-bouafia/dustpan</url>
+  <url type="help">https://github.com/adam-bouafia/dustpan/tree/main/docs</url>
+  <url type="contact">https://adam-bouafia.github.io</url>
+  <url type="donation">https://paypal.me/AdamBouafia</url>
+  <categories>
+    <category>System</category>
+    <category>Utility</category>
+  </categories>
+  <keywords>
+    <keyword>cleaner</keyword>
+    <keyword>junk</keyword>
+    <keyword>privacy</keyword>
+    <keyword>uninstall</keyword>
+    <keyword>duplicates</keyword>
+  </keywords>
+  <provides>
+    <binary>dustpan</binary>
+  </provides>
+  <content_rating type="oars-1.1"/>
+  <supports>
+    <control>pointing</control>
+    <control>keyboard</control>
+  </supports>
+  <requires>
+    <display_length compare="ge">600</display_length>
+  </requires>
+  <releases>
+    <release version="0.1.2" date="2026-12-25">
+      <description>
+        <p>A manual page: man dustpan describes every command line option.</p>
+      </description>
+    </release>
+    <release version="0.1.1" date="2026-12-24">
+      <description>
+        <p>Fixes and packaging:</p>
+        <ul>
+          <li>Startup no longer lists login apps meant for another desktop</li>
+          <li>The AppImage carries GTK 4 and libadwaita and runs on any distribution</li>
+          <li>Ubuntu PPA builds for arm64</li>
+        </ul>
+      </description>
+    </release>
+    <release version="0.1.0" date="2026-12-24">
+      <description>
+        <p>First release, with:</p>
+        <ul>
+          <li>A Health Check with one score and a one-click fix</li>
+          <li>Custom Clean for system junk, 11 browsers, Electron apps and developer caches</li>
+          <li>Fix Issues, Startup, Performance, Updates and an Uninstaller</li>
+          <li>Disk Usage, Duplicates, a Drive Wiper, Snapshots and System Info</li>
+          <li>Scheduled and automatic cleaning, a command line and 17 languages</li>
+        </ul>
+      </description>
+    </release>
+  </releases>
+</component>

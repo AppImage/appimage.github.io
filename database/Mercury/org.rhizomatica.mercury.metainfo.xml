@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>org.rhizomatica.mercury</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-3.0-or-later</project_license>
+  <name>Mercury Modem</name>
+  <summary>HF radio modem for ARQ and broadcast digital communication</summary>
+  <description>
+    <p>
+      Mercury is part of the HERMES project (High-Frequency Emergency and Rural
+      Multimedia Exchange System) by Rhizomatica. It turns a single-sideband HF
+      radio into a reliable data link for email, files, and messages without
+      internet or cellular infrastructure.
+    </p>
+    <p>
+      This single-binary desktop application combines the Mercury C modem engine
+      with a native graphical interface featuring a live waterfall and spectrum
+      display, telemetry, soundcard and radio PTT configuration, a built-in ARQ
+      and broadcast chat client, and a VARA-compatible TCP TNC interface.
+    </p>
+  </description>
+  <launchable type="desktop-id">org.rhizomatica.mercury.desktop</launchable>
+  <url type="homepage">https://github.com/Rhizomatica/mercury</url>
+  <url type="bugtracker">https://github.com/Rhizomatica/mercury/issues</url>
+  <developer_name>Rhizomatica</developer_name>
+  <categories>
+    <category>Network</category>
+    <category>HamRadio</category>
+  </categories>
+  <keywords>
+    <keyword>HF</keyword>
+    <keyword>radio</keyword>
+    <keyword>modem</keyword>
+    <keyword>FreeDV</keyword>
+    <keyword>ARQ</keyword>
+    <keyword>HERMES</keyword>
+  </keywords>
+  <content_rating type="oars-1.1" />
+  <provides>
+    <binary>mercury-ui</binary>
+  </provides>
+  <releases>
+    <release version="1.9.29" date="2026-12-23" />
+  </releases>
+</component>

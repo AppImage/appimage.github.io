@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <!-- z3d: an ocarina under a falling moon, our own drawing. -->
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2b1f4a"/>
+      <stop offset="1" stop-color="#14304a"/>
+    </linearGradient>
+    <radialGradient id="moon" cx="0.4" cy="0.35" r="0.7">
+      <stop offset="0" stop-color="#ffe7a8"/>
+      <stop offset="1" stop-color="#e0a85a"/>
+    </radialGradient>
+    <linearGradient id="clay" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#5fd0e8"/>
+      <stop offset="1" stop-color="#2a7fb8"/>
+    </linearGradient>
+  </defs>
+  <rect x="8" y="8" width="240" height="240" rx="48" fill="url(#sky)"/>
+  <circle cx="182" cy="74" r="44" fill="url(#moon)"/>
+  <circle cx="168" cy="66" r="7" fill="#c98a45" opacity="0.6"/>
+  <circle cx="194" cy="92" r="5" fill="#c98a45" opacity="0.6"/>
+  <circle cx="64" cy="58" r="3" fill="#fff" opacity="0.8"/>
+  <circle cx="98" cy="36" r="2" fill="#fff" opacity="0.7"/>
+  <circle cx="40" cy="104" r="2" fill="#fff" opacity="0.6"/>
+  <!-- the ocarina: a round body with its mouthpiece to the left -->
+  <g transform="rotate(-18 128 170)">
+    <path d="M40 160 L74 150 C84 124 128 112 170 120 C214 128 226 170 204 192 C182 214 118 216 84 196 L44 176 Z"
+          fill="url(#clay)" stroke="#0e2238" stroke-width="6" stroke-linejoin="round"/>
+    <path d="M96 140 C122 128 160 128 186 140" fill="none" stroke="#bff0fa" stroke-width="6"
+          stroke-linecap="round" opacity="0.7"/>
+    <circle cx="112" cy="168" r="8" fill="#0e2238"/>
+    <circle cx="140" cy="162" r="8" fill="#0e2238"/>
+    <circle cx="168" cy="166" r="8" fill="#0e2238"/>
+    <circle cx="154" cy="190" r="6" fill="#0e2238"/>
+  </g>
+</svg>

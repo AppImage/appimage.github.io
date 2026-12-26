@@ -1,0 +1,28 @@
+[Desktop Entry]
+Type=Application
+Name=Capturador
+GenericName=Screen Capture Tool
+GenericName[es]=Herramienta de captura de pantalla
+Comment=Capture, annotate and save screenshots
+Comment[es]=Captura, anota y guarda capturas de pantalla
+Exec=capturador
+Icon=capturador
+Terminal=false
+Categories=Utility;Graphics;
+Keywords=screenshot;screen;capture;annotation;snip;
+Keywords[es]=captura;pantalla;recorte;anotacion;captura de pantalla;
+StartupNotify=true
+# Wayland app_id and X11 WM_CLASS come from rune::set_app_id(APP_ID) in
+# src/main.rs; keep this in sync with src/platform/linux/lifecycle.rs.
+StartupWMClass=com.capturador.Capturador
+
+[AppImageHub]
+X-AppImage-UpdateInformation=gh-releases-zsync|javicordero|capturador|latest|Capturador-*-x86_64.AppImage.zsync
+X-AppImage-Signature=directory '/home/runner/.gnupg' created keybox '/home/runner/.gnupg/pubring.kbx' created [don't know]: invalid packet (ctb=0a) no signature found the signature could not be verified. Please remember that the signature file (.sig or .asc) should be the first file given on the command line. 
+X-AppImage-Type=2
+X-AppImage-Architecture=x86_64
+X-AppImage-Libc=host
+X-AppImage-Runtime=static
+X-AppImage-Self-Contained=false
+X-AppImage-Glibc-Required=GLIBC_2.35
+X-AppImage-Payload-License=MIT

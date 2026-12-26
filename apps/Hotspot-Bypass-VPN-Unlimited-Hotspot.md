@@ -2,7 +2,7 @@
 layout: app
 
 permalink: /Hotspot-Bypass-VPN-Unlimited-Hotspot/
-description: "Route this PC's traffic through an Android phone's SOCKS5 proxy"
+description: "Use your phone's internet on this computer"
 license: "MIT"
 
 icons:
@@ -25,14 +25,14 @@ desktop:
   Desktop Entry:
     Type: Application
     Name: Hotspot Bypass VPN
-    Comment: Route this PC's traffic through an Android phone's SOCKS5 proxy
+    Comment: Use your phone's internet on this computer
     Exec: hotspot-bypass
     Icon: hotspot-bypass
     Terminal: false
     Categories: Network
     Keywords: vpn
     StartupNotify: true
-    X-AppImage-Version: 6.1.1
+    X-AppImage-Version: v6.2.1
   AppImageHub:
     X-AppImage-Signature: 'directory ''/home/runner/.gnupg'' created keybox ''/home/runner/.gnupg/pubring.kbx''
       created [don''t know]: invalid packet (ctb=0a) no signature found the signature

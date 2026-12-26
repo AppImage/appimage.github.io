@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>com.capturador.Capturador</id>
+  <!-- This metadata file is dedicated to the public domain (CC0-1.0); the
+       application itself is MIT (see LICENSE at the repository root and
+       https://spdx.org/licenses/MIT.html). -->
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>MIT</project_license>
+  <name>Capturador</name>
+  <summary>Capture and annotate screenshots</summary>
+  <summary xml:lang="es">Captura y anota la pantalla</summary>
+  <description>
+    <p>
+      Capturador captures a region, a window, a monitor or the whole desktop,
+      lets you annotate, combine and pin the result, and saves it or copies it
+      to the clipboard. The Linux backend is X11-first; on Wayland, capture goes
+      through the desktop portal when the session provides one.
+    </p>
+    <p xml:lang="es">
+      Capturador captura una region, una ventana, un monitor o todo el
+      escritorio, permite anotar, combinar y fijar el resultado, y lo guarda o
+      lo copia al portapapeles. El backend de Linux es X11 primero; en Wayland
+      la captura pasa por el portal del escritorio cuando la sesion lo ofrece.
+    </p>
+  </description>
+  <launchable type="desktop-id">com.capturador.Capturador.desktop</launchable>
+  <provides>
+    <binary>capturador</binary>
+  </provides>
+  <url type="homepage">https://github.com/javicordero/capturador</url>
+  <url type="bugtracker">https://github.com/javicordero/capturador/issues</url>
+  <developer id="com.capturador">
+    <name>Capturador</name>
+  </developer>
+  <content_rating type="oars-1.1"/>
+  <categories>
+    <category>Graphics</category>
+    <category>Utility</category>
+  </categories>
+  <!-- The build scripts replace 1.0.5 from Cargo.toml and 2026-12-25
+       from SOURCE_DATE_EPOCH (or today). Keep the placeholders literal. -->
+  <releases>
+    <release version="1.0.5" date="2026-12-25" type="stable"/>
+  </releases>
+</component>

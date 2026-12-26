@@ -1,0 +1,12 @@
+{
+  "name": "halfdesk",
+  "productName": "Halfdesk",
+  "version": "0.1.6",
+  "description": "Import agent workflows as AI Suites and run them on your own agents.",
+  "author": "ArtKey AI",
+  "license": "Apache-2.0",
+  "private": true,
+  "main": "./out/main/index.js",
+  "homepage": "https://halfdesk.io",
+  "desktopName": "halfdesk.desktop"
+}

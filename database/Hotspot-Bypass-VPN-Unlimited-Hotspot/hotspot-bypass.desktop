@@ -1,14 +1,14 @@
 [Desktop Entry]
 Type=Application
 Name=Hotspot Bypass VPN
-Comment=Route this PC's traffic through an Android phone's SOCKS5 proxy
+Comment=Use your phone's internet on this computer
 Exec=hotspot-bypass
 Icon=hotspot-bypass
 Terminal=false
 Categories=Network;
 Keywords=vpn;proxy;hotspot;tethering;
 StartupNotify=true
-X-AppImage-Version=6.1.1
+X-AppImage-Version=v6.2.1
 
 [AppImageHub]
 # Dear upstream developer, please include update information in your AppImage
