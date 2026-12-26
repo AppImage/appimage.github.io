@@ -1,0 +1,14 @@
+{
+  "name": "bifrost-launcher",
+  "productName": "Bifrost",
+  "version": "0.11.13",
+  "private": true,
+  "license": "GPL-3.0-only",
+  "description": "Bifrost's desktop setup app: checks Docker, finds Ragnarok Online, starts the host and shows the Play and Friends links.",
+  "author": "Bifrost",
+  "homepage": "https://github.com/LemonMantis5571/Bifrost-RO",
+  "main": "out/main/index.js",
+  "dependencies": {
+    "electron-updater": "^6.8.11"
+  }
+}
