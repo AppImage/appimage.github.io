@@ -1,0 +1,12 @@
+{
+  "name": "sdrme-sdr",
+  "productName": "SDRME_SDR",
+  "version": "0.2.104-alpha",
+  "description": "SDRME_SDR: SDR receiver, processor and decoder for SDRplay, RTL-SDR and network radios",
+  "author": "SDRME_SDR project",
+  "license": "SEE LICENSE IN THIRD_PARTY_NOTICES.md",
+  "homepage": "https://github.com/luisnjusa/SDRME_SDR-Releases",
+  "desktopName": "sdrme-sdr.desktop",
+  "type": "module",
+  "main": "main.mjs"
+}
