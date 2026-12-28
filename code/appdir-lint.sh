@@ -8,11 +8,14 @@
 #   - the excludelist check finds files in one pass and copes with several
 #     matches (it used to fail silently with "too many arguments");
 #   - the stray text after a fatal() call is gone;
-#   - a key that desktop-file-validate does not know (a newer specification) only warns.
+#   - desktop files are checked with code/go/desktop-file-validate, which ignores
+#     unknown keys (of a newer specification), instead of the system's tool.
 # The rules are the same (FATAL: fails the test; WARNING: does not).
 #
 # Usage: code/appdir-lint.sh APPDIR
 #   EXCLUDELIST: the excludelist file (default: next to this script, else ./excludelist)
+#   DESKTOP_FILE_VALIDATE: the validator (default: code/bin/desktop-file-validate,
+#     built with: (cd code/go/desktop-file-validate && go build -o ../../bin/desktop-file-validate .) )
 
 HERE="$(dirname "$(readlink -f "${0}")")"
 APPDIR="${1}"
@@ -28,7 +31,8 @@ warn () {
   echo "WARNING: $1"
 }
 
-command -v desktop-file-validate >/dev/null || fatal "desktop-file-validate is missing, please install it"
+DESKTOP_FILE_VALIDATE="${DESKTOP_FILE_VALIDATE:-$HERE/bin/desktop-file-validate}"
+[ -x "$DESKTOP_FILE_VALIDATE" ] || fatal "$DESKTOP_FILE_VALIDATE is missing, please build it (see the top of appdir-lint.sh)"
 [ -e "$EXCLUDELIST" ] || fatal "excludelist missing, please install it"
 [ -d "${APPDIR}" ] || fatal "${APPDIR} is no directory"
 [ -e "${APPDIR}/AppRun" ] || fatal "AppRun is missing in ${APPDIR}"
@@ -58,21 +62,8 @@ num_keys_fatal () {
   [ "$(key_count "$1")" -eq 1 ] || fatal "Key $1 is not in .desktop file exactly once in section [Desktop Entry]"
 }
 
-# A key that this (older) desktop-file-validate does not know, e.g. SingleMainWindow
-# (Desktop Entry Specification 1.5), is only a warning; every other error is fatal
-VALIDATION_RC=0
-VALIDATION=$(desktop-file-validate "$DESKTOP_FILE" 2>&1) || VALIDATION_RC=$?
-[ -n "$VALIDATION" ] && echo "$VALIDATION"
-UNKNOWN_KEY='error: file contains key "[^"]*" in group "[^"]*", but keys extending the format should start with "X-"$'
-if [ "$VALIDATION_RC" -ne 0 ] ; then
-  # Fatal unless every error is an unknown key (and there is at least one error)
-  if ! echo "$VALIDATION" | grep -q ': error: ' || echo "$VALIDATION" | grep ': error: ' | grep -qv "$UNKNOWN_KEY" ; then
-    fatal "desktop-file-validate did not exit cleanly on the .desktop file"
-  fi
-  echo "$VALIDATION" | grep -o 'contains key "[^"]*" in group "[^"]*"' | sed 's/contains key \("[^"]*"\) in group \("[^"]*"\)/\1 in group \2/' | while IFS= read -r KEY ; do
-    warn "The .desktop file has the key $KEY, which desktop-file-validate does not know; keys that are not in the Desktop Entry Specification should start with X-"
-  done
-fi
+# Desktop Entry Specification; unknown keys are accepted (see the script)
+"$DESKTOP_FILE_VALIDATE" "$DESKTOP_FILE" || fatal "desktop-file-validate did not exit cleanly on the .desktop file"
 
 # Name and Exec are not checked this way: [Desktop Action ...] sections have them too
 num_keys_fatal Icon

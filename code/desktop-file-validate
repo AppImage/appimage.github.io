@@ -1,0 +1,1174 @@
+#!/usr/bin/env python3
+# A drop-in replacement for desktop-file-validate that ignores unknown keys.
+#
+# A port of validate.c, validator.c and mimeutils.c of desktop-file-utils 0.29
+# (https://gitlab.freedesktop.org/xdg/desktop-file-utils):
+#   Copyright (C) 2002, 2004 Red Hat, Inc.
+#   Copyright (C) 2007-2009 Vincent Untz <vuntz@gnome.org>
+#   Copyright (C) 2008 Novell, Inc.
+# This program is free software; you can redistribute it and/or modify it under
+# the terms of the GNU General Public License as published by the Free Software
+# Foundation; either version 2 of the License, or (at your option) any later
+# version. It is distributed WITHOUT ANY WARRANTY.
+#
+# The one intended difference: a key that is not in the Desktop Entry
+# Specification (e.g. one of a newer version of it) is accepted silently, even
+# without the "X-" prefix. Everything else (messages, exit status, options)
+# is as in the original.
+#
+# Usage: desktop-file-validate [--no-hints] [--no-warn-deprecated] [--warn-kde]
+#                              [--version] FILE...
+#
+# go/desktop-file-validate is the same in Go (which the test uses); keep the two
+# in step.
+#
+# The file is processed as bytes, held in str with latin-1 (one char per byte),
+# because the original works on bytes.
+
+import os
+import stat
+import sys
+
+VERSION = "0.29"
+
+MAIN_GROUP = "Desktop Entry"
+KDE_GROUP = "KDE Desktop Entry"
+ACTION_GROUP = "Desktop Action "
+
+# Whitespace as g_ascii_isspace() sees it
+SPACE = " \t\n\r\f"
+
+ALNUM = frozenset("abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789")
+
+# name: (deprecated, reserved for KDE)
+TYPES = {
+    "Application": (False, False),
+    "Link": (False, False),
+    "Directory": (False, False),
+    "Service": (False, True),
+    "ServiceType": (False, True),
+    "FSDevice": (False, True),
+    "MimeType": (True, False),
+}
+
+VERSIONS = frozenset(["1.0", "1.1", "1.2", "1.3", "1.4", "1.5"]
+                     + ["0.9.%d" % n for n in range(3, 9)])
+
+SHOW_IN = frozenset("""COSMIC GNOME GNOME-Classic GNOME-Flashback KDE LXDE LXQt
+MATE Phosh Razor ROX TDE Unity XFCE EDE Cinnamon Pantheon Budgie Enlightenment
+DDE Endless Old""".split())
+
+# name: (accepted first arguments, number of further arguments)
+AUTOSTART_CONDITIONS = {
+    "GNOME": ((), 1),
+    "GNOME3": (("if-session", "unless-session"), 1),
+    "GSettings": ((), 2),
+}
+
+# name|flags|required|suggested, as in the Desktop Menu Specification.
+# Flags: m main category, o needs OnlyShowIn, d deprecated. Alternatives are
+# separated by blanks, categories that are needed together by ";".
+CATEGORY_TABLE = """
+AudioVideo|m||
+Audio|m|AudioVideo|
+Video|m|AudioVideo|
+Development|m||
+Education|m||
+Game|m||
+Graphics|m||
+HealthFitness|m||
+Network|m||
+Office|m||
+Science|m||
+Settings|m||
+System|m||
+Utility|m||
+Audio|||Development
+Video|||Development
+Building|||Development
+Debugger|||Development
+IDE|||Development
+GUIDesigner|||Development
+Profiling|||Development
+RevisionControl|||Development
+Translation|||Development
+Calendar|||Office
+ContactManagement|||Office
+Database|||Office Development AudioVideo
+Dictionary|||Office TextTools
+Chart|||Office
+Email|||Office Network
+Finance|||Office
+FlowChart|||Office
+PDA|||Office
+ProjectManagement|||Office Development
+Presentation|||Office
+Spreadsheet|||Office
+WordProcessor|||Office
+2DGraphics|||Graphics
+VectorGraphics|||Graphics;2DGraphics
+RasterGraphics|||Graphics;2DGraphics
+3DGraphics|||Graphics
+Scanning|||Graphics
+OCR|||Graphics;Scanning
+Photography|||Graphics Office
+Publishing|||Graphics Office
+Viewer|||Graphics Office
+TextTools|||Utility
+DesktopSettings|||Settings
+HardwareSettings|||Settings
+Printing|||HardwareSettings;Settings
+PackageManager|||Settings
+Dialup|||Network
+InstantMessaging|||Network
+Chat|||Network
+IRCClient|||Network
+Feed|||Network
+FileTransfer|||Network
+HamRadio|||Network Audio
+News|||Network
+P2P|||Network
+RemoteAccess|||Network
+Telephony|||Network
+TelephonyTools|||Utility
+VideoConference|||Network
+WebBrowser|||Network
+WebDevelopment|||Network Development
+Midi|||AudioVideo;Audio
+Mixer|||AudioVideo;Audio
+Sequencer|||AudioVideo;Audio
+Tuner|||AudioVideo;Audio
+TV|||AudioVideo;Video
+AudioVideoEditing|||Audio Video AudioVideo
+Player|||Audio Video AudioVideo
+Recorder|||Audio Video AudioVideo
+DiscBurning|||Audio Video AudioVideo
+ActionGame|||Game
+AdventureGame|||Game
+ArcadeGame|||Game
+BoardGame|||Game
+BlocksGame|||Game
+CardGame|||Game
+KidsGame|||Game
+LogicGame|||Game
+RolePlaying|||Game
+Shooter|||Game
+Simulation|||Game
+SportsGame|||Game
+StrategyGame|||Game
+GameTool|||Game
+LauncherStore|||Game
+Art|||Education Science
+Construction|||Education Science
+Music|||AudioVideo Education
+Languages|||Education Science
+ArtificialIntelligence|||Education Science
+Astronomy|||Education Science
+Biology|||Education Science
+Chemistry|||Education Science
+ComputerScience|||Education Science
+DataVisualization|||Education Science
+Economy|||Education Science
+Electricity|||Education Science
+Geography|||Education Science
+Geology|||Education Science
+Geoscience|||Education Science
+History|||Education Science
+Humanities|||Education Science
+ImageProcessing|||Education Science
+Literature|||Education Science
+Maps|||Education Science Utility
+Math|||Education Science
+NumericalAnalysis|||Education;Math Science;Math
+MedicalSoftware|||Education Science
+Physics|||Education Science
+Robotics|||Education Science
+Spirituality|||Education Science Utility
+Sports|||Education Science
+ParallelComputing|||Education;ComputerScience Science;ComputerScience
+Amusement|||
+Archiving|||Utility
+Compression|||Utility;Archiving
+Electronics|||
+Emulator|||System Game
+Engineering|||
+FileTools|||Utility System
+FileManager|||System;FileTools
+TerminalEmulator|||System
+Filesystem|||System
+Monitor|||System Network
+Security|||Settings System
+Accessibility|||Settings Utility
+Calculator|||Utility
+Clock|||Utility
+TextEditor|||Utility
+Documentation|||
+Adult|||
+Core|||
+COSMIC|||
+KDE|||Qt
+GNOME|||GTK
+Phosh|||GTK
+XFCE|||GTK
+DDE|||Qt
+LXQt|||Qt
+GTK|||
+Qt|||
+Motif|||
+Java|||
+ConsoleOnly|||
+Exercise|||HealthFitness
+Medication|||HealthFitness
+Mindfulness|||HealthFitness
+Nutrition|||HealthFitness
+CareProvider|||HealthFitness
+Sleep|||HealthFitness
+Screensaver|o||
+TrayIcon|o||
+Applet|o||
+Shell|o||
+Application|d||
+Applications|d||
+"""
+
+CATEGORIES = {}
+for _line in CATEGORY_TABLE.strip().split("\n"):
+    _name, _flags, _requires, _suggests = _line.split("|")
+    # The first entry of a name counts (Audio and Video are listed twice)
+    CATEGORIES.setdefault(_name, (_flags, _requires.split(), _suggests.split()))
+
+# Key types: s string, ls localestring, b boolean, sl string list,
+# rl regexp list, lsl localestring list
+# name: (type, deprecated, reserved for KDE, handler)
+DESKTOP_KEYS = {
+    "Type": ("s", False, False, "type"),
+    "Version": ("s", False, False, "version"),
+    "Name": ("ls", False, False, None),
+    "GenericName": ("ls", False, False, None),
+    "NoDisplay": ("b", False, False, None),
+    "Comment": ("ls", False, False, "comment"),
+    "Icon": ("ls", False, False, "icon"),
+    "Hidden": ("b", False, False, None),
+    "OnlyShowIn": ("sl", False, False, "show_in"),
+    "NotShowIn": ("sl", False, False, "show_in"),
+    "TryExec": ("s", False, False, "for_application"),
+    "Exec": ("s", False, False, "desktop_exec"),
+    "Path": ("s", False, False, "path"),
+    "Terminal": ("b", False, False, "for_application"),
+    "MimeType": ("sl", False, False, "mime"),
+    "Categories": ("sl", False, False, "categories"),
+    "StartupNotify": ("b", False, False, "for_application"),
+    "StartupWMClass": ("s", False, False, "for_application"),
+    "URL": ("s", False, False, "for_link"),
+    "Keywords": ("lsl", False, False, "keywords"),
+    "Actions": ("sl", False, False, "actions"),
+    "Implements": ("sl", False, False, "implements"),
+    "DBusActivatable": ("b", False, False, "dbus_activatable"),
+    "PrefersNonDefaultGPU": ("b", False, False, None),
+    "SingleMainWindow": ("b", False, False, None),
+    "ServiceTypes": ("s", False, True, None),
+    "DocPath": ("s", False, True, None),
+    "InitialPreference": ("s", False, True, None),
+    "Dev": ("s", False, True, "dev"),
+    "FSType": ("s", False, True, "for_fsdevice"),
+    "MountPoint": ("s", False, True, "dev"),
+    "ReadOnly": ("b", False, True, "for_fsdevice"),
+    "UnmountIcon": ("s", False, True, "for_fsdevice"),
+    "Protocols": ("s", True, False, None),
+    "Extensions": ("s", True, False, None),
+    "BinaryPattern": ("s", True, False, None),
+    "MapNotify": ("s", True, False, None),
+    "Patterns": ("rl", True, False, "for_mimetype"),
+    "DefaultApp": ("s", True, False, "for_mimetype"),
+    "MiniIcon": ("s", True, False, None),
+    "TerminalOptions": ("s", True, False, None),
+    "Encoding": ("s", True, False, "encoding"),
+    "SwallowTitle": ("ls", True, False, None),
+    "SwallowExec": ("s", True, False, None),
+    "SortOrder": ("sl", True, False, None),
+    "FilePattern": ("rl", True, False, None),
+    "X-KDE-RunOnDiscreteGpu": ("b", True, False, None),
+    "AutostartCondition": ("s", False, False, "autostart_condition"),
+}
+DESKTOP_REQUIRED = ("Type", "Name")
+
+ACTION_KEYS = {
+    "Name": ("ls", False, False, None),
+    "Icon": ("ls", False, False, "icon"),
+    "OnlyShowIn": ("sl", True, False, "show_in"),
+    "NotShowIn": ("sl", True, False, "show_in"),
+    "Exec": ("s", False, False, "exec"),
+}
+ACTION_REQUIRED = ("Name",)
+
+
+def split_list(value):
+    # g_strsplit() returns no element at all for an empty string
+    return value.split(";") if value else []
+
+
+def list_items(value):
+    """The elements of a list, without the empty one after the last ';'."""
+    items = split_list(value)
+    if items and items[-1] == "":
+        items.pop()
+    return items
+
+
+def ascii_casecmp_equal(a, b):
+    return a.encode("latin-1").lower() == b.encode("latin-1").lower()
+
+
+def has_control(value):
+    return next((c for c in value if c < " " or c == "\x7f"), None)
+
+
+def is_utf8(value):
+    try:
+        value.encode("latin-1").decode("utf-8")
+    except UnicodeDecodeError:
+        return False
+    return "\0" not in value
+
+
+def key_is_valid(key):
+    return all(c in ALNUM or c == "-" for c in key)
+
+
+def extract_locale(key):
+    """(key without locale, locale or None), or None for an invalid key name."""
+    start = key.rfind("[")
+    if start < 0:
+        return (key, None) if key_is_valid(key) else None
+    if not key_is_valid(key[:start]):
+        return None
+    suffix = key[start:]
+    if len(suffix) <= 2 or suffix[-1] != "]":
+        return None
+    # As the original, this does not look at the last character before "]"
+    if any(c not in ALNUM and c not in "-_.@" for c in suffix[1:-2]):
+        return None
+    return key[:start], suffix[1:-1]
+
+
+def is_interface_name(name):
+    """g_dbus_is_interface_name()"""
+    elements = name.split(".")
+    if len(name) > 255 or len(elements) < 2:
+        return False
+    return all(e and not e[0].isdigit() and all(c in ALNUM or c == "_" for c in e)
+               for e in elements)
+
+
+def mime_type_problem(mime_type):
+    """(None, None) if valid, else ("discouraged" or "invalid", reason)."""
+    def valid_chars(token):
+        return all(32 < ord(c) != 127 and c not in '()<>@,;:\\"/[]?=' for c in token)
+
+    media, slash, subtype = mime_type.partition("/")
+    if not slash:
+        return "invalid", '"%s" does not contain a subtype' % mime_type
+    if not subtype:
+        return "invalid", '"%s" contains an empty subtype' % mime_type
+    if not valid_chars(subtype):
+        return "invalid", '"%s" contains an invalid character in the subtype' % mime_type
+
+    result = media_type_problem(media, valid_chars)
+    if result[0] is None:
+        return result
+    if mime_type in ("message/rfc822", "multipart/related", "misc/ultravox"):
+        return None, None
+    if result[0] == "invalid" and mime_type in MIME_ALIASES:
+        return "discouraged", '"%s" should be replaced with "%s"' % (
+            mime_type, MIME_ALIASES[mime_type])
+    return result
+
+
+def media_type_problem(media, valid_chars):
+    if media in ("inode", "x-content", "x-scheme-handler", "chemical"):
+        return None, None
+    if media == "x-directory":
+        return "discouraged", ('"%s" is an old media type that should be replaced '
+                               "with a modern equivalent" % media)
+    if media[:2] in ("x-", "X-"):
+        if not valid_chars(media[2:]):
+            return "invalid", '"%s" a media type that contains an invalid character' % media
+        return "discouraged", ('the use of "%s" as media type is strongly discouraged '
+                               'in favor of a subtype of the "application" media type' % media)
+    if media in ("application", "audio", "font", "image", "model", "text", "video"):
+        return None, None
+    if media in ("message", "multipart"):
+        return "discouraged", ('"%s" is a media type that probably does not make '
+                               "sense in this context" % media)
+    if media == "example":
+        return "invalid", '"%s" is a media type that must not be used' % media
+    return "invalid", '"%s" is an unregistered media type' % media
+
+
+MIME_ALIASES = {"zz-application/zz-winassoc-" + k: v for k, v in (
+    ("123", "application/vnd.lotus-1-2-3"),
+    ("cab", "application/vnd.ms-cab-compressed"),
+    ("cdr", "application/vnd.corel-draw"),
+    ("doc", "application/vnd.ms-word"),
+    ("hlp", "application/winhlp"),
+    ("ini", "text/plain"),
+    ("lwp", "application/vnd.lotus-wordpro"),
+    ("lzh", "application/x-lzh-compressed"),
+    ("mdb", "application/vnd.ms-access"),
+    ("uu", "text/x-uuencode"),
+    ("xls", "application/vnd.ms-excel"),
+)}
+MIME_ALIASES["flv-application/octet-stream"] = "video/x-flv"
+
+
+class Validator:
+    def __init__(self, filename, warn_kde, no_warn_deprecated, no_hints):
+        self.filename = filename  # str as the OS gave it
+        self.name = os.fsencode(filename).decode("latin-1")
+        self.warn_kde = warn_kde
+        self.no_deprecated = no_warn_deprecated
+        self.no_hints = no_hints
+        self.colors = sys.stdout.isatty() and os.environ.get("TERM") != "dumb" \
+            and not os.environ.get("NO_COLOR")
+
+        self.utf8_warning = False
+        self.cr_error = False
+        self.current_group = None
+        self.groups = {}          # group name: [(key, value)]
+        self.current_keys = {}    # key with locale: value
+        self.main_group = None
+        self.type = None
+        self.type_string = None
+        self.show_in = False
+        self.type_keys = {"Application": [], "Link": [], "FSDevice": [], "MimeType": []}
+        self.interfaces = set()
+        self.action_values = {}   # used as an ordered set
+        self.action_groups = {}
+        self.fatal = False
+        self.dbus_activatable = False
+
+    # Messages
+
+    def report(self, color, level, text):
+        name, reset = self.name, ""
+        if self.colors:
+            name, reset = "\033[4m" + name, "\033[0m"
+            level = color + level
+        line = "%s%s: %s%s: %s" % (name, reset, level, reset, text)
+        sys.stdout.buffer.write(line.encode("latin-1"))
+
+    def error(self, text):
+        self.fatal = True
+        self.report("\033[31m", "error", text)
+
+    def future_error(self, text):
+        self.report("\033[31m", "error", "(will be fatal in the future): " + text)
+
+    def warning(self, text):
+        self.report("\033[35m", "warning", text)
+
+    def hint(self, text):
+        if not self.no_hints:
+            self.report("\033[33m", "hint", text)
+
+    def where(self, key, value):
+        return 'value "%s" for key "%s" in group "%s"' % (value, key, self.current_group)
+
+    # Value types
+
+    def validate_type(self, kind, key, locale, value):
+        if kind == "s":
+            if has_control(value) is not None:
+                self.error('value "%s" for string key "%s" in group "%s" contains invalid '
+                           "characters, string values may contain all ASCII characters except "
+                           "for control characters\n" % (value, key, self.current_group))
+                return False
+        elif kind == "b":
+            if value not in ("true", "false", "0", "1"):
+                self.error('value "%s" for boolean key "%s" in group "%s" contains invalid '
+                           'characters, boolean values must be "false" or "true"\n'
+                           % (value, key, self.current_group))
+                return False
+            if not self.no_deprecated and value in ("0", "1"):
+                self.warning('boolean key "%s" in group "%s" has value "%s", which is '
+                             'deprecated: boolean values should be "false" or "true"\n'
+                             % (key, self.current_group, value))
+        elif kind in ("sl", "rl"):
+            bad = has_control(value)
+            if bad is not None:
+                word = "string" if kind == "sl" else "regexp"
+                self.error('value "%s" for %s list key "%s" in group "%s" contains invalid '
+                           "character '%s', %s list values may contain all ASCII characters "
+                           "except for control characters\n"
+                           % (value, word, key, self.current_group, bad, word))
+                return False
+        else:  # ls, lsl
+            locale_key = "%s[%s]" % (key, locale) if locale is not None else key
+            if not is_utf8(value):
+                what = "locale string" if kind == "ls" else "locale string list"
+                self.error('value "%s" for %s key "%s" in group "%s" contains invalid UTF-8 '
+                           "characters, %s values should be encoded in UTF-8\n"
+                           % (value, what, locale_key, self.current_group, what))
+                return False
+            if key not in self.current_keys:
+                self.error('key "%s" in group "%s" is a localized key, but there is no '
+                           'non-localized key "%s"\n' % (locale_key, self.current_group, key))
+                return False
+        return True
+
+    # Keys
+
+    def handle_type(self, key, value):
+        if value not in TYPES:
+            self.type = None
+            self.error('%s is not a registered type value ("Application", "Link" and '
+                       '"Directory")\n' % self.where(key, value))
+            return False
+        deprecated, kde = TYPES[value]
+        if kde and self.warn_kde:
+            self.warning("%s is a reserved value for KDE\n" % self.where(key, value))
+        if deprecated and not self.no_deprecated:
+            self.warning("%s is deprecated\n" % self.where(key, value))
+        self.type = self.type_string = value
+        return True
+
+    def handle_version(self, key, value):
+        if value in VERSIONS:
+            return True
+        self.error("%s is not a known version\n" % self.where(key, value))
+        return False
+
+    def handle_comment(self, key, value):
+        suffix = key[len("Comment"):]
+        for other in ("Name" + suffix, "GenericName" + suffix):
+            if other in self.current_keys and \
+                    ascii_casecmp_equal(value, self.current_keys[other]):
+                self.warning('%s looks the same as that of key "%s"\n'
+                             % (self.where(key, value), other))
+                return False
+        return True
+
+    def handle_icon(self, key, value):
+        if value.startswith("/"):
+            if value.endswith("/"):
+                self.error("%s is an absolute path to a directory, instead of being an "
+                           "absolute path to an icon or an icon name\n" % self.where(key, value))
+                return False
+            return True
+        if "/" in value:
+            self.error("%s looks like a relative path, instead of being an absolute path to "
+                       "an icon or an icon name\n" % self.where(key, value))
+            return False
+        if value.endswith((".png", ".xpm", ".svg")):
+            self.future_error("%s is an icon name with an extension, but there should be no "
+                              "extension as described in the Icon Theme Specification if the "
+                              "value is not an absolute path\n" % self.where(key, value))
+            return False
+        return True
+
+    def handle_show_in(self, key, value):
+        result = True
+        if self.show_in:
+            self.error('only one of "OnlyShowIn" and "NotShowIn" keys may appear in group '
+                       '"%s"\n' % self.current_group)
+            result = False
+        self.show_in = True
+        seen = set()
+        for item in list_items(value):
+            if item in seen:
+                self.warning('%s contains "%s" more than once\n' % (self.where(key, value), item))
+                continue
+            seen.add(item)
+            if not item.startswith("X-") and item not in SHOW_IN:
+                self.error('%s contains an unregistered value "%s"; values extending the '
+                           'format should start with "X-"\n' % (self.where(key, value), item))
+                result = False
+        return result
+
+    def handle_exec(self, key, value):
+        result = True
+        file_uri = in_quote = escaped = flag = False
+
+        def fail(text):
+            nonlocal result
+            self.error("%s %s\n" % (self.where(key, value), text))
+            result = False
+
+        i, n = 0, len(value)
+        while i < n:
+            c = value[i]
+            if flag and c not in "%fuFUickdDnNvm ":
+                fail('contains an invalid field code "%%%s"' % c)
+                flag = False
+            elif c == '"':
+                if in_quote:
+                    if not escaped:
+                        in_quote = False
+                elif not escaped:
+                    in_quote = True
+                else:
+                    fail('contains an escaped double quote (\\\\") outside of a quote, but the '
+                         "double quote is a reserved character")
+                escaped = False
+            elif c in "`$":
+                if not in_quote:
+                    fail("contains a reserved character '%s' outside of a quote" % c)
+                elif not escaped:
+                    fail("contains a non-escaped character '%s' in a quote, but it should be "
+                         'escaped with two backslashes ("\\\\%s")' % (c, c))
+                else:
+                    escaped = False
+            elif c == "\\":
+                if i + 1 == n:
+                    fail("ends in an incomplete escape sequence")
+                else:
+                    i += 1
+                    if value[i] == "\\" and in_quote:
+                        escaped = not escaped
+            elif c in "\t\n'><~|&;*?#()":
+                if not in_quote:
+                    fail("contains a reserved character '%s' outside of a quote" % c)
+            elif c == "%":
+                flag = not flag
+            elif c in "fuFU":
+                if flag:
+                    if file_uri:
+                        fail('may contain at most one "%f", "%u", "%F" or "%U" field code')
+                    file_uri = True
+                    flag = False
+            elif c in "ick":
+                flag = False
+            elif c in "dDnNvm":
+                if flag:
+                    if not self.no_deprecated:
+                        self.warning('%s contains a deprecated field code "%%%s"\n'
+                                     % (self.where(key, value), c))
+                    flag = False
+            i += 1
+
+        if in_quote:
+            fail("contains a quote which is not closed")
+        if flag:
+            fail("contains a non-complete field code")
+        return result
+
+    def handle_desktop_exec(self, key, value):
+        self.handle_for_application(key, value)
+        return self.handle_exec(key, value)
+
+    def handle_path(self, key, value):
+        self.handle_for_application(key, value)
+        self.warn_relative(key, value)
+        return True
+
+    def handle_dev(self, key, value):
+        self.handle_for_fsdevice(key, value)
+        self.warn_relative(key, value)
+        return True
+
+    def warn_relative(self, key, value):
+        if not value.startswith("/"):
+            self.warning("%s does not look like an absolute path\n" % self.where(key, value))
+
+    def handle_mime(self, key, value):
+        self.handle_for_application(key, value)
+        result = True
+        seen = set()
+        for item in list_items(value):
+            if item in seen:
+                self.warning('%s contains "%s" more than once\n' % (self.where(key, value), item))
+                continue
+            seen.add(item)
+            problem, reason = mime_type_problem(item)
+            if problem == "discouraged":
+                self.warning('%s contains value "%s" which is a MIME type that should '
+                             "probably not be used: %s\n" % (self.where(key, value), item, reason))
+            elif problem == "invalid":
+                self.future_error('%s contains value "%s" which is an invalid MIME type: %s\n'
+                                  % (self.where(key, value), item, reason))
+                result = False
+        return result
+
+    def handle_categories(self, key, value):
+        self.handle_for_application(key, value)
+        result = True
+        if not value:
+            return result
+
+        items = list_items(value)
+        present = set()
+        for item in items:
+            if item in present:
+                self.warning('%s contains "%s" more than once\n' % (self.where(key, value), item))
+            present.add(item)
+
+        def all_present(alternative):
+            return all(c in present for c in split_list(alternative))
+
+        main_count = 0
+        for item in items:
+            if item.startswith("X-"):
+                continue
+            if item not in CATEGORIES:
+                self.error('%s contains an unregistered value "%s"; values extending the '
+                           'format should start with "X-"\n' % (self.where(key, value), item))
+                result = False
+                continue
+            flags, requires, suggests = CATEGORIES[item]
+
+            if "m" in flags:
+                # Not counted if a category that it requires is a main one, too
+                if not any(c in present and "m" in CATEGORIES[c][0]
+                           for alternative in requires for c in split_list(alternative)):
+                    main_count += 1
+                if main_count > 1:
+                    self.hint("%s contains more than one main category; application might "
+                              "appear more than once in the application menu\n"
+                              % self.where(key, value))
+            if "d" in flags and not self.no_deprecated:
+                self.warning('%s contains a deprecated value "%s"\n'
+                             % (self.where(key, value), item))
+            if "o" in flags and "OnlyShowIn" not in self.current_keys:
+                self.error('value item "%s" in key "%s" in group "%s" is a reserved category, '
+                           'so a "OnlyShowIn" key must be included\n'
+                           % (item, key, self.current_group))
+                result = False
+            if requires and not any(all_present(a) for a in requires):
+                self.future_error('value item "%s" in key "%s" in group "%s" requires another '
+                                  "category to be present among the following categories: %s\n"
+                                  % (item, key, self.current_group, ", or ".join(requires)))
+                result = False
+            if suggests and not any(all_present(a) for a in suggests):
+                self.hint('value item "%s" in key "%s" in group "%s" can be extended with '
+                          "another category among the following categories: %s\n"
+                          % (item, key, self.current_group, ", or ".join(suggests)))
+
+        if main_count == 0:
+            self.hint("%s does not contain a registered main category; application might only "
+                      'show up in a "catch-all" section of the application menu\n'
+                      % self.where(key, value))
+        return result
+
+    def handle_keywords(self, key, value):
+        suffix = key[len("Keywords"):]
+        others = [k for k in ("Name" + suffix, "GenericName" + suffix) if k in self.current_keys]
+        result = True
+        items = split_list(value)
+        for i, item in enumerate(items):
+            if not item:
+                if i + 1 < len(items):
+                    self.error("%s contains an empty keyword\n" % self.where(key, value))
+                    return False
+                continue
+            for other in others:
+                if ascii_casecmp_equal(item, self.current_keys[other]):
+                    self.warning('%s contains keyword "%s" which is the same as the value of '
+                                 'key "%s"\n' % (self.where(key, value), item, other))
+                    result = False
+        return result
+
+    def handle_actions(self, key, value):
+        self.handle_for_application(key, value)
+        items = split_list(value)
+        for i, item in enumerate(items):
+            if not item:
+                if i + 1 < len(items):
+                    self.error("%s contains an empty action\n" % self.where(key, value))
+                    return False
+                continue
+            if item in self.action_values:
+                self.warning('%s contains action "%s" more than once\n'
+                             % (self.where(key, value), item))
+                continue
+            if not key_is_valid(item):
+                self.error('%s contains invalid action identifier "%s", only alphanumeric '
+                           "characters and '-' are allowed\n" % (self.where(key, value), item))
+                return False
+            self.action_values[item] = True
+        return True
+
+    def handle_implements(self, key, value):
+        # A trailing ";" gives an empty, invalid name, as in the original
+        for item in split_list(value):
+            if not is_interface_name(item):
+                self.error('%s contains an invalid interface name "%s"\n'
+                           % (self.where(key, value), item))
+                return False
+            if item in self.interfaces:
+                self.warning('%s contains interface "%s" more than once\n'
+                             % (self.where(key, value), item))
+                continue
+            self.interfaces.add(item)
+        return True
+
+    def handle_dbus_activatable(self, key, value):
+        if value not in ("true", "1"):
+            return True
+        self.dbus_activatable = True
+        basename = os.path.basename(os.fsencode(self.filename))
+        try:
+            dots = basename.decode("utf-8").count(".")
+        except UnicodeDecodeError:
+            dots = 0
+        if dots < 2:
+            self.error("DBusActivatable filename must conform to reverse-DNS notation\n")
+            return False
+        return True
+
+    def handle_encoding(self, key, value):
+        if value in ("UTF-8", "Legacy-Mixed"):
+            return True
+        self.error('%s is not a registered encoding value ("UTF-8", and "Legacy-Mixed")\n'
+                   % self.where(key, value))
+        return False
+
+    def handle_autostart_condition(self, key, value):
+        self.handle_for_application(key, value)
+        result = True
+        condition, space, argument = value.partition(" ")
+        argument = argument.lstrip(" ") if space else None
+
+        if condition in ("if-exists", "unless-exists"):
+            if not argument:
+                self.error("%s does not contain a path to a file to test the condition\n"
+                           % self.where(key, value))
+                result = False
+            elif argument.startswith("/"):
+                self.error('%s contains a path "%s" that is absolute, while it should be '
+                           "relative (to $XDG_CONFIG_HOME)\n" % (self.where(key, value), argument))
+                result = False
+            elif argument == ".." or argument.startswith("../"):
+                self.warning('%s contains a path "%s" that depends on the value of '
+                             '$XDG_CONFIG_HOME (".." should be avoided)\n'
+                             % (self.where(key, value), argument))
+        elif condition.startswith("X-"):
+            if argument == "":
+                self.warning("%s has trailing space(s)\n" % self.where(key, value))
+        elif condition in AUTOSTART_CONDITIONS:
+            first_args, further = AUTOSTART_CONDITIONS[condition]
+            for first in first_args:
+                if argument is not None and argument.startswith(first):
+                    rest = argument[len(first):]
+                    if not rest or rest[0] == " ":
+                        argument = rest.lstrip(" ")
+                    break
+            else:
+                if first_args:
+                    self.error('%s does not contain a valid first argument for condition "%s"; '
+                               "valid first arguments are: %s\n"
+                               % (self.where(key, value), condition, ", or ".join(first_args)))
+                    return False
+            if further == 1:
+                if not argument:
+                    self.error('%s is missing a last argument for condition "%s"\n'
+                               % (self.where(key, value), condition))
+                    result = False
+            else:
+                difference = len([a for a in (argument or "").split(" ") if a]) - further
+                if difference:
+                    self.error('%s has %d too %s arguments for condition "%s"\n'
+                               % (self.where(key, value), abs(difference),
+                                  "many" if difference > 0 else "few", condition))
+                    result = False
+        else:
+            if condition not in SHOW_IN:
+                self.error('%s contains an unregistered value "%s" for the condition; values '
+                           'extending the format should start with "X-"\n'
+                           % (self.where(key, value), condition))
+                result = False
+            if argument == "":
+                self.warning("%s has trailing space(s)\n" % self.where(key, value))
+        return result
+
+    def handle_for_application(self, key, value):
+        self.type_keys["Application"].append(key)
+        return True
+
+    def handle_for_link(self, key, value):
+        self.type_keys["Link"].append(key)
+        return True
+
+    def handle_for_fsdevice(self, key, value):
+        self.type_keys["FSDevice"].append(key)
+        return True
+
+    def handle_for_mimetype(self, key, value):
+        self.type_keys["MimeType"].append(key)
+        return True
+
+    def validate_key(self, locale_key, key, locale, value, definitions):
+        if key not in definitions:
+            return  # Unknown keys are ignored (the original: an error without "X-")
+        kind, deprecated, kde, handler = definitions[key]
+        if kind not in ("ls", "lsl") and locale is not None:
+            if not key.startswith("X-"):
+                self.error('file contains key "%s" in group "%s", but "%s" is not defined as '
+                           "a locale string\n" % (locale_key, self.current_group, key))
+            return
+        if deprecated and not self.no_deprecated:
+            self.warning('key "%s" in group "%s" is deprecated\n'
+                         % (locale_key, self.current_group))
+        if kde and self.warn_kde:
+            self.warning('key "%s" in group "%s" is a reserved key for KDE\n'
+                         % (locale_key, self.current_group))
+        if key.startswith("X-"):
+            return
+        if self.validate_type(kind, key, locale, value) and handler:
+            getattr(self, "handle_" + handler)(locale_key, value)
+
+    # Groups
+
+    def validate_keys_for_current_group(self):
+        group = self.current_group
+        keys = self.groups.get(group, [])
+        self.current_keys = dict(keys)
+        count = {}
+        for key, _ in keys:
+            count[key] = count.get(key, 0) + 1
+
+        for locale_key, value in keys:
+            parts = extract_locale(locale_key)
+            if parts is None:
+                self.error('file contains key "%s" in group "%s", but key names must contain '
+                           'only the characters A-Za-z0-9- (they may have a "[LOCALE]" '
+                           "postfix)\n" % (locale_key, group))
+            if count.get(locale_key, 0) > 1:
+                del count[locale_key]
+                self.error('file contains multiple keys named "%s" in group "%s"\n'
+                           % (locale_key, group))
+            if parts is None:
+                continue
+            if group in (MAIN_GROUP, KDE_GROUP):
+                self.validate_key(locale_key, *parts, value, DESKTOP_KEYS)
+            elif group.startswith(ACTION_GROUP):
+                self.validate_key(locale_key, *parts, value, ACTION_KEYS)
+
+        self.current_keys = {}
+        self.show_in = False
+
+    def validate_group_name(self, group):
+        if has_control(group) is not None or "[" in group or "]" in group:
+            self.error('file contains group "%s", but group names may contain all ASCII '
+                       "characters except for [ and ] and control characters\n" % group)
+        elif group.startswith("X-"):
+            pass
+        elif group == MAIN_GROUP:
+            if self.main_group == KDE_GROUP:
+                self.warning('file contains groups "%s" and "%s", which play the same role\n'
+                             % (KDE_GROUP, MAIN_GROUP))
+            self.main_group = MAIN_GROUP
+        elif group == KDE_GROUP:
+            if self.warn_kde or not self.no_deprecated:
+                self.warning('file contains group "%s", which is deprecated in favor of "%s"\n'
+                             % (group, MAIN_GROUP))
+            if self.main_group == MAIN_GROUP:
+                self.warning('file contains groups "%s" and "%s", which play the same role\n'
+                             % (MAIN_GROUP, KDE_GROUP))
+            self.main_group = KDE_GROUP
+        elif group.startswith(ACTION_GROUP):
+            action = group[len(ACTION_GROUP):]
+            if not key_is_valid(action):
+                self.error('file contains group "%s", which has an invalid action identifier, '
+                           "only alphanumeric characters and '-' are allowed\n" % group)
+            else:
+                self.action_groups[action] = True
+        elif group not in self.interfaces:
+            self.error('file contains group "%s", but groups extending the format should '
+                       'start with "X-"\n' % group)
+
+    def validate_required_keys(self, group, definitions, required):
+        present = {key for key, _ in self.groups.get(group, [])}
+        for key in definitions:
+            if key in required and key not in present:
+                self.error('required key "%s" in group "%s" is not present\n' % (key, group))
+        if self.type == "Application" and "Exec" not in present:
+            if not self.dbus_activatable:
+                self.error('key "Exec" in group "%s" is required if key "DBusActivatable" is '
+                           "not set to true in the main desktop entry group.\n" % group)
+            else:
+                self.warning('key "Exec" in group "%s" should be specified for compatibility '
+                             "with implementations that do not understand key "
+                             '"DBusActivatable".\n' % group)
+
+    def validate_type_keys(self):
+        if self.type is None:
+            return
+        # Directory, Service and ServiceType allow none of these
+        for type_name in ("Application", "Link", "FSDevice", "MimeType"):
+            if type_name == self.type:
+                continue
+            for key in self.type_keys[type_name]:
+                self.error('key "%s" is present in group "%s", but the type is "%s" while this '
+                           'key is only valid for type "%s"\n'
+                           % (key, self.main_group, self.type_string, type_name))
+
+    def validate_actions(self):
+        for action in list(self.action_values):
+            if action in self.action_groups:
+                self.validate_required_keys(ACTION_GROUP + action, ACTION_KEYS, ACTION_REQUIRED)
+                del self.action_groups[action]
+                del self.action_values[action]
+        for action in self.action_values:
+            self.error('action "%s" is defined, but there is no matching "%s%s" group\n'
+                       % (action, ACTION_GROUP, action))
+        for action in self.action_groups:
+            self.error('action group "%s%s" exists, but there is no matching action "%s"\n'
+                       % (ACTION_GROUP, action, action))
+
+    def validate_filename(self):
+        if self.type == "Directory":
+            if not self.name.endswith(".directory"):
+                self.error('file is of type "Directory", but filename does not have a '
+                           ".directory extension\n")
+        elif self.name.endswith(".kdelnk"):
+            if self.warn_kde or not self.no_deprecated:
+                self.warning("filename has a .kdelnk extension, which is deprecated in favor "
+                             "of .desktop\n")
+        elif not self.name.endswith(".desktop"):
+            self.error("filename does not have a .desktop extension\n")
+
+    # Lines
+
+    def parse_line(self, line):
+        if not self.utf8_warning and not is_utf8(line):
+            self.warning("file contains lines that are not UTF-8 encoded. There is no "
+                         "guarantee the validator will correctly work.\n")
+            self.utf8_warning = True
+        line = line.split("\0")[0]  # A C string ends at the first NUL
+
+        if line and line[0] in SPACE:
+            self.error('line "%s" starts with a space. Comment, group and key-value lines '
+                       "should not start with a space. The validation will continue, with the "
+                       "leading spaces ignored.\n" % line)
+            line = line.lstrip(SPACE)
+        if not line or line[0] == "#":
+            return
+
+        chomped = line.rstrip(SPACE)
+        if chomped[0] == "[" and chomped[-1] == "]":
+            if chomped != line:
+                self.error('line "%s" ends with a space, but looks like a group. The '
+                           "validation will continue, with the trailing spaces ignored.\n" % line)
+            group = chomped[1:-1]
+            if self.current_group is None and group not in (MAIN_GROUP, KDE_GROUP):
+                self.error('first group is not "%s"\n' % MAIN_GROUP)
+            if self.current_group is not None and self.current_group != group:
+                self.validate_keys_for_current_group()
+            if group in self.groups:
+                self.error('file contains multiple groups named "%s", but multiple groups may '
+                           "not have the same name\n" % group)
+            else:
+                self.validate_group_name(group)
+                self.groups[group] = []
+            self.current_group = group
+            return
+
+        key, equals, value = line.partition("=")
+        if equals and key:
+            if self.current_group is None:
+                self.error('file contains entry "%s" before the first group, but only comments '
+                           "are accepted before the first group\n" % line)
+            else:
+                self.groups[self.current_group].append((key.rstrip(SPACE), value.lstrip(SPACE)))
+            return
+
+        self.error('file contains line "%s", which is not a comment, a group or an entry\n' % line)
+
+    def parse(self, data):
+        # A carriage return is an error and ends a line like a line feed
+        start = 0
+        for i, c in enumerate(data):
+            if c != "\n" and c != "\r":
+                continue
+            line = data[start:i]
+            start = i + 1
+            if c == "\r" and not self.cr_error:
+                self.error("file contains at least one line ending with a carriage return, "
+                           "while lines should only be separated by a line feed character. "
+                           'First such line is: "%s"\n' % line.split("\0")[0])
+                self.cr_error = True
+            if line:
+                self.parse_line(line)
+        if data[start:]:
+            self.parse_line(data[start:])
+        if self.current_group is not None:
+            self.validate_keys_for_current_group()
+
+    def validate(self):
+        try:
+            with open(self.filename, "rb") as f:
+                data = f.read().decode("latin-1")
+        except OSError as e:
+            self.error("while reading the file: %s\n" % e.strerror)
+        else:
+            if data:
+                self.parse(data)
+            else:
+                self.error("file is empty\n")
+
+        if self.main_group is not None:
+            self.validate_required_keys(self.main_group, DESKTOP_KEYS, DESKTOP_REQUIRED)
+            self.validate_type_keys()
+        self.validate_actions()
+        self.validate_filename()
+        return not self.fatal
+
+
+HELP = """Usage:
+  desktop-file-validate [OPTION?]
+
+Validate desktop entry files according to the Desktop Entry specification 1.5.
+For information about this specification, see:
+\thttp://freedesktop.org/wiki/Specifications/desktop-entry-spec
+
+Help Options:
+  -h, --help              Show help options
+
+Application Options:
+  --no-hints              Do not output hints to improve desktop file
+  --no-warn-deprecated    Do not warn about usage of deprecated items
+  --warn-kde              Warn if KDE extensions to the specification are used
+  --version               Show the program version
+"""
+
+
+def main(argv):
+    options = {"--warn-kde": False, "--no-warn-deprecated": False, "--no-hints": False,
+               "--version": False}
+    filenames = []
+    for i, arg in enumerate(argv):
+        if arg == "--":
+            filenames += argv[i + 1:]
+            break
+        if arg in ("-h", "--help", "-?"):
+            sys.stdout.write(HELP)
+            return 0
+        if arg in options:
+            options[arg] = True
+        elif arg.startswith("-") and arg != "-":
+            sys.stderr.write("Error while parsing arguments: Unknown option %s\n" % arg)
+            return 1
+        else:
+            filenames.append(arg)
+
+    if options["--version"]:
+        print("desktop-file-validate " + VERSION)
+        return 0
+    if not filenames:
+        sys.stderr.write('See "%s --help" for correct usage.\n' % os.path.basename(sys.argv[0]))
+        return 1
+
+    all_valid = True
+    for filename in filenames:
+        if not os.path.isfile(filename):
+            sys.stdout.flush()
+            sys.stderr.write("%s: file does not exist\n" % filename)
+            all_valid = False
+        elif not Validator(filename, options["--warn-kde"], options["--no-warn-deprecated"],
+                           options["--no-hints"]).validate():
+            all_valid = False
+    return 0 if all_valid else 1
+
+
+if __name__ == "__main__":
+    sys.exit(main(sys.argv[1:]))

@@ -76,7 +76,7 @@ As a format, AppImage is designed in a way that does not impose restrictions on 
 * Must execute in our GitHub Actions based testing environment
 * Must work with X11 (we don't have tests for Wayland as it is [broken, fragmented, and unsupportable](https://gist.github.com/probonopd/9feb7c20257af5dd915e3a9f2d1f2277))
 * Must pass [appdir-lint.sh](https://github.com/AppImage/AppImages/blob/master/appdir-lint.sh)
-* Must have a desktop file that passes `desktop-file-validate`
+* Must have a desktop file that passes `desktop-file-validate` (the test uses [its own version](code/go/desktop-file-validate), which follows desktop-file-utils 0.29 and ignores unknown keys)
 * Must run without active Internet connection (and at least show some information)
 * Should start in a light theme by default and use a dark theme only when the system is configured for dark mode or the user chooses it in the settings (the test runs on a plain X session without a dark-mode preference; a mostly dark window gives a warning). Exceptions can be makde, e.g., for games. (Technical hint: Use the dark theme only when the desktop asks for dark through, e.g., a xdg-desktop-portal colour scheme, and the light one otherwise, including when there is no portal; [example](https://github.com/ivkan/splitlane/commit/30fe9e9b845a77dbfd3147a9d2efb50c101c83e2).)
 * Must show an English interface by default, e.g. by following the system language and falling back to English (the test runs with the C locale). A README in another language is fine if the repository also has an English one such as `README.en.md`

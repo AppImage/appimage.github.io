@@ -61,10 +61,16 @@ GitHub Pages (Jekyll) from this repository.
      would mount the SquashFS part with its stub);
      runs `code/appdir-lint.sh` (vendored from
      AppImage/AppImages with fixes: errors are reported instead of ending the
-     script under `set -e`, the excludelist check works with several matches, a
-     key that the runner's older `desktop-file-validate` does not know, such as
-     `SingleMainWindow` of the Desktop Entry Specification 1.5, only warns; the
-     `excludelist` itself is still downloaded from there), finds the icon;
+     script under `set -e`, the excludelist check works with several matches; the
+     `excludelist` itself is still downloaded from there), finds the icon.
+     Desktop files are checked by our own validator, not by the system's tool:
+     `code/go/desktop-file-validate` (Go, which the test builds into `code/bin/`
+     and uses) and `code/desktop-file-validate` (the same in Python), a port of **desktop-file-utils 0.29** (the targeted
+     version; Desktop Entry Specification 1.5) with the same options, messages
+     and exit status, except that unknown keys are accepted silently. To follow a
+     newer release, port its changes to `validate.c` and `mimeutils.c`, compare
+     Go and Python with the original on `database/*/*.desktop` and on broken files,
+     and update the version in both and here;
    - `code/check-libc.sh`: does it need a compatible C library on the host?
      (`X-AppImage-Libc=none|bundled|host`, `X-AppImage-Runtime`,
      `X-AppImage-Self-Contained`, `X-AppImage-Glibc-Required=GLIBC_2.xx`, stored
