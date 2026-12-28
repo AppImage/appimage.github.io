@@ -75,11 +75,12 @@ num_keys_fatal () {
 num_keys_fatal Icon
 num_keys_fatal Categories
 
-# The AppStream metainfo file; usr/share/appdata is the legacy path
-APPDATA=$(find "${APPDIR}/usr/share/metainfo" "${APPDIR}/usr/share/appdata" -maxdepth 1 -name '*appdata.xml' 2>/dev/null | head -n 1)
+# The AppStream metainfo file, *.metainfo.xml or *.appdata.xml; usr/share/appdata is the legacy path.
+# --no-net: a test must not fail because a server is slow or down
+APPDATA=$(find "${APPDIR}/usr/share/metainfo" "${APPDIR}/usr/share/appdata" -maxdepth 1 \( -name '*appdata.xml' -o -name '*.metainfo.xml' \) 2>/dev/null | head -n 1)
 if [ -z "$APPDATA" ] ; then
   warn 'No appdata file present. Please provide one in the AppImage as per the instructions on https://www.freedesktop.org/software/appstream/docs/chap-Quickstart.html#sect-Quickstart-DesktopApps'
-elif ! "$APPSTREAMCLI" validate-tree "${APPDIR}" ; then
+elif ! "$APPSTREAMCLI" validate-tree --no-net "${APPDIR}" ; then
   fatal "appstreamcli validate-tree found errors in the AppStream metainfo (see the output of appstreamcli in the log)"
 fi
 

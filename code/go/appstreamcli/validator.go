@@ -8,6 +8,28 @@ import (
 	"strings"
 )
 
+// HTML that is clearly not AppStream markup; in a description it is reported
+var htmlTags = wordSet(`a abbr acronym address applet area article aside audio b base basefont bdi bdo big
+	blink blockquote body br button canvas caption center cite col colgroup data datalist dd del details
+	dfn dialog dir div dl dt embed fieldset figcaption figure font footer form frame frameset h1 h2 h3 h4
+	h5 h6 head header hgroup hr html i iframe img input ins kbd label legend li link main map mark marquee
+	menu meta meter nav nobr noframes noscript object optgroup option output param picture plaintext pre
+	progress q rb rp rt rtc ruby s samp script search section select slot small source span strike strong
+	style sub summary sup svg table tbody td template textarea tfoot th thead time title tr track tt u var
+	video wbr math`)
+
+func unknownInDescription(name string) bool {
+	return unknownElement(name) && !htmlTags[strings.ToLower(name)]
+}
+
+// Only saying that a component ID is not reverse-DNS: info here, and never a
+// reason to fail (1.2.4 warns or errs). APPSTREAMCLI_REPORT_UNKNOWN=1 restores it.
+var rdnsTags = wordSet("cid-is-not-rdns cid-desktopapp-is-not-rdns cid-rdns-contains-hyphen")
+
+func init() {
+	tagData["name-possibly-misspelled"] = tagInfo{'I', "This name is not known and is ignored, but it looks like a misspelled one."}
+}
+
 var demotionAllowlist = wordSet(`release-time-missing cid-desktopapp-is-not-rdns tag-empty releases-not-in-order
 	desktop-app-launchable-missing developer-name-tag-deprecated developer-id-missing url-homepage-missing`)
 
@@ -18,6 +40,7 @@ type issue struct {
 	explanation *string
 	cid         *string
 	line        int
+	advisory    bool // does not fail the validation, not even with --strict
 }
 
 type issueKey struct {
@@ -40,6 +63,7 @@ type validator struct {
 	cpt         *component
 	currentDir  string // "" when there is none
 	releaseData []releaseData
+	network     *network // nil: do not use the network
 }
 
 func newValidator() *validator {
@@ -66,8 +90,12 @@ func (v *validator) add(n *node, tag string, hint ...string) {
 		panic("unknown issue tag " + tag)
 	}
 	i := &issue{tag: tag, severity: info.sev, explanation: &info.expl, line: -1}
+	i.advisory = tag == "name-possibly-misspelled"
+	if rdnsTags[tag] && !reportUnknown {
+		i.severity, i.advisory = 'I', true
+	}
 	if s, ok := v.overrides[tag]; ok {
-		i.severity = s
+		i.severity, i.advisory = s, false
 	}
 	if len(hint) > 0 {
 		i.hint = &hint[0]
@@ -183,7 +211,7 @@ func (v *validator) checkParagraph(n *node, depth int) {
 				continue
 			}
 			v.checkParagraph(c, depth+1)
-		} else if !unknownElement(c.name) {
+		} else if !unknownInDescription(c.name) {
 			v.add(c, "description-para-markup-invalid", c.name)
 		}
 	}
@@ -208,7 +236,7 @@ func (v *validator) checkEnumeration(mode string, n *node) {
 			if mode == "catalog" {
 				v.checkNolocalized(c, "catalog-localized-description-section", "description/"+n.name+"/li")
 			}
-		} else if !unknownElement(c.name) {
+		} else if !unknownInDescription(c.name) {
 			v.add(c, "description-enum-item-invalid", c.name)
 		}
 	}
@@ -231,7 +259,7 @@ func (v *validator) checkDescription(n *node, mode string, main bool) {
 		}
 		hasElements = true
 		name := c.name
-		if unknownElement(name) {
+		if unknownInDescription(name) {
 			hasUnknown = true
 			continue
 		}
@@ -265,7 +293,7 @@ func (v *validator) checkDescription(n *node, mode string, main bool) {
 			}
 			v.checkMarkupProps(c, true)
 			for _, sub := range c.elements() {
-				if !unknownElement(sub.name) {
+				if !unknownInDescription(sub.name) {
 					v.add(sub, "description-heading-markup-invalid", sub.name)
 				}
 			}
@@ -656,6 +684,10 @@ func (v *validator) checkWebURL(n *node, url, tag string) {
 		v.add(n, "url-uses-ftp", url)
 	} else if !isURLFormat(url) {
 		v.add(n, tag, url+" - URL format is invalid.")
+	} else if v.network != nil {
+		if message := v.network.checkExists(url); message != "" {
+			v.add(n, tag, url+" - "+message)
+		}
 	}
 }
 
@@ -1002,21 +1034,48 @@ func (v *validator) checkReleases(n *node, mode string) {
 		v.checkReleasesNode(n, mode)
 		return
 	}
-	if url, ok := n.prop("url"); ok && !strings.HasPrefix(url, "https:") {
-		v.add(n, "releases-url-insecure", url)
+	if url, ok := n.prop("url"); ok {
+		if !strings.HasPrefix(url, "https:") {
+			v.add(n, "releases-url-insecure", url)
+		}
+		if v.network != nil {
+			if r := v.network.download(url); r.message != "" {
+				v.add(n, "releases-download-failed", r.message)
+			} else {
+				name := url
+				if !strings.HasPrefix(url, "http") {
+					name = strings.TrimRight(url, "/")
+					name = name[strings.LastIndexByte(name, '/')+1:]
+				}
+				if name == "" {
+					name = "."
+				}
+				v.checkExternalReleases(n, r.body, name, mode, true)
+			}
+		}
 	}
 	pair := v.findReleaseData()
 	if pair == nil {
 		v.add(n, "releases-external-not-found")
 		return
 	}
-	saved := v.fname
-	v.fname = pair.name
-	if root := v.parse(pair.data, n); root != nil {
-		v.checkReleasesNode(root, mode)
+	if root := v.checkExternalReleases(n, pair.data, pair.name, mode, false); root != nil {
 		v.cpt.loadReleases(root)
 	}
+}
+
+func (v *validator) checkExternalReleases(n *node, data []byte, name, mode string, downloaded bool) *node {
+	saved := v.fname
+	v.fname = name
+	var root *node
+	if len(data) == 0 && downloaded {
+		v.add(n, "xml-markup-invalid", "The XML document is empty.")
+	} else if root = v.parse(data, n); root != nil {
+		v.checkReleasesNode(root, mode)
+		v.checkSpelling(root)
+	}
 	v.fname = saved
+	return root
 }
 
 func (v *validator) checkContentRating(n *node) {
@@ -1385,6 +1444,7 @@ func (v *validator) checkComponent(root *node, mode string) *component {
 	}
 
 	v.checkComponentRest(cpt, mode, found, hasMetadataLicense, unknownKind)
+	v.checkSpelling(root)
 	v.cpt = nil
 	return cpt
 }

@@ -5,15 +5,18 @@ package main
 import (
 	"bytes"
 	"compress/gzip"
+	"context"
 	"errors"
 	"fmt"
 	"io"
 	"os"
+	"os/exec"
 	"path/filepath"
 	"regexp"
 	"sort"
 	"strings"
 	"syscall"
+	"time"
 	"unicode"
 	"unicode/utf8"
 )
@@ -104,19 +107,150 @@ func readFile(path, inside string, decompress bool) ([]byte, error) {
 	if err != nil {
 		return nil, err
 	}
-	if decompress && bytes.HasPrefix(data, []byte{0x1f, 0x8b}) {
-		z, err := gzip.NewReader(bytes.NewReader(data))
-		if err != nil {
-			return nil, err
-		}
-		if data, err = io.ReadAll(io.LimitReader(z, maxFileSize+1)); err != nil {
-			return nil, err
+	if decompress && len(data) <= maxFileSize {
+		if unpack := compression(path, data); unpack != nil {
+			if data, err = unpack(data); err != nil {
+				return nil, err
+			}
 		}
 	}
 	if len(data) > maxFileSize {
 		return nil, errors.New("File is too large")
 	}
 	return data, nil
+}
+
+type decompressError string
+
+func (e decompressError) Error() string { return string(e) }
+
+// gunzip reads the first gzip member, like GZlibDecompressor.
+func gunzip(data []byte) ([]byte, error) {
+	if len(data) == 0 {
+		return data, nil
+	}
+	failed := func(err error) ([]byte, error) {
+		if errors.Is(err, io.ErrUnexpectedEOF) || errors.Is(err, io.EOF) {
+			return nil, decompressError("Need more input")
+		}
+		return nil, decompressError("Invalid compressed data")
+	}
+	z, err := gzip.NewReader(bytes.NewReader(data))
+	if err != nil {
+		return failed(err)
+	}
+	z.Multistream(false)
+	out, err := io.ReadAll(io.LimitReader(z, maxFileSize+1))
+	if err != nil && len(out) <= maxFileSize {
+		return failed(err)
+	}
+	return out, nil
+}
+
+// zstdFrameLength is the length of the first frame, an error when it is not all there.
+func zstdFrameLength(data []byte) (int, error) {
+	const prefix = "can not decompress data: "
+	short := decompressError(prefix + "Operation made no progress over multiple calls, due to input being empty")
+	little := func(b []byte) (v uint64) {
+		for i := len(b) - 1; i >= 0; i-- {
+			v = v<<8 | uint64(b[i])
+		}
+		return v
+	}
+	upTo := func(n int) []byte {
+		if n > len(data) {
+			n = len(data)
+		}
+		return data[:n]
+	}
+	magic := little(upTo(4))
+	end := 0
+	switch {
+	case len(data) >= 4 && magic&0xfffffff0 == 0x184d2a50:
+		tail := upTo(8)[4:]
+		end = 8 + int(little(tail))
+	case len(data) >= 4 && magic != 0xfd2fb528:
+		return 0, decompressError(prefix + "Unknown frame descriptor")
+	case len(data) < 5:
+		return 0, short
+	default:
+		flags := int(data[4])
+		sizeFlag, single := flags>>6, flags>>5&1
+		if flags&8 != 0 {
+			return 0, decompressError(prefix + "Unsupported frame parameter")
+		}
+		end = 5 + (1 - single) + []int{0, 1, 2, 4}[flags&3] + []int{single, 2, 4, 8}[sizeFlag]
+		for last := false; !last; {
+			if end+3 > len(data) {
+				return 0, short
+			}
+			header := int(little(data[end : end+3]))
+			last = header&1 != 0
+			kind, size := header>>1&3, header>>3
+			if kind == 3 {
+				return 0, decompressError(prefix + "Data corruption detected")
+			}
+			if kind == 1 {
+				size = 1
+			}
+			end += 3 + size
+		}
+		end += 4 * (flags >> 2 & 1)
+	}
+	if end > len(data) {
+		return 0, short
+	}
+	return end, nil
+}
+
+// unzstd reads the first zstd frame, through the zstd program.
+func unzstd(data []byte) ([]byte, error) {
+	if len(data) == 0 {
+		return data, nil
+	}
+	length, err := zstdFrameLength(data)
+	if err != nil {
+		return nil, err
+	}
+	ctx, cancel := context.WithTimeout(context.Background(), 60*time.Second)
+	defer cancel()
+	child := exec.CommandContext(ctx, "zstd", "-dcq")
+	child.Stdin = bytes.NewReader(data[:length])
+	pipe, err := child.StdoutPipe()
+	if err != nil {
+		return nil, decompressError("can not decompress data: " + err.Error())
+	}
+	if err := child.Start(); err != nil {
+		return nil, decompressError("can not decompress data: the zstd program is not installed")
+	}
+	out, readErr := io.ReadAll(io.LimitReader(pipe, maxFileSize+1))
+	if len(out) > maxFileSize {
+		cancel()
+		child.Wait()
+		return out, nil
+	}
+	if err := child.Wait(); err != nil || readErr != nil {
+		return nil, decompressError("can not decompress data: Data corruption detected")
+	}
+	return out, nil
+}
+
+// compression is what GIO takes the file to be: by its name, else by how it starts.
+func compression(path string, data []byte) func([]byte) ([]byte, error) {
+	name := strings.ToLower(filepath.Base(path))
+	switch {
+	case strings.HasSuffix(name, ".gz"):
+		return gunzip
+	case strings.HasSuffix(name, ".zst"):
+		return unzstd
+	case strings.HasSuffix(name, ".xml"):
+		return nil
+	case bytes.HasPrefix(data, []byte{0x1f, 0x8b}):
+		return gunzip
+	case bytes.HasPrefix(data, []byte{0x28, 0xb5, 0x2f, 0xfd}):
+		return unzstd
+	}
+	return nil
 }
 
 // findFiles lists the names of the files in the directory that are not hidden,
@@ -232,7 +366,12 @@ func (v *validator) validateFile(path string) bool {
 	}
 	data, err := readFile(path, "", true)
 	if err != nil {
-		v.add(nil, "file-read-failed", openErrorText(path, err))
+		var broken decompressError
+		if errors.As(err, &broken) {
+			v.add(nil, "file-read-failed", broken.Error())
+		} else {
+			v.add(nil, "file-read-failed", openErrorText(path, err))
+		}
 		return false
 	}
 	ok := true

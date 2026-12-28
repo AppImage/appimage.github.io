@@ -16,6 +16,7 @@ import (
 const (
 	maxXMLDepth        = 256
 	maxEntityExpansion = 1000000
+	maxXMLErrors       = 100
 	xmlWS              = " \t\n\r"
 )
 
@@ -96,19 +97,25 @@ const nameStart = `:A-Z_a-z\x{c0}-\x{d6}\x{d8}-\x{f6}\x{f8}-\x{2ff}\x{370}-\x{37
 	`\x{fdf0}-\x{fffd}\x{10000}-\x{effff}`
 
 var (
-	nameRe    = regexp.MustCompile(`^[` + nameStart + `][` + nameStart + `\-.0-9\x{b7}\x{300}-\x{36f}\x{203f}-\x{2040}]*`)
-	charRefRe = regexp.MustCompile(`^#(x[0-9a-fA-F]+|[0-9]+);`)
-	declRefRe = regexp.MustCompile(`&#(x[0-9a-fA-F]{1,8}|[0-9]{1,8});`)
-	xmlDeclRe = regexp.MustCompile(`^<\?xml[ \t\n]+version[ \t\n]*=[ \t\n]*("1\.[0-9]+"|'1\.[0-9]+')` +
-		`(?:[ \t\n]+encoding[ \t\n]*=[ \t\n]*("[A-Za-z][A-Za-z0-9._\-]*"|'[A-Za-z][A-Za-z0-9._\-]*'))?` +
-		`(?:[ \t\n]+standalone[ \t\n]*=[ \t\n]*("(?:yes|no)"|'(?:yes|no)'))?[ \t\n]*\?>`)
+	nameRe     = regexp.MustCompile(`^[` + nameStart + `][` + nameStart + `\-.0-9\x{b7}\x{300}-\x{36f}\x{203f}-\x{2040}]*`)
+	declRefRe  = regexp.MustCompile(`&#(x[0-9a-fA-F]{1,8}|[0-9]{1,8});`)
 	predefined = map[string]string{"lt": "<", "gt": ">", "amp": "&", "quot": `"`, "apos": "'"}
 )
 
 type xmlError string
 
+type pendingError struct {
+	pos     int
+	message string
+}
+
 type xmlParser struct {
 	text        string
+	source      string        // as it was, for error messages
+	pending     *pendingError // a bad character, not reported yet
+	errors      strings.Builder
+	count       int
+	failed      bool  // one of them is more than a warning
 	returns     []int // where the text had a CR LF
 	pos         int
 	entities    map[string]string
@@ -131,9 +138,94 @@ func (p *xmlParser) lineAt(pos int) int {
 
 func (p *xmlParser) line() int { return p.lineAt(p.pos) }
 
+// context is the line and caret libxml2 prints below a message.
+func (p *xmlParser) context(pos int) string {
+	data := p.source
+	at := func(i int) byte {
+		if i < len(data) {
+			return data[i]
+		}
+		return 0
+	}
+	eol := func(i int) bool { return at(i) == '\n' || at(i) == '\r' }
+	i := pos
+	for i > 0 && eol(i) {
+		i--
+	}
+	for n := 0; n < 80 && i > 0 && !eol(i); n++ {
+		i--
+	}
+	if eol(i) {
+		i++
+	}
+	end := i
+	for at(end) != 0 && !eol(end) && end-i < 80 {
+		end++
+	}
+	content := ""
+	if end > i {
+		content = data[i:end]
+	}
+	width := pos - i
+	if width > 79 {
+		width = 79
+	}
+	if width > len(content) {
+		width = len(content)
+	}
+	if width < 0 {
+		width = 0
+	}
+	pad := []byte(content[:width])
+	for k := range pad {
+		if pad[k] != '\t' {
+			pad[k] = ' '
+		}
+	}
+	return content + "\n" + string(pad) + "^\n"
+}
+
+func (p *xmlParser) addError(message string, pos int, kind string) {
+	entry := fmt.Sprintf("Entity: line %d: parser %s : %s\n%s", p.lineAt(pos), kind, message, p.context(pos))
+	p.failed = p.failed || kind == "error"
+	if p.count+1 >= maxXMLErrors && !p.failed {
+		return
+	}
+	p.errors.WriteString(entry)
+	p.count++
+	if p.count >= maxXMLErrors {
+		panic(xmlError(p.errors.String()))
+	}
+}
+
+func (p *xmlParser) flush(pos int) {
+	// a NUL ends the document and is told first; other characters are only met
+	// once the parser gets past them
+	if p.pending != nil && (pos > p.pending.pos || pos == p.pending.pos &&
+		(pos == len(p.text) || strings.HasPrefix(p.pending.message, "Input is not"))) {
+		bad := *p.pending
+		p.pending = nil
+		p.addError(bad.message, bad.pos, "error")
+	}
+}
+
+// reportAt notes an error that libxml2 reads on after.
+func (p *xmlParser) reportAt(pos int, format string, args ...interface{}) {
+	p.flush(pos)
+	p.addError(fmt.Sprintf(format, args...), pos, "error")
+}
+
+func (p *xmlParser) report(format string, args ...interface{}) { p.reportAt(p.pos, format, args...) }
+
+func (p *xmlParser) warn(format string, args ...interface{}) {
+	p.flush(p.pos)
+	p.addError(fmt.Sprintf(format, args...), p.pos, "warning")
+}
+
 // fail aborts the parse; parseXML recovers.
 func (p *xmlParser) fail(format string, args ...interface{}) {
-	panic(xmlError(fmt.Sprintf("Entity: line %d: parser error : ", p.line()) + fmt.Sprintf(format, args...)))
+	p.report(format, args...)
+	panic(xmlError(p.errors.String()))
 }
 
 func (p *xmlParser) has(literal string) bool { return strings.HasPrefix(p.text[p.pos:], literal) }
@@ -173,12 +265,36 @@ func (p *xmlParser) until(end, message string) string {
 	return out
 }
 
+// cut is the first n bytes.
+func cut(s string, n int) string {
+	if len(s) > n {
+		return s[:n]
+	}
+	return s
+}
+
+// unterminated: the rest of the document belongs to something that does not end.
+func (p *xmlParser) unterminated(format string, args ...interface{}) {
+	p.pos = len(p.text)
+	p.report(format, args...)
+}
+
 func (p *xmlParser) comment() *node {
 	p.pos += 4
-	body := p.until("-->", "Comment not terminated")
-	if strings.Contains(body, "--") || strings.HasSuffix(body, "-") {
-		p.fail("Double hyphen within comment")
+	i := strings.Index(p.text[p.pos:], "-->")
+	if i < 0 {
+		p.unterminated("Comment not terminated")
+		return &node{kind: commentNode, name: "comment", line: p.line()}
 	}
+	body := p.text[p.pos : p.pos+i]
+	dashes := strings.Index(body, "--")
+	if dashes < 0 && strings.HasSuffix(body, "-") {
+		dashes = len(body) - 1
+	}
+	if dashes >= 0 {
+		p.reportAt(p.pos+dashes, "Double hyphen within comment: <!--%s", cut(body[:dashes], 50))
+	}
+	p.pos += i + 3
 	return &node{kind: commentNode, name: "comment", line: p.line(), content: body}
 }
 
@@ -186,12 +302,18 @@ func (p *xmlParser) pi() *node {
 	p.pos += 2
 	target := p.name("xmlParsePI : no target name")
 	if strings.ToLower(target) == "xml" {
-		p.fail("XML declaration allowed only at the start")
+		p.report("XML declaration allowed only at the start of the document")
 	}
 	if !p.has("?>") && !p.skipWS() {
 		p.fail("ParsePI: PI %s space expected", target)
 	}
-	body := p.until("?>", "PI not terminated")
+	i := strings.Index(p.text[p.pos:], "?>")
+	if i < 0 {
+		p.unterminated("ParsePI: PI %s never end ...", target)
+		return &node{kind: piNode, name: target, line: p.line()}
+	}
+	body := p.text[p.pos : p.pos+i]
+	p.pos += i + 2
 	return &node{kind: piNode, name: target, line: p.line(), content: body}
 }
 
@@ -393,31 +515,76 @@ func (p *xmlParser) expand(name string, depth int) string {
 	return b.String()
 }
 
-// reference reads at '&' and returns what it stands for.
+var (
+	hexDigitsRe = regexp.MustCompile(`^[0-9a-fA-F]*`)
+	decDigitsRe = regexp.MustCompile(`^[0-9]*`)
+)
+
+// reference reads at '&' and returns what it stands for, "" after an error.
 func (p *xmlParser) reference() string {
 	p.pos++
 	if p.has("#") {
-		m := charRefRe.FindStringSubmatch(p.text[p.pos:])
-		if m == nil || len(m[1]) > 9 {
-			p.fail("xmlParseCharRef: invalid value")
+		hex := p.has("#x")
+		base, digits, kind := 10, decDigitsRe, "decimal"
+		if hex {
+			base, digits, kind = 16, hexDigitsRe, "hexadecimal"
+			p.pos += 2
+		} else {
+			p.pos++
 		}
-		p.pos += len(m[0])
-		return p.charRef(m[1])
+		number := digits.FindString(p.text[p.pos:])
+		p.pos += len(number)
+		code := uint64(0)
+		if number != "" && p.has(";") {
+			p.pos++
+			code = 0x110000
+			if len(number) < 9 {
+				code, _ = strconv.ParseUint(number, base, 64)
+			}
+		} else {
+			p.report("CharRef: invalid %s value", kind)
+		}
+		c := rune(0)
+		if code <= 0x10ffff {
+			c = rune(code)
+		}
+		if !isXMLChar(c) {
+			if code > 0x10ffff {
+				code = 0x10ffff
+			}
+			p.report("xmlParseCharRef: invalid xmlChar value %d", code)
+			return ""
+		}
+		return string(c)
 	}
-	name := p.name("xmlParseEntityRef: no name")
+	name := nameRe.FindString(p.text[p.pos:])
+	if name == "" {
+		p.report("xmlParseEntityRef: no name")
+		return ""
+	}
+	p.pos += len(name)
 	if !p.has(";") {
-		p.fail("EntityRef: expecting ';'")
+		p.report("EntityRef: expecting ';'")
+		return ""
 	}
 	p.pos++
+	_, isPredefined := predefined[name]
+	_, declared := p.entities[name]
+	if !isPredefined && !declared && !p.external[name] && !p.externalDTD {
+		p.report("Entity '%s' not defined", name)
+		return ""
+	}
 	return p.expand(name, 0)
 }
 
 var attrBlanks = strings.NewReplacer("\n", " ", "\t", " ", "\r", " ")
 
-func (p *xmlParser) attributeValue() string {
+// attributeValue returns false when there is no value to be had.
+func (p *xmlParser) attributeValue() (string, bool) {
 	q := p.peek()
 	if q != '"' && q != '\'' {
-		p.fail("AttValue: \" or ' expected")
+		p.report("AttValue: \" or ' expected")
+		return "", false
 	}
 	p.pos++
 	var b strings.Builder
@@ -432,27 +599,113 @@ func (p *xmlParser) attributeValue() string {
 		switch p.peek() {
 		case q:
 			p.pos++
-			return b.String()
+			return b.String(), true
 		case '&':
 			b.WriteString(p.reference())
 		case '<':
-			p.fail("Unescaped '<' not allowed in attributes values")
+			p.report("Unescaped '<' not allowed in attributes values")
+			return "", false
 		default:
-			p.fail("AttValue: ' expected")
+			p.report("AttValue: ' expected")
+			return "", false
 		}
+	}
+}
+
+var (
+	declVersionRe  = regexp.MustCompile(`^[0-9.]*`)
+	declEncodingRe = regexp.MustCompile(`^[A-Za-z0-9._\-]*`)
+	declWordRe     = regexp.MustCompile(`^[a-z]*`)
+)
+
+// declaredValue reads the quoted value of a part of the XML declaration.
+func (p *xmlParser) declaredValue(what *regexp.Regexp) (string, bool) {
+	p.skipWS()
+	if !p.has("=") {
+		p.report("expected '='")
+		return "", false
+	}
+	p.pos++
+	p.skipWS()
+	q := p.peek()
+	if q != '"' && q != '\'' {
+		p.report("String not started expecting ' or \"")
+		return "", false
+	}
+	p.pos++
+	value := what.FindString(p.text[p.pos:])
+	p.pos += len(value)
+	if p.peek() != q {
+		p.report("String not closed expecting \" or '")
+		return "", false
+	}
+	p.pos++
+	return value, true
+}
+
+func (p *xmlParser) blankHere() bool {
+	c := p.peek()
+	return c == ' ' || c == '\t' || c == '\n'
+}
+
+// xmlDeclaration is xmlParseXMLDecl()
+func (p *xmlParser) xmlDeclaration() {
+	p.pos = 5
+	p.skipWS()
+	version, ok := "", false
+	if p.has("version") {
+		p.pos += 7
+		version, ok = p.declaredValue(declVersionRe)
+	}
+	if !ok {
+		p.report("Malformed declaration expecting version")
+	} else if !strings.HasPrefix(version, "1.") {
+		p.report("Unsupported version '%s'", version)
+	}
+	if !p.blankHere() {
+		if p.has("?>") {
+			p.pos += 2
+			return
+		}
+		p.report("Blank needed here")
+	}
+	p.skipWS()
+	if p.has("encoding") {
+		p.pos += 8
+		encoding, ok := p.declaredValue(declEncodingRe)
+		if ok && !encodingsRe.MatchString(encoding) {
+			p.fail("Unsupported encoding %s", encoding)
+		}
+		if ok && !p.has("?>") && !p.blankHere() {
+			p.report("Blank needed here")
+		}
+	}
+	p.skipWS()
+	if p.has("standalone") {
+		p.pos += 10
+		if value, ok := p.declaredValue(declWordRe); ok && value != "yes" && value != "no" {
+			p.report("standalone accepts only 'yes' or 'no'")
+		}
+	}
+	p.skipWS()
+	if p.has("?>") {
+		p.pos += 2
+		return
+	}
+	p.report("parsing XML declaration: '?>' expected")
+	if end := strings.IndexByte(p.text[p.pos:], '>'); end >= 0 {
+		p.pos += end + 1
+	} else {
+		p.pos = len(p.text)
 	}
 }
 
 func (p *xmlParser) parse() *node {
 	if len(p.text) > 5 && strings.HasPrefix(p.text, "<?xml") && strings.IndexByte(" \t\n", p.text[5]) >= 0 {
-		m := xmlDeclRe.FindString(p.text)
-		p.pos = 5
-		if m == "" {
-			p.fail("parsing XML declaration: '?>' expected")
-		}
-		p.pos = len(m)
+		p.xmlDeclaration()
 	}
 	var root *node
+	done := false
 	for {
 		p.skipWS()
 		switch {
@@ -460,55 +713,89 @@ func (p *xmlParser) parse() *node {
 			p.comment()
 		case p.has("<?"):
 			p.pi()
-		case root == nil && p.has("<!DOCTYPE"):
+		case !done && p.has("<!DOCTYPE"):
 			p.doctype()
-		case root == nil:
+		case !done:
 			if !p.has("<") {
+				// that is all libxml2 says, whatever else is wrong with the bytes
+				p.pending = nil
 				p.fail("Start tag expected, '<' not found")
 			}
 			root = p.elementTree()
-		case p.pos < len(p.text):
-			p.fail("Extra content at the end of the document")
+			done = true
 		default:
+			if p.pos < len(p.text) {
+				p.report("Extra content at the end of the document")
+			}
+			p.flush(len(p.text) + 1)
+			if p.failed {
+				panic(xmlError(p.errors.String()))
+			}
 			return root
 		}
 	}
 }
 
 // startTag reads at '<': the node, its name as written, the namespace prefixes
-// in scope and whether it is empty.
+// in scope and whether it is empty. The node is nil for a tag that is given up.
 func (p *xmlParser) startTag(namespaces map[string]bool) (*node, string, map[string]bool, bool) {
 	p.pos++
-	rawName := p.name("StartTag: invalid element name")
+	rawName := nameRe.FindString(p.text[p.pos:])
+	if rawName == "" {
+		p.report("StartTag: invalid element name")
+		return nil, "", nil, false
+	}
+	p.pos += len(rawName)
+	start := p.line()
 	var attrs []attribute
 	seen := map[string]bool{}
 	empty := false
-	for {
-		space := p.skipWS()
-		if p.has(">") {
+	p.skipWS()
+	// a control character ends the tag, as for libxml2
+	for p.pos < len(p.text) && !p.has(">") && !p.has("/>") &&
+		(p.source[p.pos] >= ' ' || p.source[p.pos] == '\t' || p.source[p.pos] == '\n') {
+		if key := nameRe.FindString(p.text[p.pos:]); key == "" {
+			p.report("error parsing attribute name")
+		} else {
+			p.pos += len(key)
+			p.skipWS()
+			if !p.has("=") {
+				p.report("Specification mandates value for attribute %s", key)
+			} else {
+				p.pos++
+				p.skipWS()
+				value, ok := p.attributeValue()
+				if key == "xml:lang" && value != "" && !isLanguageID(value) {
+					p.warn("Malformed value for xml:lang : %s", value)
+				}
+				if ok {
+					if seen[key] {
+						p.report("Attribute %s redefined", key)
+					} else {
+						seen[key] = true
+						attrs = append(attrs, attribute{key, value})
+					}
+				}
+			}
+		}
+		if p.has(">") || p.has("/>") {
 			break
 		}
-		if p.has("/>") {
-			p.pos++
-			empty = true
+		if !p.skipWS() {
+			if p.pos < len(p.text) {
+				p.report("attributes construct error")
+			}
 			break
 		}
-		if p.pos >= len(p.text) || !space {
-			p.fail("Couldn't find end of Start Tag %s", rawName)
-		}
-		key := p.name("error parsing attribute name")
-		p.skipWS()
-		if !p.has("=") {
-			p.fail("Specification mandates value for attribute %s", key)
-		}
+	}
+	switch {
+	case p.has(">"):
+	case p.has("/>"):
 		p.pos++
-		p.skipWS()
-		value := p.attributeValue()
-		if seen[key] {
-			p.fail("Attribute %s redefined", key)
-		}
-		seen[key] = true
-		attrs = append(attrs, attribute{key, value})
+		empty = true
+	default:
+		p.report("Couldn't find end of Start Tag %s line %d", rawName, start)
+		return nil, "", nil, false
 	}
 	line := p.line()
 	p.pos++
@@ -560,6 +847,9 @@ func addText(parent *node, value string, line int) {
 
 func (p *xmlParser) elementTree() *node {
 	root, rawName, namespaces, empty := p.startTag(map[string]bool{"xml": true})
+	if root == nil {
+		return nil
+	}
 	var stack []xmlFrame
 	if !empty {
 		stack = append(stack, xmlFrame{root, rawName, namespaces, root.attr("space") == "preserve", false})
@@ -576,27 +866,48 @@ func (p *xmlParser) elementTree() *node {
 			switch {
 			case p.has("</"):
 				p.pos += 2
-				end := p.name("xmlParseEndTag: '</' not found")
+				end := nameRe.FindString(p.text[p.pos:])
+				p.pos += len(end)
 				p.skipWS()
+				if p.has(">") {
+					p.pos++
+				} else {
+					p.report("expected '>'")
+				}
 				if end != f.rawName {
-					p.fail("Opening and ending tag mismatch: %s line %d and %s", f.rawName, parent.line, end)
+					if end == "" {
+						end = "unparsable"
+					}
+					p.report("Opening and ending tag mismatch: %s line %d and %s", f.rawName, parent.line, end)
 				}
-				if !p.has(">") {
-					p.fail("expected '>'")
-				}
-				p.pos++
 				stack = stack[:top]
 			case p.has("<!--"):
 				parent.children = append(parent.children, p.comment())
 			case p.has("<![CDATA["):
 				p.pos += 9
-				body := p.until("]]>", "CData section not finished")
+				i := strings.Index(p.text[p.pos:], "]]>")
+				if i < 0 {
+					// libxml2 holds back the last two characters
+					rest := []rune(p.text[p.pos:])
+					if len(rest) > 2 {
+						rest = rest[:len(rest)-2]
+					} else {
+						rest = nil
+					}
+					p.unterminated("CData section not finished\n%s", cut(string(rest), 50))
+					continue
+				}
+				body := p.text[p.pos : p.pos+i]
+				p.pos += i + 3
 				parent.children = append(parent.children,
 					&node{kind: cdataNode, name: "cdata", line: p.line(), content: body})
 			case p.has("<?"):
 				parent.children = append(parent.children, p.pi())
 			default:
 				n, childRaw, childNS, empty := p.startTag(f.namespaces)
+				if n == nil {
+					continue
+				}
 				parent.children = append(parent.children, n)
 				if !empty {
 					if len(stack) >= maxXMLDepth {
@@ -612,7 +923,7 @@ func (p *xmlParser) elementTree() *node {
 		case '&':
 			entity := !p.has("&#")
 			value := p.reference()
-			if !(entity && value == "") {
+			if !(value == "" && (entity || p.failed)) {
 				addText(parent, value, p.line())
 			}
 		default:
@@ -623,7 +934,7 @@ func (p *xmlParser) elementTree() *node {
 			}
 			chunk := p.text[start : start+n]
 			if strings.Contains(chunk, "]]>") {
-				p.fail("Sequence ']]>' not allowed in content")
+				p.report("Sequence ']]>' not allowed in content")
 			}
 			p.pos += n
 			if !f.preserve && !f.seenText && strip(chunk) == "" && p.has("<") {
@@ -647,8 +958,9 @@ func (p *xmlParser) elementTree() *node {
 			if other > 0 {
 				end = start + other
 			}
-			// and a CR ends a piece as well
-			if cr := sort.SearchInts(p.returns, start+1); cr < len(p.returns) && p.returns[cr] < end {
+			// and a CR ends a piece as well, unless the piece starts with such a
+			// character: that goes another way, which reads across line ends
+			if cr := sort.SearchInts(p.returns, start+1); other != 0 && cr < len(p.returns) && p.returns[cr] < end {
 				end = p.returns[cr]
 			}
 			addText(parent, chunk, p.lineAt(end))
@@ -670,26 +982,83 @@ func joinText(n *node) {
 	}
 }
 
+var (
+	privateLanguageRe = regexp.MustCompile(`^[iIxX]-`)
+	lettersRe         = regexp.MustCompile(`^[A-Za-z]+$`)
+	languageRe        = regexp.MustCompile(`^(?:[A-Za-z]{4,8}|[A-Za-z]{2,3}(?:-.*)?)$`)
+	// extlang, script, region, variant in that order; what follows a variant is free
+	subtagRes = []*regexp.Regexp{regexp.MustCompile(`^[A-Za-z]{3}$`), regexp.MustCompile(`^[A-Za-z]{4}$`),
+		regexp.MustCompile(`^(?:[A-Za-z]{2}|[0-9]{3})$`), regexp.MustCompile(`^[A-Za-z]{5,8}$`)}
+)
+
+// isLanguageID is xmlCheckLanguageID(): what libxml2 warns about in xml:lang.
+func isLanguageID(value string) bool {
+	if privateLanguageRe.MatchString(value) {
+		return lettersRe.MatchString(value[2:])
+	}
+	if !languageRe.MatchString(value) {
+		return false
+	}
+	at := 0
+	for _, part := range strings.Split(value, "-")[1:] {
+		for at < len(subtagRes) && !subtagRes[at].MatchString(part) {
+			at++
+		}
+		if at == len(subtagRes) {
+			return false
+		}
+		if at == len(subtagRes)-1 {
+			return true
+		}
+		at++
+	}
+	return true
+}
+
+// what libxml2 can convert from, more or less
+var encodingsRe = regexp.MustCompile(`(?i)^(?:utf-?(8|16|32)([bl]e)?|ucs-?[24]|iso-?8859-?[0-9]{1,2}|` +
+	`iso-2022-jp|(us-)?ascii|latin[0-9]|(windows|cp)-?[0-9]{3,4}|euc-?(jp|kr|cn|tw)|shift[-_]?jis|` +
+	`gb2312|gbk|gb18030|big5(-hkscs)?|koi8-?[ru]|tis-620|ibm-?[0-9]{3,4}|mac(intosh|roman))$`)
+
+// badChar finds the first byte that is not the start of an XML character.
+func badChar(text string) (pos int, code rune, encoding bool) {
+	for i := 0; i < len(text); {
+		r, size := utf8.DecodeRuneInString(text[i:])
+		if r == utf8.RuneError && size == 1 {
+			return i, 0, true
+		}
+		if !isXMLChar(r) {
+			return i, r, false
+		}
+		i += size
+	}
+	return -1, 0, false
+}
+
 // parseXML returns the root element, or a libxml2-like error message
 // (which is empty for an empty document).
 func parseXML(data []byte) (root *node, message string, ok bool) {
 	if len(data) == 0 {
 		return nil, "", false
 	}
-	data = bytes.TrimPrefix(data, []byte("\xef\xbb\xbf"))
-	if !utf8.Valid(data) {
-		i := 0
-		for i < len(data) {
-			r, size := utf8.DecodeRune(data[i:])
-			if r == utf8.RuneError && size == 1 {
-				break
+	defer func() {
+		if e := recover(); e != nil {
+			x, isXML := e.(xmlError)
+			if !isXML {
+				panic(e)
 			}
-			i += size
+			root, message, ok = nil, string(x), false
 		}
-		return nil, fmt.Sprintf("Entity: line %d: parser error : Input is not proper UTF-8, indicate encoding !",
-			bytes.Count(data[:i], []byte("\n"))+1), false
+	}()
+	// appstream has libxml2 read everything as UTF-8, whatever it declares
+	if bytes.HasPrefix(data, []byte{0xff, 0xfe}) || bytes.HasPrefix(data, []byte{0xfe, 0xff}) {
+		source := string(data)
+		if i := strings.IndexByte(source, 0); i >= 0 {
+			source = source[:i]
+		}
+		(&xmlParser{text: source, source: source, lineNo: 1}).fail("Start tag expected, '<' not found")
 	}
-	text := string(data)
+	text := string(bytes.TrimPrefix(data, []byte("\xef\xbb\xbf")))
 	var returns []int
 	if strings.IndexByte(text, '\r') >= 0 {
 		removed := 0
@@ -701,22 +1070,42 @@ func parseXML(data []byte) (root *node, message string, ok bool) {
 		}
 		text = strings.ReplaceAll(strings.ReplaceAll(text, "\r\n", "\n"), "\r", "\n")
 	}
-	for i, r := range text {
-		if !isXMLChar(r) {
-			return nil, fmt.Sprintf("Entity: line %d: parser error : PCDATA invalid Char value %d",
-				strings.Count(text[:i], "\n")+1, r), false
-		}
-	}
-	defer func() {
-		if e := recover(); e != nil {
-			x, isXML := e.(xmlError)
-			if !isXML {
-				panic(e)
+	source := text
+	var pending *pendingError
+	if pos, code, encoding := badChar(text); pos >= 0 {
+		switch {
+		case encoding:
+			end := pos + 4
+			if end > len(text) {
+				end = len(text)
 			}
-			root, message, ok = nil, string(x), false
+			var found []string
+			for _, b := range []byte(text[pos:end]) {
+				found = append(found, fmt.Sprintf("0x%02X", b))
+			}
+			pending = &pendingError{pos, "Input is not proper UTF-8, indicate encoding !\nBytes: " +
+				strings.Join(found, " ")}
+		case code == 0:
+			pending = &pendingError{pos, "Char 0x0 out of allowed range"}
+			source, text = text[:pos], text[:pos]
+		default:
+			pending = &pendingError{pos, fmt.Sprintf("PCDATA invalid Char value %d", code)}
 		}
-	}()
-	p := &xmlParser{text: text, returns: returns, entities: map[string]string{}, external: map[string]bool{}, lineNo: 1}
+		// read on, with every byte in its place
+		clean := []byte(text)
+		for i := 0; i < len(clean); {
+			r, size := utf8.DecodeRune(clean[i:])
+			if r == utf8.RuneError && size == 1 || !isXMLChar(r) {
+				for k := 0; k < size; k++ {
+					clean[i+k] = '?'
+				}
+			}
+			i += size
+		}
+		text = string(clean)
+	}
+	p := &xmlParser{text: text, source: source, pending: pending, returns: returns,
+		entities: map[string]string{}, external: map[string]bool{}, lineNo: 1}
 	root = p.parse()
 	joinText(root)
 	return root, "", true
