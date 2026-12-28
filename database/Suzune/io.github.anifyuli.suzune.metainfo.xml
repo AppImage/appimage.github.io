@@ -162,6 +162,12 @@
   </supports>
   <content_rating type="oars-1.1"/>
   <releases>
+    <release version="0.6.0" date="2026-12-28">
+      <description><p>Search squig.link for your headphones: Suzune works out the filters from the measurements. The theme follows the desktop's light or dark setting by default, and the AppImage can be updated with AppImageUpdate.</p></description>
+    </release>
+    <release version="0.5.4" date="2026-12-28">
+      <description><p>Preset, app, and device descriptions wrap so they can be read instead of being cut off, and preset descriptions are limited to 120 characters.</p></description>
+    </release>
     <release version="0.5.3" date="2026-12-27">
       <description><p>AppImage: file managers show Suzune's icon instead of a generic file icon, now that the AppImage has a .DirIcon.</p></description>
     </release>
