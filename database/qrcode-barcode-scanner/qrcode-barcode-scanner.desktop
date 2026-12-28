@@ -122,7 +122,7 @@ Keywords[uk]=barcode;qr code;qr код;qrcode;сканер qr кодів;ска�
 Keywords[vi]=barcode;mã vạch;qr code;qrcode;quét mã qr;quét mã vạch;đọc mã qr;
 Keywords[zh_CN]=barcode;qr code;qrcode;二维码扫描器;扫描二维码;条形码;条形码扫描器;
 Keywords[zh_TW]=barcode;qr code;qr code 掃描器;qrcode;掃描 qr code;條碼;條碼掃描器;
-X-AppImage-Version=0.15.0
+X-AppImage-Version=0.16.0
 
 [AppImageHub]
 X-AppImage-UpdateInformation=gh-releases-zsync|qrcode-ai-com|qrcode-barcode-scanner-rust|appimage-latest|qrcode-barcode-scanner-*-x86_64.AppImage.zsync
