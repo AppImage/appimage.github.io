@@ -84,6 +84,7 @@ jobs:
         run: |
           # Used by code/appdir-lint.sh
           (cd code/go/desktop-file-validate && go test ./... && go build -o ../../bin/desktop-file-validate .)
+          (cd code/go/appstreamcli && go vet ./... && go build -o ../../bin/appstreamcli .)
       - name: Cache test dependencies
         uses: actions/cache@v4
         with:

@@ -70,7 +70,17 @@ GitHub Pages (Jekyll) from this repository.
      and exit status, except that unknown keys are accepted silently. To follow a
      newer release, port its changes to `validate.c` and `mimeutils.c`, compare
      Go and Python with the original on `database/*/*.desktop` and on broken files,
-     and update the version in both and here;
+     and update the version in both and here.
+     AppStream metainfo (only if there is a `*appdata.xml`) is likewise checked
+     by `code/go/appstreamcli` (used by the test) and `code/appstreamcli`
+     (Python), ports of **AppStream 1.2.4** (tag `v1.2.4`, commit `55a69c4f`):
+     `validate-tree` and `validate`, never using the network; element, attribute
+     and value names that 1.2.4 does not know are ignored
+     (`APPSTREAMCLI_REPORT_UNKNOWN=1` reports them, to compare with the
+     original). Errors and warnings fail the test. To follow a newer release,
+     port its changes and data lists to both, compare with a binary built from
+     that tag, and update the version in both, README.md and here.
+     (`code/worker.sh` still uses the appstreamcli AppImage for `convert`);
    - `code/check-libc.sh`: does it need a compatible C library on the host?
      (`X-AppImage-Libc=none|bundled|host`, `X-AppImage-Runtime`,
      `X-AppImage-Self-Contained`, `X-AppImage-Glibc-Required=GLIBC_2.xx`, stored

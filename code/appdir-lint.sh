@@ -10,12 +10,16 @@
 #   - the stray text after a fatal() call is gone;
 #   - desktop files are checked with code/go/desktop-file-validate, which ignores
 #     unknown keys (of a newer specification), instead of the system's tool.
+#   - AppStream metainfo is checked with code/go/appstreamcli (likewise ignoring
+#     what it does not know); it used to be skipped where appstreamcli was missing.
 # The rules are the same (FATAL: fails the test; WARNING: does not).
 #
 # Usage: code/appdir-lint.sh APPDIR
 #   EXCLUDELIST: the excludelist file (default: next to this script, else ./excludelist)
 #   DESKTOP_FILE_VALIDATE: the validator (default: code/bin/desktop-file-validate,
 #     built with: (cd code/go/desktop-file-validate && go build -o ../../bin/desktop-file-validate .) )
+#   APPSTREAMCLI: the AppStream validator (default: code/bin/appstreamcli, built with:
+#     (cd code/go/appstreamcli && go build -o ../../bin/appstreamcli .) )
 
 HERE="$(dirname "$(readlink -f "${0}")")"
 APPDIR="${1}"
@@ -33,6 +37,8 @@ warn () {
 
 DESKTOP_FILE_VALIDATE="${DESKTOP_FILE_VALIDATE:-$HERE/bin/desktop-file-validate}"
 [ -x "$DESKTOP_FILE_VALIDATE" ] || fatal "$DESKTOP_FILE_VALIDATE is missing, please build it (see the top of appdir-lint.sh)"
+APPSTREAMCLI="${APPSTREAMCLI:-$HERE/bin/appstreamcli}"
+[ -x "$APPSTREAMCLI" ] || fatal "$APPSTREAMCLI is missing, please build it (see the top of appdir-lint.sh)"
 [ -e "$EXCLUDELIST" ] || fatal "excludelist missing, please install it"
 [ -d "${APPDIR}" ] || fatal "${APPDIR} is no directory"
 [ -e "${APPDIR}/AppRun" ] || fatal "AppRun is missing in ${APPDIR}"
@@ -73,12 +79,8 @@ num_keys_fatal Categories
 APPDATA=$(find "${APPDIR}/usr/share/metainfo" "${APPDIR}/usr/share/appdata" -maxdepth 1 -name '*appdata.xml' 2>/dev/null | head -n 1)
 if [ -z "$APPDATA" ] ; then
   warn 'No appdata file present. Please provide one in the AppImage as per the instructions on https://www.freedesktop.org/software/appstream/docs/chap-Quickstart.html#sect-Quickstart-DesktopApps'
-elif command -v appstreamcli >/dev/null ; then
-  if ! appstreamcli validate-tree "${APPDIR}" ; then
-    fatal "appstreamcli validate-tree found errors in the AppStream metainfo (see the output of appstreamcli in the log)"
-  fi
-else
-  echo "Skipping AppStream validation since appstreamcli is not on the \$PATH"
+elif ! "$APPSTREAMCLI" validate-tree "${APPDIR}" ; then
+  fatal "appstreamcli validate-tree found errors in the AppStream metainfo (see the output of appstreamcli in the log)"
 fi
 
 # Libraries that must not be bundled (they are on every system and tied to it)
