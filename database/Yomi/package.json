@@ -1,0 +1,22 @@
+{
+  "name": "manga-reader",
+  "version": "1.9.0",
+  "license": "SEE LICENSE IN LICENSE",
+  "description": "Yomi: read manga, manhwa and manhua from all your sites in one place",
+  "main": "./out/main/index.js",
+  "desktopName": "yomi.desktop",
+  "author": "Yomi",
+  "dependencies": {
+    "@electron-toolkit/preload": "^3.0.2",
+    "@electron-toolkit/utils": "^4.0.0",
+    "@fontsource-variable/dm-sans": "^5.3.0",
+    "@fontsource-variable/newsreader": "^5.3.0",
+    "@fontsource-variable/noto-naskh-arabic": "^5.3.0",
+    "@fontsource-variable/noto-sans-arabic": "^5.3.0",
+    "@img/sharp-wasm32": "0.35.5",
+    "cheerio": "^1.2.0",
+    "electron-updater": "^6.8.11",
+    "onnxruntime-node": "1.31.1",
+    "sharp": "0.35.5"
+  }
+}
