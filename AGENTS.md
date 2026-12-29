@@ -63,31 +63,19 @@ GitHub Pages (Jekyll) from this repository.
      AppImage/AppImages with fixes: errors are reported instead of ending the
      script under `set -e`, the excludelist check works with several matches; the
      `excludelist` itself is still downloaded from there), finds the icon.
-     Desktop files are checked by our own validator, not by the system's tool:
-     `code/go/desktop-file-validate` (Go, which the test builds into `code/bin/`
-     and uses) and `code/desktop-file-validate` (the same in Python), a port of **desktop-file-utils 0.29** (the targeted
-     version; Desktop Entry Specification 1.5) with the same options, messages
-     and exit status, except that unknown keys are accepted silently. To follow a
-     newer release, port its changes to `validate.c` and `mimeutils.c`, compare
-     Go and Python with the original on `database/*/*.desktop` and on broken files,
-     and update the version in both and here.
-     AppStream metainfo (only if there is a `*appdata.xml` or `*.metainfo.xml`)
-     is likewise checked by `code/go/appstreamcli` (used by the test) and
-     `code/appstreamcli` (Python), ports of **AppStream 1.2.4** (tag `v1.2.4`,
-     commit `55a69c4f`): `validate-tree` and `validate`. Like the original they
-     check URLs over the network (only public http/https addresses) unless
-     `--no-net` is given, which the test does; `.zst` input of `validate` needs
-     the `zstd` program. Deliberate differences: element, attribute and value
-     names that 1.2.4 does not know are ignored (obvious misspellings get the
-     info `name-possibly-misspelled`), and an ID that is not reverse-DNS is only
-     an info (`cid-desktopapp-is-not-rdns`, `cid-is-not-rdns`,
-     `cid-rdns-contains-hyphen`). `APPSTREAMCLI_REPORT_UNKNOWN=1` restores the
-     original behaviour in both respects, to compare with it. Errors and
-     warnings fail the test. Tests: `go test` in `code/go/appstreamcli` and
-     `python3 -I code/tests/test_appstreamcli.py`. To follow a newer release,
-     regenerate the data tables with `code/go/appstreamcli/gen.py <checkout>`,
-     port the changed checks to both, compare with a binary built from that tag,
-     and update the version in both, README.md and here.
+     Desktop files and AppStream metainfo are checked by our own validators, not
+     by the system's tools. Their source is not in this repository: the Go
+     version, used by the test, is in
+     https://github.com/probonopd/desktop-appstream-validate, the same in Python
+     in https://github.com/probonopd/desktop-appstream-validate-python.
+     `code/fetch-deps.sh` downloads the binaries of one release, pinned by their
+     checksums (cached like the other dependencies), and the test copies them to
+     `code/bin/`; to update, change the release tag and checksums there.
+     `desktop-file-validate` follows **desktop-file-utils 0.29** and accepts
+     unknown keys silently. `appstreamcli` follows **AppStream 1.2.4** and is run
+     only if there is a `*appdata.xml` or `*.metainfo.xml`, as `validate-tree
+     --no-net`; it ignores unknown names, and an ID that is not reverse-DNS is
+     only an info. Errors and warnings fail the test.
      (`code/worker.sh` still uses the appstreamcli AppImage for `convert`);
    - `code/check-libc.sh`: does it need a compatible C library on the host?
      (`X-AppImage-Libc=none|bundled|host`, `X-AppImage-Runtime`,

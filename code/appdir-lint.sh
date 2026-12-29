@@ -8,18 +8,17 @@
 #   - the excludelist check finds files in one pass and copes with several
 #     matches (it used to fail silently with "too many arguments");
 #   - the stray text after a fatal() call is gone;
-#   - desktop files are checked with code/go/desktop-file-validate, which ignores
+#   - desktop files are checked with desktop-file-validate from
+#     https://github.com/probonopd/desktop-appstream-validate, which ignores
 #     unknown keys (of a newer specification), instead of the system's tool.
-#   - AppStream metainfo is checked with code/go/appstreamcli (likewise ignoring
+#   - AppStream metainfo is checked with its appstreamcli (likewise ignoring
 #     what it does not know); it used to be skipped where appstreamcli was missing.
 # The rules are the same (FATAL: fails the test; WARNING: does not).
 #
 # Usage: code/appdir-lint.sh APPDIR
 #   EXCLUDELIST: the excludelist file (default: next to this script, else ./excludelist)
-#   DESKTOP_FILE_VALIDATE: the validator (default: code/bin/desktop-file-validate,
-#     built with: (cd code/go/desktop-file-validate && go build -o ../../bin/desktop-file-validate .) )
-#   APPSTREAMCLI: the AppStream validator (default: code/bin/appstreamcli, built with:
-#     (cd code/go/appstreamcli && go build -o ../../bin/appstreamcli .) )
+#   DESKTOP_FILE_VALIDATE, APPSTREAMCLI: the validators (default: in code/bin/,
+#     where the test workflow puts the release that code/fetch-deps.sh pins)
 
 HERE="$(dirname "$(readlink -f "${0}")")"
 APPDIR="${1}"
@@ -36,9 +35,9 @@ warn () {
 }
 
 DESKTOP_FILE_VALIDATE="${DESKTOP_FILE_VALIDATE:-$HERE/bin/desktop-file-validate}"
-[ -x "$DESKTOP_FILE_VALIDATE" ] || fatal "$DESKTOP_FILE_VALIDATE is missing, please build it (see the top of appdir-lint.sh)"
+[ -x "$DESKTOP_FILE_VALIDATE" ] || fatal "$DESKTOP_FILE_VALIDATE is missing, please download it (see code/fetch-deps.sh)"
 APPSTREAMCLI="${APPSTREAMCLI:-$HERE/bin/appstreamcli}"
-[ -x "$APPSTREAMCLI" ] || fatal "$APPSTREAMCLI is missing, please build it (see the top of appdir-lint.sh)"
+[ -x "$APPSTREAMCLI" ] || fatal "$APPSTREAMCLI is missing, please download it (see code/fetch-deps.sh)"
 [ -e "$EXCLUDELIST" ] || fatal "excludelist missing, please install it"
 [ -d "${APPDIR}" ] || fatal "${APPDIR} is no directory"
 [ -e "${APPDIR}/AppRun" ] || fatal "AppRun is missing in ${APPDIR}"
