@@ -68,9 +68,11 @@ GitHub Pages (Jekyll) from this repository.
      version, used by the test, is in
      https://github.com/probonopd/desktop-appstream-validate, the same in Python
      in https://github.com/probonopd/desktop-appstream-validate-python.
-     `code/fetch-deps.sh` downloads the binaries of one release, pinned by their
-     checksums (cached like the other dependencies), and the test copies them to
-     `code/bin/`; to update, change the release tag and checksums there.
+     `code/fetch-validators.sh` puts the binaries of its `v1` release into
+     `code/bin/`, checked against the release's `SHA256SUMS`; they are cached,
+     keyed on that file. Non-breaking changes replace the files of `v1`, so they
+     take effect here without a change; a breaking change is released as the
+     next version, to which the script and `test.yml` are then switched.
      `desktop-file-validate` follows **desktop-file-utils 0.29** and accepts
      unknown keys silently. `appstreamcli` follows **AppStream 1.2.4** and is run
      only if there is a `*appdata.xml` or `*.metainfo.xml`, as `validate-tree
