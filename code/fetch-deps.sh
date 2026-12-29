@@ -22,11 +22,11 @@ get https://github.com/AppImage/appimage.github.io/releases/download/deps/urunti
 echo "57ae5846262a1d1063f758d9a7ade463e62ad37d5996a67a8a95172572257678  uruntime-appimage-dwarfs-lite-x86_64" | sha256sum -c -
 # The desktop file and AppStream validators used by code/appdir-lint.sh
 # (https://github.com/probonopd/desktop-appstream-validate), pinned by their checksums
-VALIDATORS=https://github.com/probonopd/desktop-appstream-validate/releases/download/v1
+VALIDATORS=https://github.com/probonopd/desktop-appstream-validate/releases/download/v2
 get "$VALIDATORS/desktop-file-validate-x86_64"
 get "$VALIDATORS/appstreamcli-x86_64"
-echo "b9ab4bb3aeefa409d76a1f72ab96e3e39fc8ac98ef9a069532305c719563417c  desktop-file-validate-x86_64" | sha256sum -c -
-echo "9fedf2755d95d74c2e7e2dd04dfce0bb111f0977620fc391e99f4b1a38a50ce7  appstreamcli-x86_64" | sha256sum -c -
+echo "5d45cdef4fde1399fcd2a4241f2563e8fb483fdb0f565a19ccc67a8e433238b4  desktop-file-validate-x86_64" | sha256sum -c -
+echo "b2a82c45a5e40523ff8335bfff4c41339e97e7d77dd1a885987130eb37787577  appstreamcli-x86_64" | sha256sum -c -
 get https://github.com/AppImage/appimage.github.io/releases/download/deps/alpine-firejail-git20230825.tar.gz
 get https://github.com/AppImage/appimage.github.io/releases/download/deps/appstreamcli-x86_64.AppImage
 if ! ls musl-1*.apk >/dev/null 2>&1 ; then
