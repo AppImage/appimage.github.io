@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>io.github.diegopn.ovenbird</id>
+  <name>Ovenbird</name>
+  <summary>LaTeX writing and bibliography management</summary>
+  <summary xml:lang="pt_BR">Editor LaTeX e gerenciador de bibliografia</summary>
+  <summary xml:lang="es">Editor de LaTeX y gestor de bibliografía</summary>
+  <summary xml:lang="fr">Éditeur LaTeX et gestionnaire de bibliographie</summary>
+  <summary xml:lang="it">Editor LaTeX e gestione bibliografica</summary>
+  <url type="homepage">https://diegopn.github.io/ovenbird-site/</url>
+  <url type="bugtracker">https://github.com/diegopn/ovenbird/issues</url>
+  <url type="help">https://diegopn.github.io/ovenbird-site/manual/</url>
+  <url type="contact">https://diegopn.github.io/#contato</url>
+  <url type="donation">https://github.com/sponsors/diegopn</url>
+  <url type="vcs-browser">https://github.com/diegopn/ovenbird</url>
+  <url type="contribute">https://github.com/diegopn/ovenbird/blob/develop/CONTRIBUTING.md</url>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-3.0-or-later</project_license>
+  <description>
+    <p>A native GNOME workspace for writing LaTeX documents and managing a local bibliography.</p>
+    <p>Projects remain ordinary LaTeX files. The local bibliography works offline and can be imported from or exported to BibTeX.</p>
+  </description>
+  <launchable type="desktop-id">io.github.diegopn.ovenbird.desktop</launchable>
+  <provides>
+    <binary>ovenbird</binary>
+  </provides>
+  <developer id="io.github.diegopn">
+    <name>Diego Pereira do Nascimento</name>
+  </developer>
+  <content_rating type="oars-1.1" />
+  <screenshots>
+    <screenshot type="default" xml:lang="pt_BR">
+      <image type="source" width="1920" height="996">https://raw.githubusercontent.com/diegopn/ovenbird/c5c5b4ebbabc95574c4e4d03d57942aa7ed250a3/data/screenshots/ovenbird-editor-compiled.png</image>
+      <caption>Escreva documentos LaTeX</caption>
+      <caption xml:lang="en">Write LaTeX documents</caption>
+      <caption xml:lang="es">Escribe documentos LaTeX</caption>
+    </screenshot>
+    <screenshot xml:lang="pt_BR">
+      <image type="source" width="1920" height="996">https://raw.githubusercontent.com/diegopn/ovenbird/c5c5b4ebbabc95574c4e4d03d57942aa7ed250a3/data/screenshots/ovenbird-references-list.png</image>
+      <caption>Gerencie uma bibliografia local</caption>
+      <caption xml:lang="en">Manage a local bibliography</caption>
+      <caption xml:lang="es">Gestiona una bibliografía local</caption>
+    </screenshot>
+    <screenshot xml:lang="pt_BR">
+      <image type="source" width="1920" height="996">https://raw.githubusercontent.com/diegopn/ovenbird/c5c5b4ebbabc95574c4e4d03d57942aa7ed250a3/data/screenshots/ovenbird-reference-details.png</image>
+      <caption>Veja os detalhes de uma referência e copie citações</caption>
+      <caption xml:lang="en">View reference details and copy citations</caption>
+      <caption xml:lang="es">Consulta los detalles de una referencia y copia citas</caption>
+    </screenshot>
+    <screenshot xml:lang="pt_BR">
+      <image type="source" width="1920" height="996">https://raw.githubusercontent.com/diegopn/ovenbird/c5c5b4ebbabc95574c4e4d03d57942aa7ed250a3/data/screenshots/ovenbird-authors.png</image>
+      <caption>Gerencie os autores da bibliografia</caption>
+      <caption xml:lang="en">Manage bibliography authors</caption>
+      <caption xml:lang="es">Gestiona los autores de la bibliografía</caption>
+    </screenshot>
+    <screenshot xml:lang="en">
+      <image type="source" width="1480" height="949">https://raw.githubusercontent.com/diegopn/ovenbird/5e74a58c56a2d6d316488b80253e9a90b4bb1257/data/screenshots/processed/ovenbird-editor.png</image>
+      <caption>Write LaTeX documents</caption>
+      <caption xml:lang="pt_BR">Escreva documentos LaTeX</caption>
+      <caption xml:lang="es">Escribe documentos LaTeX</caption>
+    </screenshot>
+  </screenshots>
+  <releases>
+    <release version="0.7.0" date="2026-12-22" type="stable">
+      <description>
+        <p>Large reference lists and citation selection are faster and use less memory.</p>
+        <p>Flatpak packages include local LaTeX resources for the bundled templates and common academic packages.</p>
+      </description>
+    </release>
+    <release version="0.6.0" date="2026-11-29" type="stable">
+      <description>
+        <p>Ovenbird uses less memory and CPU. Flatpak packages are now available for Linux x86_64 and aarch64.</p>
+      </description>
+    </release>
+    <release version="0.5.0" date="2026-11-10" type="stable">
+      <description>
+        <p>Flatpak development builds now use a separate application ID from stable releases. The stable release manifest is documented alongside the local development setup.</p>
+      </description>
+    </release>
+    <release version="0.4.0" date="2026-10-26" type="stable">
+      <description>
+        <p>References can now be imported from and exported to BibTeX (.bib), with in-app guides for Zotero, JabRef, and Mendeley.</p>
+        <p>The release adds French and Italian translations, project contact and support links, and Linux build instructions for Fedora/RPM, Debian/Ubuntu, Arch, and openSUSE.</p>
+      </description>
+    </release>
+    <release version="0.3.0" date="2026-10-21" type="stable">
+      <description>
+        <p>Long reference titles and author names now wrap within the list instead of causing horizontal scrolling. The release also adds updated screenshots for the editor and reference manager.</p>
+      </description>
+    </release>
+    <release version="0.2.0" date="2026-10-12" type="stable">
+      <description>
+        <p>Preferences now let you choose the startup view, reopen the last project, and set the default folder for file dialogs. Large reference, tag, and author lists are now virtualized for smoother navigation, and the editor and reference manager received visual refinements for light and dark themes.</p>
+      </description>
+    </release>
+    <release version="0.1.0" date="2026-10-09" type="stable">
+    </release>
+  </releases>
+</component>
