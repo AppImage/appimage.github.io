@@ -30,6 +30,7 @@ desktop:
     Categories: Utility
     Terminal: false
   AppImageHub:
+    X-AppImage-UpdateInformation: zsync|https://farad.praetechnologies.online/downloads/linux/offline/Farad-x86_64.AppImage.zsync
     X-AppImage-Signature: 'directory ''/home/runner/.gnupg'' created keybox ''/home/runner/.gnupg/pubring.kbx''
       created [don''t know]: invalid packet (ctb=0a) no signature found the signature
       could not be verified. Please remember that the signature file (.sig or .asc)
