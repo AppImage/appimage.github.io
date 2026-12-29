@@ -18,7 +18,7 @@
 # Usage: code/appdir-lint.sh APPDIR
 #   EXCLUDELIST: the excludelist file (default: next to this script, else ./excludelist)
 #   DESKTOP_FILE_VALIDATE, APPSTREAMCLI: the validators (default: in code/bin/,
-#     where the test workflow puts the release that code/fetch-deps.sh pins)
+#     where code/fetch-validators.sh puts them)
 
 HERE="$(dirname "$(readlink -f "${0}")")"
 APPDIR="${1}"
@@ -35,9 +35,9 @@ warn () {
 }
 
 DESKTOP_FILE_VALIDATE="${DESKTOP_FILE_VALIDATE:-$HERE/bin/desktop-file-validate}"
-[ -x "$DESKTOP_FILE_VALIDATE" ] || fatal "$DESKTOP_FILE_VALIDATE is missing, please download it (see code/fetch-deps.sh)"
+[ -x "$DESKTOP_FILE_VALIDATE" ] || fatal "$DESKTOP_FILE_VALIDATE is missing, please run code/fetch-validators.sh"
 APPSTREAMCLI="${APPSTREAMCLI:-$HERE/bin/appstreamcli}"
-[ -x "$APPSTREAMCLI" ] || fatal "$APPSTREAMCLI is missing, please download it (see code/fetch-deps.sh)"
+[ -x "$APPSTREAMCLI" ] || fatal "$APPSTREAMCLI is missing, please run code/fetch-validators.sh"
 [ -e "$EXCLUDELIST" ] || fatal "excludelist missing, please install it"
 [ -d "${APPDIR}" ] || fatal "${APPDIR} is no directory"
 [ -e "${APPDIR}/AppRun" ] || fatal "AppRun is missing in ${APPDIR}"
