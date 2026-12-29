@@ -1,0 +1,148 @@
+<?xml version='1.0' encoding='utf-8'?>
+<component type="desktop-application">
+  <id>io.github.saschb2b.beyond</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>LicenseRef-proprietary=https://saschb2b.github.io/The-Legend-of-Zelda-Dungeons-of-Infinity-and-Beyond/terms.txt</project_license>
+  <name>Dungeons of Infinity and Beyond</name>
+  <summary>An action adventure whose dungeons are new every time</summary>
+  <summary xml:lang="de">Ein Action-Adventure, dessen Dungeons jedes Mal neu sind</summary>
+  <summary xml:lang="es">Una aventura de acción con mazmorras nuevas en cada partida</summary>
+  <summary xml:lang="fr">Un jeu d'action-aventure aux donjons toujours nouveaux</summary>
+  <summary xml:lang="pt_BR">Uma aventura de ação com masmorras novas a cada vez</summary>
+  <summary xml:lang="it">Un’avventura d’azione con sotterranei sempre diversi</summary>
+  <summary xml:lang="ja">遊ぶたびにダンジョンが変わるアクションアドベンチャー</summary>
+  <summary xml:lang="ko">플레이할 때마다 던전이 달라지는 액션 어드벤처</summary>
+  <summary xml:lang="nl">Een actieavontuur met telkens nieuwe kerkers</summary>
+  <summary xml:lang="pl">Przygodowa gra akcji z nowymi lochami w każdej rozgrywce</summary>
+  <summary xml:lang="ru">Приключенческий боевик с новыми подземельями в каждой игре</summary>
+  <summary xml:lang="tr">Her oyunda yeni zindanlar sunan bir aksiyon macerası</summary>
+  <summary xml:lang="zh_CN">每次游玩都有全新迷宫的动作冒险游戏</summary>
+  <summary xml:lang="zh_TW">每次遊玩都有全新迷宮的動作冒險遊戲</summary>
+  <description>
+    <p>A fan-made Zelda roguelike with a new dungeon every run, drawn in HD-2D. Play one of nine heroes, on Hero's Path, Second Quest or Master Quest, or set twelve challenges yourself. The game saves at Save Tents, so take care on the way there.</p>
+    <p xml:lang="de">Ein Zelda-Roguelike von Fans in HD-2D, jedes Mal mit einem neuen Dungeon. Spiel eine von neun Figuren: auf dem Heldenpfad, in der Zweiten Quest oder der Master Quest – oder stell zwölf Herausforderungen selbst ein. Gespeichert wird in Speicherzelten, pass also auf dem Weg dorthin auf.</p>
+    <p xml:lang="es">Un roguelike de Zelda hecho por fans, con una mazmorra nueva en cada partida, dibujado en HD-2D. Elige entre nueve héroes, juega en Senda del héroe, Segunda misión o Master Quest, o ajusta doce desafíos a tu gusto. El juego guarda en los campamentos, así que ten cuidado por el camino.</p>
+    <p xml:lang="fr">Un roguelike Zelda créé par des fans, avec un nouveau donjon à chaque partie, dessiné en HD-2D. Incarnez l'un des neuf héros, sur la Voie du héros, en Seconde quête ou en Master Quest, ou choisissez vous-même parmi douze défis. La partie s'enregistre aux tentes de sauvegarde, alors faites attention en chemin.</p>
+    <p xml:lang="it">Un roguelike di Zelda creato dai fan con un dungeon nuovo a ogni partita, in HD-2D. Scegli uno dei nove personaggi, gioca su Via dell'eroe, Seconda quest o Master Quest, oppure personalizza dodici sfide. Il gioco salva nelle tende di salvataggio, quindi fai attenzione lungo il cammino.</p>
+    <p xml:lang="ja">挑むたびに新しいダンジョンが広がる、HD-2Dで描かれたファン制作の「ゼルダ」ローグライクです。9人の勇者からひとりを選んで、「勇者の道」「裏の冒険」「裏の冒険・極」に挑めます。12の挑戦を自分で設定することもできます。セーブできるのはセーブテント。たどり着くまで、どうかご無事で。</p>
+    <p xml:lang="ko">매번 새로운 던전이 펼쳐지는 HD-2D 팬메이드 젤다 로그라이크. 아홉 영웅 중 하나를 골라 영웅의 길, 세컨드 퀘스트, 마스터 퀘스트에 도전하거나 열두 가지 도전 규칙을 직접 조합할 수 있습니다. 세이브 텐트에서 저장되니 거기까지 가는 길은 조심하세요.</p>
+    <p xml:lang="nl">Een door fans gemaakte Zelda-roguelike met elke keer een nieuwe kerker, in HD-2D. Speel als een van de negen helden, in Heldenpad, Tweede quest of Master Quest, of stel zelf twaalf uitdagingen in. Het spel slaat op bij Bewaartenten, dus pas op onderweg ernaartoe.</p>
+    <p xml:lang="pl">Fanowski roguelike w świecie Zeldy z nowym lochem w każdej rozgrywce, w widoku HD-2D. Graj jedną z dziewięciu postaci na Szlaku Bohatera, w Drugiej Wyprawie lub Master Quest albo ustaw dwanaście wyzwań po swojemu. Gra zapisuje się w namiotach zapisu, więc uważaj po drodze.</p>
+    <p xml:lang="pt_BR">Um roguelike de Zelda feito por fãs, com uma nova masmorra a cada partida, em HD-2D. Jogue com um dos nove heróis, no Caminho do Herói, na Segunda Missão ou em Master Quest, ou combine doze desafios do seu jeito. O jogo salva nos acampamentos, então tome cuidado no caminho até lá.</p>
+    <p xml:lang="ru">Фанатский рогалик по Zelda в HD-2D: новое подземелье в каждом забеге. Играйте за одного из девяти героев — выберите «Путь героя», «Второй поход», «Мастер-режим» или настройте двенадцать испытаний сами. Игра сохраняется в палатках сохранения, так что будьте осторожны по дороге к ним.</p>
+    <p xml:lang="tr">Her seferinde yeni bir zindan sunan, hayran yapımı, HD-2D bir Zelda roguelike oyunu. Dokuz kahramandan biriyle Kahraman Yolu, İkinci Görev veya Usta Görevi'nde oyna ya da on iki zorluğu kendin ayarla. Oyun Kayıt Çadırlarında kaydedilir, oraya varana kadar dikkatli ol.</p>
+    <p xml:lang="zh_CN">一款采用HD-2D画面的塞尔达同人肉鸽游戏，每次冒险都会生成全新迷宫。九位勇者任你挑选，可在勇者之路、二周目、大师模式中游玩，也可自行组合十二项挑战。游戏会在存档帐篷处保存进度，赶路时可要小心。</p>
+    <p xml:lang="zh_TW">玩家自製的HD-2D薩爾達風格Roguelike遊戲，每趟冒險都是全新的迷宮。從9位角色中挑選一位，選擇英雄之路、第二輪冒險或大師任務，也能自訂12項挑戰。遊戲只在存檔帳篷存檔，趕路時別大意。</p>
+    <p>The first start gets the original game from PortMaster by itself. After that you play without a network. The source code is available under the GPL-3.0 license, and the project's terms apply to the downloaded package.</p>
+    <p xml:lang="de">Beim ersten Start wird das Originalspiel automatisch von PortMaster geladen. Danach spielst du ohne Internet. Der Quellcode steht unter der GPL-3.0, für das heruntergeladene Paket gelten die Nutzungsbedingungen des Projekts.</p>
+    <p xml:lang="es">En el primer inicio, descarga por sí solo el juego original de PortMaster. Después puedes jugar sin conexión. El código fuente se distribuye bajo la licencia GPL-3.0 y el paquete descargado se rige por las condiciones del proyecto.</p>
+    <p xml:lang="fr">Le premier démarrage récupère tout seul le jeu original sur PortMaster. Ensuite, vous jouez sans connexion. Le code source est disponible sous licence GPL-3.0 et le paquet téléchargé est soumis aux conditions du projet.</p>
+    <p xml:lang="it">Al primo avvio il gioco scarica da solo l'originale da PortMaster. Dopo si gioca anche senza connessione. Il codice sorgente è disponibile con licenza GPL-3.0 e al pacchetto scaricato si applicano le condizioni del progetto.</p>
+    <p xml:lang="ja">カセットやゲームファイルの用意はいりません。初回起動時に一度だけ、PortMasterから原作を自動でダウンロードします。次からはオフラインでも遊べます。ソースコードは GPL-3.0 で公開されており、ダウンロードしたパッケージにはプロジェクトの利用規約が適用されます。</p>
+    <p xml:lang="ko">처음 실행할 때 PortMaster에서 원작 게임을 자동으로 내려받습니다. 그 뒤로는 네트워크 없이도 플레이할 수 있습니다. 소스 코드는 GPL-3.0 라이선스로 공개되며 다운로드한 패키지에는 프로젝트 이용 약관이 적용됩니다.</p>
+    <p xml:lang="nl">Bij de eerste start haalt het spel het origineel zelf op bij PortMaster. Daarna speel je zonder internet. De broncode is beschikbaar onder de GPL-3.0-licentie en voor het gedownloade pakket gelden de voorwaarden van het project.</p>
+    <p xml:lang="pl">Pierwsze uruchomienie samo pobiera oryginalną grę z PortMastera. Potem można grać bez internetu. Kod źródłowy jest dostępny na licencji GPL-3.0, a pobrany pakiet podlega warunkom użytkowania projektu.</p>
+    <p xml:lang="pt_BR">Na primeira vez, o jogo baixa o original do PortMaster sozinho. Depois disso, você joga sem internet. O código-fonte está disponível sob a licença GPL-3.0 e o pacote baixado está sujeito aos termos do projeto.</p>
+    <p xml:lang="ru">При первом запуске оригинал загрузится из PortMaster сам. После этого сеть больше не нужна. Исходный код доступен по лицензии GPL-3.0, а на скачанный пакет распространяются условия использования проекта.</p>
+    <p xml:lang="tr">İlk açılışta orijinal oyun PortMaster'dan kendiliğinden indirilir. Sonrasında internet olmadan oynayabilirsin. Kaynak kodu GPL-3.0 lisansıyla sunulur ve indirilen paket için projenin kullanım koşulları geçerlidir.</p>
+    <p xml:lang="zh_CN">首次启动会自动从PortMaster获取原版游戏，此后便可离线游玩。源代码以 GPL-3.0 许可证发布，下载的软件包适用本项目的使用条款。</p>
+    <p xml:lang="zh_TW">首次啟動會自動從PortMaster下載原版遊戲，之後不需連網也能遊玩。原始碼採用 GPL-3.0 授權條款，下載的軟體套件則適用本專案的使用條款。</p>
+  </description>
+  <launchable type="desktop-id">io.github.saschb2b.beyond.desktop</launchable>
+  <url type="homepage">https://saschb2b.github.io/The-Legend-of-Zelda-Dungeons-of-Infinity-and-Beyond/</url>
+  <url type="bugtracker">https://github.com/saschb2b/The-Legend-of-Zelda-Dungeons-of-Infinity-and-Beyond/issues</url>
+  <url type="vcs-browser">https://github.com/saschb2b/The-Legend-of-Zelda-Dungeons-of-Infinity-and-Beyond</url>
+  <developer id="io.github.saschb2b">
+    <name>Saschb2b</name>
+  </developer>
+  <categories>
+    <category>Game</category>
+    <category>ActionGame</category>
+    <category>AdventureGame</category>
+  </categories>
+  <screenshots>
+    <screenshot type="default">
+      <caption>The village under the moon, Link stands at a hedge with his lamp</caption>
+      <caption xml:lang="de">Das Dorf im Mondlicht, Link steht mit seiner Lampe an einer Hecke</caption>
+      <caption xml:lang="es">La aldea bajo la luna, con Link junto a un seto y su lámpara</caption>
+      <caption xml:lang="fr">Le village sous la lune, Link se tient près d'une haie avec sa lampe</caption>
+      <caption xml:lang="it">Il villaggio sotto la luna, Link è vicino a una siepe con la sua lanterna</caption>
+      <caption xml:lang="ja">月明かりの村。生け垣のそばにカンテラを手にしたリンクが立つ</caption>
+      <caption xml:lang="ko">달빛 아래의 마을, 링크가 등불을 들고 울타리 곁에 서 있습니다</caption>
+      <caption xml:lang="nl">Het dorp onder de maan, Link staat met zijn lamp bij een heg</caption>
+      <caption xml:lang="pl">Wioska pod księżycem, Link stoi przy żywopłocie z lampą</caption>
+      <caption xml:lang="pt_BR">A vila sob a lua, com Link junto a uma cerca-viva segurando o lampião</caption>
+      <caption xml:lang="ru">Деревня под луной, Линк стоит у живой изгороди с фонарём</caption>
+      <caption xml:lang="tr">Ay ışığı altında köy; Link elinde feneriyle bir çitin yanında duruyor</caption>
+      <caption xml:lang="zh_CN">月色下的村庄，林克提灯站在树篱旁</caption>
+      <caption xml:lang="zh_TW">月色下的村莊，林克提著油燈站在樹籬旁</caption>
+      <image type="source" width="1280" height="720">https://saschb2b.github.io/The-Legend-of-Zelda-Dungeons-of-Infinity-and-Beyond/media/linux/lanterns.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>A rolling trap in the underwater temple</caption>
+      <caption xml:lang="de">Eine rollende Falle im Unterwassertempel</caption>
+      <caption xml:lang="es">Una trampa rodante en el templo submarino</caption>
+      <caption xml:lang="fr">Un piège roulant dans le temple sous-marin</caption>
+      <caption xml:lang="it">Una trappola rotolante nel tempio sommerso</caption>
+      <caption xml:lang="ja">水中神殿を転がるトゲの罠</caption>
+      <caption xml:lang="ko">수중 신전에서 굴러오는 함정</caption>
+      <caption xml:lang="nl">Een rollende val in de onderwatertempel</caption>
+      <caption xml:lang="pl">Tocząca się pułapka w podwodnej świątyni</caption>
+      <caption xml:lang="pt_BR">Uma armadilha que rola pelo templo submerso</caption>
+      <caption xml:lang="ru">Катящаяся ловушка в подводном храме</caption>
+      <caption xml:lang="tr">Su altı tapınağında yuvarlanan bir tuzak</caption>
+      <caption xml:lang="zh_CN">水下神殿中滚动的陷阱</caption>
+      <caption xml:lang="zh_TW">水下神殿中滾動的陷阱</caption>
+      <image type="source" width="1280" height="720">https://saschb2b.github.io/The-Legend-of-Zelda-Dungeons-of-Infinity-and-Beyond/media/linux/temple.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>Six knights guard the door</caption>
+      <caption xml:lang="de">Sechs Ritter bewachen die Tür</caption>
+      <caption xml:lang="es">Seis caballeros custodian la puerta</caption>
+      <caption xml:lang="fr">Six chevaliers gardent la porte</caption>
+      <caption xml:lang="it">Sei cavalieri sorvegliano la porta</caption>
+      <caption xml:lang="ja">扉を守る6体の騎士</caption>
+      <caption xml:lang="ko">문을 지키는 여섯 기사</caption>
+      <caption xml:lang="nl">Zes ridders bewaken de deur</caption>
+      <caption xml:lang="pl">Sześciu rycerzy strzeże drzwi</caption>
+      <caption xml:lang="pt_BR">Seis cavaleiros guardam a porta</caption>
+      <caption xml:lang="ru">Шесть рыцарей охраняют дверь</caption>
+      <caption xml:lang="tr">Kapıyı koruyan altı şövalye</caption>
+      <caption xml:lang="zh_CN">守门的六名骑士</caption>
+      <caption xml:lang="zh_TW">守門的六名騎士</caption>
+      <image type="source" width="1280" height="720">https://saschb2b.github.io/The-Legend-of-Zelda-Dungeons-of-Infinity-and-Beyond/media/linux/battle.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>The dance floor in the village arcade</caption>
+      <caption xml:lang="de">Die Tanzfläche in der Spielhalle des Dorfes</caption>
+      <caption xml:lang="es">La pista de baile del salón recreativo de la aldea</caption>
+      <caption xml:lang="fr">La piste de danse de la salle d’arcade du village</caption>
+      <caption xml:lang="it">La pista da ballo nella sala giochi del villaggio</caption>
+      <caption xml:lang="ja">村のゲームセンターにあるダンスフロア</caption>
+      <caption xml:lang="ko">마을 오락실의 댄스 플로어</caption>
+      <caption xml:lang="nl">De dansvloer in de speelhal van het dorp</caption>
+      <caption xml:lang="pl">Parkiet w wiejskim salonie gier</caption>
+      <caption xml:lang="pt_BR">A pista de dança no fliperama da vila</caption>
+      <caption xml:lang="ru">Танцпол в деревенском зале игровых автоматов</caption>
+      <caption xml:lang="tr">Köyün oyun salonundaki dans pisti</caption>
+      <caption xml:lang="zh_CN">村里游戏厅的舞池</caption>
+      <caption xml:lang="zh_TW">村裡遊戲中心的舞池</caption>
+      <image type="source" width="1280" height="720">https://saschb2b.github.io/The-Legend-of-Zelda-Dungeons-of-Infinity-and-Beyond/media/linux/arcade.png</image>
+    </screenshot>
+  </screenshots>
+  <content_rating type="oars-1.1">
+    <content_attribute id="violence-cartoon">moderate</content_attribute>
+    <content_attribute id="violence-fantasy">moderate</content_attribute>
+    <content_attribute id="violence-bloodshed">mild</content_attribute>
+    <content_attribute id="violence-desecration">mild</content_attribute>
+    <content_attribute id="drugs-alcohol">moderate</content_attribute>
+    <content_attribute id="language-profanity">mild</content_attribute>
+    <content_attribute id="language-humor">mild</content_attribute>
+    <content_attribute id="money-gambling">moderate</content_attribute>
+    <content_attribute id="social-info">intense</content_attribute>
+    <content_attribute id="social-chat">mild</content_attribute>
+  </content_rating>
+  <releases>
+    <release version="3.0.0" date="2026-12-29" type="stable" />
+  </releases>
+</component>
