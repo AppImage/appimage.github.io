@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>network.eion.app</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>LicenseRef-proprietary=https://eion.network/terms/</project_license>
+  <name>EION</name>
+  <summary>Messenger with end-to-end encrypted chats, groups and calls</summary>
+  <developer id="network.eion">
+    <name>EION</name>
+  </developer>
+  <description>
+    <p>EION is a free messenger for Linux and Android. Private chats, groups, voice calls and video calls are end-to-end encrypted: the keys are stored on your devices, not on the server.</p>
+    <ul>
+      <li>Photos, videos, voice messages, documents, stickers, replies and reactions</li>
+      <li>One account on several devices, phone and computer</li>
+      <li>Channels with comments, reactions and live streams</li>
+      <li>Built-in games against friends or the computer</li>
+    </ul>
+    <p>Channels and chats with the assistant are not end-to-end encrypted.</p>
+  </description>
+  <launchable type="desktop-id">EION.desktop</launchable>
+  <url type="homepage">https://eion.network</url>
+  <categories>
+    <category>Network</category>
+    <category>InstantMessaging</category>
+  </categories>
+  <content_rating type="oars-1.1">
+    <content_attribute id="social-chat">intense</content_attribute>
+    <content_attribute id="social-audio">intense</content_attribute>
+    <content_attribute id="social-contacts">intense</content_attribute>
+    <content_attribute id="violence-fantasy">mild</content_attribute>
+    <content_attribute id="money-purchasing">intense</content_attribute>
+  </content_rating>
+</component>
