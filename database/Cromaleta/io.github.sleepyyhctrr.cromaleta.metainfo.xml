@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>io.github.sleepyyhctrr.cromaleta</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>MIT</project_license>
+  <name>Cromaleta</name>
+  <summary>Customize folder icons locally</summary>
+  <summary xml:lang="es">Personaliza los iconos de las carpetas localmente</summary>
+  <summary xml:lang="zh-CN">本地自定义文件夹图标</summary>
+  <description>
+    <p>Cromaleta customizes folder icons locally without moving or modifying folder contents. Every change can be undone exactly.</p>
+  </description>
+  <launchable type="desktop-id">io.github.sleepyyhctrr.cromaleta.desktop</launchable>
+  <provides>
+    <binary>cromaleta</binary>
+  </provides>
+  <url type="homepage">https://github.com/sleepyyhctrr/cromaleta</url>
+  <url type="bugtracker">https://github.com/sleepyyhctrr/cromaleta/issues</url>
+  <developer id="io.github.sleepyyhctrr">
+    <name>Cromaleta contributors</name>
+  </developer>
+  <content_rating type="oars-1.1"/>
+  <releases>
+    <release version="1.5.1" date="2026-12-21"/>
+  </releases>
+</component>
