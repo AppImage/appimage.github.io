@@ -1,0 +1,13 @@
+{
+  "name": "@ciel/desktop",
+  "private": true,
+  "version": "2.0.6",
+  "description": "Ciel for Windows, macOS and Linux",
+  "homepage": "https://ciel.party",
+  "author": {
+    "name": "haze",
+    "email": "369184796+diimhaze@users.noreply.github.com"
+  },
+  "main": "out/main.cjs",
+  "versionCode": 7
+}

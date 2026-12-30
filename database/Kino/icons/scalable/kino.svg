@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <clipPath id="gearClip">
+      <path d="M 219.76 103.41 L 221.5 111.18 L 240.95 112.53 L 241.99 129.19 L 222.87 132.97 L 219.76 152.59 L 219.76 152.59 L 217.38 160.18 L 233.55 171.07 L 226.12 186.03 L 207.67 179.74 L 195.18 195.18 L 195.18 195.18 L 189.32 200.56 L 197.87 218.08 L 183.96 227.32 L 171.13 212.65 L 152.59 219.76 L 152.59 219.76 L 144.82 221.5 L 143.47 240.95 L 126.81 241.99 L 123.03 222.87 L 103.41 219.76 L 103.41 219.76 L 95.82 217.38 L 84.93 233.55 L 69.97 226.12 L 76.26 207.67 L 60.82 195.18 L 60.82 195.18 L 55.44 189.32 L 37.92 197.87 L 28.68 183.96 L 43.35 171.13 L 36.24 152.59 L 36.24 152.59 L 34.5 144.82 L 15.05 143.47 L 14.01 126.81 L 33.13 123.03 L 36.24 103.41 L 36.24 103.41 L 38.62 95.82 L 22.45 84.93 L 29.88 69.97 L 48.33 76.26 L 60.82 60.82 L 60.82 60.82 L 66.68 55.44 L 58.13 37.92 L 72.04 28.68 L 84.87 43.35 L 103.41 36.24 L 103.41 36.24 L 111.18 34.5 L 112.53 15.05 L 129.19 14.01 L 132.97 33.13 L 152.59 36.24 L 152.59 36.24 L 160.18 38.62 L 171.07 22.45 L 186.03 29.88 L 179.74 48.33 L 195.18 60.82 L 195.18 60.82 L 200.56 66.68 L 218.08 58.13 L 227.32 72.04 L 212.65 84.87 L 219.76 103.41 Z M 202 128 A 74 74 0 1 0 54 128 A 74 74 0 1 0 202 128 Z" fill-rule="evenodd"/>
+    </clipPath>
+    <mask id="gearMask">
+      <rect x="0" y="0" width="256" height="256" fill="#FFFFFF"/>
+      <!-- Transparent filmstrip perforations -->
+      <rect x="-5" y="-5" width="10" height="10" rx="1.5" transform="translate(139.76 44.32) rotate(-82)" fill="#000000"/>
+      <rect x="-5" y="-5" width="10" height="10" rx="1.5" transform="translate(167.67 53.39) rotate(-62)" fill="#000000"/>
+      <rect x="-5" y="-5" width="10" height="10" rx="1.5" transform="translate(190.8 71.46) rotate(-42)" fill="#000000"/>
+      <rect x="-5" y="-5" width="10" height="10" rx="1.5" transform="translate(206.35 96.35) rotate(-22)" fill="#000000"/>
+      <rect x="-5" y="-5" width="10" height="10" rx="1.5" transform="translate(212.45 125.05) rotate(-2)" fill="#000000"/>
+      <rect x="-5" y="-5" width="10" height="10" rx="1.5" transform="translate(208.36 154.11) rotate(18)" fill="#000000"/>
+      <rect x="-5" y="-5" width="10" height="10" rx="1.5" transform="translate(194.59 180.02) rotate(38)" fill="#000000"/>
+      <rect x="-5" y="-5" width="10" height="10" rx="1.5" transform="translate(172.78 199.66) rotate(58)" fill="#000000"/>
+      <rect x="-5" y="-5" width="10" height="10" rx="1.5" transform="translate(145.57 210.65) rotate(78)" fill="#000000"/>
+      <!-- Transparent gap separating gear from play triangle -->
+      <polygon points="56,36 226,128 56,220" fill="#000000" stroke="#000000" stroke-width="10" stroke-linejoin="miter"/>
+    </mask>
+    <mask id="playMask">
+      <rect x="0" y="0" width="256" height="256" fill="#FFFFFF"/>
+      <!-- Transparent inner play triangle cutout -->
+      <polygon points="104,88 184,128 104,168" fill="#000000"/>
+    </mask>
+    <linearGradient id="playGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FF783D"/>
+      <stop offset="55%" stop-color="#F25A22"/>
+      <stop offset="100%" stop-color="#DC4414"/>
+    </linearGradient>
+    <linearGradient id="playShade" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FF864E"/>
+      <stop offset="100%" stop-color="#E64F1B"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Gear with true transparent cutouts -->
+  <g mask="url(#gearMask)">
+    <g clip-path="url(#gearClip)">
+      <rect x="0" y="0" width="256" height="256" fill="#1F2933"/>
+      <rect x="0" y="0" width="128" height="128" fill="#EE5924"/>
+      <line x1="0" y1="128" x2="128" y2="128" stroke="#16202A" stroke-width="2"/>
+    </g>
+    <path d="M 219.76 103.41 L 221.5 111.18 L 240.95 112.53 L 241.99 129.19 L 222.87 132.97 L 219.76 152.59 L 219.76 152.59 L 217.38 160.18 L 233.55 171.07 L 226.12 186.03 L 207.67 179.74 L 195.18 195.18 L 195.18 195.18 L 189.32 200.56 L 197.87 218.08 L 183.96 227.32 L 171.13 212.65 L 152.59 219.76 L 152.59 219.76 L 144.82 221.5 L 143.47 240.95 L 126.81 241.99 L 123.03 222.87 L 103.41 219.76 L 103.41 219.76 L 95.82 217.38 L 84.93 233.55 L 69.97 226.12 L 76.26 207.67 L 60.82 195.18 L 60.82 195.18 L 55.44 189.32 L 37.92 197.87 L 28.68 183.96 L 43.35 171.13 L 36.24 152.59 L 36.24 152.59 L 34.5 144.82 L 15.05 143.47 L 14.01 126.81 L 33.13 123.03 L 36.24 103.41 L 36.24 103.41 L 38.62 95.82 L 22.45 84.93 L 29.88 69.97 L 48.33 76.26 L 60.82 60.82 L 60.82 60.82 L 66.68 55.44 L 58.13 37.92 L 72.04 28.68 L 84.87 43.35 L 103.41 36.24 L 103.41 36.24 L 111.18 34.5 L 112.53 15.05 L 129.19 14.01 L 132.97 33.13 L 152.59 36.24 L 152.59 36.24 L 160.18 38.62 L 171.07 22.45 L 186.03 29.88 L 179.74 48.33 L 195.18 60.82 L 195.18 60.82 L 200.56 66.68 L 218.08 58.13 L 227.32 72.04 L 212.65 84.87 L 219.76 103.41 Z" fill="none" stroke="#FD652A" stroke-width="4" stroke-linejoin="round"/>
+    <circle cx="128" cy="128" r="74" fill="none" stroke="#16202A" stroke-width="3"/>
+  </g>
+
+  <!-- Main Play triangle with true transparent center -->
+  <g mask="url(#playMask)">
+    <polygon points="62,44 218,128 62,212" fill="url(#playGrad)"/>
+    <polygon points="62,44 106,128 62,212" fill="url(#playShade)" opacity="0.55"/>
+    <polygon points="64,208 98,128 112,152 134,116 90,194" fill="#1E2730"/>
+  </g>
+</svg>

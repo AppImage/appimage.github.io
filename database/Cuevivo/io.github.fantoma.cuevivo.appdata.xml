@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Metadati AppStream dell'AppImage (catalogo appimage.github.io, centri software). build_appimage.sh lo copia
+     come usr/share/metainfo/io.github.fantoma.cuevivo.appdata.xml e sostituisce 1.0.63 e 2026-12-23. Controllo: appstreamcli validate, opzione no-net -->
+<component type="desktop-application">
+  <id>io.github.fantoma.cuevivo</id>
+  <name>Cuevivo</name>
+  <summary>Show control for theatre and live events: audio, video, lights and mixers</summary>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-3.0-only</project_license>
+  <developer id="io.github.fantoma">
+    <name>Diego Fantoma</name>
+  </developer>
+  <description>
+    <p>
+      Cuevivo is a cue-based show-control system for theatre, concerts and events, along the lines of QLab.
+      A show is a list of cues fired with GO: audio with fades, loops, effects and an output matrix; video and
+      images on one or more screens with crops, masks and presets; text and subtitles; clocks and countdowns;
+      lights and mixer control over OSC and MIDI.
+    </p>
+    <ul>
+      <li>Audio engine with its own mixer, effect racks and buses, ducking and loudness normalisation</li>
+      <li>GPU video output with layers, fades, crops, vector masks and live inputs (cameras, RTSP streams)</li>
+      <li>PANEL and GRID views, keyboard, presenter and MIDI controllers, web remote for phones and tablets</li>
+      <li>Master, redundancy and remote instances over the network</li>
+      <li>OSC (also plain-text UDP like QLab) and MIDI out to consoles, lighting desks and video switchers</li>
+    </ul>
+    <p>
+      Cuevivo is experimental software: do not use it in production. It is available in Italian, English and
+      Slovenian.
+    </p>
+  </description>
+  <launchable type="desktop-id">io.github.fantoma.cuevivo.desktop</launchable>
+  <url type="homepage">https://github.com/fantoma/cuevivo</url>
+  <url type="bugtracker">https://github.com/fantoma/cuevivo/issues</url>
+  <categories>
+    <category>AudioVideo</category>
+    <category>Audio</category>
+    <category>Video</category>
+  </categories>
+  <keywords>
+    <keyword>cue</keyword>
+    <keyword>show control</keyword>
+    <keyword>theatre</keyword>
+    <keyword>QLab</keyword>
+  </keywords>
+  <screenshots>
+    <screenshot type="default">
+      <caption>The main window: cue list, active cues, video preview and the inspector</caption>
+      <image>https://raw.githubusercontent.com/fantoma/cuevivo/main/docs/screenshots/main.png</image>
+    </screenshot>
+  </screenshots>
+  <content_rating type="oars-1.1"/>
+  <releases>
+    <release version="1.0.63" date="2026-12-23"/>
+  </releases>
+</component>

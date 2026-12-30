@@ -1,0 +1,23 @@
+{
+  "name": "mdzip-studio",
+  "version": "1.10.0",
+  "description": "Reference desktop application for the MDZip ecosystem with CommonMark/GFM Markdown support",
+  "author": "MDZip Project",
+  "license": "Apache-2.0",
+  "main": "electron/main.js",
+  "homepage": "https://mdzip.org",
+  "desktopName": "mdzip-studio.desktop",
+  "dependencies": {
+    "@codemirror/commands": "^6.11.1",
+    "@codemirror/lang-markdown": "^6.5.2",
+    "@codemirror/language": "^6.12.4",
+    "@codemirror/merge": "^6.12.2",
+    "@codemirror/search": "^6.7.2",
+    "@lezer/highlight": "^1.2.3",
+    "electron-updater": "^6.3.9",
+    "highlight.js": "^11.12.0",
+    "js-yaml": "^4.3.2",
+    "lucide": "^1.47.0",
+    "marked": "^15.0.12"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "name": "apl-tv",
+  "productName": "APL TV",
+  "version": "3.5.0",
+  "description": "APL TV for Linux, Windows and macOS: live TV, guide, movies and series, made for a big screen and a remote, a gamepad or a keyboard.",
+  "author": "Knikt (Gero Corp.)",
+  "license": "SEE LICENSE IN LICENSE",
+  "private": true,
+  "main": "main.js",
+  "scripts": {
+    "build": "node build.js",
+    "start": "node build.js && electron .",
+    "pack:linux": "node build.js --release && node pack.js linux",
+    "pack:win": "node build.js --release && node pack.js win32",
+    "pack:mac": "node build.js --release && node pack.js darwin"
+  },
+  "devDependencies": {
+    "@electron/packager": "^18.3.6",
+    "electron": "^33.4.11",
+    "hls.js": "^1.5.20",
+    "mpegts.js": "^1.8.0"
+  }
+}

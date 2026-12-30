@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>io.github.remesis.UnSynapsed</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>MIT</project_license>
+  <name>UnSynapsed</name>
+  <summary>Customize your Razer devices without Synapse</summary>
+  <description>
+    <p>UnSynapsed is a free, open-source app for Razer mice, keyboards, headsets, laptops and accessories. It works offline, requires no account and collects no telemetry.</p>
+    <p>Use one button for push-to-talk in a game and Back in your browser. Profiles can switch automatically.</p>
+    <ul>
+      <li>Remap keys and buttons, assign shortcuts and add a second layer with HyperShift</li>
+      <li>Import macros from Synapse and other apps, or record your own with custom delays and loops</li>
+      <li>Set DPI stages, adjust polling rates and fine-tune scrolling</li>
+      <li>Sync RGB lighting across devices in Chroma Studio or match it to your screen</li>
+      <li>Route audio by app and hear games and movies in virtual 7.1 through stereo headphones</li>
+      <li>Control fan speeds and performance modes on supported Razer Blade laptops</li>
+    </ul>
+    <p>Profiles stay on your computer. You can also save supported settings to your device’s onboard memory and use them with UnSynapsed closed. Available controls vary by model and connection.</p>
+  </description>
+  <screenshots>
+    <screenshot type="default">
+      <caption>Check battery levels for your mouse, keyboard and headset</caption>
+      <image type="source" width="1600" height="900">https://raw.githubusercontent.com/remesis/UnSynapsed/main/docs/screenshots/dashboard.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>Set the Naga V3 Pro to 8,000 Hz through a Mouse Dock V2 Pro</caption>
+      <image type="source" width="1600" height="900">https://raw.githubusercontent.com/remesis/UnSynapsed/main/docs/screenshots/mouse-performance.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>Build a lighting gradient in Chroma Studio</caption>
+      <image type="source" width="1904" height="1071">https://raw.githubusercontent.com/remesis/UnSynapsed/main/docs/screenshots/chroma-studio.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>Position virtual speakers for a BlackShark V3 Pro</caption>
+      <image type="source" width="1904" height="1071">https://raw.githubusercontent.com/remesis/UnSynapsed/main/docs/screenshots/virtual-surround.png</image>
+    </screenshot>
+  </screenshots>
+  <launchable type="desktop-id">io.github.remesis.UnSynapsed.desktop</launchable>
+  <provides>
+    <binary>UnSynapsed</binary>
+  </provides>
+  <categories>
+    <category>Settings</category>
+    <category>HardwareSettings</category>
+  </categories>
+  <keywords>
+    <keyword>Razer</keyword>
+    <keyword>mouse</keyword>
+    <keyword>keyboard</keyword>
+    <keyword>headset</keyword>
+    <keyword>macro</keyword>
+    <keyword>profile</keyword>
+    <keyword>lighting</keyword>
+    <keyword>DPI</keyword>
+  </keywords>
+  <url type="homepage">https://github.com/remesis/UnSynapsed</url>
+  <url type="bugtracker">https://github.com/remesis/UnSynapsed/issues</url>
+  <url type="help">https://github.com/remesis/UnSynapsed/blob/main/docs/guide.md</url>
+  <url type="contribute">https://github.com/remesis/UnSynapsed/blob/main/CONTRIBUTING.md</url>
+  <url type="vcs-browser">https://github.com/remesis/UnSynapsed</url>
+  <developer id="io.github.remesis">
+    <name>remesis</name>
+  </developer>
+  <content_rating type="oars-1.1"/>
+  <releases>
+    <release version="0.7.1" date="2026-12-29">
+      <url type="details">https://github.com/remesis/UnSynapsed/releases/tag/v0.7.1</url>
+      <description>
+        <p>Fix startup on Ubuntu 22.04 and add an app description and four screenshots for software centers.</p>
+      </description>
+    </release>
+    <release version="0.7.0" date="2026-12-29">
+      <url type="details">https://github.com/remesis/UnSynapsed/releases/tag/v0.7.0</url>
+      <description>
+        <p>Listen to games and movies in virtual 7.1, route audio by app and let compatible games control your Chroma lighting.</p>
+      </description>
+    </release>
+  </releases>
+</component>

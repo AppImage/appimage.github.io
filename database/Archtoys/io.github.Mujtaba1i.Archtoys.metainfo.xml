@@ -32,6 +32,11 @@
       <li>Measure a box, the space around a point, a width or a height, in px, cm or inches</li>
       <li>Keep up to three boxes on the screen and copy their sizes at once</li>
     </ul>
+    <p>QRunner:</p>
+    <ul>
+      <li>See the QR codes and barcodes on the frozen screen, open their links or copy them</li>
+      <li>Make QR codes from text or links, with short ha.mr links, and save them as PNG or SVG</li>
+    </ul>
     <p>Awake:</p>
     <ul>
       <li>Keep the computer from sleeping for a set time, until a time of day, or until you turn it off</li>
@@ -45,7 +50,7 @@
     <p>
       Archtoys works offline. Text Extractor uses Tesseract and Image Resizer uses ImageMagick,
       installed when you turn them on, and Text Extractor downloads a language's data the
-      first time it is needed.
+      first time it is needed. QRunner checks that ha.mr answers when it makes a code for a link.
     </p>
   </description>
   <url type="homepage">https://github.com/Mujtaba1i/Archtoys</url>
@@ -80,6 +85,100 @@
   </provides>
   <content_rating type="oars-1.1"/>
   <releases>
+    <release version="1.3.1" date="2026-12-28">
+      <description>
+        <ul>
+          <li>QRunner: reads hard codes, and a code's box fits the code</li>
+          <li>QRunner: in Scan the screen, click codes to keep up to 3 boxes open</li>
+          <li>QRunner: a ha.mr link is never shortened again</li>
+          <li>CI: the AppImage update check finds its .zsync with the workflow's token</li>
+          <li>CI: the benchmark's text capture row and leak test measure again</li>
+          <li>README with the install commands in one table, and QRunner's screenshot</li>
+        </ul>
+      </description>
+    </release>
+    <release version="1.3.0" date="2026-12-27">
+      <description>
+        <ul>
+          <li>FancyZones: on GNOME 51, the zones show again while dragging a window with Shift</li>
+          <li>Updates: a change's details show as sub-points under it, in the release notes and the update dialog</li>
+          <li>CI: a failed Color names run opens an issue, and the next good run closes it</li>
+          <li>CI: the update notes code is formatted as cargo fmt wants</li>
+          <li>Packages: every download on the release comes with signed proof of where it was built</li>
+          <li>CI: Color names opens its pull request as its own app, so CI runs on it without an approval</li>
+          <li>CI: the Tesseract install check waits longer between tries when a mirror fails</li>
+          <li>CI: Scorecard skips the 7 unmaintained libraries that come through Slint, ksni and zbus 5</li>
+          <li>Color Picker: color names updated from meodai/color-names v14.90.0 (32008 names)</li>
+          <li>Packages: x11rb 0.13 again, the version winit, arboard and softbuffer use, so it is built once</li>
+          <li>QRunner: a new toy that reads QR codes and barcodes on the screen and makes QR codes</li>
+          <li>Settings: a search at the top finds any setting by its name or description</li>
+          <li>App: when Archtoys crashes, the reason is kept and Report a problem adds it to the bug report</li>
+          <li>FancyZones: on KDE, the Snap Assistant opens once, not twice at the end of its animation</li>
+          <li>CI: the GNOME check passes on GNOME 51 (issue #80)</li>
+          <li>SECURITY.md, how to report a security problem privately</li>
+          <li>README with QRunner, the install section as a table, and a privacy note about ha.mr</li>
+          <li>CI: zbus's security advisory RUSTSEC-2026-0724 waits until 2027-02-28</li>
+          <li>App: bug reports hide your user name only where it is a word of its own</li>
+        </ul>
+      </description>
+    </release>
+    <release version="1.2.1" date="2026-12-23">
+      <description>
+        <ul>
+          <li>CI: a draft made public by hand still gets the AUR, APT, Flathub and the checks</li>
+          <li>CI: copr-cli installed pinned by hash, and the package check's image pull gets 3 tries</li>
+          <li>Color Picker: the color names are read inside the app again, not unpacked and copied at every start</li>
+          <li>FancyZones: on GNOME, a window dropped while letting go of Shift lands in its zone</li>
+          <li>CI: the release benchmark compares 4 releases, warns about slow drift, and gives each build its own cache folder</li>
+          <li>CI: GNOME's portal pick in the benchmark gets numbers again</li>
+          <li>CI: openSUSE gets the window checks and the update from the release before</li>
+          <li>CI: a startup budget fails a change that makes starting read or keep much more than the latest release</li>
+          <li>README images described, PowerRename and Image Resizer link to their own wiki pages</li>
+        </ul>
+      </description>
+    </release>
+    <release version="1.2.0" date="2026-12-23">
+      <description>
+        <ul>
+          <li>PowerRename: S.P.R fills in Search for with what the names share, pictures change format with ImageMagick, and the All tab lists everything</li>
+          <li>Image Resizer: rotate and flip in Custom, each picture its own turn or the same turn for all</li>
+          <li>FancyZones: Win + Ctrl + a number puts a window in a zone, Win + Ctrl + Page Down cycles the windows in a zone, and a new Snap Assistant strip</li>
+          <li>Awake: a GNOME Quick Settings tile, hidden when Caffeine has its own</li>
+          <li>Screen Ruler: measure in scaled pixels, as apps see them, instead of screen pixels</li>
+          <li>Color Picker: 32,007 color names from meodai/color-names v14.89.0, the index stored compressed and unpacked once</li>
+          <li>Size: Archtoys is 2.2 MB smaller, the licenses page is stored compressed</li>
+          <li>28 bugs found by bug hunts and the end-to-end tests, each with a test so it can't come back</li>
+          <li>Packages: openSUSE Tumbleweed and Leap 16 RPMs through COPR, and AppImage update information for AppImageUpdate (issue #72)</li>
+          <li>CI: RPMs built and compared on Fedora and openSUSE, COPR packs the release's binary, pinned AppImage tools, zizmor and Scorecard, and end-to-end checks for every new feature</li>
+          <li>README redone, install commands for every channel, desktop support and places for screenshots</li>
+          <li>CI: the RPM check runs on Fedora again, and the build-tools pre-release no longer starts a Flathub update</li>
+          <li>Packages: the RPM packed from the release's binary builds on Fedora again</li>
+          <li>FancyZones: Win + Ctrl + a number works on GNOME, whose own Super + Ctrl + 1 to 9 the helper takes over while on</li>
+          <li>CI: the Text Extractor's Tesseract install is checked on openSUSE Leap 16 too</li>
+        </ul>
+      </description>
+    </release>
+    <release version="1.1.0" date="2026-12-18">
+      <description>
+        <ul>
+          <li>CI: the benchmark can't hang any more: a second start that finds no running copy is ended after 10 s, and the leak test stops when the copy is gone</li>
+          <li>Text Extractor: openSUSE gets its own install and update check (zypper), and a Tesseract that's already installed is offered at once on any system</li>
+          <li>Home: Home lists only the toys' names and how to start them, with a Settings switch, Show what each toy does, off at first</li>
+          <li>PowerRename: rename many files at once from the right-click menu, with a preview of every new name</li>
+          <li>chacha20poly1305 0.11</li>
+          <li>FancyZones: on GNOME the window goes to the zone where you let go</li>
+          <li>Text Extractor: the Find the font button fits its text</li>
+          <li>CI: apt tries downloads again, and says why when it still fails</li>
+          <li>CI: the benchmark is its own workflow, started with the package check</li>
+          <li>CI: a release stays a draft until every package is attached</li>
+          <li>CI: tests wait for what they check instead of fixed pauses, and PowerRename's end to end tests</li>
+          <li>PowerRename: the right-click entry says just PowerRename</li>
+          <li>FancyZones: on KDE Plasma 6 the Snap Assistant lights the zone the window will go to</li>
+          <li>CI: the Plasma window checks wait for the window by the clock, and the GNOME formats check waits for its panel</li>
+          <li>CI: the GNOME formats check scrolls to Customize, below the window since Settings has its Home section</li>
+        </ul>
+      </description>
+    </release>
     <release version="1.0.2" date="2026-12-12">
       <description>
         <ul>

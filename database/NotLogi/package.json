@@ -1,0 +1,13 @@
+{
+  "name": "logimx-ui",
+  "productName": "NotLogi",
+  "version": "0.15.5",
+  "description": "NotLogi: unofficial mouse & keyboard tools for Linux, Windows and macOS",
+  "homepage": "https://github.com/aabdelghani/notlogi",
+  "author": "aabdelghani",
+  "license": "GPL-3.0-or-later",
+  "main": "main.js",
+  "dependencies": {
+    "@fortawesome/fontawesome-free": "^7.3.1"
+  }
+}

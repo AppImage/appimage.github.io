@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>app.chessdesktop.client</id>
+  <metadata_license>MIT</metadata_license>
+  <project_license>MIT</project_license>
+
+  <name>Chess Desktop</name>
+  <summary>Desktop client for Chess.com and Lichess</summary>
+  <developer id="app.chessdesktop">
+    <name>vocal</name>
+  </developer>
+
+  <description>
+    <p>
+      Chess Desktop brings Chess.com and Lichess together in one app, so you can switch between them
+      without signing out.
+    </p>
+    <ul>
+      <li>Opens on the site you used last, with the same window size and position</li>
+      <li>Hides chat, ratings, or your opponent's identity</li>
+      <li>Imports finished Chess.com games to Lichess for a free computer analysis</li>
+      <li>Notifies you when a game starts while you are in another window</li>
+      <li>Keeps a separate volume for each site</li>
+    </ul>
+    <p>Chess Desktop is not affiliated with Chess.com or Lichess.</p>
+  </description>
+
+  <launchable type="desktop-id">chess-desktop.desktop</launchable>
+
+  <screenshots>
+    <screenshot type="default">
+      <caption>The Chess.com home page</caption>
+      <image>https://chessdesktop.app/chesscom-home-1440.webp</image>
+    </screenshot>
+    <screenshot>
+      <caption>Quick pairing on Lichess</caption>
+      <image>https://chessdesktop.app/lichess-home-1440.webp</image>
+    </screenshot>
+  </screenshots>
+
+  <url type="homepage">https://chessdesktop.app</url>
+  <url type="bugtracker">https://github.com/vocaldll/chess-desktop/issues</url>
+  <url type="vcs-browser">https://github.com/vocaldll/chess-desktop</url>
+
+  <content_rating type="oars-1.1">
+    <content_attribute id="social-chat">intense</content_attribute>
+  </content_rating>
+</component>

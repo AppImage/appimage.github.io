@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- AppStream metadata (software centres, Flathub). Template: package.sh and the Flatpak
+     manifest substitute 1.16.0 and 2026-12-29 from Cargo.toml and the build date. -->
+<component type="desktop-application">
+  <id>ai.storyteller.quatrelle</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>MIT OR Apache-2.0</project_license>
+  <name>Quatrelle</name>
+  <summary>Local-first email over IMAP and SMTP</summary>
+  <developer id="io.github.dgaudin">
+    <name>Didier Gaudin</name>
+  </developer>
+  <description>
+    <p>
+      Quatrelle is an email client with the familiar three-pane workflow: folders, a message
+      list grouped by date, a reading pane, Reply, Reply all and Forward, flags, Archive and
+      Delete. It works with any IMAP and SMTP provider and several accounts at once, with an
+      All Inboxes view.
+    </p>
+    <p>
+      Mail is cached on your computer, so it opens instantly, searches fast and stays readable
+      offline; changes made offline are sent when you reconnect. Passwords are kept in the
+      system keyring and only go to your own mail servers. HTML mail is shown as text, so
+      remote images and trackers are never loaded.
+    </p>
+    <p>
+      Every action is also a command that the command line and AI agents can drive.
+    </p>
+    <p>
+      The Flatpak package has access to sound, for the voice messages of Nextcloud Talk. Flatpak
+      gives it whole: the speakers, the microphone, and what the computer plays. Quatrelle opens
+      the microphone only while you record a voice message. If you don't use them, take the access
+      away with: flatpak override --user --nosocket=pulseaudio ai.storyteller.quatrelle
+    </p>
+  </description>
+  <launchable type="desktop-id">ai.storyteller.quatrelle.desktop</launchable>
+  <icon type="stock">ai.storyteller.quatrelle</icon>
+  <!-- Only url types known to appstream 0.15 (Ubuntu 22.04, where CI validates): no vcs-browser. -->
+  <url type="homepage">https://github.com/dgaudin/quatrelle</url>
+  <url type="bugtracker">https://github.com/dgaudin/quatrelle/issues</url>
+  <url type="help">https://github.com/dgaudin/quatrelle</url>
+  <url type="contact">https://github.com/dgaudin/quatrelle/issues</url>
+  <categories>
+    <category>Network</category>
+    <category>Email</category>
+  </categories>
+  <keywords>
+    <keyword>email</keyword>
+    <keyword>mail</keyword>
+    <keyword>imap</keyword>
+    <keyword>smtp</keyword>
+  </keywords>
+  <branding>
+    <color type="primary" scheme_preference="light">#9fdde3</color>
+    <color type="primary" scheme_preference="dark">#0b6670</color>
+  </branding>
+  <requires>
+    <display_length compare="ge">760</display_length>
+  </requires>
+  <supports>
+    <control>keyboard</control>
+    <control>pointing</control>
+  </supports>
+  <!-- What Quatrelle opens, as in the desktop entry's MimeType=. -->
+  <provides>
+    <binary>quatrelle</binary>
+    <mediatype>x-scheme-handler/mailto</mediatype>
+    <mediatype>message/rfc822</mediatype>
+    <mediatype>application/vnd.ms-outlook</mediatype>
+    <mediatype>text/calendar</mediatype>
+    <mediatype>text/vcard</mediatype>
+    <mediatype>text/x-vcard</mediatype>
+  </provides>
+  <content_rating type="oars-1.1">
+    <content_attribute id="social-chat">intense</content_attribute>
+  </content_rating>
+  <releases>
+    <release version="1.16.0" date="2026-12-29"/>
+  </releases>
+</component>

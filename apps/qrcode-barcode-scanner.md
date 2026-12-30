@@ -146,7 +146,7 @@ desktop:
     Keywords[vi]: barcode
     Keywords[zh_CN]: barcode
     Keywords[zh_TW]: barcode
-    X-AppImage-Version: 0.15.0
+    X-AppImage-Version: 0.16.0
   AppImageHub:
     X-AppImage-UpdateInformation: gh-releases-zsync|qrcode-ai-com|qrcode-barcode-scanner-rust|appimage-latest|qrcode-barcode-scanner-*-x86_64.AppImage.zsync
     X-AppImage-Signature: 'directory ''/home/runner/.gnupg'' created keybox ''/home/runner/.gnupg/pubring.kbx''
@@ -885,8 +885,8 @@ appdata:
       height: 1080
       lang: C
   Releases:
-  - version: 0.15.0
-    unix-timestamp: 1798243200
+  - version: 0.16.0
+    unix-timestamp: 1798329600
   ContentRating:
     oars-1.1: {}
 ---

@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#020617"/>
+    </linearGradient>
+    <linearGradient id="screenGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#172554"/>
+      <stop offset="55%" stop-color="#0c4a6e"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7dd3fc"/>
+      <stop offset="50%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#0284c7"/>
+    </linearGradient>
+    <linearGradient id="bezelGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#334155"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Outer rounded obsidian tile -->
+  <rect x="8" y="8" width="240" height="240" rx="52" fill="url(#bgGrad)" stroke="#38bdf8" stroke-opacity="0.45" stroke-width="5"/>
+
+  <!-- Subtle top ambient glow -->
+  <rect x="16" y="16" width="224" height="224" rx="44" fill="none" stroke="#ffffff" stroke-opacity="0.08" stroke-width="2"/>
+
+  <!-- TV frame / bezel -->
+  <rect x="34" y="48" width="188" height="126" rx="20" fill="url(#bezelGrad)" stroke="#38bdf8" stroke-opacity="0.55" stroke-width="4"/>
+
+  <!-- TV inner screen -->
+  <rect x="46" y="60" width="164" height="102" rx="12" fill="url(#screenGrad)"/>
+
+  <!-- 10-foot launcher tile accents on left side of screen -->
+  <rect x="58" y="74" width="32" height="32" rx="7" fill="#38bdf8" fill-opacity="0.28" stroke="#7dd3fc" stroke-opacity="0.65" stroke-width="2"/>
+  <rect x="58" y="116" width="32" height="32" rx="7" fill="#38bdf8" fill-opacity="0.18" stroke="#38bdf8" stroke-opacity="0.45" stroke-width="2"/>
+
+  <!-- Main media play emblem on right/center -->
+  <path d="M114 82 L114 140 C114 144.5 119 147.2 123 144.8 L174 115.8 C178 113.5 178 108.5 174 106.2 L123 77.2 C119 74.8 114 77.5 114 82 Z" fill="url(#accentGrad)" stroke="#e0f2fe" stroke-opacity="0.7" stroke-width="2.5" stroke-linejoin="round"/>
+
+  <!-- TV stand neck & base -->
+  <rect x="114" y="174" width="28" height="16" rx="3" fill="#475569"/>
+  <rect x="78" y="190" width="100" height="12" rx="6" fill="url(#accentGrad)"/>
+
+  <!-- Power LED dot -->
+  <circle cx="128" cy="168" r="3" fill="#38bdf8"/>
+</svg>

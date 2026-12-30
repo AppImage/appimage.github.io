@@ -61,10 +61,24 @@ GitHub Pages (Jekyll) from this repository.
      would mount the SquashFS part with its stub);
      runs `code/appdir-lint.sh` (vendored from
      AppImage/AppImages with fixes: errors are reported instead of ending the
-     script under `set -e`, the excludelist check works with several matches, a
-     key that the runner's older `desktop-file-validate` does not know, such as
-     `SingleMainWindow` of the Desktop Entry Specification 1.5, only warns; the
-     `excludelist` itself is still downloaded from there), finds the icon;
+     script under `set -e`, the excludelist check works with several matches; the
+     `excludelist` itself is still downloaded from there), finds the icon.
+     Desktop files and AppStream metainfo are checked by our own validators, not
+     by the system's tools. Their source is not in this repository: the Go
+     version, used by the test, is in
+     https://github.com/probonopd/desktop-appstream-validate, the same in Python
+     in https://github.com/probonopd/desktop-appstream-validate-python.
+     `code/fetch-validators.sh` puts the binaries of its `v1` release into
+     `code/bin/`, checked against the release's `SHA256SUMS`; they are cached,
+     keyed on that file. Non-breaking changes replace the files of `v1`, so they
+     take effect here without a change; a breaking change is released as the
+     next version, to which the script and `test.yml` are then switched.
+     `desktop-file-validate` follows **desktop-file-utils 0.29** and accepts
+     unknown keys silently. `appstreamcli` follows **AppStream 1.2.4** and is run
+     only if there is a `*appdata.xml` or `*.metainfo.xml`, as `validate-tree
+     --no-net`; it ignores unknown names, and an ID that is not reverse-DNS is
+     only an info. Errors and warnings fail the test.
+     (`code/worker.sh` still uses the appstreamcli AppImage for `convert`);
    - `code/check-libc.sh`: does it need a compatible C library on the host?
      (`X-AppImage-Libc=none|bundled|host`, `X-AppImage-Runtime`,
      `X-AppImage-Self-Contained`, `X-AppImage-Glibc-Required=GLIBC_2.xx`, stored

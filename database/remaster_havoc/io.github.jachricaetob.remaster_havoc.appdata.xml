@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>io.github.jachricaetob.remaster_havoc</id>
+  <name>Remaster Havoc</name>
+  <summary>Native modern remaster engine for Rayman 3: Hoodlum Havoc</summary>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>MIT</project_license>
+  <description>
+    <p>
+      Remaster Havoc is a native modern remaster engine written in Rust for
+      Rayman 3: Hoodlum Havoc. It installs cleanly alongside your existing PC
+      copy of the game without modifying or bundling original game assets.
+    </p>
+    <p>
+      Features include native widescreen rendering, real-time dynamic lighting,
+      PBR materials, volumetric effects, 3D positional audio, full controller
+      support, achievements, and an instant toggle back to Classic 2003 visuals.
+    </p>
+  </description>
+  <launchable type="desktop-id">remaster-havoc.desktop</launchable>
+  <url type="homepage">https://github.com/JaChriCaeTob/remaster-havoc</url>
+  <url type="bugtracker">https://github.com/JaChriCaeTob/remaster-havoc/issues</url>
+  <screenshots>
+    <screenshot type="default">
+      <caption>Remaster Havoc — Rayman 3: Hoodlum Havoc Remastered</caption>
+      <image>https://raw.githubusercontent.com/JaChriCaeTob/remaster-havoc/master/assets/branding/banner.jpg</image>
+    </screenshot>
+  </screenshots>
+  <content_rating type="oars-1.1">
+    <content_attribute id="violence-cartoon">mild</content_attribute>
+  </content_rating>
+  <releases>
+    <release version="1.13.0" date="2026-12-29" />
+  </releases>
+</component>

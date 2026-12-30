@@ -1,0 +1,232 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>app.paxon.Paxon</id>
+  <name>Paxon</name>
+  <summary>Packet-radio terminal for AX.25</summary>
+  <developer id="app.paxon">
+    <name>Ulf Haueisen, DG1FAZ</name>
+  </developer>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>MIT</project_license>
+  <update_contact>ulf@paxon.app</update_contact>
+  <description>
+    <p>Paxon is a packet-radio terminal for radio amateurs: AX.25 connections over AXUDP and over KISS, 6PACK and host-mode TNCs on a serial port, file transfer with Didadit, AutoBin and 7Plus, a station database and remote commands.</p>
+    <p>This is the Rust version of the Windows program of the same name. It looks like Paxon on Windows 11 and runs on Linux, macOS and Windows.</p>
+  </description>
+  <launchable type="desktop-id">paxon.desktop</launchable>
+  <screenshots>
+    <screenshot type="default">
+      <caption>The main window, connected to a node</caption>
+      <image type="source" width="1708" height="1670">https://raw.githubusercontent.com/udvlp/Paxon-NT/main/resources/screenshots/main-en.png</image>
+    </screenshot>
+  </screenshots>
+  <provides>
+    <binary>paxon</binary>
+  </provides>
+  <url type="homepage">https://www.paxon.app/</url>
+  <url type="bugtracker">https://github.com/udvlp/Paxon-NT/issues</url>
+  <url type="vcs-browser">https://github.com/udvlp/Paxon-NT</url>
+  <categories>
+    <category>Network</category>
+    <category>HamRadio</category>
+  </categories>
+  <keywords>
+    <keyword>packet</keyword>
+    <keyword>radio</keyword>
+    <keyword>ax25</keyword>
+    <keyword>amateur</keyword>
+    <keyword>ham</keyword>
+  </keywords>
+  <content_rating type="oars-1.1"/>
+  <releases>
+    <release version="4.0.4065" date="2026-12-28">
+      <url type="details">https://github.com/udvlp/Paxon-NT/releases/tag/v4.0.4065</url>
+    </release>
+    <release version="4.0.4064" date="2026-12-28">
+      <url type="details">https://github.com/udvlp/Paxon-NT/releases/tag/v4.0.4064</url>
+    </release>
+    <release version="4.0.4063" date="2026-12-28">
+      <url type="details">https://github.com/udvlp/Paxon-NT/releases/tag/v4.0.4063</url>
+    </release>
+    <release version="4.0.4062" date="2026-12-28">
+      <url type="details">https://github.com/udvlp/Paxon-NT/releases/tag/v4.0.4062</url>
+    </release>
+    <release version="4.0.4061" date="2026-12-27">
+      <url type="details">https://github.com/udvlp/Paxon-NT/releases/tag/v4.0.4061</url>
+    </release>
+    <release version="4.0.4060" date="2026-12-27">
+      <url type="details">https://github.com/udvlp/Paxon-NT/releases/tag/v4.0.4060</url>
+    </release>
+    <release version="4.0.4059" date="2026-12-26">
+      <url type="details">https://github.com/udvlp/Paxon-NT/releases/tag/v4.0.4059</url>
+    </release>
+    <release version="4.0.4058" date="2026-12-26">
+      <url type="details">https://github.com/udvlp/Paxon-NT/releases/tag/v4.0.4058</url>
+    </release>
+    <release version="4.0.4057" date="2026-12-26">
+      <url type="details">https://github.com/udvlp/Paxon-NT/releases/tag/v4.0.4057</url>
+    </release>
+    <release version="4.0.4056" date="2026-12-26">
+      <url type="details">https://github.com/udvlp/Paxon-NT/releases/tag/v4.0.4056</url>
+    </release>
+    <release version="4.0.4055" date="2026-12-25">
+      <url type="details">https://github.com/udvlp/Paxon-NT/releases/tag/v4.0.4055</url>
+    </release>
+    <release version="4.0.4054" date="2026-12-25">
+      <url type="details">https://github.com/udvlp/Paxon-NT/releases/tag/v4.0.4054</url>
+    </release>
+    <release version="4.0.4053" date="2026-12-25">
+      <url type="details">https://github.com/udvlp/Paxon-NT/releases/tag/v4.0.4053</url>
+    </release>
+    <release version="4.0.4052" date="2026-12-25">
+      <url type="details">https://github.com/udvlp/Paxon-NT/releases/tag/v4.0.4052</url>
+    </release>
+    <release version="4.0.4051" date="2026-12-25">
+      <url type="details">https://github.com/udvlp/Paxon-NT/releases/tag/v4.0.4051</url>
+    </release>
+    <release version="4.0.4050" date="2026-12-24">
+      <url type="details">https://github.com/udvlp/Paxon-NT/releases/tag/v4.0.4050</url>
+    </release>
+    <release version="4.0.4049" date="2026-12-24">
+      <url type="details">https://github.com/udvlp/Paxon-NT/releases/tag/v4.0.4049</url>
+    </release>
+    <release version="4.0.4048" date="2026-12-24">
+      <url type="details">https://github.com/udvlp/Paxon-NT/releases/tag/v4.0.4048</url>
+    </release>
+    <release version="4.0.4047" date="2026-12-22">
+      <url type="details">https://github.com/udvlp/Paxon-NT/releases/tag/v4.0.4047</url>
+    </release>
+    <release version="4.0.4046" date="2026-12-22">
+      <url type="details">https://github.com/udvlp/Paxon-NT/releases/tag/v4.0.4046</url>
+    </release>
+    <release version="4.0.4045" date="2026-12-22">
+      <url type="details">https://github.com/udvlp/Paxon-NT/releases/tag/v4.0.4045</url>
+    </release>
+    <release version="4.0.4044" date="2026-12-22">
+      <url type="details">https://github.com/udvlp/Paxon-NT/releases/tag/v4.0.4044</url>
+    </release>
+    <release version="4.0.4043" date="2026-12-21">
+      <url type="details">https://github.com/udvlp/Paxon-NT/releases/tag/v4.0.4043</url>
+    </release>
+    <release version="4.0.4042" date="2026-12-21">
+      <url type="details">https://github.com/udvlp/Paxon-NT/releases/tag/v4.0.4042</url>
+    </release>
+    <release version="4.0.4041" date="2026-12-21">
+      <url type="details">https://github.com/udvlp/Paxon-NT/releases/tag/v4.0.4041</url>
+    </release>
+    <release version="4.0.4040" date="2026-12-21">
+      <url type="details">https://github.com/udvlp/Paxon-NT/releases/tag/v4.0.4040</url>
+    </release>
+    <release version="4.0.4039" date="2026-12-20">
+      <url type="details">https://github.com/udvlp/Paxon-NT/releases/tag/v4.0.4039</url>
+    </release>
+    <release version="4.0.4038" date="2026-12-20">
+      <url type="details">https://github.com/udvlp/Paxon-NT/releases/tag/v4.0.4038</url>
+    </release>
+    <release version="4.0.4037" date="2026-12-20">
+      <url type="details">https://github.com/udvlp/Paxon-NT/releases/tag/v4.0.4037</url>
+    </release>
+    <release version="4.0.4036" date="2026-12-19">
+      <url type="details">https://github.com/udvlp/Paxon-NT/releases/tag/v4.0.4036</url>
+    </release>
+    <release version="4.0.4035" date="2026-12-19">
+      <url type="details">https://github.com/udvlp/Paxon-NT/releases/tag/v4.0.4035</url>
+    </release>
+    <release version="4.0.4034" date="2026-12-18">
+      <url type="details">https://github.com/udvlp/Paxon-NT/releases/tag/v4.0.4034</url>
+    </release>
+    <release version="4.0.4033" date="2026-12-18">
+      <url type="details">https://github.com/udvlp/Paxon-NT/releases/tag/v4.0.4033</url>
+    </release>
+    <release version="4.0.4032" date="2026-12-17">
+      <url type="details">https://github.com/udvlp/Paxon-NT/releases/tag/v4.0.4032</url>
+    </release>
+    <release version="4.0.4031" date="2026-12-16">
+      <url type="details">https://github.com/udvlp/Paxon-NT/releases/tag/v4.0.4031</url>
+    </release>
+    <release version="4.0.4030" date="2026-12-16">
+      <url type="details">https://github.com/udvlp/Paxon-NT/releases/tag/v4.0.4030</url>
+    </release>
+    <release version="4.0.4029" date="2026-12-16">
+      <url type="details">https://github.com/udvlp/Paxon-NT/releases/tag/v4.0.4029</url>
+    </release>
+    <release version="4.0.4028" date="2026-12-15">
+      <url type="details">https://github.com/udvlp/Paxon-NT/releases/tag/v4.0.4028</url>
+    </release>
+    <release version="4.0.4027" date="2026-12-15">
+      <url type="details">https://github.com/udvlp/Paxon-NT/releases/tag/v4.0.4027</url>
+    </release>
+    <release version="4.0.4026" date="2026-12-15">
+      <url type="details">https://github.com/udvlp/Paxon-NT/releases/tag/v4.0.4026</url>
+    </release>
+    <release version="4.0.4025" date="2026-12-15">
+      <url type="details">https://github.com/udvlp/Paxon-NT/releases/tag/v4.0.4025</url>
+    </release>
+    <release version="4.0.4024" date="2026-12-15">
+      <url type="details">https://github.com/udvlp/Paxon-NT/releases/tag/v4.0.4024</url>
+    </release>
+    <release version="4.0.4023" date="2026-12-14">
+      <url type="details">https://github.com/udvlp/Paxon-NT/releases/tag/v4.0.4023</url>
+    </release>
+    <release version="4.0.4022" date="2026-12-14">
+      <url type="details">https://github.com/udvlp/Paxon-NT/releases/tag/v4.0.4022</url>
+    </release>
+    <release version="4.0.4021" date="2026-12-14">
+      <url type="details">https://github.com/udvlp/Paxon-NT/releases/tag/v4.0.4021</url>
+    </release>
+    <release version="4.0.4020" date="2026-12-14">
+      <url type="details">https://github.com/udvlp/Paxon-NT/releases/tag/v4.0.4020</url>
+    </release>
+    <release version="4.0.4019" date="2026-12-14">
+      <url type="details">https://github.com/udvlp/Paxon-NT/releases/tag/v4.0.4019</url>
+    </release>
+    <release version="4.0.4018" date="2026-12-13">
+      <url type="details">https://github.com/udvlp/Paxon-NT/releases/tag/v4.0.4018</url>
+    </release>
+    <release version="4.0.4017" date="2026-12-13">
+      <url type="details">https://github.com/udvlp/Paxon-NT/releases/tag/v4.0.4017</url>
+    </release>
+    <release version="4.0.4016" date="2026-12-13">
+      <url type="details">https://github.com/udvlp/Paxon-NT/releases/tag/v4.0.4016</url>
+    </release>
+    <release version="4.0.4015" date="2026-12-13">
+      <url type="details">https://github.com/udvlp/Paxon-NT/releases/tag/v4.0.4015</url>
+    </release>
+    <release version="4.0.4014" date="2026-12-13">
+      <url type="details">https://github.com/udvlp/Paxon-NT/releases/tag/v4.0.4014</url>
+    </release>
+    <release version="4.0.4013" date="2026-12-12">
+      <url type="details">https://github.com/udvlp/Paxon-NT/releases/tag/v4.0.4013</url>
+    </release>
+    <release version="4.0.4011" date="2026-12-12">
+      <url type="details">https://github.com/udvlp/Paxon-NT/releases/tag/v4.0.4011</url>
+    </release>
+    <release version="4.0.4010" date="2026-12-12">
+      <url type="details">https://github.com/udvlp/Paxon-NT/releases/tag/v4.0.4010</url>
+    </release>
+    <release version="4.0.4009" date="2026-12-11">
+      <url type="details">https://github.com/udvlp/Paxon-NT/releases/tag/v4.0.4009</url>
+    </release>
+    <release version="4.0.4008" date="2026-12-11">
+      <url type="details">https://github.com/udvlp/Paxon-NT/releases/tag/v4.0.4008</url>
+    </release>
+    <release version="4.0.4007" date="2026-12-10">
+      <url type="details">https://github.com/udvlp/Paxon-NT/releases/tag/v4.0.4007</url>
+    </release>
+    <release version="4.0.4006" date="2026-12-10">
+      <url type="details">https://github.com/udvlp/Paxon-NT/releases/tag/v4.0.4006</url>
+    </release>
+    <release version="4.0.4005" date="2026-12-10">
+      <url type="details">https://github.com/udvlp/Paxon-NT/releases/tag/v4.0.4005</url>
+    </release>
+    <release version="4.0.4004" date="2026-12-09">
+      <url type="details">https://github.com/udvlp/Paxon-NT/releases/tag/v4.0.4004</url>
+    </release>
+    <release version="4.0.4003" date="2026-12-09">
+      <url type="details">https://github.com/udvlp/Paxon-NT/releases/tag/v4.0.4003</url>
+    </release>
+    <release version="4.0.4002" date="2026-12-09">
+      <url type="details">https://github.com/udvlp/Paxon-NT/releases/tag/v4.0.4002</url>
+    </release>
+  </releases>
+</component>
