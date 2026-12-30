@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>io.github.PipeKnight.WRC4</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>MIT</project_license>
+  <name>WRC 4 Recomp</name>
+  <summary>Prepare and play WRC 4 from your own PS2 disc image</summary>
+  <description>
+    <p>This independent port compiles the game on your computer and reads its data from your disc image.
+    No game data is included.</p>
+  </description>
+  <launchable type="desktop-id">io.github.PipeKnight.WRC4.desktop</launchable>
+  <developer id="io.github.pipeknight"><name>PipeKnight</name></developer>
+  <url type="homepage">https://github.com/PipeKnight/wrc-4</url>
+  <content_rating type="oars-1.1"/>
+  <releases><release version="1.0.2" date="2026-12-29" type="stable"/></releases>
+  <categories><category>Game</category><category>SportsGame</category></categories>
+</component>
