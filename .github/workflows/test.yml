@@ -224,6 +224,8 @@ jobs:
             if ls pr-result/*.png >/dev/null 2>&1 && ! grep -E '^(WARNING|ERROR): The (window|screenshot)' log.txt | grep -qv '^WARNING: The window is mostly dark' ; then
               touch pr-result/screenshot-ok
             fi
+            # An error message on screen passes the test but needs a maintainer: label it
+            bash code/diagnose.sh --labels log.txt | grep -x error-message-on-screen > pr-result/labels.txt || true
           else
             cp failure-screens/*.png pr-result/ 2>/dev/null || true
             bash code/diagnose.sh --excerpt log.txt > pr-result/error.txt

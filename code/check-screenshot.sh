@@ -2,7 +2,11 @@
 
 # Check a screenshot for things a passing test must not show: an empty
 # window (e.g., only a menu bar on white, typical for Electron applications
-# that failed to render) or an error message.
+# that failed to render) or text that is not in English. An error message on
+# screen does not fail the test, so that the entry gets into the catalog if a
+# maintainer merges the pull request; its warning gives the pull request the
+# label error-message-on-screen (code/diagnose.sh), which keeps the bots from
+# merging it.
 #
 # Usage: [MANAGER_APP=true] check-screenshot.sh screenshot.png [terminal|tray]
 # Prints ERROR: and WARNING: lines; exits 1 if there is an ERROR.
@@ -14,7 +18,7 @@
 #
 # The thresholds were chosen by running this over the ~1500 screenshots in
 # database/: it fails ~50 of them, nearly all of which are blank or stuck
-# loading, and flags an error message in ~20, nearly all of which are real.
+# loading, and finds an error message in ~20, nearly all of which are real.
 
 SCREENSHOT="$1"
 TERMINAL="$2"
@@ -72,8 +76,7 @@ if [ "${MANAGER_APP:-}" = true ] ; then
 fi
 MATCH=$(echo "$TEXT" | grep -oiE ".{0,40}(${HARD}).{0,60}" | head -n 1)
 if [ -n "$MATCH" ] && [ "$TERMINAL" != terminal ] ; then
-  echo "ERROR: The screenshot shows an error message: ${MATCH}"
-  RESULT=1
+  echo "WARNING: The screenshot shows an error message: ${MATCH}"
 else
   [ -n "$MATCH" ] || MATCH=$(echo "$TEXT" | grep -oiE ".{0,40}(${SOFT}).{0,60}" | head -n 1)
   [ -z "$MATCH" ] || echo "WARNING: The screenshot may show an error message: ${MATCH}"

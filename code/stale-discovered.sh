@@ -14,7 +14,8 @@
 #
 # The ladder, one step per pull request and run, each step on a fresh result:
 #   1. Re-test: an open pull request labeled auto-discovered with an error-*
-#      label, no comment by anyone but github-actions, none of the labels
+#      label (other than error-message-on-screen alone: that test passed, and
+#      a maintainer decides), no comment by anyone but github-actions, none of the labels
 #      below, and a last test result older than D days: tested once more
 #      (closed and reopened with PAT, as /retest does: current workflow files,
 #      newest release), labeled retested-stale.
@@ -100,7 +101,7 @@ PAGE=1
 while [ "$PAGE" -le 100 ] ; do
   api "repos/$REPO/pulls?state=open&per_page=100&page=$PAGE&sort=created&direction=asc" > "$WORKDIR/page.json" 2>/dev/null || break
   [ "$(jq 'length' "$WORKDIR/page.json" 2>/dev/null || echo 0)" -gt 0 ] || break
-  jq -c '.[] | select([.labels[].name] | index("auto-discovered")) | select([.labels[].name | select(startswith("error-"))] | length > 0)
+  jq -c '.[] | select([.labels[].name] | index("auto-discovered")) | select([.labels[].name | select(startswith("error-") and . != "error-message-on-screen")] | length > 0)
           | select([.labels[].name] | index("screenshot-ok") | not) | select([.labels[].name] | index("manual-check-needed") | not)
           | {n:.number, sha:.head.sha, user:.user.login, updated:.updated_at, labels:[.labels[].name]}' "$WORKDIR/page.json" >> "$WORKDIR/prs.jsonl"
   PAGE=$((PAGE + 1))

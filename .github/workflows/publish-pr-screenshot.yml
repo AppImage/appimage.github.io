@@ -151,9 +151,12 @@ jobs:
           NEW=""
           if [ "$CONCLUSION" != success ] && [ -s out/labels.txt ] ; then
             NEW=$(grep -xF -f <(bash code/diagnose.sh --list-labels) out/labels.txt | sort -u || true)
+          elif [ "$CONCLUSION" = success ] && grep -qx error-message-on-screen out/labels.txt 2>/dev/null ; then
+            # Passes the test, but keeps the bots from merging
+            NEW=error-message-on-screen
           fi
           # screenshot-ok: the test passed, took a screenshot and found nothing wrong with it
-          if [ "$CONCLUSION" = success ] && [ "$CHINESE" != true ] && [ -e out/screenshot-ok ] && [ -s images.txt ] ; then
+          if [ "$CONCLUSION" = success ] && [ "$CHINESE" != true ] && [ -z "$NEW" ] && [ -e out/screenshot-ok ] && [ -s images.txt ] ; then
             NEW=$(printf '%s\nscreenshot-ok\n' "$NEW" | grep . | sort -u)
           fi
           OLD=$(gh api "repos/$REPO/issues/$PR/labels" --jq '.[].name | select(startswith("error-") or . == "screenshot-ok")' | sort -u)
@@ -240,7 +243,11 @@ jobs:
           fi
           {
             echo "$MARKER"
-            if [ "$CONCLUSION" = success ] ; then
+            if [ "$CONCLUSION" = success ] && grep -qx error-message-on-screen out/labels.txt 2>/dev/null ; then
+              echo "### :warning: Test passed, but the screenshot shows an error message"
+              echo
+              echo "This pull request is not merged automatically. A maintainer decides; if it is merged, the application is added to the catalog."
+            elif [ "$CONCLUSION" = success ] ; then
               echo "### :white_check_mark: Test passed"
               echo
               echo "Please check that the screenshot shows the application's main window."
@@ -412,9 +419,12 @@ jobs:
           [ "$(jq -r .head.sha pr.json)" = "$HEAD_SHA" ] || skip "newer commits than the tested one"
           case "$(jq -r .head.ref pr.json)" in discover/*) skip "discovered automatically; a maintainer reviews it" ;; esac
           first_line() { gh api -H "Accept: application/vnd.github.raw" "repos/$REPO/contents/$1?ref=$2" | head -n 1 | tr -d '\r' ; }
+          # For every kind of PR, also re-tests, which may be merged with warnings
+          gh api "repos/$REPO/issues/$PR/labels" --jq '.[].name' > labels.txt
+          ! grep -qx error-message-on-screen labels.txt || skip "error message on screen; a maintainer decides"
           # Re-test PRs (retest.yml opens them for /retest on a merged PR):
           # the entries are listed already, so a passed test is enough, even
-          # with warnings; but only if they change nothing but existing files
+          # with other warnings; but only if they change nothing but existing files
           # in data/ and keep each file's first line (the download location)
           if [[ "$(jq -r .head.ref pr.json)" == retest/* ]] && [ "$(jq -r .head.repo.full_name pr.json)" = "$REPO" ] ; then
             gh api --paginate "repos/$REPO/pulls/$PR/files" --jq '.[] | [.filename, .status] | @tsv' > files.tsv
