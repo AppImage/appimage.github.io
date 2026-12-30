@@ -1,0 +1,10 @@
+{
+  "name": "monochrome-desktop",
+  "productName": "Monochrome",
+  "version": "0.2.32",
+  "description": "Unofficial Linux, Windows x64, and macOS Apple Silicon desktop client for Monochrome Music",
+  "main": "main.js",
+  "author": "Monochrome Desktop Port",
+  "license": "Apache-2.0",
+  "dependencies": {}
+}
