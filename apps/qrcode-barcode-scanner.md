@@ -3,7 +3,7 @@ layout: app
 
 permalink: /qrcode-barcode-scanner/
 description: "Read QR codes and barcodes from image files"
-license: "MIT AND Apache-2.0"
+license: "MIT AND Apache-2.0 AND ISC"
 
 icons:
   - qrcode-barcode-scanner/icons/256x256/qrcode-barcode-scanner.png
@@ -146,7 +146,7 @@ desktop:
     Keywords[vi]: barcode
     Keywords[zh_CN]: barcode
     Keywords[zh_TW]: barcode
-    X-AppImage-Version: 0.14.2
+    X-AppImage-Version: 0.16.0
   AppImageHub:
     X-AppImage-UpdateInformation: gh-releases-zsync|qrcode-ai-com|qrcode-barcode-scanner-rust|appimage-latest|qrcode-barcode-scanner-*-x86_64.AppImage.zsync
     X-AppImage-Signature: 'directory ''/home/runner/.gnupg'' created keybox ''/home/runner/.gnupg/pubring.kbx''
@@ -584,7 +584,7 @@ appdata:
       <p>Avaa uusi pääte ja lue kuva: ./qrcode-barcode-scanner-*.AppImage --pretty kuva.jpg</p>
   DeveloperName:
     C: QR Code AI
-  ProjectLicense: MIT AND Apache-2.0
+  ProjectLicense: MIT AND Apache-2.0 AND ISC
   Categories:
   - Utility
   Keywords:
@@ -885,8 +885,8 @@ appdata:
       height: 1080
       lang: C
   Releases:
-  - version: 0.14.2
-    unix-timestamp: 1798070400
+  - version: 0.16.0
+    unix-timestamp: 1798329600
   ContentRating:
     oars-1.1: {}
 ---

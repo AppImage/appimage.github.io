@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="210 54 900 900" role="img" aria-labelledby="title"><title id="title">WhatsAppGo</title><defs>
+  <linearGradient id="speed" x1="0" y1="0" x2="1" y2="0" gradientUnits="objectBoundingBox"><stop stop-color="#baf286"/><stop offset="1" stop-color="#05b91e"/></linearGradient>
+  <linearGradient id="swoosh" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#8ce524"/><stop offset="1" stop-color="#56d719"/></linearGradient>
+</defs><g id="desktop-messaging-icon">
+  <!-- Lit screen, so the mark reads the same on a dark panel as on white. -->
+  <path fill="#fff" d="M417 344 H853 Q879 344 875 365 L838 649 Q833 670 813 670 H369 Q345 670 349 647 L389 369 Q394 344 417 344 Z"/>
+  <!-- Desktop window, open at the right to let the send arrow pass through. -->
+  <path fill="#064b36" fill-rule="evenodd" d="M445 255 H844 C888 255 923 287 913 338 L904 392 Q889 391 873 398 L869 398 L875 365 Q879 344 853 344 H417 Q394 344 389 369 L349 647 Q345 670 369 670 H813 Q833 670 838 649 L842 618 H875 L869 650 Q860 689 834 699 H344 Q309 686 316 645 L362 331 Q372 255 445 255 Z"/>
+  <path fill="#064b36" d="M262 697 H913 Q927 697 923 710 C918 740 895 754 865 754 H309 C277 754 257 731 256 707 Q255 697 262 697 Z"/>
+  <rect x="524" y="703" width="143" height="22" rx="11" fill="#b7d0c6"/>
+  <circle cx="441" cy="304" r="18.5" fill="#ff5353"/>
+  <circle cx="496" cy="304" r="18.5" fill="#ffce00"/>
+  <circle cx="550" cy="304" r="18.5" fill="#24d317"/>
+  <!-- Chat bubble with transparent typing dots. -->
+  <path fill="#05bb25" fill-rule="evenodd" d="M517 381 H685 C726 381 758 412 752 454 L739 536 C732 577 703 605 659 605 H519 L449 646 Q433 656 431 645 Q430 641 433 633 L444 604 C415 597 400 575 405 543 L418 455 C425 409 462 381 517 381 Z M529 498 A22 22 0 1 0 485 498 A22 22 0 1 0 529 498 Z M602 498 A22 22 0 1 0 558 498 A22 22 0 1 0 602 498 Z M675 498 A22 22 0 1 0 631 498 A22 22 0 1 0 675 498 Z"/>
+  <rect x="774" y="460" width="120" height="29" rx="14.5" fill="url(#speed)"/>
+  <rect x="770" y="519" width="131" height="29" rx="14.5" fill="url(#speed)"/>
+  <rect x="730" y="571" width="101" height="29" rx="14.5" fill="url(#speed)" opacity=".78"/>
+  <!-- Send arrow. -->
+  <path fill="#00bd16" d="M892 430 Q886 418 896 411 Q902 406 915 413 L1051 482 Q1076 494 1057 510 L917 603 Q903 612 895 603 Q889 597 896 584 L939 506 Z"/>
+  <path fill="#029b28" d="M939 506 L1062 501 Q1064 505 1057 510 L917 603 Q903 612 895 603 Q889 597 896 584 Z"/>
+</g></svg>

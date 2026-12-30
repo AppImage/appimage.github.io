@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>net.stepcov.desktop</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>Apache-2.0</project_license>
+  <name>StepCOVNet</name>
+  <summary>Generate playable StepMania charts from audio with AI</summary>
+  <description>
+    <p>StepCOVNet Desktop Studio generates playable 5-difficulty StepMania, ITGmania, and Project OutFox charts directly from MP3, WAV, OGG, FLAC, or M4A audio files using deep learning.</p>
+    <p>Runs locally offline with built-in chart preview, quick offset and metadata polish, batch song pack export, and optional NVIDIA GPU acceleration.</p>
+  </description>
+  <launchable type="desktop-id">stepcovnet.desktop</launchable>
+  <provides>
+    <binary>AppRun</binary>
+  </provides>
+  <url type="homepage">https://stepcov.net</url>
+  <url type="bugtracker">https://github.com/cpuguy96/StepCOVNet/issues</url>
+  <url type="help">https://github.com/cpuguy96/StepCOVNet</url>
+  <developer_name>cpuguy96</developer_name>
+  <content_rating type="oars-1.1" />
+  <releases>
+    <release version="2.1.0" date="2026-12-26" />
+  </releases>
+</component>

@@ -1,11 +1,11 @@
 [Desktop Entry]
 Name=Beat Data Generator
-Exec=AppRun --no-sandbox %U
+Exec=AppRun %U
 Terminal=false
 Type=Application
 Icon=beat-data-generator
 StartupWMClass=beat-data-generator
-X-AppImage-Version=0.3.19
+X-AppImage-Version=0.3.20
 Comment=Music beat-marker editor built with Electron + Vue 3 + TypeScript + Tailwind CSS
 Categories=AudioVideo;
 
@@ -16,7 +16,7 @@ X-AppImage-Signature=directory '/home/runner/.gnupg' created keybox '/home/runne
 X-AppImage-Type=2
 X-AppImage-Architecture=x86_64
 X-AppImage-Libc=host
-X-AppImage-Runtime=dynamic
+X-AppImage-Runtime=static
 X-AppImage-Self-Contained=false
 X-AppImage-Glibc-Required=GLIBC_2.25
 X-AppImage-Payload-License=GPL-3.0

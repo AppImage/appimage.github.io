@@ -1,0 +1,223 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>io.github.anifyuli.suzune</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-3.0-or-later AND Apache-2.0 AND OFL-1.1</project_license>
+  <name>Suzune Simpletune</name>
+  <summary>Simple equalizer for your audio output</summary>
+  <summary xml:lang="id">Equalizer sederhana untuk output audiomu</summary>
+  <summary xml:lang="ja">音声出力のためのシンプルなイコライザー</summary>
+  <summary xml:lang="zh-CN">简洁的音频输出均衡器</summary>
+  <summary xml:lang="zh-TW">簡潔的音訊輸出等化器</summary>
+  <developer id="io.github.anifyuli">
+    <name>Anifyuli</name>
+  </developer>
+  <description>
+    <p>Suzune Simpletune makes your headphones and speakers sound better, without a rack of effects to learn. Pick a preset, or find your headphones in AutoEQ, then season the sound with bass and treble.</p>
+    <p xml:lang="id">Suzune Simpletune membuat suara headphone dan speakermu lebih enak, tanpa harus mempelajari banyak efek. Pilih preset, atau cari headphone-mu di AutoEQ, lalu bumbui suaranya dengan bass dan treble.</p>
+    <p xml:lang="ja">Suzune Simpletune は、たくさんのエフェクトを覚えなくても、ヘッドホンやスピーカーの音を良くします。プリセットを選ぶか、AutoEQ でお使いのヘッドホンを探し、低音と高音で好みに仕上げましょう。</p>
+    <p xml:lang="zh-CN">Suzune Simpletune 让您的耳机和音箱更好听，无需学习一大堆效果器。选择一个预设，或在 AutoEQ 中找到您的耳机，再用低音和高音调出喜欢的味道。</p>
+    <p xml:lang="zh-TW">Suzune Simpletune 讓您的耳機和喇叭更好聽，不必學習一大堆效果器。選擇一個預設，或在 AutoEQ 中找到您的耳機，再用低音和高音調出喜歡的味道。</p>
+    <ul>
+      <li>Graphic equalizer with 10 sliders and a guide to what each range does</li>
+      <li xml:lang="id">Equalizer grafis dengan 10 slider dan panduan fungsi tiap rentang</li>
+      <li xml:lang="ja">10 本のスライダーと各帯域の説明が付いたグラフィックイコライザー</li>
+      <li xml:lang="zh-CN">10 段图形均衡器，并说明每个频段的作用</li>
+      <li xml:lang="zh-TW">10 段圖形等化器，並說明每個頻段的作用</li>
+      <li>AutoEQ headphone presets, searched and imported in the app</li>
+      <li xml:lang="id">Preset headphone AutoEQ, dicari dan diimpor langsung di aplikasi</li>
+      <li xml:lang="ja">AutoEQ のヘッドホン用プリセットをアプリ内で検索してインポート</li>
+      <li xml:lang="zh-CN">在应用内搜索并导入 AutoEQ 耳机预设</li>
+      <li xml:lang="zh-TW">在應用程式內搜尋並匯入 AutoEQ 耳機預設</li>
+      <li>Imports Equalizer APO presets and convolver impulse responses (.irs, .wav)</li>
+      <li xml:lang="id">Mengimpor preset Equalizer APO dan impulse response convolver (.irs, .wav)</li>
+      <li xml:lang="ja">Equalizer APO のプリセットと、コンボルバー用インパルス応答（.irs、.wav）をインポート</li>
+      <li xml:lang="zh-CN">可导入 Equalizer APO 预设和卷积器脉冲响应（.irs、.wav）</li>
+      <li xml:lang="zh-TW">可匯入 Equalizer APO 預設和卷積器脈衝響應（.irs、.wav）</li>
+      <li>Every headphone, speaker and Bluetooth device keeps its own sound</li>
+      <li xml:lang="id">Setiap headphone, speaker, dan perangkat Bluetooth menyimpan suaranya sendiri</li>
+      <li xml:lang="ja">ヘッドホン、スピーカー、Bluetooth 機器ごとに音の設定を記憶</li>
+      <li xml:lang="zh-CN">每副耳机、每个音箱和蓝牙设备都保留各自的声音设置</li>
+      <li xml:lang="zh-TW">每副耳機、每個喇叭和藍牙裝置都保留各自的聲音設定</li>
+      <li>Volume, mute and "exclude from EQ" for each app</li>
+      <li xml:lang="id">Volume, bisukan, dan "kecualikan dari EQ" untuk tiap aplikasi</li>
+      <li xml:lang="ja">アプリごとの音量、ミュート、「EQ から除外」</li>
+      <li xml:lang="zh-CN">每个应用的音量、静音和“不使用均衡器”</li>
+      <li xml:lang="zh-TW">每個應用程式的音量、靜音和「不使用等化器」</li>
+      <li>Loudness for low volumes, crossfeed for headphones, and balance</li>
+      <li xml:lang="id">Loudness untuk volume pelan, crossfeed untuk headphone, dan balans</li>
+      <li xml:lang="ja">小音量のためのラウドネス、ヘッドホン向けクロスフィード、左右バランス</li>
+      <li xml:lang="zh-CN">低音量响度补偿、耳机串音混合和左右平衡</li>
+      <li xml:lang="zh-TW">低音量響度補償、耳機串音混合和左右平衡</li>
+      <li>System tray, command line and shell completion</li>
+      <li xml:lang="id">Baki sistem, baris perintah, dan pelengkapan otomatis shell</li>
+      <li xml:lang="ja">システムトレイ、コマンドライン、シェル補完</li>
+      <li xml:lang="zh-CN">系统托盘、命令行和 Shell 补全</li>
+      <li xml:lang="zh-TW">系統匣、命令列和 Shell 自動補全</li>
+    </ul>
+    <p>It works with PipeWire, and with PulseAudio.</p>
+    <p xml:lang="id">Bekerja dengan PipeWire, dan juga PulseAudio.</p>
+    <p xml:lang="ja">PipeWire と PulseAudio に対応しています。</p>
+    <p xml:lang="zh-CN">支持 PipeWire 和 PulseAudio。</p>
+    <p xml:lang="zh-TW">支援 PipeWire 和 PulseAudio。</p>
+  </description>
+  <launchable type="desktop-id">suzune.desktop</launchable>
+  <icon type="stock">suzune</icon>
+  <categories>
+    <category>AudioVideo</category>
+    <category>Audio</category>
+    <category>Mixer</category>
+  </categories>
+  <screenshots>
+    <screenshot type="default">
+      <caption>Shape your sound with ten sliders and see the curve</caption>
+      <caption xml:lang="id">Bentuk suaramu dengan sepuluh slider dan lihat kurvanya</caption>
+      <caption xml:lang="ja">10 本のスライダーで音を整え、カーブで確認</caption>
+      <caption xml:lang="zh-CN">用十个滑块塑造声音，并查看曲线</caption>
+      <caption xml:lang="zh-TW">用十個滑桿塑造聲音，並查看曲線</caption>
+      <image type="source" width="1280" height="800">https://raw.githubusercontent.com/Anifyuli/suzune/main/data/screenshots/equalizer.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>Switch between the original and your sound, equally loud</caption>
+      <caption xml:lang="id">Bandingkan suara asli dan suaramu, sama kerasnya</caption>
+      <caption xml:lang="ja">元の音と調整後の音を同じ音量で聞き比べ</caption>
+      <caption xml:lang="zh-CN">在相同响度下切换原声与你的声音</caption>
+      <caption xml:lang="zh-TW">在相同響度下切換原聲與你的聲音</caption>
+      <image type="source" width="1280" height="800">https://raw.githubusercontent.com/Anifyuli/suzune/main/data/screenshots/compare.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>Pick a preset, find your headphones in AutoEQ, or save your own</caption>
+      <caption xml:lang="id">Pilih preset, cari headphone-mu di AutoEQ, atau simpan buatanmu</caption>
+      <caption xml:lang="ja">プリセットを選ぶ、AutoEQ でヘッドホンを探す、自分の設定を保存する</caption>
+      <caption xml:lang="zh-CN">选择预设、在 AutoEQ 中查找耳机，或保存自己的预设</caption>
+      <caption xml:lang="zh-TW">選擇預設、在 AutoEQ 中尋找耳機，或儲存自己的預設</caption>
+      <image type="source" width="1280" height="800">https://raw.githubusercontent.com/Anifyuli/suzune/main/data/screenshots/presets.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>Thousands of measured headphones, found by name</caption>
+      <caption xml:lang="id">Ribuan headphone terukur, cari dengan namanya</caption>
+      <caption xml:lang="ja">測定済みの数千のヘッドホンを名前で検索</caption>
+      <caption xml:lang="zh-CN">按名称查找数千款经过测量的耳机</caption>
+      <caption xml:lang="zh-TW">依名稱尋找數千款經過測量的耳機</caption>
+      <image type="source" width="1280" height="800">https://raw.githubusercontent.com/Anifyuli/suzune/main/data/screenshots/autoeq.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>Presets made for your laptop's speakers</caption>
+      <caption xml:lang="id">Preset yang dibuat untuk speaker laptopmu</caption>
+      <caption xml:lang="ja">お使いのノートパソコンのスピーカー向けプリセット</caption>
+      <caption xml:lang="zh-CN">为你的笔记本扬声器制作的预设</caption>
+      <caption xml:lang="zh-TW">為你的筆電喇叭製作的預設</caption>
+      <image type="source" width="1280" height="800">https://raw.githubusercontent.com/Anifyuli/suzune/main/data/screenshots/laptop.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>A short guide gets you started</caption>
+      <caption xml:lang="id">Panduan singkat untuk memulai</caption>
+      <caption xml:lang="ja">はじめての方には短いガイド</caption>
+      <caption xml:lang="zh-CN">简短的引导帮你上手</caption>
+      <caption xml:lang="zh-TW">簡短的引導幫你上手</caption>
+      <image type="source" width="1280" height="800">https://raw.githubusercontent.com/Anifyuli/suzune/main/data/screenshots/guide.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>Parametric filters for finer work</caption>
+      <caption xml:lang="id">Filter parametrik untuk penyetelan lebih rinci</caption>
+      <caption xml:lang="ja">細かな調整にはパラメトリックフィルター</caption>
+      <caption xml:lang="zh-CN">用参数滤波器精细调整</caption>
+      <caption xml:lang="zh-TW">用參數濾波器精細調整</caption>
+      <image type="source" width="1280" height="800">https://raw.githubusercontent.com/Anifyuli/suzune/main/data/screenshots/filters.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>A volume for each app, and apps the equalizer leaves alone</caption>
+      <caption xml:lang="id">Volume tiap aplikasi, dan aplikasi yang dikecualikan dari equalizer</caption>
+      <caption xml:lang="ja">アプリごとの音量と、イコライザーを通さないアプリの指定</caption>
+      <caption xml:lang="zh-CN">每个应用单独的音量，还可让某些应用不经过均衡器</caption>
+      <caption xml:lang="zh-TW">每個應用程式單獨的音量，還可讓某些應用程式不經過等化器</caption>
+      <image type="source" width="1280" height="800">https://raw.githubusercontent.com/Anifyuli/suzune/main/data/screenshots/apps.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>Loudness, crossfeed and balance</caption>
+      <caption xml:lang="id">Loudness, crossfeed, dan balance</caption>
+      <caption xml:lang="ja">ラウドネス、クロスフィード、左右バランス</caption>
+      <caption xml:lang="zh-CN">响度补偿、交叉馈送与左右平衡</caption>
+      <caption xml:lang="zh-TW">響度補償、交叉饋送與左右平衡</caption>
+      <image type="source" width="1280" height="800">https://raw.githubusercontent.com/Anifyuli/suzune/main/data/screenshots/sound.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>Your colours, or those of your desktop</caption>
+      <caption xml:lang="id">Warnamu sendiri, atau warna desktopmu</caption>
+      <caption xml:lang="ja">好みの配色でも、デスクトップの配色でも</caption>
+      <caption xml:lang="zh-CN">自选配色，或跟随桌面配色</caption>
+      <caption xml:lang="zh-TW">自選配色，或跟隨桌面配色</caption>
+      <image type="source" width="1280" height="800">https://raw.githubusercontent.com/Anifyuli/suzune/main/data/screenshots/appearance.png</image>
+    </screenshot>
+  </screenshots>
+  <url type="homepage">https://github.com/Anifyuli/suzune</url>
+  <url type="bugtracker">https://github.com/Anifyuli/suzune/issues</url>
+  <url type="vcs-browser">https://github.com/Anifyuli/suzune</url>
+  <provides>
+    <binary>suzune</binary>
+  </provides>
+  <supports>
+    <control>pointing</control>
+    <control>keyboard</control>
+  </supports>
+  <content_rating type="oars-1.1"/>
+  <releases>
+    <release version="0.6.0" date="2026-12-28">
+      <description><p>Search squig.link for your headphones: Suzune works out the filters from the measurements. The theme follows the desktop's light or dark setting by default, and the AppImage can be updated with AppImageUpdate.</p></description>
+    </release>
+    <release version="0.5.4" date="2026-12-28">
+      <description><p>Preset, app, and device descriptions wrap so they can be read instead of being cut off, and preset descriptions are limited to 120 characters.</p></description>
+    </release>
+    <release version="0.5.3" date="2026-12-27">
+      <description><p>AppImage: file managers show Suzune's icon instead of a generic file icon, now that the AppImage has a .DirIcon.</p></description>
+    </release>
+    <release version="0.5.2" date="2026-12-27">
+      <description><p>The visualizer only listens while an app is playing, so the sound card can sleep while the window is open.</p></description>
+    </release>
+    <release version="0.5.1" date="2026-12-27">
+      <description><p>The Original / With EQ button no longer shows a darker patch while the equalizer is off, and searching for a DAC explains to search for the headphones plugged into it.</p></description>
+    </release>
+    <release version="0.5.0" date="2026-12-26">
+      <description><p>Presets for laptop speakers, found in the app: Suzune recognizes your laptop. Choose the language in Settings, and a tidier Presets page.</p></description>
+    </release>
+    <release version="0.4.3" date="2026-12-26">
+      <description><p>Dialogs dim the window in the dark theme instead of washing it out, and the Delete button stays readable after a theme change.</p></description>
+    </release>
+    <release version="0.4.2" date="2026-12-26">
+      <description><p>In the AppImage, the tray icon and the System theme know the desktop's light or dark setting outside KDE too, and start on login keeps working.</p></description>
+    </release>
+    <release version="0.4.1" date="2026-12-26">
+      <description><p>In the AppImage and the Flatpak, the tray icon follows the light or dark theme.</p></description>
+    </release>
+    <release version="0.4.0" date="2026-12-26">
+      <description><p>Compare the original sound and your EQ at the same loudness, a short guide on first start, and descriptions for your own presets.</p></description>
+    </release>
+    <release version="0.3.1" date="2026-12-26">
+      <description><p>Messages at the bottom of the window show in full, restoring a backup is confirmed, and tooltips wait a little longer.</p></description>
+    </release>
+    <release version="0.3.0" date="2026-12-26">
+      <description><p>Loudness for low volumes, crossfeed for headphones, left/right balance, and a backup of all settings and presets in one file.</p></description>
+    </release>
+    <release version="0.2.2" date="2026-12-26">
+      <description><p>Suzune switches to the new version by itself after an update, and the app menu and store page are translated.</p></description>
+    </release>
+    <release version="0.2.1" date="2026-12-26">
+      <description><p>The AppImage opens on Wayland.</p></description>
+    </release>
+    <release version="0.2.0" date="2026-12-26">
+      <description><p>No more device change at login, a faster and self-recovering equalizer, impulse response import, preset renaming, desktop colours, more visualizer styles, and less memory.</p></description>
+    </release>
+    <release version="0.1.3" date="2026-12-25">
+      <description><p>The tray icon follows the panel's colour.</p></description>
+    </release>
+    <release version="0.1.2" date="2026-12-25">
+      <description><p>Five translations, AutoEQ search in the app, undo and redo, and a level meter with a clip light.</p></description>
+    </release>
+    <release version="0.1.1" date="2026-12-25">
+      <description><p>Soft clip, six everyday presets, exact AutoEQ import and shell completion.</p></description>
+    </release>
+    <release version="0.1" date="2026-12-25">
+      <description><p>The first release.</p></description>
+    </release>
+  </releases>
+</component>

@@ -1,6 +1,6 @@
 {
   "name": "beat-data-generator",
-  "version": "0.3.19",
+  "version": "0.3.20",
   "description": "Music beat-marker editor built with Electron + Vue 3 + TypeScript + Tailwind CSS",
   "main": "./out/main/index.js",
   "author": "BUGJI",
@@ -21,7 +21,7 @@
     "slimdown-js": "^1.5.4",
     "soundtouchjs": "^0.3.0",
     "vue": "^3.5.42",
-    "vue-i18n": "^11.4.10",
-    "zod": "^4.6.5"
+    "vue-i18n": "^11.5.2",
+    "zod": "^4.6.6"
   }
 }

@@ -1,0 +1,16 @@
+{
+  "name": "opengtm-desktop",
+  "version": "0.1.23",
+  "engineComponentVersion": "0.1.7",
+  "description": "Local and connected OpenGTM workspaces",
+  "author": "OpenGTM contributors",
+  "homepage": "https://github.com/debpalash/OpenGTM",
+  "desktopName": "opengtm-desktop.desktop",
+  "private": true,
+  "type": "module",
+  "main": "desktop/main.mjs",
+  "dependencies": {
+    "electron-updater": "6.8.11",
+    "ssh2": "1.17.0"
+  }
+}

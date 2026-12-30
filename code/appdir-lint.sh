@@ -8,11 +8,17 @@
 #   - the excludelist check finds files in one pass and copes with several
 #     matches (it used to fail silently with "too many arguments");
 #   - the stray text after a fatal() call is gone;
-#   - a key that desktop-file-validate does not know (a newer specification) only warns.
+#   - desktop files are checked with desktop-file-validate from
+#     https://github.com/probonopd/desktop-appstream-validate, which ignores
+#     unknown keys (of a newer specification), instead of the system's tool.
+#   - AppStream metainfo is checked with its appstreamcli (likewise ignoring
+#     what it does not know); it used to be skipped where appstreamcli was missing.
 # The rules are the same (FATAL: fails the test; WARNING: does not).
 #
 # Usage: code/appdir-lint.sh APPDIR
 #   EXCLUDELIST: the excludelist file (default: next to this script, else ./excludelist)
+#   DESKTOP_FILE_VALIDATE, APPSTREAMCLI: the validators (default: in code/bin/,
+#     where code/fetch-validators.sh puts them)
 
 HERE="$(dirname "$(readlink -f "${0}")")"
 APPDIR="${1}"
@@ -28,7 +34,10 @@ warn () {
   echo "WARNING: $1"
 }
 
-command -v desktop-file-validate >/dev/null || fatal "desktop-file-validate is missing, please install it"
+DESKTOP_FILE_VALIDATE="${DESKTOP_FILE_VALIDATE:-$HERE/bin/desktop-file-validate}"
+[ -x "$DESKTOP_FILE_VALIDATE" ] || fatal "$DESKTOP_FILE_VALIDATE is missing, please run code/fetch-validators.sh"
+APPSTREAMCLI="${APPSTREAMCLI:-$HERE/bin/appstreamcli}"
+[ -x "$APPSTREAMCLI" ] || fatal "$APPSTREAMCLI is missing, please run code/fetch-validators.sh"
 [ -e "$EXCLUDELIST" ] || fatal "excludelist missing, please install it"
 [ -d "${APPDIR}" ] || fatal "${APPDIR} is no directory"
 [ -e "${APPDIR}/AppRun" ] || fatal "AppRun is missing in ${APPDIR}"
@@ -58,36 +67,20 @@ num_keys_fatal () {
   [ "$(key_count "$1")" -eq 1 ] || fatal "Key $1 is not in .desktop file exactly once in section [Desktop Entry]"
 }
 
-# A key that this (older) desktop-file-validate does not know, e.g. SingleMainWindow
-# (Desktop Entry Specification 1.5), is only a warning; every other error is fatal
-VALIDATION_RC=0
-VALIDATION=$(desktop-file-validate "$DESKTOP_FILE" 2>&1) || VALIDATION_RC=$?
-[ -n "$VALIDATION" ] && echo "$VALIDATION"
-UNKNOWN_KEY='error: file contains key "[^"]*" in group "[^"]*", but keys extending the format should start with "X-"$'
-if [ "$VALIDATION_RC" -ne 0 ] ; then
-  # Fatal unless every error is an unknown key (and there is at least one error)
-  if ! echo "$VALIDATION" | grep -q ': error: ' || echo "$VALIDATION" | grep ': error: ' | grep -qv "$UNKNOWN_KEY" ; then
-    fatal "desktop-file-validate did not exit cleanly on the .desktop file"
-  fi
-  echo "$VALIDATION" | grep -o 'contains key "[^"]*" in group "[^"]*"' | sed 's/contains key \("[^"]*"\) in group \("[^"]*"\)/\1 in group \2/' | while IFS= read -r KEY ; do
-    warn "The .desktop file has the key $KEY, which desktop-file-validate does not know; keys that are not in the Desktop Entry Specification should start with X-"
-  done
-fi
+# Desktop Entry Specification; unknown keys are accepted (see the script)
+"$DESKTOP_FILE_VALIDATE" "$DESKTOP_FILE" || fatal "desktop-file-validate did not exit cleanly on the .desktop file"
 
 # Name and Exec are not checked this way: [Desktop Action ...] sections have them too
 num_keys_fatal Icon
 num_keys_fatal Categories
 
-# The AppStream metainfo file; usr/share/appdata is the legacy path
-APPDATA=$(find "${APPDIR}/usr/share/metainfo" "${APPDIR}/usr/share/appdata" -maxdepth 1 -name '*appdata.xml' 2>/dev/null | head -n 1)
+# The AppStream metainfo file, *.metainfo.xml or *.appdata.xml; usr/share/appdata is the legacy path.
+# --no-net: a test must not fail because a server is slow or down
+APPDATA=$(find "${APPDIR}/usr/share/metainfo" "${APPDIR}/usr/share/appdata" -maxdepth 1 \( -name '*appdata.xml' -o -name '*.metainfo.xml' \) 2>/dev/null | head -n 1)
 if [ -z "$APPDATA" ] ; then
   warn 'No appdata file present. Please provide one in the AppImage as per the instructions on https://www.freedesktop.org/software/appstream/docs/chap-Quickstart.html#sect-Quickstart-DesktopApps'
-elif command -v appstreamcli >/dev/null ; then
-  if ! appstreamcli validate-tree "${APPDIR}" ; then
-    fatal "appstreamcli validate-tree found errors in the AppStream metainfo (see the output of appstreamcli in the log)"
-  fi
-else
-  echo "Skipping AppStream validation since appstreamcli is not on the \$PATH"
+elif ! "$APPSTREAMCLI" validate-tree --no-net "${APPDIR}" ; then
+  fatal "appstreamcli validate-tree found errors in the AppStream metainfo (see the output of appstreamcli in the log)"
 fi
 
 # Libraries that must not be bundled (they are on every system and tied to it)

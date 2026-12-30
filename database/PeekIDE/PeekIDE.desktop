@@ -1,0 +1,22 @@
+[Desktop Entry]
+Categories=Development;
+Comment=Lightweight companion IDE: read, review, run and ship the code AI writes
+Exec=peekide %U
+StartupWMClass=peekide
+Icon=peekide
+Name=PeekIDE
+Terminal=false
+Type=Application
+MimeType=text/plain;text/x-java;text/x-kotlin;text/x-groovy;text/x-scala;text/javascript;application/javascript;application/typescript;text/x-python;text/x-go;text/rust;text/x-csrc;text/x-chdr;text/x-c++src;text/x-csharp;application/x-ruby;application/x-php;application/x-shellscript;application/sql;text/html;text/css;application/json;application/yaml;application/toml;application/xml;text/markdown;text/x-patch;text/x-log;inode/directory;x-scheme-handler/peekide
+
+[AppImageHub]
+# Dear upstream developer, please include update information in your AppImage
+# (e.g., with appimagetool -u) so that users can easily update the AppImage
+X-AppImage-Signature=directory '/home/runner/.gnupg' created keybox '/home/runner/.gnupg/pubring.kbx' created [don't know]: invalid packet (ctb=0a) no signature found the signature could not be verified. Please remember that the signature file (.sig or .asc) should be the first file given on the command line. 
+X-AppImage-Type=2
+X-AppImage-Architecture=x86_64
+X-AppImage-Libc=host
+X-AppImage-Runtime=static
+X-AppImage-Self-Contained=false
+X-AppImage-Glibc-Required=GLIBC_2.35
+X-AppImage-Payload-License=Apache-2.0

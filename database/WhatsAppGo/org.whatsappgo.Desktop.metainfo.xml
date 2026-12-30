@@ -1,0 +1,196 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>org.whatsappgo.Desktop</id>
+  <name>WhatsAppGo</name>
+  <summary>A low-memory native WhatsApp client for Linux</summary>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-3.0-or-later</project_license>
+  <developer id="org.whatsappgo"><name>WhatsAppGo Contributors</name></developer>
+  <description>
+    <p>WhatsAppGo is an unofficial Linux-first WhatsApp client. A native Qt interface automatically manages its bundled Go backend, which uses the WhatsApp multi-device protocol.</p>
+    <p>It supports linked-device login, text and media messages, local history, replies, reactions, receipts, typing indicators, search, and desktop notifications. Voice and video calls are not supported.</p>
+  </description>
+  <launchable type="desktop-id">org.whatsappgo.Desktop.desktop</launchable>
+  <url type="homepage">https://github.com/shukiv/whatsappgo</url>
+  <url type="bugtracker">https://github.com/shukiv/whatsappgo/issues</url>
+  <provides><binary>whatsappgo</binary></provides>
+  <releases>
+    <release version="0.1.33" date="2026-12-28">
+      <description>
+        <p>An AppImage for arm64 Linux, for Linux phones and other arm64 machines.</p>
+      </description>
+    </release>
+    <release version="0.1.32" date="2026-12-28">
+      <description>
+        <p>The window works on a phone or a portrait screen: below 760 pixels it shows one pane at a time, and holding a chat or a message opens its menu.</p>
+      </description>
+    </release>
+    <release version="0.1.31" date="2026-12-28">
+      <description>
+        <p>When the hidden window comes up, WhatsAppGo prints why, to help find what still brings it up on KDE Plasma.</p>
+      </description>
+    </release>
+    <release version="0.1.30" date="2026-12-28">
+      <description>
+        <p>The AppImage starts on Ubuntu 22.04 again.</p>
+      </description>
+    </release>
+    <release version="0.1.29" date="2026-12-27">
+      <description>
+        <p>Message info in a group lists who read, received or played a message, the last seen in a conversation keeps up to date, a picture opened from its notification loads, and a hidden window no longer comes up by itself after the screen is locked.</p>
+      </description>
+    </release>
+    <release version="0.1.28" date="2026-12-25">
+      <description>
+        <p>An AppImage added to the menu by Gear Lever or AppImageLauncher shows there once, the terminal client's mouse works on the Linux console, and an animated sticker no longer shows as unavailable.</p>
+      </description>
+    </release>
+    <release version="0.1.27" date="2026-12-20">
+      <description>
+        <p>A scheduled message shows as a marker instead of disappearing, and the terminal client's reply button follows the mouse.</p>
+      </description>
+    </release>
+    <release version="0.1.26" date="2026-12-19">
+      <description>
+        <p>The terminal client has a new look, and each writer in a group has their own colour.</p>
+      </description>
+    </release>
+    <release version="0.1.25" date="2026-12-18">
+      <description>
+        <p>The terminal client answers mouse clicks on the Linux console when gpm is running.</p>
+      </description>
+    </release>
+    <release version="0.1.24" date="2026-12-17">
+      <description>
+        <p>A profile that WhatsApp logged out can be linked again at once, without restarting.</p>
+        <p>A desktop notification says when WhatsApp logs a profile out, with the reason WhatsApp gave.</p>
+      </description>
+    </release>
+    <release version="0.1.23" date="2026-12-16">
+      <description>
+        <p>A group where only admins send messages offers no message box to anybody else, whose messages WhatsApp refused.</p>
+        <p>The terminal client draws cleanly in TWin and on the Linux console.</p>
+        <p>The AppImage tells AppImage managers such as Gear Lever its version and where to find updates.</p>
+      </description>
+    </release>
+    <release version="0.1.22" date="2026-12-15">
+      <description>
+        <p>The terminal client works without the window, also over ssh, and can link a phone with a QR code or a code to type.</p>
+        <p>You can post in a channel you own or administer.</p>
+      </description>
+    </release>
+    <release version="0.1.21" date="2026-12-13">
+      <description>
+        <p>A minimized window comes back on GNOME: it stays in the dock and the window switcher, and the tray opens it again.</p>
+        <p>WhatsAppGo has a new logo.</p>
+      </description>
+    </release>
+    <release version="0.1.20" date="2026-12-10">
+      <description>
+        <p>GIFs move by themselves in chats and in the GIF picker.</p>
+        <p>The chat list no longer goes blank after dragging its scroll bar, and the mouse wheel scrolls it evenly.</p>
+        <p>Videos show a sharp picture from their own file and their length, also on the computer that sent them.</p>
+      </description>
+    </release>
+    <release version="0.1.19" date="2026-12-08">
+      <description>
+        <p>The Linux AppImage starts again on Debian 13, Ubuntu 24.04 and other systems with glibc 2.39 or newer.</p>
+        <p>It carries the changes of 0.1.18, which was withdrawn: WhatsAppGo connects again, shared photos are sharp, and old photos and stickers can come back from the phone.</p>
+      </description>
+    </release>
+    <release version="0.1.18" date="2026-12-07">
+      <description>
+        <p>WhatsAppGo connects again after WhatsApp began refusing the client version it was built with.</p>
+        <p>Photos in a chat's shared content and in the media library show the stored photo, not a blurred preview.</p>
+        <p>Photos and stickers that WhatsApp's servers no longer have can come back from the phone.</p>
+      </description>
+    </release>
+    <release version="0.1.17" date="2026-12-06">
+      <description>
+        <p>A chat that had no messages when it was opened no longer shows every message written in it twice.</p>
+        <p>Keycaps beside the message box show which key sends. A click switches between Enter and Ctrl+Enter.</p>
+        <p>The tray icon shows the number of unread messages, and it appears in GNOME's top bar when the AppIndicator extension starts after the window.</p>
+        <p>The video player has a Download button, and the photo and picture viewers say when they show only a preview.</p>
+      </description>
+    </release>
+    <release version="0.1.16" date="2026-11-25">
+      <description>
+        <p>The archive shows the archived chats, not other chats, after the chat list has been scrolled.</p>
+        <p>A video sent from the window shows a still and its length on phones before it is downloaded.</p>
+        <p>On GNOME, notifications no longer stop appearing until the next log-in, and they appear when the window joins a background service started without them.</p>
+      </description>
+    </release>
+    <release version="0.1.15" date="2026-11-13">
+      <description>
+        <p>A terminal client opens the same account in a terminal, talking to the same background service as the window.</p>
+        <p>Ctrl+Enter sends and Enter starts a new line. Ctrl+Enter also saves or posts what was written in a dialog.</p>
+        <p>A shared contact is drawn the way WhatsApp Web draws one, with Message and Save contact.</p>
+        <p>Opening the window no longer shows a red error about a profile picture.</p>
+      </description>
+    </release>
+    <release version="0.1.14" date="2026-10-22">
+      <description>
+        <p>A received question with tappable answers is drawn in the conversation and can be answered.</p>
+        <p>The AppImage carries its own background service, and quitting no longer ends in a crash.</p>
+        <p>A long message collapses behind Read more, and a conversation holding a scheduled message is listed.</p>
+      </description>
+    </release>
+    <release version="0.1.13" date="2026-09-29">
+      <description>
+        <p>Animated stickers play. Every build published until now was made without the library that decodes them, so one always said it was unavailable.</p>
+        <p>A message that reaches the window late is drawn where it happened rather than under today's messages.</p>
+        <p>A message that is nothing but emoji is drawn at twice the size, the way WhatsApp Web draws one.</p>
+        <p>The strip above the composer says how long there is to wait for a scheduled message, and keeps counting.</p>
+      </description>
+    </release>
+    <release version="0.1.12" date="2026-09-27">
+      <description>
+        <p>The app can remove itself, and everything it put on this computer, listing every path with its size and waiting for the word yes.</p>
+        <p>A message can be written now and sent at a chosen moment, held on this computer and cancellable until it goes.</p>
+        <p>A channel you follow opens and reads its posts, and a community you are in through one of its groups is listed at last.</p>
+        <p>Voice notes can be moved through with a handle, which turns blue once the recording has been listened to.</p>
+        <p>A freshly linked account no longer shows unread badges on conversations the phone has already read, nor one person as two conversations.</p>
+        <p>Message notifications stop going missing during a busy spell, and the background collector stops asking the phone for attachments nobody is waiting for.</p>
+      </description>
+    </release>
+    <release version="0.1.10" date="2026-09-12">
+      <description>
+        <p>Bound the panning of a zoomed photo by the picture rather than by the viewer around it, so a drag can no longer pull it off its own edge into empty space.</p>
+        <p>Start a contact name written in Hebrew or Arabic beside the avatar in the chat list and the conversation header, where a name in Latin script already began.</p>
+        <p>State plainly that using an unofficial client breaches WhatsApp's Terms of Service and that enforcement applies to the phone number.</p>
+      </description>
+    </release>
+    <release version="0.1.9" date="2026-09-11">
+      <description>
+        <p>Refuse sends to addresses that are not conversations, so answering an incoming event cannot publish a status update to your contacts. Refuse to overwrite an existing file when exporting a chat.</p>
+        <p>Hand a refused notification back to the window, escape notification text for servers that parse markup, and stop a run of status updates from crowding out call and security-code alerts.</p>
+        <p>Keep dialogs, drafts, clipboard copies, media pages and starred results correct across stale responses, chat changes and account switches. Defer read receipts while the conversation is not on screen.</p>
+      </description>
+    </release>
+    <release version="0.1.8" date="2026-09-11">
+      <description>
+        <p>Expand group creation, management and mentions; improve participant names, synchronized pinned chats, sticker recovery, menus and keyboard navigation.</p>
+        <p>Add searchable starred messages, local-history calendar navigation, richer photo and video controls, and bulk media starring and downloads. Improve search feedback and light and dark theme accessibility.</p>
+      </description>
+    </release>
+    <release version="0.1.7" date="2026-09-07">
+      <description>
+        <p>Show a centered unread-message count above the first unread message in both themes. Keep the divider stable across read receipts and older history pages, preserve arrivals during chat loading, and reject stale opening responses.</p>
+      </description>
+    </release>
+    <release version="0.1.6" date="2026-09-07">
+      <description>
+        <p>Restore chat-tail navigation, compact captioned media and clear stale typing indicators. Preserve attachment replies after failed sends, isolate image-copy completions and correct download cancellation accounting. Open WhatsAppGo GitHub issues directly for bug reports.</p>
+      </description>
+    </release>
+    <release version="0.1.5" date="2026-09-06">
+      <description>
+        <p>Preserve failed-send drafts, edits, deletions, rich metadata and older attachments. Fix image zoom, privacy synchronization and mark-all-read pagination. Submit bug reports to the WhatsAppGo intake.</p>
+      </description>
+    </release>
+    <release version="0.1.0" date="2026-08-30">
+      <description><p>Initial native client preview.</p></description>
+    </release>
+  </releases>
+  <content_rating type="oars-1.1"/>
+</component>

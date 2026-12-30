@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-label="Jetfin">
+  <linearGradient id="blood" gradientUnits="userSpaceOnUse" x1="33.21" y1="22.00" x2="222.08" y2="230.00">
+    <stop offset="0" stop-color="#6B070C"/>
+    <stop offset="0.5" stop-color="#C41218"/>
+    <stop offset="1" stop-color="#FF5A42"/>
+  </linearGradient>
+  <g transform="translate(4.644 7.877) scale(1.969231)" fill="url(#blood)" fill-rule="evenodd">
+    <path d="M156 22C192 22 224 88 222 154C220 206 182 230 118 230C56 230 28 202 34 156C42 98 108 22 156 22ZM148 76C122 76 82 124 78 158C75 182 92 194 124 194C162 194 180 180 182 150C184 114 168 76 148 76Z"/>
+    <path d="M144 114C132 114 114 138 112 154C110 166 118 172 134 172C150 172 158 164 158 150C158 134 152 114 144 114Z"/>
+  </g>
+</svg>

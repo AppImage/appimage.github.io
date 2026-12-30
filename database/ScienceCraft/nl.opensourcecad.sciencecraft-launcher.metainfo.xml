@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- AppStream metadata (software centres, Flathub). Template: package.sh and the Flatpak
+     manifest substitute 0.1.8 and 2026-12-29 from Cargo.toml and the build date. -->
+<component type="desktop-application">
+  <id>nl.opensourcecad.sciencecraft-launcher</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>MIT OR Apache-2.0</project_license>
+  <name>ScienceCraft</name>
+  <summary>Install, update and launch science and engineering apps</summary>
+  <developer id="nl.opensourcecad">
+    <name>OpenSourceCAD</name>
+  </developer>
+  <description>
+    <p>
+      ScienceCraft lists open-source science and engineering apps (SolidCraft, FieldCraft, PCBCraft, OpenECraft, CamCraft, Mitcad, InventCraft, IngeTrazo, OpenCADStudio and KoperCAD),
+      installs each one's official build for your computer from its own GitHub releases, and keeps
+      them up to date.
+    </p>
+    <ul>
+      <li>One place to find, install and open reviewed science and engineering apps</li>
+      <li>Checks GitHub releases for updates and installs them for you</li>
+      <li>Lives in the system tray and tells you when updates are ready</li>
+    </ul>
+  </description>
+  <launchable type="desktop-id">nl.opensourcecad.sciencecraft-launcher.desktop</launchable>
+  <icon type="stock">nl.opensourcecad.sciencecraft-launcher</icon>
+  <!-- Only url types known to appstream 0.15 (Ubuntu 22.04, where CI validates): no vcs-browser. -->
+  <url type="homepage">https://www.opensourcecad.nl</url>
+  <url type="contact">https://discord.gg/38SwCMqPv</url>
+  <categories>
+    <category>Utility</category>
+    <category>PackageManager</category>
+  </categories>
+  <keywords>
+    <keyword>launcher</keyword>
+    <keyword>installer</keyword>
+    <keyword>updater</keyword>
+    <keyword>engineering</keyword>
+  </keywords>
+  <branding>
+    <color type="primary" scheme_preference="light">#d9dce3</color>
+    <color type="primary" scheme_preference="dark">#26282e</color>
+  </branding>
+  <supports>
+    <control>keyboard</control>
+    <control>pointing</control>
+  </supports>
+  <provides>
+    <binary>sciencecraft-launcher</binary>
+  </provides>
+  <content_rating type="oars-1.1"/>
+  <releases>
+    <release version="0.1.8" date="2026-12-29"/>
+  </releases>
+</component>

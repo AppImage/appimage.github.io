@@ -1,0 +1,22 @@
+{
+  "name": "semper-desktop",
+  "private": true,
+  "version": "0.1.1",
+  "description": "The Semper desktop app: the daemon and the chat UI in one window (DECISIONS 046, 048).",
+  "author": "Dalton AI",
+  "homepage": "https://github.com/dalton-hq/semper",
+  "license": "Apache-2.0",
+  "desktopName": "semper-desktop.desktop",
+  "main": "dist/main.js",
+  "packageManager": "pnpm@12.16.1",
+  "devEngines": {
+    "runtime": {
+      "name": "node",
+      "version": "24.22.3",
+      "onFail": "download"
+    }
+  },
+  "dependencies": {
+    "electron-updater": "6.8.11"
+  }
+}

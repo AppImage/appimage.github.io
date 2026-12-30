@@ -1,0 +1,12 @@
+{
+  "name": "@bitchord/desktop",
+  "private": true,
+  "version": "1.1.0",
+  "description": "Appy Music for Windows, macOS and Linux",
+  "author": "Appy Music, Kushagra Singh and contributors",
+  "productName": "Appy Music",
+  "desktopName": "appy-music.desktop",
+  "license": "GPL-3.0-only",
+  "homepage": "https://velqoradevs.github.io/appy-music/",
+  "main": "out/main.cjs"
+}

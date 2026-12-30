@@ -1,0 +1,14 @@
+{
+  "name": "@chess-desktop/desktop",
+  "version": "1.2.0",
+  "private": true,
+  "license": "MIT",
+  "author": "vocal <contact@chessdesktop.app>",
+  "homepage": "https://chessdesktop.app",
+  "description": "Desktop client for Chess.com and Lichess",
+  "main": "./out/main/index.js",
+  "dependencies": {
+    "@sentry/electron": "^8.5.0",
+    "electron-updater": "^6.8.11"
+  }
+}

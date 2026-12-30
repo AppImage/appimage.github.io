@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>io.github.mindluge.lissajous_harmonograph</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>CC-BY-NC-4.0</project_license>
+  <name>Lissajous Phase Harmonograph</name>
+  <summary>Coupled-pendulum phosphor harmonograph and microtonal harmonic synthesizer</summary>
+  <description>
+    <p>
+      Lissajous Phase Harmonograph is a coupled-pendulum phosphor harmonograph visualizer and microtonal harmonic synthesizer featuring Just Intonation presets, fifths drone, and timestamped PNG mandala and stereo WAV audio export.
+    </p>
+  </description>
+  <launchable type="desktop-id">io.github.mindluge.lissajous_harmonograph.desktop</launchable>
+  <url type="homepage">https://mindluge.github.io/mindluge/</url>
+  <content_rating type="oars-1.1" />
+  <provides>
+    <binary>lissajous-harmonograph</binary>
+  </provides>
+</component>

@@ -1,0 +1,12 @@
+{
+  "name": "@postern/desktop",
+  "productName": "Postern",
+  "desktopName": "postern.desktop",
+  "version": "0.11.1",
+  "private": true,
+  "description": "Postern for Linux: connects to your own Hub.",
+  "author": "The Postern authors",
+  "license": "SEE LICENSE IN ../../LICENSE.md",
+  "homepage": "https://github.com/TheOriUHD/postern",
+  "main": "dist/main/index.js"
+}

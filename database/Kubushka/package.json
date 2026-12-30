@@ -1,0 +1,11 @@
+{
+  "name": "kubushka",
+  "productName": "Kubushka",
+  "version": "0.5.0",
+  "description": "A launcher for Kubushka notebooks: an overview of them, and each one in a tab.",
+  "license": "MIT",
+  "main": "main.js",
+  "private": true,
+  "desktopName": "kubushka.desktop",
+  "repository": "github:Kubushka/Kubushka"
+}

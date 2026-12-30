@@ -1,0 +1,26 @@
+{
+  "name": "@easyplay/desktop",
+  "version": "3.9.10",
+  "private": true,
+  "description": "easyPLAY desktop shell (Electron) for Windows, macOS and Linux. Includes the server in-process plus site-browser mode with ad blocking and stream sniffing.",
+  "license": "MIT",
+  "homepage": "https://github.com/mjyoke1111/EasyPlay",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/mjyoke1111/EasyPlay.git",
+    "directory": "packages/desktop"
+  },
+  "bugs": {
+    "url": "https://github.com/mjyoke1111/EasyPlay/issues"
+  },
+  "author": "easyPLAY contributors <easyplay@users.noreply.github.com>",
+  "engines": {
+    "node": ">=18"
+  },
+  "main": "main.cjs",
+  "dependencies": {
+    "@easyplay/core": "*",
+    "@easyplay/server": "*",
+    "electron-updater": "^6.8.11"
+  }
+}

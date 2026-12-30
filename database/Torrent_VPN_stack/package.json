@@ -1,0 +1,13 @@
+{
+  "name": "stack-setup",
+  "productName": "Stack Setup",
+  "version": "1.0.9",
+  "private": true,
+  "description": "Desktop app that installs and looks after qBittorrent and media apps behind a VPN or on a seedbox.",
+  "author": "torrentsec",
+  "license": "MIT",
+  "main": "src/main/main.js",
+  "engines": {
+    "node": ">=20"
+  }
+}
