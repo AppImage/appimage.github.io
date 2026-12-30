@@ -118,9 +118,12 @@ GitHub Pages (Jekyll) from this repository.
      it clicks the icon and takes the window that opens, else right-clicks it
      and takes the tray and menu; `check-screenshot.sh` gets `tray` (no
      empty-window check) and a warning asks the maintainer to check it;
-   - `code/check-screenshot.sh`: fails on an (almost) empty window or an error
-     message found by OCR (tesseract; "not installed" is one of them, because an
-     AppImage must be complete in itself, but only a warning for a launcher or
+   - `code/check-screenshot.sh`: fails on an (almost) empty window; an error
+     message found by OCR is only a warning, so that the entry gets into the
+     catalog when a maintainer merges the PR, but it sets the label
+     `error-message-on-screen` (also on a passed test), which keeps every bot
+     from merging it, re-test PRs included (tesseract; "not installed" is such a
+     message, because an AppImage must be complete in itself, but not one for a launcher or
      manager: `code/manager-hint.sh`, run by `worker.sh`, looks at the name of the
      entry and the Name, GenericName and Comment of the desktop file for words
      like launcher, manager, installer, downloader, updater, marketplace, app
@@ -194,7 +197,7 @@ GitHub Pages (Jekyll) from this repository.
    by `workflow_dispatch` with the merge commit (input `commit`), which writes
    `database/` as a push would. Re-test PRs (branch `retest/*` in this
    repository, opened by `/retest` on a merged PR) are merged whenever their
-   test passes, even with warnings, as long as they only modify existing files
+   test passes, even with warnings (but not with `error-message-on-screen`), as long as they only modify existing files
    in `data/` and keep each file's first line (or only change it from a link to one
    particular release to its repository, see `/retest` below). Switch off: repository variable
    `AUTO_MERGE=false`.
