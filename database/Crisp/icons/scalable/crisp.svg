@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Crisp Icon crisp-b-blue">
+  <defs>
+    <clipPath id="crisp-b-blue-clip">
+      <path d="M 164 8 L 348 8 C 460 8 504 52 504 164 L 504 348 C 504 460 460 504 348 504 L 164 504 C 52 504 8 460 8 348 L 8 164 C 8 52 52 8 164 8 Z"/>
+    </clipPath>
+    <linearGradient id="crisp-b-blue-bg" x1="256" y1="8" x2="256" y2="504" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#45454B"/>
+      <stop offset="34%" stop-color="#323238"/>
+      <stop offset="72%" stop-color="#1B1B1F"/>
+      <stop offset="100%" stop-color="#121215"/>
+    </linearGradient>
+    <radialGradient id="crisp-b-blue-sheen" cx="256" cy="84" r="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.075"/>
+      <stop offset="65%" stop-color="#FFFFFF" stop-opacity="0.015"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="crisp-b-blue-rim" x1="256" y1="8" x2="256" y2="504" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.22"/>
+      <stop offset="35%" stop-color="#FFFFFF" stop-opacity="0.07"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.03"/>
+    </linearGradient>
+    <linearGradient id="crisp-b-blue-white" x1="256" y1="110" x2="256" y2="402" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#E7EBF2"/>
+    </linearGradient>
+    <linearGradient id="crisp-b-blue-accent" x1="256" y1="110" x2="256" y2="402" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#3BA6FF"/>
+      <stop offset="100%" stop-color="#2072FA"/>
+    </linearGradient>
+    <filter id="crisp-b-blue-shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="6" stdDeviation="8" flood-color="#000000" flood-opacity="0.42"/>
+    </filter>
+    <filter id="crisp-b-blue-glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="4" stdDeviation="10" flood-color="#2597FB" flood-opacity="0.24"/>
+    </filter>
+  </defs>
+
+  <!-- Dark obsidian continuous squircle -->
+  <path d="M 164 8 L 348 8 C 460 8 504 52 504 164 L 504 348 C 504 460 460 504 348 504 L 164 504 C 52 504 8 460 8 348 L 8 164 C 8 52 52 8 164 8 Z" fill="url(#crisp-b-blue-bg)"/>
+  <path d="M 164 8 L 348 8 C 460 8 504 52 504 164 L 504 348 C 504 460 460 504 348 504 L 164 504 C 52 504 8 460 8 348 L 8 164 C 8 52 52 8 164 8 Z" fill="url(#crisp-b-blue-sheen)"/>
+
+  <!-- Blueprint precision icon grid (reference aesthetic) -->
+  <g clip-path="url(#crisp-b-blue-clip)" fill="none" stroke="#FFFFFF" stroke-opacity="0.115" stroke-width="2">
+    <line x1="8" y1="8" x2="504" y2="504"/>
+    <line x1="504" y1="8" x2="8" y2="504"/>
+    <circle cx="256" cy="256" r="204"/>
+    <circle cx="256" cy="256" r="134"/>
+  </g>
+
+  <!-- Foreground architectural mark -->
+  <g filter="url(#crisp-b-blue-shadow)">
+    <path d="M 121 379 L 121 195 A 74 74 0 0 1 195 121 L 379 121 A 27 27 0 0 1 379 175 L 195 175 A 20 20 0 0 0 175 195 L 175 379 A 27 27 0 0 1 121 379 Z"
+          fill="none" stroke="url(#crisp-b-blue-white)" stroke-width="14.5"
+          stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g filter="url(#crisp-b-blue-glow)" transform="rotate(180 256 256)">
+    <path d="M 121 379 L 121 195 A 74 74 0 0 1 195 121 L 379 121 A 27 27 0 0 1 379 175 L 195 175 A 20 20 0 0 0 175 195 L 175 379 A 27 27 0 0 1 121 379 Z"
+          fill="none" stroke="url(#crisp-b-blue-accent)" stroke-width="14.5"
+          stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <!-- Subtle machined specular edge -->
+  <path d="M 164 8 L 348 8 C 460 8 504 52 504 164 L 504 348 C 504 460 460 504 348 504 L 164 504 C 52 504 8 460 8 348 L 8 164 C 8 52 52 8 164 8 Z" fill="none" stroke="url(#crisp-b-blue-rim)" stroke-width="2.5"/>
+</svg>
