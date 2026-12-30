@@ -11,7 +11,8 @@
 #        diagnose.sh --list-labels      Print all possible labels (likewise)
 #
 # HINTS holds triples: pattern, label ("-" for none), hint. Labels are applied
-# to the PR by publish-pr-screenshot.yml when the test fails.
+# to the PR by publish-pr-screenshot.yml when the test fails
+# (error-message-on-screen also when it passes).
 #
 # worker.sh runs with "set -v", so the log also contains its source lines,
 # e.g. 'echo "Could not find icon file"'. Patterns for our own messages are
@@ -106,9 +107,9 @@ HINTS=(
   "error-blank-window"
   "The window is empty, e.g., only a menu bar on a blank background. The application must show its content when started without arguments and without network access."
 
-  "^ERROR: The screenshot shows an error message"
+  "^WARNING: The screenshot shows an error message"
   "error-message-on-screen"
-  "The screenshot shows an error message (see \"First error in the log\")."
+  "The screenshot shows an error message, so this pull request is not merged automatically: a maintainer decides. Please check the screenshot; the application should start without an error message."
 
   "^WARNING: The window is mostly empty"
   "-"
