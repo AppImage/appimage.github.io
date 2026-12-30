@@ -2,14 +2,13 @@
 layout: app
 
 permalink: /Lectoscan/
-description: "Scan with the ScanSnap iX1600 over Wi-Fi"
-license: "Apache-2.0"
+description: "Scan with ScanSnap document scanners"
+license: "MIT OR Apache-2.0"
 
 icons:
   - Lectoscan/icons/128x128/lectoscan-app.png
-
 screenshots:
-  - Lectoscan/screenshot.png
+- https://raw.githubusercontent.com/Ariazonaa/lectoscan/main/docs/screenshots/main-en.png
 
 authors:
   - name: "Ariazonaa"
@@ -24,7 +23,7 @@ links:
 desktop:
   Desktop Entry:
     Categories: Graphics
-    Comment: Scan with the ScanSnap iX1600 over Wi-Fi
+    Comment: Scan with ScanSnap document scanners
     Exec: lectoscan-app
     StartupWMClass: lectoscan-app
     Icon: lectoscan-app
@@ -32,6 +31,7 @@ desktop:
     Terminal: false
     Type: Application
   AppImageHub:
+    X-AppImage-UpdateInformation: gh-releases-zsync|Ariazonaa|lectoscan|latest|Lectoscan_*_amd64.AppImage.zsync
     X-AppImage-Signature: 'directory ''/home/runner/.gnupg'' created keybox ''/home/runner/.gnupg/pubring.kbx''
       created [don''t know]: invalid packet (ctb=0a) no signature found the signature
       could not be verified. Please remember that the signature file (.sig or .asc)
