@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- VectorForge app icon: two neon vectors (cyan and magenta) converge into a V and strike a
+     glowing hot point at the bottom - the forge - over a faint isometric grid. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#141a2e"/>
+      <stop offset="1" stop-color="#07090f"/>
+    </linearGradient>
+    <linearGradient id="cyan" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#5cf9ff"/>
+      <stop offset="1" stop-color="#19c6ff"/>
+    </linearGradient>
+    <linearGradient id="magenta" x1="1" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ff5cc8"/>
+      <stop offset="1" stop-color="#ff2d7a"/>
+    </linearGradient>
+    <radialGradient id="spark" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="0.25" stop-color="#ffd166"/>
+      <stop offset="0.6" stop-color="#ff7a1a" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#ff2d7a" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="6" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="round"><rect width="256" height="256" rx="56"/></clipPath>
+    <marker id="headC" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#5cf9ff"/>
+    </marker>
+    <marker id="headM" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#ff5cc8"/>
+    </marker>
+  </defs>
+
+  <rect width="256" height="256" rx="56" fill="url(#bg)"/>
+
+  <!-- faint isometric grid -->
+  <g clip-path="url(#round)" stroke="#2a3357" stroke-width="1.5" opacity="0.55">
+    <path d="M-20 60 L276 60 M-20 110 L276 110 M-20 160 L276 160 M-20 210 L276 210"/>
+    <path d="M40 -10 L40 266 M90 -10 L90 266 M140 -10 L140 266 M190 -10 L190 266 M240 -10 L240 266"/>
+  </g>
+
+  <!-- ghost outline of the V (the undeformed vector path) -->
+  <path d="M58 58 L128 200 L198 58" fill="none" stroke="#2f3a66" stroke-width="22" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1 30"/>
+
+  <!-- the two vectors -->
+  <g filter="url(#glow)" fill="none" stroke-linecap="round" stroke-width="20">
+    <path d="M58 58 L124 192" stroke="url(#cyan)"/>
+    <path d="M198 58 L132 192" stroke="url(#magenta)"/>
+  </g>
+  <!-- thin arrow cores (crisp at small sizes) -->
+  <g fill="none" stroke-linecap="round" stroke-width="6">
+    <path d="M62 66 L112 168" stroke="#dffdff" marker-end="url(#headC)"/>
+    <path d="M194 66 L144 168" stroke="#ffe3f3" marker-end="url(#headM)"/>
+  </g>
+
+  <!-- the forge: hot point where the vectors meet -->
+  <circle cx="128" cy="200" r="46" fill="url(#spark)"/>
+  <circle cx="128" cy="200" r="13" fill="#fff6d6"/>
+  <circle cx="128" cy="200" r="19" fill="none" stroke="#ffd166" stroke-width="3" opacity="0.9"/>
+</svg>

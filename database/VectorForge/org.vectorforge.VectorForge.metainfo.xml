@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>org.vectorforge.VectorForge</id>
+  <name>VectorForge</name>
+  <summary>CAD with live structural simulation</summary>
+  <developer id="org.vectorforge"><name>VectorForge contributors</name></developer>
+  <!-- set these to the licence you choose for the project; Manifold (vendored) is Apache-2.0 -->
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>LicenseRef-proprietary</project_license>
+  <launchable type="desktop-id">org.vectorforge.VectorForge.desktop</launchable>
+  <provides><binary>vectorforge</binary><mediatype>application/x-vectorforge</mediatype></provides>
+  <description>
+    <p>
+      VectorForge is a parametric CAD program for hobbyists and makers that load-tests the part while
+      you draw it. Sketch, pad, revolve, fillet, chamfer and pattern as usual; pin a face, hang a
+      weight on another, and the deformed, stress-coloured ghost of the part updates with every
+      edit - so you see immediately how a thicker rib or a bigger fillet changes the strength in
+      the direction you care about.
+    </p>
+    <ul>
+      <li>Real-time finite-element solve on the GPU (OpenGL 4.3 compute), with a multithreaded CPU fallback</li>
+      <li>Fixes and loads follow the geometry through edits, patterns and timeline changes</li>
+      <li>Material presets for common 3D-printing and shop materials, or type your own E / nu / yield</li>
+      <li>Keyboard-driven workflow with linear and rotational patterning tools</li>
+      <li>Dark, high-contrast interface; runs entirely on your machine</li>
+    </ul>
+  </description>
+  <categories><category>Graphics</category><category>3DGraphics</category><category>Engineering</category></categories>
+  <keywords><keyword>CAD</keyword><keyword>FEA</keyword><keyword>simulation</keyword><keyword>3D printing</keyword></keywords>
+  <content_rating type="oars-1.1"/>
+  <requires><display_length compare="ge">768</display_length></requires>
+  <supports><control>pointing</control><control>keyboard</control></supports>
+  <releases>
+    <release version="0.18.0" date="2026-11-14"><description><p>Flight card: design modes for planes and drones, centre of gravity and centre of pressure marks, flight estimates, an airflow check that sets itself up, a frame resonance check. Airfoil sketches, wings with vase-mode ribs, rib sets, servos, bolt patterns. Ready-made bearings and drivetrains - planetary, spur, cycloidal, strain wave - placed already joined. Contact-aware motion in assemblies. Faster FEA on the CPU. The AppImage runs on Ubuntu 20.04 LTS and Debian 11 again (glibc 2.31 and newer). A geared arm now keeps up with a motion path or a drag; a revolve, sweep or loft no longer joins a solid it does not touch. New example: a SCARA arm printing a gear. FreeCAD documents (.FCStd) and OpenCASCADE shapes (.brep) import as real solids - assemblies, links and bodies in place; SolidWorks, CATIA, Inventor, Creo, NX and Fusion files are recognised and the way to export them as STEP is shown. Sketch curves from equations: y = f(x), parametric and polar, driven by variables. Importing a STEP assembly now draws every solid, hollow solids keep their cavities, and cones cut by planes keep their true edges.</p></description></release>
+    <release version="0.16.0" date="2026-11-03"><description><p>STEP export (.step / .stp): closed solids with real faces, holes and part names, assemblies with named components. 3MF export for slicers (PrusaSlicer, Bambu Studio, OrcaSlicer, Cura). Both from the file toolbar or per part from the right-click menu. Five new example projects: planetary gearset, six-axis robot arm, quadcopter frame (FEA), finned rocket (CFD), tailless UAV. The whole interface, help guide included, is now translated into Czech, Polish, Spanish, Portuguese and German.</p></description></release>
+    <release version="0.15.0" date="2026-11-01"><description><p>Fillet and chamfer loops around a face, copy a face as a linked sketch onto a mating part, fit all (Shift+F / Home), delete a single constraint, pockets deeper than the part cut through; fixes for sketches drawn behind their face, distance and constraint edit boxes, the text editor's Apply button and the airfoil import leaving the freeform tool on.</p></description></release>
+    <release version="0.14.0" date="2026-10-28"><description><p>Text tool (multi-line text on any face, padded or pocketed as one feature), Slot tool, circles that snap to vertices, edges, circles and rims, a save prompt before closing, and a redesigned help guide.</p></description></release>
+    <release version="0.13.0" date="2026-10-24"><description><p>Local CFD airflow simulation beside the CAD model, and direct airfoil .dat import.</p></description></release>
+    <release version="0.12.0" date="2026-10-16"><description><p>Sketching: involute spur gears (teeth / module), a distance between two lines, Form closed loop along the curves a wire's ends sit on, one side of a shape removable, sketches lifted off their plane along the normal, the distance constraint's axis cycled by right-click with a live preview, anchors share their point exactly; mirror timeline features (and mirrors of mirrors); value boxes open at once.</p></description></release>
+    <release version="0.11.0" date="2026-10-16"><description><p>STEP and STL import as real solids (native STEP reader: analytic and B-spline surfaces, units, assemblies), boolean fuse / cut / intersect between any bodies, redo fixed, pads and pockets dragged in 0.5 mm steps, Windows and AppImage builds made robust.</p></description></release>
+    <release version="0.10.0" date="2026-10-14"><description><p>Assemblies: revolute, slider, cylindrical, ball, planar, fixed and screw joints between parts, gears, limits and locks, drag any part and the chain follows (inverse kinematics), solved on the GPU or CPU.</p></description></release>
+    <release version="0.9.0" date="2026-10-08"><description><p>First public release under the VectorForge name.</p></description></release>
+  </releases>
+</component>
