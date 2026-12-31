@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>io.github.fthomys.heros_tail_recompiled</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-3.0-or-later</project_license>
+  <name>Hero's Tail Recompiled</name>
+  <summary>Spyro: A Hero's Tail from your own Xbox disc, as a native program</summary>
+  <description>
+    <p>
+      Hero's Tail Recompiled translates the Xbox version of Spyro: A Hero's Tail into a program for your
+      computer and plays it, at higher resolutions and frame rates and with newer controllers.
+    </p>
+    <p>
+      The game is not included. You need the image of your own disc, the European or the US
+      version. The launcher prepares it once, which takes some minutes.
+    </p>
+    <p>
+      This is not the original game but an independent project, not affiliated with or endorsed by Activision, Eurocom or
+      Microsoft.
+    </p>
+  </description>
+  <launchable type="desktop-id">io.github.fthomys.heros_tail_recompiled.desktop</launchable>
+  <url type="homepage">https://github.com/fthomys/heros-tail-recompiled</url>
+  <url type="bugtracker">https://github.com/fthomys/heros-tail-recompiled/issues</url>
+  <categories>
+    <category>Game</category>
+  </categories>
+</component>
