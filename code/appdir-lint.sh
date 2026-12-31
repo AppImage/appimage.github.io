@@ -79,7 +79,8 @@ num_keys_fatal Categories
 APPDATA=$(find "${APPDIR}/usr/share/metainfo" "${APPDIR}/usr/share/appdata" -maxdepth 1 \( -name '*appdata.xml' -o -name '*.metainfo.xml' \) 2>/dev/null | head -n 1)
 if [ -z "$APPDATA" ] ; then
   warn 'No appdata file present. Please provide one in the AppImage as per the instructions on https://www.freedesktop.org/software/appstream/docs/chap-Quickstart.html#sect-Quickstart-DesktopApps'
-elif ! "$APPSTREAMCLI" validate-tree --no-net "${APPDIR}" ; then
+# A homepage is optional in the AppStream specification: only mention it (#14486)
+elif ! "$APPSTREAMCLI" validate-tree --no-net --override=url-homepage-missing=info "${APPDIR}" ; then
   fatal "appstreamcli validate-tree found errors in the AppStream metainfo (see the output of appstreamcli in the log)"
 fi
 

@@ -77,7 +77,9 @@ GitHub Pages (Jekyll) from this repository.
      unknown keys silently. `appstreamcli` follows **AppStream 1.2.4** and is run
      only if there is a `*appdata.xml` or `*.metainfo.xml`, as `validate-tree
      --no-net`; it ignores unknown names, and an ID that is not reverse-DNS is
-     only an info. Errors and warnings fail the test.
+     only an info. Errors and warnings fail the test, except
+     `url-homepage-missing`, which `appdir-lint.sh` lowers to an info with
+     `--override` (the specification does not require a homepage).
      (`code/worker.sh` still uses the appstreamcli AppImage for `convert`);
    - `code/check-libc.sh`: does it need a compatible C library on the host?
      (`X-AppImage-Libc=none|bundled|host`, `X-AppImage-Runtime`,
