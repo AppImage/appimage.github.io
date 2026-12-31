@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>dev.someoneisworking.tomba</id>
+  <name>Tomba! Revamped Collection</name>
+  <summary>PC-native port of Tomba! and Tomba! 2: The Evil Swine Return</summary>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>MIT</project_license>
+  <developer id="io.github.someoneisworking">
+    <name>SomeoneIsWorking</name>
+  </developer>
+  <url type="homepage">https://github.com/SomeoneIsWorking/psx-tomba</url>
+  <url type="bugtracker">https://github.com/SomeoneIsWorking/psx-tomba/issues</url>
+  <description>
+    <p>PC-native port of Tomba! and Tomba! 2: The Evil Swine Return. The original game is not included: the first launch asks for the player's own disc image.</p>
+  </description>
+  <launchable type="desktop-id">dev.someoneisworking.tomba.desktop</launchable>
+  <provides>
+    <binary>tomba2_port</binary>
+  </provides>
+  <categories>
+    <category>Game</category>
+    <category>ActionGame</category>
+  </categories>
+</component>

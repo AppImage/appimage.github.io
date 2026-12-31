@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>io.github.kiritoxdone.Crisp</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-3.0-or-later</project_license>
+  <content_rating type="oars-1.1"/>
+  <name>Crisp</name>
+  <summary>Capture screenshots and search clipboard history</summary>
+  <developer id="io.github.kiritoxdone">
+    <name>KiritoXDone</name>
+  </developer>
+  <description>
+    <p>Use Crisp to annotate screenshots, redact sensitive areas and pin references
+    above other windows. Browse local history as a list or a grid of cards and
+    organize frequently used clips with tags and favorites.</p>
+    <p>Live capture depends on your desktop session. You can also open a PNG
+    file for editing without granting access to your screen.</p>
+  </description>
+  <launchable type="desktop-id">crisp.desktop</launchable>
+  <provides>
+    <binary>crisp</binary>
+  </provides>
+  <url type="homepage">https://github.com/KiritoXDone/crisp</url>
+  <url type="bugtracker">https://github.com/KiritoXDone/crisp/issues</url>
+  <url type="help">https://github.com/KiritoXDone/crisp#readme</url>
+  <screenshots>
+    <screenshot type="default">
+      <caption>Clipboard history with color swatches and a preview of the selected note</caption>
+      <image type="source" width="1152" height="648">https://github.com/KiritoXDone/crisp/raw/main/release/linux/history.png</image>
+    </screenshot>
+  </screenshots>
+</component>

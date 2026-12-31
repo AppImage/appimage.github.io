@@ -1,0 +1,18 @@
+{
+  "name": "wiretap",
+  "version": "1.10.2",
+  "description": "Wiretap — application firewall and real-time network monitor / pare-feu applicatif et moniteur réseau en temps réel",
+  "main": "main.js",
+  "license": "AGPL-3.0-or-later",
+  "homepage": "https://github.com/aixisstudio/Wiretap",
+  "desktopName": "Wiretap",
+  "author": "aiXis Studio",
+  "dependencies": {
+    "electron-updater": "^6.8.11"
+  },
+  "overrides": {
+    "minimatch": "^11.0.7",
+    "tar": "^8.0.0",
+    "semver": "^7.8.6"
+  }
+}

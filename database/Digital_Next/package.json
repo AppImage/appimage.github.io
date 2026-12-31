@@ -1,0 +1,19 @@
+{
+  "name": "digital-next",
+  "productName": "Digital Next",
+  "version": "0.2.0",
+  "description": "A modern desktop interface for the Digital logic simulator by Helmut Neemann",
+  "license": "GPL-3.0-only",
+  "author": "Digital Next contributors (based on Digital by Helmut Neemann)",
+  "homepage": "https://github.com/hneemann/Digital",
+  "private": true,
+  "main": "out/main/index.js",
+  "desktopName": "digital-next.desktop",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/lenard-d/digital.git"
+  },
+  "dependencies": {
+    "electron-updater": "^6.8.11"
+  }
+}

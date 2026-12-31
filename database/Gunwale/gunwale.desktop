@@ -1,0 +1,48 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Gunwale
+GenericName=Web Browser
+GenericName[pt_BR]=Navegador Web
+GenericName[fr]=Navigateur Web
+GenericName[ru]=Веб-браузер
+Comment=A lightweight, minimalist desktop web browser
+Comment[pt_BR]=Um navegador web leve e minimalista
+Comment[fr]=Un navigateur Web léger et minimaliste
+Comment[ru]=Лёгкий и минималистичный веб-браузер
+Keywords=web;browser;internet;http;https;private;tabs;
+Exec=gunwale %U
+Icon=gunwale
+Terminal=false
+Categories=Network;WebBrowser;
+MimeType=text/html;text/xml;application/xhtml+xml;x-scheme-handler/http;x-scheme-handler/https;
+StartupNotify=true
+StartupWMClass=dev.gunwale.Browser
+Actions=new-window;new-private-window;
+X-AppImage-Version=1.0.0-beta.8
+
+[Desktop Action new-window]
+Name=New Window
+Name[pt_BR]=Nova Janela
+Name[fr]=Nouvelle fenêtre
+Name[ru]=Новое окно
+Exec=gunwale
+
+[Desktop Action new-private-window]
+Name=New Private Window
+Name[pt_BR]=Nova Janela Privativa
+Name[fr]=Nouvelle fenêtre privée
+Name[ru]=Новое приватное окно
+Exec=gunwale --private
+
+[AppImageHub]
+# Dear upstream developer, please include update information in your AppImage
+# (e.g., with appimagetool -u) so that users can easily update the AppImage
+X-AppImage-Signature=directory '/home/runner/.gnupg' created keybox '/home/runner/.gnupg/pubring.kbx' created [don't know]: invalid packet (ctb=0a) no signature found the signature could not be verified. Please remember that the signature file (.sig or .asc) should be the first file given on the command line. 
+X-AppImage-Type=2
+X-AppImage-Architecture=x86_64
+X-AppImage-Libc=host
+X-AppImage-Runtime=static
+X-AppImage-Self-Contained=false
+X-AppImage-Glibc-Required=GLIBC_2.39
+X-AppImage-Payload-License=MIT
