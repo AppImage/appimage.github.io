@@ -1,0 +1,20 @@
+{
+  "name": "keyser-desktop",
+  "productName": "Keyser",
+  "version": "0.6.0",
+  "description": "Keyser as a desktop app: chats, files, terminals and a browser side by side",
+  "homepage": "https://github.com/el-noir/keyser",
+  "author": "Mudasir Shah <158773987+el-noir@users.noreply.github.com>",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "main": "out/main/index.js",
+  "desktopName": "keyser-desktop.desktop",
+  "trustedDependencies": [
+    "electron",
+    "esbuild"
+  ],
+  "dependencies": {
+    "@lydell/node-pty": "^1.2.0-beta.19"
+  }
+}
