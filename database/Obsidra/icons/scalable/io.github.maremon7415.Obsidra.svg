@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="sheen" x1="8" y1="0" x2="120" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#c3de7f"/>
+      <stop offset=".45" stop-color="#62d3ba"/>
+      <stop offset="1" stop-color="#b98be0"/>
+    </linearGradient>
+    <linearGradient id="fall" x1="0" y1="44" x2="0" y2="84" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fff" stop-opacity=".5"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <mask id="fade"><path fill="url(#fall)" d="M0 40h128v50H0z"/></mask>
+    <clipPath id="front"><path d="M6 48 122 41l-8 62-12 11H25L13 104z"/></clipPath>
+  </defs>
+  <!-- the back of the folder, with its tab -->
+  <path fill="#4b565f" d="m12 60 3-34 9-9h27l11 12h45l9 9-2 22z"/>
+  <path fill="#5f6c76" d="m15 26 9-9h27l11 12-46 5z"/>
+  <path fill="#3a434b" d="m62 29h45l9 9-1 10-99 6 0-20z"/>
+  <!-- the front: one shard, broken into planes -->
+  <g clip-path="url(#front)">
+    <path fill="#20262c" d="M6 48 122 41l-8 62-12 11H25L13 104z"/>
+    <path fill="#444f5a" d="M6 48 56 45 38 82z"/>
+    <path fill="#364049" d="M56 45 122 41 78 76z"/>
+    <path fill="#303942" d="M56 45 78 76 38 82z"/>
+    <path fill="#222930" d="M6 48 38 82 25 114 13 104z"/>
+    <path fill="#29313a" d="M38 82 78 76 66 114H25z"/>
+    <path fill="#1b2127" d="M78 76 102 114H66z"/>
+    <path fill="#3c4752" d="M122 41 114 103 102 114 78 76z"/>
+    <path fill="url(#sheen)" mask="url(#fade)" d="M6 48 122 41v50H6z"/>
+    <!-- light caught where the planes meet -->
+    <path fill="none" stroke="#fff" stroke-opacity=".16" stroke-width="1" d="M38 82 56 45 78 76zM6 48l32 34-13 32M78 76l44-35M78 76l24 38M78 76l-12 38"/>
+  </g>
+  <path fill="none" stroke="#fff" stroke-opacity=".12" d="M6.5 52 13.5 103.7 25.2 113.500H101.8L113.5 102.7 121.4 45"/>
+  <!-- the sheen along the broken edge -->
+  <path fill="url(#sheen)" d="M6 48 122 41 121.2 47.5 7.2 54.5z"/>
+</svg>
