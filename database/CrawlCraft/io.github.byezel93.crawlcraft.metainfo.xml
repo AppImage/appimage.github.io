@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- AppStream data: what software centres (GNOME Software, KDE Discover) show for CrawlCraft. -->
+<component type="desktop-application">
+  <id>io.github.byezel93.crawlcraft</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>MIT OR Apache-2.0</project_license>
+  <name>CrawlCraft</name>
+  <summary>Crawl a website and audit its pages for SEO issues</summary>
+  <description>
+    <p>
+      CrawlCraft is an open-source, native website crawler. It follows a site's links and reports
+      response codes, page titles, meta descriptions, headings, canonicals, redirects, broken links
+      and more, with filters, an overview of issues and CSV export.
+    </p>
+  </description>
+  <screenshots>
+    <screenshot type="default">
+      <caption>CrawlCraft after a crawl: the list of URLs on the left, and the issues it found, ranked by priority, on the right</caption>
+      <image type="source">https://raw.githubusercontent.com/ByEzel93/CrawlCraft/v0.1.13/docs/images/issues-light.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>The Overview: how many URLs each tab and filter holds, with a chart</caption>
+      <image type="source">https://raw.githubusercontent.com/ByEzel93/CrawlCraft/v0.1.13/docs/images/overview-light.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>The Crawl Config dialog on its Spider › Crawl page</caption>
+      <image type="source">https://raw.githubusercontent.com/ByEzel93/CrawlCraft/v0.1.13/docs/images/config-light.png</image>
+    </screenshot>
+  </screenshots>
+  <releases>
+    <release version="0.1.13" date="2026-12-31"/>
+    <release version="0.1.12" date="2026-12-24"/>
+    <release version="0.1.11" date="2026-12-24"/>
+    <release version="0.1.10" date="2026-12-21"/>
+    <release version="0.1.9" date="2026-12-20"/>
+    <release version="0.1.8" date="2026-12-19"/>
+    <release version="0.1.7" date="2026-12-19"/>
+    <release version="0.1.6" date="2026-12-19"/>
+    <release version="0.1.5" date="2026-12-18"/>
+    <release version="0.1.4" date="2026-12-17"/>
+    <release version="0.1.3" date="2026-12-17"/>
+    <release version="0.1.2" date="2026-12-17"/>
+    <release version="0.1.1" date="2026-12-17"/>
+    <release version="0.1.0" date="2026-12-17"/>
+  </releases>
+  <launchable type="desktop-id">io.github.byezel93.crawlcraft.desktop</launchable>
+  <url type="homepage">https://github.com/ByEzel93/CrawlCraft</url>
+  <url type="bugtracker">https://github.com/ByEzel93/CrawlCraft/issues</url>
+  <developer id="io.github.byezel93">
+    <name>CrawlCraft contributors</name>
+  </developer>
+  <content_rating type="oars-1.1"/>
+  <provides>
+    <binary>crawlcraft</binary>
+    <binary>crawlcraft-cli</binary>
+    <mediatype>application/x-crawlcraft-crawl</mediatype>
+  </provides>
+</component>
