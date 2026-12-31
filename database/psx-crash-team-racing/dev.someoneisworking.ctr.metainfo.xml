@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>dev.someoneisworking.ctr</id>
+  <name>CTR: Crash Team Racing Revamped</name>
+  <summary>PC-native port of CTR: Crash Team Racing</summary>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>MIT</project_license>
+  <developer id="io.github.someoneisworking">
+    <name>SomeoneIsWorking</name>
+  </developer>
+  <url type="homepage">https://github.com/SomeoneIsWorking/psx-crash-team-racing</url>
+  <url type="bugtracker">https://github.com/SomeoneIsWorking/psx-crash-team-racing/issues</url>
+  <description>
+    <p>PC-native port of CTR: Crash Team Racing. The original game is not included: the first launch asks for the player's own disc image.</p>
+  </description>
+  <launchable type="desktop-id">dev.someoneisworking.ctr.desktop</launchable>
+  <provides>
+    <binary>ctr_port</binary>
+  </provides>
+  <categories>
+    <category>Game</category>
+    <category>SportsGame</category>
+  </categories>
+</component>
