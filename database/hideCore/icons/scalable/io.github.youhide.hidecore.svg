@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-label="hideCore logo" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="body" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#363949"/><stop offset="1" stop-color="#1f2029"/></linearGradient>
+    <linearGradient id="sheen" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity="0.16"/><stop offset="0.5" stop-color="#ffffff" stop-opacity="0.03"/><stop offset="1" stop-color="#ffffff" stop-opacity="0.06"/></linearGradient>
+    <linearGradient id="accent" gradientUnits="userSpaceOnUse" x1="280" y1="280" x2="744" y2="744"><stop offset="0" stop-color="#8be9fd"/><stop offset="1" stop-color="#bd93f9"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="125%"><feDropShadow dx="0" dy="10" stdDeviation="14" flood-color="#000000" flood-opacity="0.3"/></filter>
+  </defs>
+  <!-- The tile the sibling applications share. The shadow alone goes through the filter:
+       renderers run filters in 8-bit linear color, which would band the dark gradient. -->
+  <rect x="100" y="100" width="824" height="824" rx="185" fill="#1f2029" filter="url(#shadow)"/>
+  <rect x="100" y="100" width="824" height="824" rx="185" fill="url(#body)"/>
+  <rect x="101.5" y="101.5" width="821" height="821" rx="183.5" fill="none" stroke="url(#sheen)" stroke-width="3"/>
+  <g transform="translate(0 -21)"><path d="M403.8 322.0 L506.0 381.0 L506.0 499.0 L403.8 558.0 L301.6 499.0 L301.6 381.0 Z" fill="url(#accent)" fill-opacity="0.55" stroke="#2a2c39" stroke-width="22" stroke-linejoin="round"/><path d="M620.2 322.0 L722.4 381.0 L722.4 499.0 L620.2 558.0 L518.0 499.0 L518.0 381.0 Z" fill="url(#accent)" fill-opacity="0.85" stroke="#2a2c39" stroke-width="22" stroke-linejoin="round"/><path d="M512.0 509.0 L614.2 568.0 L614.2 686.0 L512.0 745.0 L409.8 686.0 L409.8 568.0 Z" fill="url(#accent)" fill-opacity="1" stroke="#2a2c39" stroke-width="22" stroke-linejoin="round"/><path d="M512.0 581.0 L551.8 604.0 L551.8 650.0 L512.0 673.0 L472.2 650.0 L472.2 604.0 Z" fill="#50fa7b"/></g>
+</svg>
