@@ -8,7 +8,7 @@ license: "GPL-3.0-or-later"
 icons:
   - Agaric/icons/128x128/agaric.png
 screenshots:
-- https://raw.githubusercontent.com/jfolcini/agaric/1.1.0/packaging/appimagehub/screenshots/journal.png
+- https://raw.githubusercontent.com/jfolcini/agaric/1.2.0/packaging/appimagehub/screenshots/journal.png
 
 authors:
   - name: "jfolcini"
@@ -101,27 +101,33 @@ appdata:
       C: Today's page, with the tasks of every other page beside it
     thumbnails: []
     source-image:
-      url: https://raw.githubusercontent.com/jfolcini/agaric/1.1.0/packaging/appimagehub/screenshots/journal.png
+      url: https://raw.githubusercontent.com/jfolcini/agaric/1.2.0/packaging/appimagehub/screenshots/journal.png
       lang: C
   - caption:
       C: 'A page: headings, nested blocks, tasks with dates, a tip and a table'
     thumbnails: []
     source-image:
-      url: https://raw.githubusercontent.com/jfolcini/agaric/1.1.0/packaging/appimagehub/screenshots/page.png
+      url: https://raw.githubusercontent.com/jfolcini/agaric/1.2.0/packaging/appimagehub/screenshots/page.png
       lang: C
   - caption:
       C: The Agenda gathers the open tasks of every page, day by day
     thumbnails: []
     source-image:
-      url: https://raw.githubusercontent.com/jfolcini/agaric/1.1.0/packaging/appimagehub/screenshots/agenda.png
+      url: https://raw.githubusercontent.com/jfolcini/agaric/1.2.0/packaging/appimagehub/screenshots/agenda.png
       lang: C
   - caption:
       C: The week in seven columns, each day with its first words and its tasks
     thumbnails: []
     source-image:
-      url: https://raw.githubusercontent.com/jfolcini/agaric/1.1.0/packaging/appimagehub/screenshots/week.png
+      url: https://raw.githubusercontent.com/jfolcini/agaric/1.2.0/packaging/appimagehub/screenshots/week.png
       lang: C
   Releases:
+  - version: 1.2.0
+    unix-timestamp: 1798761600
+  - version: 1.1.2
+    unix-timestamp: 1798502400
+  - version: 1.1.1
+    unix-timestamp: 1798416000
   - version: 1.1.0
     unix-timestamp: 1798243200
   - version: 1.0.12

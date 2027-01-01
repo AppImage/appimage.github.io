@@ -58,24 +58,27 @@
   <screenshots>
     <screenshot type="default">
       <caption>Today's page, with the tasks of every other page beside it</caption>
-      <image>https://raw.githubusercontent.com/jfolcini/agaric/1.1.0/packaging/appimagehub/screenshots/journal.png</image>
+      <image>https://raw.githubusercontent.com/jfolcini/agaric/1.2.0/packaging/appimagehub/screenshots/journal.png</image>
     </screenshot>
     <screenshot>
       <caption>A page: headings, nested blocks, tasks with dates, a tip and a table</caption>
-      <image>https://raw.githubusercontent.com/jfolcini/agaric/1.1.0/packaging/appimagehub/screenshots/page.png</image>
+      <image>https://raw.githubusercontent.com/jfolcini/agaric/1.2.0/packaging/appimagehub/screenshots/page.png</image>
     </screenshot>
     <screenshot>
       <caption>The Agenda gathers the open tasks of every page, day by day</caption>
-      <image>https://raw.githubusercontent.com/jfolcini/agaric/1.1.0/packaging/appimagehub/screenshots/agenda.png</image>
+      <image>https://raw.githubusercontent.com/jfolcini/agaric/1.2.0/packaging/appimagehub/screenshots/agenda.png</image>
     </screenshot>
     <screenshot>
       <caption>The week in seven columns, each day with its first words and its tasks</caption>
-      <image>https://raw.githubusercontent.com/jfolcini/agaric/1.1.0/packaging/appimagehub/screenshots/week.png</image>
+      <image>https://raw.githubusercontent.com/jfolcini/agaric/1.2.0/packaging/appimagehub/screenshots/week.png</image>
     </screenshot>
   </screenshots>
 
   <!-- scripts/bump-version.sh adds one <release> per release. -->
   <releases>
+    <release version="1.2.0" date="2027-01-01"/>
+    <release version="1.1.2" date="2026-12-29"/>
+    <release version="1.1.1" date="2026-12-28"/>
     <release version="1.1.0" date="2026-12-26"/>
     <release version="1.0.12" date="2026-12-21"/>
     <release version="1.0.11" date="2026-12-21"/>
