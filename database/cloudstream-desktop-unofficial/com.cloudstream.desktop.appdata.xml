@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>com.cloudstream.desktop</id>
+  <name>CloudStream</name>
+  <summary>CloudStream desktop streaming application</summary>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-3.0-only</project_license>
+  <url type="homepage">https://github.com/CeeSmag/cloudstream-desktop-unofficial</url>
+  <description>
+    <p>CloudStream is a fast and responsive desktop streaming application with universal extension support.</p>
+  </description>
+  <developer id="com.cloudstream">
+    <name>CloudStream Team</name>
+  </developer>
+  <launchable type="desktop-id">com.cloudstream.desktop.desktop</launchable>
+  <provides>
+    <id>CloudStream.desktop</id>
+  </provides>
+  <content_rating type="oars-1.1" />
+  <releases>
+    <release version="0.7.3" date="2027-01-01"/>
+  </releases>
+</component>
