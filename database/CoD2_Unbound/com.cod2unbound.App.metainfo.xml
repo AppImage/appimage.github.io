@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>com.cod2unbound.App</id>
+  <metadata_license>MIT</metadata_license>
+  <!-- Original changes are MIT. Upstream opencod2 retains its authors’ rights. See NOTICE.md. -->
+  <project_license>MIT AND LicenseRef-proprietary</project_license>
+  <name>CoD2 Unbound</name>
+  <summary>Play Call of Duty 2 multiplayer on Linux</summary>
+  <developer id="com.cod2unbound">
+    <name>CoD2 Unbound contributors</name>
+  </developer>
+  <description>
+    <p>Use your licensed Call of Duty 2 game files to play Original 1.3 or CoD2x.
+    Browse servers, host a match, manage loadouts and watch saved recordings.</p>
+    <p>Game data is sold separately. Online play can require a CD key.
+    This independent project has no affiliation with Activision or Infinity Ward.</p>
+  </description>
+  <launchable type="desktop-id">com.cod2unbound.App.desktop</launchable>
+  <url type="homepage">https://cod2unbound.com/</url>
+  <url type="bugtracker">https://github.com/cod2unbound/cod2-unbound/issues</url>
+  <url type="vcs-browser">https://github.com/cod2unbound/cod2-unbound</url>
+  <provides>
+    <binary>cod2-unbound</binary>
+    <mediatype>text/x-cod2-config</mediatype>
+    <mediatype>application/x-cod2-demo</mediatype>
+    <mediatype>x-scheme-handler/cod2</mediatype>
+    <mediatype>x-scheme-handler/cod2x</mediatype>
+    <mediatype>x-scheme-handler/cod2unbound</mediatype>
+  </provides>
+  <categories>
+    <category>Game</category>
+    <category>ActionGame</category>
+  </categories>
+  <requires>
+    <kernel>Linux</kernel>
+    <control>keyboard</control>
+    <control>pointing</control>
+  </requires>
+</component>
