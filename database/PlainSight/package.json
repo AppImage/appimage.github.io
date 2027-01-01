@@ -1,0 +1,18 @@
+{
+  "name": "plainsight",
+  "productName": "PlainSight",
+  "version": "1.5.0",
+  "description": "Read what a program does in everyday language",
+  "author": {
+    "name": "Randy Vickers",
+    "email": "173330175+Amishgangsta@users.noreply.github.com"
+  },
+  "homepage": "https://github.com/Amishgangsta/Plain-Sight",
+  "license": "MIT",
+  "updateKey": "MCowBQYDK2VwAyEAsaHBIHqFYN2LEJZ8iPExfw2NEMCDb/XcnSVh7LYx9XY=",
+  "private": true,
+  "main": "main.cjs",
+  "allowScripts": {
+    "electron-winstaller@5.4.0": true
+  }
+}
