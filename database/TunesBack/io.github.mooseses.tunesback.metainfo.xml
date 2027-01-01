@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>io.github.mooseses.tunesback</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-3.0-only</project_license>
+  <name>TunesBack</name>
+  <summary>Year-in-review statistics for your music library</summary>
+  <developer id="io.github.mooseses">
+    <name>mooseses</name>
+  </developer>
+  <description>
+    <p>
+      TunesBack turns your iTunes or Apple Music library, Last.fm, ListenBrainz, Spotify or Plex
+      history into a recap of your year in music: top songs, artists and albums, when you
+      listen, how old your taste is, and shareable Wrapped cards.
+    </p>
+    <p>Everything is worked out on your computer. TunesBack collects no data.</p>
+  </description>
+  <launchable type="desktop-id">io.github.mooseses.tunesback.desktop</launchable>
+  <url type="homepage">https://github.com/mooseses/TunesBack</url>
+  <url type="bugtracker">https://github.com/mooseses/TunesBack/issues</url>
+  <content_rating type="oars-1.1"/>
+  <provides>
+    <binary>tunesback</binary>
+  </provides>
+  <releases>
+    <release version="2.0.1" date="2027-01-01">
+      <description>
+        <p>TunesBack opens on Linux systems without the libxkbcommon-x11 library.</p>
+      </description>
+    </release>
+    <release version="2.0.0" date="2027-01-01">
+      <description>
+        <p>A rebuilt TunesBack: foobar2000, Rockbox, Plex, Last.fm, ListenBrainz, Spotify and more next to iTunes and Apple Music, several sources in one recap, an Overview you arrange yourself, your listening by hour and day, and new Wrapped cards.</p>
+      </description>
+    </release>
+    <release version="2.0.0~rc2" date="2027-01-01" type="development">
+      <description>
+        <p>Fixes: the Overview's listening age tile is back in its place, its bar charts are to scale, and the icon on Wrapped cards has no dark edge.</p>
+      </description>
+    </release>
+    <release version="2.0.0~rc1" date="2027-01-01" type="development">
+      <description>
+        <p>Album covers and libraries on a network drive work in the Flatpak on KDE too, and keep working after you log in again. Wrapped cards have options, and come in portrait and landscape.</p>
+      </description>
+    </release>
+    <release version="2.0.0~beta4" date="2026-12-31" type="development">
+      <description>
+        <p>Plex as a source, any other music app from the file it keeps, and Rockbox players found as you plug them in.</p>
+      </description>
+    </release>
+    <release version="2.0.0~beta3" date="2026-12-27" type="development">
+      <description>
+        <p>Works on more Linux systems, helps you connect the drive your songs are on, and shows every connected app on the Services page.</p>
+      </description>
+    </release>
+    <release version="2.0.0~beta2" date="2026-12-15" type="development">
+      <description>
+        <p>foobar2000 and Rockbox as sources, more Overview tiles in the Medium size, and more dependable syncing.</p>
+      </description>
+    </release>
+    <release version="2.0.0~beta1" date="2026-10-23" type="development">
+      <description>
+        <p>A new TunesBack: Last.fm, ListenBrainz and Spotify history, a customisable Overview, Wrapped cards, listening age and native window styles.</p>
+      </description>
+    </release>
+    <release version="1.2.0" date="2025-12-28"/>
+  </releases>
+</component>
