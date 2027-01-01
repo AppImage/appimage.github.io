@@ -1,0 +1,18 @@
+{
+  "name": "skitter",
+  "productName": "Skitter",
+  "version": "0.12.1",
+  "description": "One canvas for you and your agent. A free, open source infinite canvas that AI agents can read, draw on and remember.",
+  "license": "MIT",
+  "type": "module",
+  "main": "main.js",
+  "desktopName": "skitter.desktop",
+  "author": {
+    "name": "Skitter contributors",
+    "email": "noreply@github.com"
+  },
+  "homepage": "https://skitter-canvas.vercel.app",
+  "dependencies": {
+    "pdfjs-dist": "6.5.438"
+  }
+}
