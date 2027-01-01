@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>io.github.coozoo.qtmdview</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-3.0-only</project_license>
+  <name>Qt Markdown View</name>
+  <summary>Read Markdown documents, and edit them when needed</summary>
+  <developer id="io.github.coozoo">
+    <name>Yuriy Kuzin</name>
+  </developer>
+  <description>
+    <p>
+      A Markdown viewer that opens documents rendered, to be read, and turns into an editor
+      with a live preview when asked.
+    </p>
+    <ul>
+      <li>Rendered, side by side or source only, switched with Ctrl+E</li>
+      <li>GitHub's tables, task lists, footnotes and admonitions</li>
+      <li>HTML written in the text that is not HTML, like &lt;key&gt;, shown as written instead of disappearing</li>
+      <li>Reloads by itself when the file changes on disk</li>
+      <li>Export to HTML and PDF</li>
+      <li>A light HTML engine (litehtml): no web browser inside</li>
+    </ul>
+  </description>
+  <launchable type="desktop-id">qtmdview.desktop</launchable>
+  <url type="homepage">https://github.com/coozoo/qtmdview</url>
+  <url type="bugtracker">https://github.com/coozoo/qtmdview/issues</url>
+  <categories>
+    <category>Office</category>
+    <category>Utility</category>
+  </categories>
+  <provides>
+    <mediatype>text/markdown</mediatype>
+  </provides>
+  <content_rating type="oars-1.1"/>
+  <releases>
+    <release version="0.02" date="2027-01-01"/>
+    <release version="0.01" date="2026-12-29"/>
+  </releases>
+</component>
