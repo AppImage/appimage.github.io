@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- AppStream metadata for the AppImage (usr/share/metainfo). -->
+<component type="desktop-application">
+  <id>pokopia-editor</id>
+  <name>Pokopia Editor</name>
+  <summary>Edit Pokopia saves and install game mods</summary>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-3.0-only</project_license>
+  <developer id="io.github.cycalo">
+    <name>cycalo</name>
+  </developer>
+  <description>
+    <p>A save editor for Pokopia: bag, residents, moves and emotes, wardrobe, collection, and your islands in 2D and 3D.
+      It also installs game mods such as Play as Pokemon into a Switch emulator. A fan-made tool, not affiliated with
+      Nintendo, Game Freak or The Pokémon Company.</p>
+  </description>
+  <launchable type="desktop-id">pokopia-editor.desktop</launchable>
+  <url type="homepage">https://github.com/cycalo/Pokopia-Editor</url>
+  <url type="bugtracker">https://github.com/cycalo/Pokopia-Editor/issues</url>
+  <categories>
+    <category>Game</category>
+  </categories>
+  <content_rating type="oars-1.1"/>
+</component>

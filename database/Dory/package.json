@@ -1,0 +1,26 @@
+{
+  "name": "dory",
+  "version": "0.44.0",
+  "private": true,
+  "description": "Dory desktop application",
+  "author": "Dory",
+  "homepage": "https://getdory.dev",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/dorylab/dory.git"
+  },
+  "type": "module",
+  "dependencies": {
+    "dotenv": "^17.4.1",
+    "electron-log": "^5.4.3",
+    "electron-store": "^11.0.2",
+    "electron-updater": "^6.8.11",
+    "fast-xml-parser": "^5.12.1"
+  },
+  "main": "dist-electron/main.js",
+  "productName": "Dory",
+  "doryDistribution": "stable",
+  "doryElectronAppId": "com.dory.app",
+  "doryProtocolScheme": "dory",
+  "desktopName": "dory.desktop"
+}

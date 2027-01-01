@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>io.github.amanbanik.KiteSpaces</id>
+  <name>KiteSpaces</name>
+  <summary>Offline-first Rust PDF reader, vector sketchpad, and math toolkit</summary>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>MIT OR Apache-2.0</project_license>
+  <developer id="io.github.amanbanik">
+    <name>Aman Banik</name>
+  </developer>
+  <description>
+    <p>
+      KiteSpaces is a cross-platform Rust PDF reader and Sketch-Vector annotation studio designed
+      for sustained battery life, bounded 512x512 sliding-window memory efficiency, stylus-first
+      ergonomics, offline Snappy STEM stroke recognition, lazy-loaded Selection OCR, and ISO 32000-2
+      AES-256 encryption.
+    </p>
+  </description>
+  <launchable type="desktop-id">kitespaces.desktop</launchable>
+  <url type="homepage">https://github.com/AmanBanik/KiteSpaces</url>
+  <url type="bugtracker">https://github.com/AmanBanik/KiteSpaces/issues</url>
+  <content_rating type="oars-1.1" />
+  <releases>
+    <release version="1.0.1" date="2026-12-31">
+      <url type="details">https://github.com/AmanBanik/KiteSpaces/releases/tag/v1.0.1</url>
+      <description>
+        <p>Linux packaging patch: AppStream and desktop metadata fixes for AppImageHub, Linux CI validation guard, and field-offset 0.3.8 dependency update.</p>
+      </description>
+    </release>
+    <release version="1.0.0" date="2026-12-28">
+      <url type="details">https://github.com/AmanBanik/KiteSpaces/releases/tag/v1.0.0</url>
+      <description>
+        <p>Initial v1.0.0 public release for Windows 11 and Linux.</p>
+      </description>
+    </release>
+  </releases>
+  <provides>
+    <binary>kitespaces</binary>
+    <mediatype>application/pdf</mediatype>
+  </provides>
+</component>

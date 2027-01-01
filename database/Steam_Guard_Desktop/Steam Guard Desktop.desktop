@@ -1,0 +1,25 @@
+[Desktop Entry]
+Type=Application
+Name=Steam Guard Desktop
+Comment=Steam Guard authenticator for the desktop
+Exec=steamguard
+Icon=steamguard
+Terminal=false
+Categories=Utility;
+# ! Matches the GTK program name set in main.rs, which is also the Wayland app
+# id and the name of this file; the icon name stays "steamguard" because KDE
+# cuts icon names at the first dash and "steam-..." would give Steam's icon.
+StartupWMClass=Steam Guard Desktop
+StartupNotify=true
+
+[AppImageHub]
+# Dear upstream developer, please include update information in your AppImage
+# (e.g., with appimagetool -u) so that users can easily update the AppImage
+X-AppImage-Signature=directory '/home/runner/.gnupg' created keybox '/home/runner/.gnupg/pubring.kbx' created [don't know]: invalid packet (ctb=0a) no signature found the signature could not be verified. Please remember that the signature file (.sig or .asc) should be the first file given on the command line. 
+X-AppImage-Type=2
+X-AppImage-Architecture=x86_64
+X-AppImage-Libc=host
+X-AppImage-Runtime=static
+X-AppImage-Self-Contained=false
+X-AppImage-Glibc-Required=GLIBC_2.35
+X-AppImage-Payload-License=MIT

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- What app stores and AppImage managers show. build-appimage.sh fills in the version and date. -->
+<component type="desktop-application">
+  <id>in.drhost.wireferry</id>
+  <name>WireFerry</name>
+  <summary>Send files and messages between your devices</summary>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-3.0-only</project_license>
+  <developer id="in.drhost">
+    <name>D. Ranjan</name>
+  </developer>
+  <description>
+    <p>WireFerry sends files, folders, links and messages between the PCs and phones on your own Wi-Fi or local network. Every connection is encrypted, and there is no account, server or internet needed.</p>
+    <ul>
+      <li>A conversation for each device, kept until you delete it</li>
+      <li>A transfer that was cut off continues where it stopped</li>
+      <li>A folder can be kept the same on two computers</li>
+      <li>Also for Windows, Mac and Android</li>
+    </ul>
+  </description>
+  <launchable type="desktop-id">wireferry.desktop</launchable>
+  <provides>
+    <binary>wireferry</binary>
+  </provides>
+  <url type="homepage">https://wireferry.drhost.in/</url>
+  <url type="bugtracker">https://github.com/d-ranjan/wireferry/issues</url>
+  <url type="vcs-browser">https://github.com/d-ranjan/wireferry</url>
+  <content_rating type="oars-1.1">
+    <content_attribute id="social-chat">intense</content_attribute>
+  </content_rating>
+  <releases>
+    <release version="0.2.4" date="2026-12-27"/>
+  </releases>
+</component>

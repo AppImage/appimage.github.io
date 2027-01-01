@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+    <id>io.github.frequency403.OpenSSH-GUI</id>
+    <replaces>
+        <id>io.github.frequency403.openssh_gui</id>
+        <id>io.github.frequency403.OpenSSHGUI</id>
+    </replaces>
+
+    <name>OpenSSH GUI</name>
+    <summary>Manage SSH keys and SSH files</summary>
+
+    <metadata_license>MIT</metadata_license>
+    <project_license>MIT</project_license>
+
+    <description>
+        <p>
+            OpenSSH GUI manages SSH keys and SSH files in one place, without ssh-keygen or a text editor. It works
+            locally, without a cloud service or telemetry.
+        </p>
+        <ul>
+            <li>Generate RSA, ECDSA and ED25519 keys</li>
+            <li>Upload a public key to a server and test the login, like ssh-copy-id</li>
+            <li>Convert keys between OpenSSH and PuTTY formats</li>
+            <li>Change passphrases, rename and delete keys</li>
+            <li>Edit the SSH config with a form, a syntax check and a backup</li>
+            <li>Edit known_hosts and authorized_keys, locally and on a connected server</li>
+            <li>See, add and remove the keys of the SSH agent</li>
+        </ul>
+    </description>
+
+    <url type="homepage">https://frequency403.github.io/OpenSSH-GUI/</url>
+    <url type="bugtracker">https://github.com/frequency403/OpenSSH-GUI/issues</url>
+    <url type="help">https://github.com/frequency403/OpenSSH-GUI/blob/main/docs/usage.md</url>
+    <url type="faq">https://frequency403.github.io/OpenSSH-GUI/#guides</url>
+    <url type="vcs-browser">https://github.com/frequency403/OpenSSH-GUI</url>
+
+    <developer id="io.github.frequency403">
+        <name>Oliver Schantz</name>
+    </developer>
+    <content_rating type="oars-1.1"/>
+
+    <branding>
+        <color type="primary" scheme_preference="light">#8fe3d3</color>
+        <color type="primary" scheme_preference="dark">#1f5a50</color>
+    </branding>
+
+    <launchable type="desktop-id">io.github.frequency403.OpenSSH-GUI.desktop</launchable>
+    <screenshots>
+        <screenshot type="default">
+            <caption>All SSH keys in one window</caption>
+            <image>https://raw.githubusercontent.com/frequency403/OpenSSH-GUI/v4.0.0/docs/images/main-window.png</image> <!-- x-release-please-version -->
+        </screenshot>
+        <screenshot>
+            <caption>Editor for the SSH config</caption>
+            <image>https://raw.githubusercontent.com/frequency403/OpenSSH-GUI/v4.0.0/docs/images/ssh-config-editor.png</image> <!-- x-release-please-version -->
+        </screenshot>
+        <screenshot>
+            <caption>Keys of the SSH agent</caption>
+            <image>https://raw.githubusercontent.com/frequency403/OpenSSH-GUI/v4.0.0/docs/images/ssh-agent.png</image> <!-- x-release-please-version -->
+        </screenshot>
+    </screenshots>
+
+    <icon type="stock">io.github.frequency403.OpenSSH-GUI</icon>
+    <releases>
+        <!-- x-release-please-start-version-date -->
+        <release version="4.0.0" date="2026-12-31">
+            <url type="details">https://github.com/frequency403/OpenSSH-GUI/releases/tag/v4.0.0</url>
+            <!-- x-release-please-end -->
+            <!-- Describes the next release until it is published. package.yml rejects a release with the text of the previous one. -->
+            <description>
+                <p>
+                    All windows have a new design. The buttons of the main window are in a toolbar above the keys, and removed
+                    entries stay visible until you save. Unsaved changes are only discarded after a question.
+                </p>
+                <p>
+                    Search your keys and known hosts, copy a public key with one click, and use keyboard shortcuts or the menu of
+                    a right click. Connecting to a server takes one step, and windows keep their size.
+                </p>
+                <p>
+                    Edit the sshd_config of a connected Linux server, as a form or as text. After a change, a second login
+                    tests the access, and the previous version is restored if it fails. Outside of Flatpak, the
+                    sshd_config of this computer can be edited, too.
+                </p>
+                <p>
+                    The application runs natively on Wayland. X11 is still used when there is no suitable Wayland compositor.
+                </p>
+                <p>
+                    The Git menu of a key can show your own servers: GitLab, Gitea, Forgejo, Bitbucket and others, with their own
+                    SSH port.
+                </p>
+                <p>
+                    The settings have a new layout with everything on one page.
+                </p>
+                <p>
+                    A backup also contains certificates and the files in ~/.ssh that the SSH config includes. Keys that a
+                    server already has can no longer be uploaded a second time, and the key list shows the complete key type after
+                    it was reloaded.
+                </p>
+            </description>
+        </release>
+    </releases>
+
+    <categories>
+        <category>System</category>
+        <category>Security</category>
+    </categories>
+
+    <provides>
+        <binary>OpenSSH_GUI</binary>
+    </provides>
+</component>

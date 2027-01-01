@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>app.opendive.desktop</id>
+  <metadata_license>MIT</metadata_license>
+  <project_license>MIT</project_license>
+  <name>OpenDive</name>
+  <summary>Control desktop apps by voice or text</summary>
+  <description>
+    <p>Ask OpenDive to read a window, summarize notes or work across your apps.
+    Use a local model or connect a supported AI provider. Switch to Drive
+    to let the assistant click, type and scroll on your desktop.</p>
+  </description>
+  <launchable type="desktop-id">opendive.desktop</launchable>
+  <url type="homepage">https://elreco.github.io/opendive/</url>
+  <url type="bugtracker">https://github.com/elreco/opendive/issues</url>
+  <screenshots>
+    <screenshot type="default">
+      <image type="source" width="1600" height="900">https://raw.githubusercontent.com/elreco/opendive/main/docs/screenshots/appimage.png</image>
+      <caption>OpenDive in Drive mode with a design review agenda</caption>
+    </screenshot>
+  </screenshots>
+</component>

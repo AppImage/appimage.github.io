@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>io.github.lightmaster00.Borne</id>
+  <name>Borne</name>
+  <summary>Your RomM game library, played from the couch</summary>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-3.0-or-later</project_license>
+  <developer id="io.github.lightmaster00">
+    <name>Lightmaster00</name>
+  </developer>
+  <description>
+    <p>
+      Borne plays the games of your RomM server with a controller, on the television or a
+      handheld: it downloads them, sets up the right emulator, keeps each player's saves on RomM
+      and gets out of the way.
+    </p>
+    <ul>
+      <li>Every screen works with a controller, from the first start</li>
+      <li>Profiles for each player, child profiles with age limits</li>
+      <li>Saves kept on RomM, a choice when two devices changed the same save</li>
+      <li>A Guide menu in every game: save, the manual, quit</li>
+      <li>RetroAchievements through RetroArch</li>
+    </ul>
+  </description>
+  <launchable type="desktop-id">borne.desktop</launchable>
+  <url type="homepage">https://github.com/Lightmaster00/borne</url>
+  <url type="bugtracker">https://github.com/Lightmaster00/borne/issues</url>
+  <content_rating type="oars-1.1"/>
+  <supports>
+    <control>gamepad</control>
+    <control>keyboard</control>
+  </supports>
+  <releases>
+    <release version="0.4.3" date="2026-12-31"/>
+    <release version="0.4.2" date="2026-12-31"/>
+    <release version="0.4.1" date="2026-12-24"/>
+    <release version="0.4.0" date="2026-12-24"/>
+    <release version="0.3.0" date="2026-12-22"/>
+    <release version="0.2.0" date="2026-11-24"/>
+    <release version="0.1.0" date="2026-11-16"/>
+  </releases>
+</component>

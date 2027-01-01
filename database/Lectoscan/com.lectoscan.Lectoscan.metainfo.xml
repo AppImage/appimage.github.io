@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>com.lectoscan.Lectoscan</id>
+  <name>Lectoscan</name>
+  <summary>Scan with ScanSnap document scanners</summary>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>MIT OR Apache-2.0</project_license>
+  <developer id="com.lectoscan"><name>Ariazonaa</name></developer>
+  <description>
+    <p>Lectoscan scans with ScanSnap document scanners over Wi-Fi or USB, without ScanSnap Home. It makes searchable PDFs, crops and straightens the pages and names the file after what is on the page.</p>
+    <p>It is an independent project and not made or approved by the maker of the scanners.</p>
+  </description>
+  <launchable type="desktop-id">Lectoscan.desktop</launchable>
+  <url type="homepage">https://lectoscan.com</url>
+  <url type="bugtracker">https://github.com/Ariazonaa/lectoscan/issues</url>
+  <url type="vcs-browser">https://github.com/Ariazonaa/lectoscan</url>
+  <content_rating type="oars-1.1"/>
+  <screenshots>
+    <screenshot type="default">
+      <caption>A scanned invoice before saving</caption>
+      <image>https://raw.githubusercontent.com/Ariazonaa/lectoscan/main/docs/screenshots/main-en.png</image>
+    </screenshot>
+  </screenshots>
+</component>

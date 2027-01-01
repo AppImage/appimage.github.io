@@ -61,10 +61,26 @@ GitHub Pages (Jekyll) from this repository.
      would mount the SquashFS part with its stub);
      runs `code/appdir-lint.sh` (vendored from
      AppImage/AppImages with fixes: errors are reported instead of ending the
-     script under `set -e`, the excludelist check works with several matches, a
-     key that the runner's older `desktop-file-validate` does not know, such as
-     `SingleMainWindow` of the Desktop Entry Specification 1.5, only warns; the
-     `excludelist` itself is still downloaded from there), finds the icon;
+     script under `set -e`, the excludelist check works with several matches; the
+     `excludelist` itself is still downloaded from there), finds the icon.
+     Desktop files and AppStream metainfo are checked by our own validators, not
+     by the system's tools. Their source is not in this repository: the Go
+     version, used by the test, is in
+     https://github.com/probonopd/desktop-appstream-validate, the same in Python
+     in https://github.com/probonopd/desktop-appstream-validate-python.
+     `code/fetch-validators.sh` puts the binaries of its `v1` release into
+     `code/bin/`, checked against the release's `SHA256SUMS`; they are cached,
+     keyed on that file. Non-breaking changes replace the files of `v1`, so they
+     take effect here without a change; a breaking change is released as the
+     next version, to which the script and `test.yml` are then switched.
+     `desktop-file-validate` follows **desktop-file-utils 0.29** and accepts
+     unknown keys silently. `appstreamcli` follows **AppStream 1.2.4** and is run
+     only if there is a `*appdata.xml` or `*.metainfo.xml`, as `validate-tree
+     --no-net`; it ignores unknown names, and an ID that is not reverse-DNS is
+     only an info. Errors and warnings fail the test, except
+     `url-homepage-missing`, which `appdir-lint.sh` lowers to an info with
+     `--override` (the specification does not require a homepage).
+     (`code/worker.sh` still uses the appstreamcli AppImage for `convert`);
    - `code/check-libc.sh`: does it need a compatible C library on the host?
      (`X-AppImage-Libc=none|bundled|host`, `X-AppImage-Runtime`,
      `X-AppImage-Self-Contained`, `X-AppImage-Glibc-Required=GLIBC_2.xx`, stored
@@ -104,9 +120,12 @@ GitHub Pages (Jekyll) from this repository.
      it clicks the icon and takes the window that opens, else right-clicks it
      and takes the tray and menu; `check-screenshot.sh` gets `tray` (no
      empty-window check) and a warning asks the maintainer to check it;
-   - `code/check-screenshot.sh`: fails on an (almost) empty window or an error
-     message found by OCR (tesseract; "not installed" is one of them, because an
-     AppImage must be complete in itself, but only a warning for a launcher or
+   - `code/check-screenshot.sh`: fails on an (almost) empty window; an error
+     message found by OCR is only a warning, so that the entry gets into the
+     catalog when a maintainer merges the PR, but it sets the label
+     `error-message-on-screen` (also on a passed test), which keeps every bot
+     from merging it, re-test PRs included (tesseract; "not installed" is such a
+     message, because an AppImage must be complete in itself, but not one for a launcher or
      manager: `code/manager-hint.sh`, run by `worker.sh`, looks at the name of the
      entry and the Name, GenericName and Comment of the desktop file for words
      like launcher, manager, installer, downloader, updater, marketplace, app
@@ -180,7 +199,7 @@ GitHub Pages (Jekyll) from this repository.
    by `workflow_dispatch` with the merge commit (input `commit`), which writes
    `database/` as a push would. Re-test PRs (branch `retest/*` in this
    repository, opened by `/retest` on a merged PR) are merged whenever their
-   test passes, even with warnings, as long as they only modify existing files
+   test passes, even with warnings (but not with `error-message-on-screen`), as long as they only modify existing files
    in `data/` and keep each file's first line (or only change it from a link to one
    particular release to its repository, see `/retest` below). Switch off: repository variable
    `AUTO_MERGE=false`.

@@ -1,0 +1,28 @@
+{
+  "name": "openterm5",
+  "productName": "OpenTerm",
+  "desktopName": "openterm5.desktop",
+  "version": "2.9.0",
+  "description": "Open-source desktop trading terminal for MetaTrader 5, cTrader, Bybit and Binance accounts, with pro charts, risk-based orders, a trade copier, prop firm guards, a webhook signal API, backtesting and an AI agent.",
+  "homepage": "https://github.com/cyenite/OpenTerm#readme",
+  "bugs": {
+    "url": "https://github.com/cyenite/OpenTerm/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/cyenite/OpenTerm.git"
+  },
+  "author": "The OpenTerm contributors",
+  "license": "AGPL-3.0-only",
+  "private": true,
+  "engines": {
+    "node": ">=22.12"
+  },
+  "main": "dist-electron/electron/main.js",
+  "dependencies": {
+    "electron-updater": "6.8.11",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "ws": "8.23.4"
+  }
+}

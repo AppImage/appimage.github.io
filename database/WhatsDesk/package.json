@@ -1,0 +1,10 @@
+{
+  "name": "whatsdesk",
+  "productName": "WhatsDesk",
+  "version": "2.2.1",
+  "description": "Unofficial desktop client for WhatsApp Web on Linux, with privacy features",
+  "main": "main.js",
+  "author": "Ramon Cardena <info@ramoncardena.com>",
+  "license": "MIT",
+  "type": "commonjs"
+}

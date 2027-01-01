@@ -1,0 +1,19 @@
+{
+  "name": "@pgsketch/desktop",
+  "version": "0.2.0",
+  "license": "MIT",
+  "description": "Edit a Postgres schema on a canvas and generate the migration SQL",
+  "homepage": "https://github.com/PratikDev/pgsketch",
+  "author": "Pratik Dev <pratikdevofficial1@gmail.com>",
+  "desktopName": "pgsketch.desktop",
+  "private": true,
+  "main": "./out/main/index.js",
+  "dependencies": {
+    "@codemirror/theme-one-dark": "^6.1.3",
+    "@electron-toolkit/utils": "^4.0.0",
+    "immer": "^11.2.14",
+    "pg": "8.23.1",
+    "pg-connection-string": "2.14.1",
+    "zod": "^4.6.7"
+  }
+}

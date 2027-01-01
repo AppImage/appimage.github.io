@@ -1,0 +1,12 @@
+{
+  "name": "codaro",
+  "productName": "Codaro",
+  "version": "0.2.4",
+  "description": "Notes for programmers and engineers, kept as Markdown files on your computer",
+  "homepage": "https://example.com/codaro",
+  "author": "Bryann",
+  "license": "GPL-3.0-only",
+  "private": true,
+  "desktopName": "codaro.desktop",
+  "main": "src/main.js"
+}

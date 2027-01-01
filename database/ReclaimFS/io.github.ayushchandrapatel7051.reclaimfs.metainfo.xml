@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>io.github.ayushchandrapatel7051.reclaimfs</id>
+  <metadata_license>MIT</metadata_license>
+  <project_license>MIT OR Apache-2.0</project_license>
+  <name>ReclaimFS</name>
+  <summary>Understand where your storage goes</summary>
+  <developer id="io.github.ayushchandrapatel7051">
+    <name>ayushchandrapatel7051</name>
+  </developer>
+  <description>
+    <p>
+      ReclaimFS shows where disk space went and what can be recovered. It works offline and sends
+      nothing anywhere.
+    </p>
+    <ul>
+      <li>List volumes, measure a folder and find its largest files</li>
+      <li>Find files with the same content</li>
+      <li>Recognise projects, with the packages and build output that can be made again</li>
+      <li>Remember scans and say what has grown</li>
+      <li>Move what you no longer need to the trash, after a preview that you approve</li>
+    </ul>
+  </description>
+  <launchable type="desktop-id">io.github.ayushchandrapatel7051.reclaimfs.desktop</launchable>
+  <url type="homepage">https://github.com/ayushchandrapatel7051/ReclaimFS</url>
+  <url type="bugtracker">https://github.com/ayushchandrapatel7051/ReclaimFS/issues</url>
+  <url type="vcs-browser">https://github.com/ayushchandrapatel7051/ReclaimFS</url>
+  <categories>
+    <category>System</category>
+    <category>Filesystem</category>
+  </categories>
+  <provides>
+    <binary>reclaimfs-desktop</binary>
+    <binary>reclaimfs</binary>
+  </provides>
+  <content_rating type="oars-1.1"/>
+  <releases>
+    <!-- build-packages.sh fills in the version and the date of the commit that it builds. -->
+    <release version="0.1.1" timestamp="1798426796" type="stable"/>
+  </releases>
+</component>

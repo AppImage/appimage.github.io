@@ -55,3 +55,5 @@ modules.order
 Module.symvers
 Mkfile.old
 dkms.conf
+code/bin/
+# Go (the rule *.mod* for kernel modules would hide it)

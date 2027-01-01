@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>io.github.mouhand_kaddo.bloodetcher</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>MIT</project_license>
+  <name>BloodEtcher</name>
+  <summary>Write OS images to USB sticks and SD cards</summary>
+  <developer id="io.github.mouhand_kaddo">
+    <name>Mouhand-Kaddo</name>
+  </developer>
+  <description>
+    <p>BloodEtcher writes operating system images to USB sticks and SD cards, several at once, and compares every drive with the image afterwards. Writing erases the whole drive.</p>
+    <ul>
+      <li>Takes raw images and ISOs, also packed as gzip, xz, zstd, bzip2 or zip</li>
+      <li>Makes Windows install sticks from Windows ISOs</li>
+      <li>Refuses system drives</li>
+      <li>Tests drives for bad blocks and false sizes when asked</li>
+      <li>Has a terminal command that does the same</li>
+    </ul>
+    <p>It is new, and written in Blood, a language that is still in pre-alpha.</p>
+  </description>
+  <launchable type="desktop-id">bloodetcher.desktop</launchable>
+  <provides>
+    <binary>bloodetcher</binary>
+  </provides>
+  <url type="homepage">https://github.com/Mouhand-Kaddo/bloodetcher</url>
+  <url type="bugtracker">https://github.com/Mouhand-Kaddo/bloodetcher/issues</url>
+  <screenshots>
+    <screenshot type="default">
+      <image>https://raw.githubusercontent.com/Mouhand-Kaddo/bloodetcher/v0.1.1/docs/writing.png</image>
+      <caption>One image being written to several drives</caption>
+    </screenshot>
+  </screenshots>
+  <content_rating type="oars-1.1"/>
+  <releases>
+    <release version="0.1.1" date="2026-12-31"/>
+  </releases>
+</component>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <title>ReclaimFS</title>
+  <rect x="24" y="24" width="464" height="464" rx="104" fill="#064f61" />
+  <!-- A disk platter, and the quarter that was taken back. -->
+  <path fill="#eff5f4" d="M240 120A152 152 0 1 0 392 272H286A46 46 0 1 1 240 226Z" />
+  <path fill="#bfd894" d="M272 88A152 152 0 0 1 424 240H318A46 46 0 0 0 272 194Z" />
+</svg>

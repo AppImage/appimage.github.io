@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>de.budbrain.jsBudbrainRackPlayer</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>LicenseRef-proprietary</project_license>
+
+  <name>jsBudbrainRackPlayer</name>
+  <summary>A music player that looks and sounds like a classic hi-fi rack</summary>
+  <summary xml:lang="de">Ein Musikspieler wie eine klassische Stereoanlage</summary>
+
+  <developer id="de.budbrain">
+    <name>Josef Sejrek / Budbrain Software</name>
+  </developer>
+
+  <!-- Derselbe Text wie im Snap Store (snap/snapcraft.yaml, dist/snap.txt).
+       Die Aufnahmen aus dist/screenshots/ liegen auf der Website unter images/linux/jsbudbrainrackplayer_*.png. -->
+  <description>
+    <p>Remember the hi-fi tower in the living room? Here it is again, for your own music: glowing display, dancing needles, walnut sides and a rack you fill just the way you like it.</p>
+    <p>Pick a folder and press play. One track flows into the next like at a good party, and quiet songs no longer make you reach for the volume.</p>
+    <p>Add an equalizer, sound effects, warm tube sound or a visualizer that moves to the beat. Or leave the rack empty and keep a beautiful, simple player.</p>
+    <ul>
+      <li>Plays your MP3, FLAC and WAV music</li>
+      <li>Mixes from track to track like a DJ</li>
+      <li>Every song equally loud, without spoiling the music</li>
+      <li>More bass, more space or a warm vintage sound</li>
+      <li>Visuals that dance to your music, full screen too</li>
+      <li>Small mini player for the edge of your screen</li>
+      <li>Available in 83 languages</li>
+    </ul>
+  </description>
+
+  <screenshots>
+    <screenshot type="default">
+      <caption>The rack with player, visualizer and equalizer</caption>
+      <caption xml:lang="de">Das Rack mit Player, Visualizer und Equalizer</caption>
+      <image>https://www.budbrain.de/budbrain-software/images/linux/jsbudbrainrackplayer_01-rack-dark.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>Just the player, your folders and your playlist</caption>
+      <caption xml:lang="de">Nur der Player, die Ordner und die Playlist</caption>
+      <image>https://www.budbrain.de/budbrain-software/images/linux/jsbudbrainrackplayer_02-player-silver.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>Visuals that dance to your music, full screen</caption>
+      <caption xml:lang="de">Bilder, die zur Musik tanzen, im Vollbild</caption>
+      <image>https://www.budbrain.de/budbrain-software/images/linux/jsbudbrainrackplayer_03-visualizer-dark.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>The whole hi-fi side by side, in silver</caption>
+      <caption xml:lang="de">Die ganze Anlage nebeneinander, in Silber</caption>
+      <image>https://www.budbrain.de/budbrain-software/images/linux/jsbudbrainrackplayer_04-all-units-silver.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>The small mini player</caption>
+      <caption xml:lang="de">Der kleine Mini-Player</caption>
+      <image>https://www.budbrain.de/budbrain-software/images/linux/jsbudbrainrackplayer_05-mini-dark.png</image>
+    </screenshot>
+  </screenshots>
+
+  <launchable type="desktop-id">jsbudbrainrackplayer.desktop</launchable>
+  <provides>
+    <binary>jsBudbrainRackPlayer</binary>
+    <mediatype>audio/mpeg</mediatype>
+    <mediatype>audio/x-wav</mediatype>
+    <mediatype>audio/flac</mediatype>
+  </provides>
+  <categories>
+    <category>AudioVideo</category>
+    <category>Audio</category>
+    <category>Player</category>
+  </categories>
+  <url type="homepage">https://www.budbrain.de</url>
+  <url type="contact">https://www.budbrain.de</url>
+  <content_rating type="oars-1.1"/>
+  <releases>
+    <release version="1.0.0" date="2026-12-27">
+      <description>
+        <p>First release.</p>
+      </description>
+    </release>
+  </releases>
+</component>

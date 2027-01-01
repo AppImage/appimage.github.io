@@ -1,0 +1,30 @@
+[Desktop Entry]
+Type=Application
+Name=Quatrelle
+GenericName=Email
+Comment=Read, write and organise your email
+Exec=quatrelle %U
+TryExec=quatrelle
+Icon=ai.storyteller.quatrelle
+Terminal=false
+# winit doesn't finish the desktop's start-up notification, which left a busy cursor until it
+# timed out (as PhotoCraft's entry).
+StartupNotify=false
+StartupWMClass=ai.storyteller.quatrelle
+Categories=Network;Email;Office;
+Keywords=email;mail;e-mail;imap;smtp;inbox;outlook;
+# Offered as the mail app (mailto: links) and for mail, calendar and contact files; the desktop's
+# settings make it the default. %U hands them over as links (apps/quatrelle/src/args.rs).
+MimeType=x-scheme-handler/mailto;message/rfc822;application/vnd.ms-outlook;text/calendar;text/vcard;text/x-vcard;text/directory;
+X-AppImage-Version=1.16.0
+
+[AppImageHub]
+X-AppImage-UpdateInformation=gh-releases-zsync|dgaudin|quatrelle|latest|quatrelle-*-linux-x86_64.AppImage.zsync
+X-AppImage-Signature=directory '/home/runner/.gnupg' created keybox '/home/runner/.gnupg/pubring.kbx' created [don't know]: invalid packet (ctb=0a) no signature found the signature could not be verified. Please remember that the signature file (.sig or .asc) should be the first file given on the command line. 
+X-AppImage-Type=2
+X-AppImage-Architecture=x86_64
+X-AppImage-Libc=host
+X-AppImage-Runtime=static
+X-AppImage-Self-Contained=false
+X-AppImage-Glibc-Required=GLIBC_2.35
+X-AppImage-Payload-License=Apache-2.0

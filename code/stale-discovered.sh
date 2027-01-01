@@ -14,7 +14,8 @@
 #
 # The ladder, one step per pull request and run, each step on a fresh result:
 #   1. Re-test: an open pull request labeled auto-discovered with an error-*
-#      label, no comment by anyone but github-actions, none of the labels
+#      label (other than error-message-on-screen alone: that test passed, and
+#      a maintainer decides), no comment by anyone but github-actions, none of the labels
 #      below, and a last test result older than D days: tested once more
 #      (closed and reopened with PAT, as /retest does: current workflow files,
 #      newest release), labeled retested-stale.
@@ -79,17 +80,27 @@ L_CLOSED=auto-closed
 # stops the run when fewer than RESERVE requests of the hourly quota are left
 # (GITHUB_TOKEN has 1000 an hour per repository, a personal token 5000).
 RESERVE=${RESERVE:-200}
-N_REQUESTS=0
+# Counted in a file, and stopped with a signal: many calls run in a subshell
+# ($(...) or a pipe), where a variable would be lost and "exit" would not end
+# the run. Descriptor 3 keeps the message visible when the caller hides errors.
+: > "$WORKDIR/requests"
+exec 3>&2
+trap 'exit 4' USR1
+n_requests() { wc -l < "$WORKDIR/requests" | tr -d ' ' ; }
 api() {
-  N_REQUESTS=$((N_REQUESTS + 1))
-  if [ $((N_REQUESTS % 50)) -eq 0 ] ; then
-    LEFT=$(gh api rate_limit --jq .resources.core.remaining 2>/dev/null || echo 0)
-    if [ "${LEFT:-0}" -lt "$RESERVE" ] ; then
-      echo "Only $LEFT API requests left this hour (reserve $RESERVE); stopping after $N_REQUESTS requests" >&2
+  echo >> "$WORKDIR/requests"
+  local n left
+  n=$(n_requests)
+  if [ $((n % 50)) -eq 0 ] ; then
+    left=$(gh api rate_limit --jq .resources.core.remaining 2>/dev/null) || left=0
+    [[ "$left" =~ ^[0-9]+$ ]] || left=0
+    if [ "$left" -lt "$RESERVE" ] ; then
+      echo "Only $left API requests left this hour (reserve $RESERVE); stopping after $n requests" >&3
+      kill -USR1 $$
       exit 4
     fi
   fi
-  api "$@"
+  gh api "$@"
 }
 ensure_label() { api "repos/$REPO/labels/$1" >/dev/null 2>&1 || api -X POST "repos/$REPO/labels" -f name="$1" -f color="$2" -f description="$3" >/dev/null ; }
 lower() { tr 'A-Z' 'a-z' <<<"$1" ; }
@@ -100,7 +111,7 @@ PAGE=1
 while [ "$PAGE" -le 100 ] ; do
   api "repos/$REPO/pulls?state=open&per_page=100&page=$PAGE&sort=created&direction=asc" > "$WORKDIR/page.json" 2>/dev/null || break
   [ "$(jq 'length' "$WORKDIR/page.json" 2>/dev/null || echo 0)" -gt 0 ] || break
-  jq -c '.[] | select([.labels[].name] | index("auto-discovered")) | select([.labels[].name | select(startswith("error-"))] | length > 0)
+  jq -c '.[] | select([.labels[].name] | index("auto-discovered")) | select([.labels[].name | select(startswith("error-") and . != "error-message-on-screen")] | length > 0)
           | select([.labels[].name] | index("screenshot-ok") | not) | select([.labels[].name] | index("manual-check-needed") | not)
           | {n:.number, sha:.head.sha, user:.user.login, updated:.updated_at, labels:[.labels[].name]}' "$WORKDIR/page.json" >> "$WORKDIR/prs.jsonl"
   PAGE=$((PAGE + 1))
@@ -203,7 +214,7 @@ done < "$WORKDIR/prs.jsonl"
   W=$([ "$DRY_RUN" = true ] && echo " (would)")
   echo "Re-tested$W: $N_RETESTED; pinged$W: $N_PINGED; closed$W: $N_CLOSED (limit $LIMIT; results older than $DAYS days; closed $CLOSE_DAYS days after an unanswered ping)."
   echo "Left alone: $N_HUMAN with a comment by a human, $N_FRESH with a result (or other activity) newer than $DAYS days, $N_WAIT waiting (for a re-test result, or for the $CLOSE_DAYS days after the ping)."
-  echo "API requests: $N_REQUESTS."
+  echo "API requests: $(n_requests)."
   [ "$DRY_RUN" = true ] && echo && echo "(dry run: nothing was changed)"
 } | tee -a "${GITHUB_STEP_SUMMARY:-/dev/null}"
 exit 0

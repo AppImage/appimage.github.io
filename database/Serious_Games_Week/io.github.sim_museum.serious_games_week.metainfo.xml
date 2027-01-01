@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>io.github.sim_museum.serious_games_week</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>MPL-2.0</project_license>
+  <name>Serious Games Week</name>
+  <summary>Seven games, one for each day of the week</summary>
+  <developer id="io.github.sim_museum">
+    <name>sim-museum</name>
+  </developer>
+  <description>
+    <p>
+      Seven games in one program: poker on Monday, ultimate on Tuesday, chess on Wednesday, Go on Thursday, bridge on
+      Friday, sim racing on Saturday and a 1940 flight sim on Sunday. Every game can be played on any day.
+    </p>
+    <p>You can play against the computer, or with other people on the same computer or over a network.</p>
+    <p>
+      The game data is a separate download of about 1.9 GB from the same page. When it is not there yet, the first
+      window says which file to download and where to put it.
+    </p>
+    <p>
+      Everything is free of charge. Our own code is under the Mozilla Public License 2.0. The flight sim is a modified
+      version of a game whose source code was released under its own licence; that licence is included.
+    </p>
+  </description>
+  <launchable type="desktop-id">sgw.desktop</launchable>
+  <url type="homepage">https://github.com/sim-museum/serious-games-week</url>
+  <url type="bugtracker">https://github.com/sim-museum/serious-games-week/issues</url>
+  <categories>
+    <category>Game</category>
+  </categories>
+  <screenshots>
+    <screenshot type="default">
+      <caption>Sim racing: the view from the cockpit, with the lap analysis</caption>
+      <image type="source" width="1600" height="900">https://raw.githubusercontent.com/sim-museum/serious-games-week/main/docs/screenshots/racing-cockpit-tyres-d.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>Chess: a network game, and the review of its moves</caption>
+      <image type="source" width="1600" height="900">https://raw.githubusercontent.com/sim-museum/serious-games-week/main/docs/screenshots/chess.png</image>
+    </screenshot>
+  </screenshots>
+  <releases>
+    <release version="261224-1421" date="2026-12-24">
+      <url type="details">https://github.com/sim-museum/serious-games-week/releases/tag/v261224-1421</url>
+    </release>
+  </releases>
+</component>

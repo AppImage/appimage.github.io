@@ -34,7 +34,9 @@ desktop:
     Categories: Graphics
     Keywords: color
     X-KDE-DBUS-Restricted-Interfaces: org.kde.KWin.ScreenShot2
+    X-AppImage-Version: 1.3.1
   AppImageHub:
+    X-AppImage-UpdateInformation: gh-releases-zsync|Mujtaba1i|Archtoys|latest|Archtoys-*-x86_64.AppImage.zsync
     X-AppImage-Signature: 'directory ''/home/runner/.gnupg'' created keybox ''/home/runner/.gnupg/pubring.kbx''
       created [don''t know]: invalid packet (ctb=0a) no signature found the signature
       could not be verified. Please remember that the signature file (.sig or .asc)

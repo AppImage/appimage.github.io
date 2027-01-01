@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>io.github.yulianser.solovoice</id>
+  <name>SoloVoice AI</name>
+  <summary>Real-time neural target-speaker voice isolation and virtual microphone</summary>
+  <summary xml:lang="ru">Нейросетевая изоляция вашего голоса и виртуальный микрофон в реальном времени</summary>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>MIT</project_license>
+  <developer id="io.github.yulianser">
+    <name>YulianSer</name>
+  </developer>
+  <launchable type="desktop-id">solovoice-ai.desktop</launchable>
+  <url type="homepage">https://github.com/YulianSer/SoloVoice-AI</url>
+  <url type="bugtracker">https://github.com/YulianSer/SoloVoice-AI/issues</url>
+  <description>
+    <p>
+      SoloVoice AI isolates your registered voice in real time at 48 kHz using a 12-second voiceprint
+      enrollment (WeSpeaker ResNet34 + VoxLock TSE-BSRNN + RNNoise), suppressing background chatter,
+      TV/speakers, keyboard clicks, and room noise.
+    </p>
+    <p>
+      Creates a native PipeWire / PulseAudio virtual microphone ("SoloVoice AI Microphone") compatible
+      with Discord, Telegram, WebRTC browsers, OBS Studio, and Steam games with ~21 ms latency on CPU.
+    </p>
+  </description>
+  <provides>
+    <binary>solovoice-ai</binary>
+  </provides>
+  <content_rating type="oars-1.1" />
+  <releases>
+    <release version="1.0.17" date="2026-12-27">
+      <description>
+        <p>Initial native Linux release (.deb, .rpm, .AppImage) with PipeWire/PulseAudio virtual microphone and automatic dependency checker.</p>
+      </description>
+    </release>
+  </releases>
+</component>

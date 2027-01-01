@@ -1,0 +1,21 @@
+{
+  "name": "hooman-desktop",
+  "version": "1.80.0",
+  "description": "Hooman desktop app",
+  "homepage": "https://vaibhavpandey.com/hooman/",
+  "author": {
+    "name": "Vaibhav Pandey",
+    "email": "contact@vaibhavpandey.com"
+  },
+  "license": "MIT",
+  "private": true,
+  "type": "module",
+  "main": "dist/main/main.js",
+  "dependencies": {
+    "@xterm/addon-fit": "^0.11.0",
+    "@xterm/addon-search": "^0.16.0",
+    "@xterm/xterm": "^6.0.0",
+    "node-pty": "^1.1.0",
+    "zod": "^4.6.7"
+  }
+}

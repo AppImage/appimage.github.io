@@ -1,0 +1,35 @@
+{
+  "name": "mira-terminal",
+  "productName": "Mira Terminal",
+  "version": "0.1.33",
+  "private": true,
+  "description": "The map of your project, and one coding agent per branch",
+  "license": "MIT",
+  "author": "Mira Foundry",
+  "homepage": "https://github.com/mira-foundry/mira-terminal#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mira-foundry/mira-terminal.git"
+  },
+  "bugs": {
+    "url": "https://github.com/mira-foundry/mira-terminal/issues"
+  },
+  "main": "./out/main/index.js",
+  "packageManager": "pnpm@12.14.0",
+  "engines": {
+    "node": ">=24"
+  },
+  "dependencies": {
+    "@xterm/addon-fit": "0.11.0",
+    "@xterm/addon-web-links": "0.12.0",
+    "@xterm/addon-webgl": "0.19.0",
+    "@xterm/xterm": "6.0.0",
+    "electron-updater": "^6.8.11",
+    "monaco-editor": "0.58.0",
+    "node-pty": "1.1.0",
+    "qrcode": "1.5.4",
+    "sherpa-onnx-node": "2.0.3",
+    "ws": "8.23.1",
+    "zustand": "^5.1.0"
+  }
+}

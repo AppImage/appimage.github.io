@@ -1,0 +1,48 @@
+[Desktop Entry]
+Type=Application
+Name=Obsidra
+GenericName=File manager
+GenericName[bn]=ফাইল ম্যানেজার
+Comment=Browse and organise your files
+Comment[bn]=আপনার ফাইল দেখুন আর গুছিয়ে রাখুন
+Exec=obsidra %U
+Icon=io.github.maremon7415.Obsidra
+Terminal=false
+StartupNotify=true
+DBusActivatable=true
+Categories=GTK;System;FileTools;FileManager;
+Keywords=folder;manager;explore;disk;filesystem;archive;zip;
+Keywords[bn]=ফোল্ডার;ফাইল;ম্যানেজার;ডিস্ক;আর্কাইভ;folder;manager;explore;disk;filesystem;archive;zip;
+MimeType=inode/directory;application/zip;application/x-tar;application/x-compressed-tar;application/x-bzip2-compressed-tar;application/x-xz-compressed-tar;application/x-zstd-compressed-tar;application/x-7z-compressed;application/vnd.rar;application/gzip;x-scheme-handler/file;x-scheme-handler/trash;x-scheme-handler/sftp;x-scheme-handler/smb;x-scheme-handler/ftp;x-scheme-handler/dav;x-scheme-handler/davs;x-scheme-handler/nfs;application/x-lzip;application/x-lzip-compressed-tar;application/x-lz4;application/x-lz4-compressed-tar;application/x-lzma;application/x-lzma-compressed-tar;application/x-xar;application/x-lha;application/vnd.ms-cab-compressed;application/x-arj;application/x-ms-wim;application/x-cpio;
+Actions=new-window;new-tab;home;trash;
+
+[Desktop Action new-window]
+Name=New window
+Name[bn]=নতুন উইন্ডো
+Exec=obsidra --new-window
+
+[Desktop Action new-tab]
+Name=New tab
+Name[bn]=নতুন ট্যাব
+Exec=obsidra --new-tab
+
+[Desktop Action home]
+Name=Home folder
+Name[bn]=হোম ফোল্ডার
+Exec=obsidra --home
+
+[Desktop Action trash]
+Name=Trash
+Name[bn]=ট্র্যাশ
+Exec=obsidra --trash
+
+[AppImageHub]
+# Dear upstream developer, please include update information in your AppImage
+# (e.g., with appimagetool -u) so that users can easily update the AppImage
+X-AppImage-Signature=directory '/home/runner/.gnupg' created keybox '/home/runner/.gnupg/pubring.kbx' created [don't know]: invalid packet (ctb=0a) no signature found the signature could not be verified. Please remember that the signature file (.sig or .asc) should be the first file given on the command line. 
+X-AppImage-Type=2
+X-AppImage-Architecture=x86_64
+X-AppImage-Libc=bundled
+X-AppImage-Runtime=static
+X-AppImage-Self-Contained=true
+X-AppImage-Payload-License=MIT

@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>io.github.michealmueller.BuildFinch</id>
+  <metadata_license>MIT</metadata_license>
+  <project_license>MIT</project_license>
+  <name>BuildFinch</name>
+  <summary>Track Expo EAS builds and download mobile packages</summary>
+  <description>
+    <p>Follow Android and iOS builds across Expo projects. Review logs, inspect
+    failed builds and download finished packages by platform and environment.</p>
+    <p>Compare two APK, AAB or IPA files locally to see changes in size,
+    version and permissions. Verify downloads with SHA-256 checksums and
+    detached signatures without uploading your files.</p>
+    <p>Connect an Expo account to manage builds. The package inspector and
+    file verification tools also work without an Expo connection.</p>
+  </description>
+  <launchable type="desktop-id">io.github.michealmueller.BuildFinch.desktop</launchable>
+  <url type="homepage">https://michealmueller.github.io/BuildFinch/</url>
+  <url type="bugtracker">https://github.com/michealmueller/BuildFinch/issues</url>
+  <url type="vcs-browser">https://github.com/michealmueller/BuildFinch</url>
+  <url type="help">https://github.com/michealmueller/BuildFinch/wiki</url>
+  <developer id="io.github.michealmueller">
+    <name>BuildFinch contributors</name>
+  </developer>
+  <provides><binary>BuildFinch</binary></provides>
+  <content_rating type="oars-1.1">
+    <content_attribute id="social-info">moderate</content_attribute>
+  </content_rating>
+  <screenshots>
+    <screenshot type="default">
+      <caption>Find available builds and recent failures on the dashboard</caption>
+      <image>https://raw.githubusercontent.com/michealmueller/BuildFinch/e6063e4f75ef77934d0f0473dc9cd6c2e4e793d8/wiki/images/Dashboard.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>Read build logs alongside the build list in Workbench</caption>
+      <image>https://raw.githubusercontent.com/michealmueller/BuildFinch/e6063e4f75ef77934d0f0473dc9cd6c2e4e793d8/wiki/images/Workbench.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>Verify downloaded packages and review download history</caption>
+      <image>https://raw.githubusercontent.com/michealmueller/BuildFinch/e6063e4f75ef77934d0f0473dc9cd6c2e4e793d8/wiki/images/Downloads.png</image>
+    </screenshot>
+  </screenshots>
+  <releases>
+    <release version="3.10.13" date="2026-12-31"/>
+  </releases>
+</component>

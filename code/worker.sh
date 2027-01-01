@@ -551,8 +551,10 @@ fi
 
 # Make a screenshot
 
-# Get a list of open windows (grep finding nothing must not abort the script here)
-WINDOWS=$(timeout 20 xwininfo -tree -root | grep 0x | grep '": ("' | sed -e 's/^[[:space:]]*//' || true)
+# Get a list of open windows (grep finding nothing must not abort the script here).
+# Every window with a name counts, also one without WM_CLASS, which xwininfo
+# shows as '"Name": ()' (freeglut applications, #14486), as in has_window().
+WINDOWS=$(timeout 20 xwininfo -tree -root | grep 0x | grep '": (' | sed -e 's/^[[:space:]]*//' || true)
 echo "$WINDOWS"
 
 # Count the windows on screen
@@ -579,15 +581,19 @@ sleep 2
 # off-screen part is lost. Best effort - a window with a fixed minimum size may
 # refuse to shrink; it is at least moved fully on-screen.
 fit_main_window() {
-  local SW SH LINE WID WW WH NW NH
+  local SW SH TREE CANDIDATES LINE WID WW WH NW NH
   read -r SW SH < <(timeout 5 xdotool getdisplaygeometry 2>/dev/null)
   [[ "$SW" =~ ^[0-9]+$ && "$SH" =~ ^[0-9]+$ ]] || return 0
   # The largest managed window (as take-screenshot.sh picks the app window),
   # not the window manager's own (IceWM's taskbar). A window placed partly off
   # screen has negative absolute coordinates, which X11 writes as "+-320+-150"
   # (#10156: a 1440x900 window centered on the 800x600 screen).
-  LINE=$(timeout 20 xwininfo -tree -root 2>/dev/null | grep '": ("' | grep -vi '"icewm"' \
-    | sed -nE 's/^[[:space:]]*(0x[0-9a-f]+) .* ([0-9]+)x([0-9]+)[-+]-?[0-9]+[-+]-?[0-9]+ +[-+]-?[0-9]+[-+]-?[0-9]+$/\1 \2 \3/p' \
+  # An application without WM_CLASS is found by the IDs in $WINDOWS, listed
+  # before IceWM started (IceWM's own frames have no WM_CLASS either).
+  TREE=$(timeout 20 xwininfo -tree -root 2>/dev/null)
+  CANDIDATES=$(grep '": ("' <<<"$TREE" | grep -vi '"icewm"' \
+    || grep -wF -f <(awk '{ print $1 }' <<<"$WINDOWS") <<<"$TREE")
+  LINE=$(<<<"$CANDIDATES" sed -nE 's/^[[:space:]]*(0x[0-9a-f]+) .* ([0-9]+)x([0-9]+)[-+]-?[0-9]+[-+]-?[0-9]+ +[-+]-?[0-9]+[-+]-?[0-9]+$/\1 \2 \3/p' \
     | awk '{ print $2 * $3, $0 }' | sort -rn | head -n 1 | cut -d ' ' -f 2-)
   read -r WID WW WH <<<"$LINE"
   [[ -n "$WID" && "$WW" =~ ^[0-9]+$ && "$WH" =~ ^[0-9]+$ ]] || return 0

@@ -2,11 +2,11 @@
 layout: app
 
 permalink: /SocketSweep/
-description: "A Tauri App"
+description: "Android storage analyzer"
 license: "GPL-3.0"
 
 icons:
-  - SocketSweep/icons/128x128/tauri-app.png
+  - SocketSweep/icons/128x128/socketsweep.png
 
 screenshots:
   - SocketSweep/screenshot.png
@@ -24,14 +24,15 @@ links:
 desktop:
   Desktop Entry:
     Categories: 
-    Comment: A Tauri App
-    Exec: tauri-app
-    StartupWMClass: tauri-app
-    Icon: tauri-app
+    Comment: Android storage analyzer
+    Exec: socketsweep
+    StartupWMClass: socketsweep
+    Icon: socketsweep
     Name: SocketSweep
     Terminal: false
     Type: Application
   AppImageHub:
+    X-AppImage-UpdateInformation: gh-releases-zsync|VishnuSrivatsava|SocketSweep|latest|SocketSweep_*_amd64.AppImage.zsync
     X-AppImage-Signature: 'directory ''/home/runner/.gnupg'' created keybox ''/home/runner/.gnupg/pubring.kbx''
       created [don''t know]: invalid packet (ctb=0a) no signature found the signature
       could not be verified. Please remember that the signature file (.sig or .asc)

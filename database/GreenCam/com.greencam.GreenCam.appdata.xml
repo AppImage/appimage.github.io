@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>com.greencam.GreenCam</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>Apache-2.0</project_license>
+  <name>GreenCam</name>
+  <summary>Virtual green backdrop, backgrounds, and live effects for OBS and calls</summary>
+  <developer_name>GreenCam Open-Source Project</developer_name>
+  <icon type="remote" width="512" height="512">https://raw.githubusercontent.com/nhtua/greencam/main/crates/greencam-ui/assets/icon-512x512.png</icon>
+  <description>
+    <p>
+      Turn any webcam into a local-AI virtual camera with no physical green screen required.
+      GreenCam combines AI background removal, chroma-keying, drag-and-drop layer stacks,
+      stickers, color grades, and saved Looks in real time for OBS, Zoom, Discord, and browsers.
+    </p>
+  </description>
+  <launchable type="desktop-id">com.greencam.GreenCam.desktop</launchable>
+  <url type="homepage">https://github.com/nhtua/greencam</url>
+  <url type="bugtracker">https://github.com/nhtua/greencam/issues</url>
+  <provides>
+    <binary>greencam</binary>
+  </provides>
+  <categories>
+    <category>AudioVideo</category>
+    <category>Video</category>
+    <category>Recorder</category>
+  </categories>
+  <content_rating type="oars-1.1" />
+  <releases>
+    <release version="2.5.3" date="2026-12-30">
+      <description>
+        <p>Fix camera switching freeze and DeviceBusy errors, add tray camera on/off toggle with busy notice, add close-to-tray floating notice, and refine the rounded black viewport container.</p>
+      </description>
+    </release>
+    <release version="2.5.2" date="2026-12-30">
+      <description>
+        <p>Bundle libxkbcommon-x11 runtime libraries in the Linux AppImage for minimal hosts.</p>
+      </description>
+    </release>
+    <release version="2.5.1" date="2026-12-30">
+      <description>
+        <p>Improve Linux AppImage compatibility (Ubuntu 22.04 glibc baseline), AppImage naming, and AppStream metadata.</p>
+      </description>
+    </release>
+  </releases>
+</component>

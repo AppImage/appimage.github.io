@@ -1,0 +1,12 @@
+{
+  "name": "@better-robinhood/desktop",
+  "version": "0.2.37",
+  "description": "Cross-platform desktop wrapper (macOS, Windows, and Linux) for Better Robinhood",
+  "homepage": "https://github.com/donoage/better-robinhood",
+  "author": "Better Robinhood Contributors",
+  "main": "./dist/main.js",
+  "type": "module",
+  "dependencies": {
+    "electron-updater": "^6.8.11"
+  }
+}
