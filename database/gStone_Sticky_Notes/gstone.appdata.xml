@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>gstone</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-3.0-or-later</project_license>
+  <name>gStone Sticky Notes</name>
+  <summary>Desktop sticky notes stored on this computer</summary>
+  <description>
+    <p>Desktop sticky notes stored on this computer. Notes stay in one file, with backups kept beside them.</p>
+  </description>
+  <launchable type="desktop-id">gstone.desktop</launchable>
+  <releases>
+    <release version="1.35.1" date="2027-01-01"/>
+    <release version="1.35.0" date="2026-12-31"/>
+    <release version="1.34.8" date="2026-12-03"/>
+    <release version="1.34.7" date="2026-11-30"/>
+    <release version="1.34.6" date="2026-11-30"/>
+    <release version="1.34.5" date="2026-11-30"/>
+    <release version="1.34.4" date="2026-11-27"/>
+    <release version="1.34.3" date="2026-11-23"/>
+    <release version="1.34.2" date="2026-11-22"/>
+    <release version="1.34.1" date="2026-11-21"/>
+    <release version="1.34" date="2026-11-21"/>
+  </releases>
+</component>
