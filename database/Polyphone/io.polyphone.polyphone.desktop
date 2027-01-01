@@ -1,0 +1,42 @@
+[Desktop Entry]
+Name=Polyphone
+Name[ru]=Полифон
+Name[sr]=Полифон
+Comment=SoundFont editor
+Comment[ca]=Editor de SoundFont
+Comment[cs]=Editor SoundFontů
+Comment[da]=SoundFont-editor
+Comment[de]=SoundFont-Editor
+Comment[es]=Editor de soundfonts
+Comment[fr]=Éditeur de banques de sons
+Comment[it]=Editor di soundfont
+Comment[ja]=サウンドフォントエディタ
+Comment[ko]=사운드폰트 편집기
+Comment[nl]=SoundFont-editor
+Comment[pl]=Edytor SoundFont
+Comment[pt]=Editor de SoundFont
+Comment[ru]=Редактор SoundFont
+Comment[sr]=Уређивач звукотека (звучних фонтова)
+Comment[zh]=音色库编辑器
+TryExec=polyphone
+Exec=polyphone %F
+Icon=polyphone
+StartupNotify=true
+Terminal=false
+Type=Application
+Categories=AudioVideo;Audio;Midi;Music;
+Keywords=sf2;sf3;sfz;sfArk;dls;soundfont;editor;GrandOrgue;instrument;audio;sound;sampler;
+MimeType=audio/x-soundfont;audio/x-sf2;audio/x-sf3;audio/x-sfz;audio/x-sfark;audio/x-organ;audio/dls;
+StartupWMClass=polyphone
+
+[AppImageHub]
+# Dear upstream developer, please include update information in your AppImage
+# (e.g., with appimagetool -u) so that users can easily update the AppImage
+X-AppImage-Signature=directory '/home/runner/.gnupg' created keybox '/home/runner/.gnupg/pubring.kbx' created [don't know]: invalid packet (ctb=0a) no signature found the signature could not be verified. Please remember that the signature file (.sig or .asc) should be the first file given on the command line. 
+X-AppImage-Type=2
+X-AppImage-Architecture=x86_64
+X-AppImage-Libc=host
+X-AppImage-Runtime=static
+X-AppImage-Self-Contained=false
+X-AppImage-Glibc-Required=GLIBC_2.35
+X-AppImage-Payload-License=GPL-3.0
