@@ -1,0 +1,14 @@
+{
+  "name": "wispr-desktop",
+  "productName": "Wispr",
+  "version": "5.10.1",
+  "description": "Wispr for Windows, macOS and Linux: speak in Hinglish, Hindi, English or 25+ languages and it types into any app.",
+  "author": "Deepu Gupta",
+  "license": "Apache-2.0",
+  "homepage": "https://github.com/DeepuExplainsAi/ALWAYSWISPR",
+  "main": "main/main.js",
+  "dependencies": {
+    "electron-updater": "^6.8.11",
+    "uiohook-napi": "^1.5.5"
+  }
+}
