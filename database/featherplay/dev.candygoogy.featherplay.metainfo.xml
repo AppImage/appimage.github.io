@@ -15,7 +15,7 @@
   <description>
     <p>
       featherplay plays your YouTube Music library, playlists, search results and radio from
-      one native program. It's written in Rust and drawn with Slint, so no web browser runs
+      one native program. It's written in Rust and drawn with Rune, so no web browser runs
       behind the window and nothing plays but the audio.
     </p>
     <p>It keeps what people use most in a desktop player:</p>
@@ -46,9 +46,32 @@
     <category>Audio</category>
     <category>Player</category>
   </categories>
+  <!-- The offscreen Rune probe renders the demo library with featherplay's own covers
+       and the fictional Listener account. These 2000 x 1250 pictures use still-home,
+       still-lyrics, still-playlist (light) and still-search. See "Offscreen snapshots"
+       in CONTRIBUTING.md. The images are served from main. -->
+  <screenshots>
+    <screenshot type="default">
+      <caption>Home with Origami playing above your mixes and quick picks</caption>
+      <image>https://raw.githubusercontent.com/candygoogy/featherplay/main/packaging/linux/screenshots/home-dark.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>Synced lyrics for California Lullabye beside the Up next queue</caption>
+      <image>https://raw.githubusercontent.com/candygoogy/featherplay/main/packaging/linux/screenshots/now-playing-lyrics-dark.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>The Quiet hours playlist in the light theme, with She Dreams in Blue playing</caption>
+      <image>https://raw.githubusercontent.com/candygoogy/featherplay/main/packaging/linux/screenshots/playlist-light.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>Search results for “music” filtered to songs, with the top artist alongside</caption>
+      <image>https://raw.githubusercontent.com/candygoogy/featherplay/main/packaging/linux/screenshots/search-dark.png</image>
+    </screenshot>
+  </screenshots>
+
   <content_rating type="oars-1.1"/>
 
   <releases>
-    <release version="0.4.0" date="2026-11-14"/>
+    <release version="0.14.2" date="2027-01-02"/>
   </releases>
 </component>
