@@ -7,9 +7,8 @@ license: "MIT"
 
 icons:
   - featherplay/icons/scalable/dev.candygoogy.featherplay.svg
-
 screenshots:
-  - featherplay/screenshot.png
+- https://raw.githubusercontent.com/candygoogy/featherplay/main/packaging/linux/screenshots/home-dark.png
 
 authors:
   - name: "candygoogy"
@@ -27,15 +26,17 @@ desktop:
     Name: featherplay
     GenericName: Music Player
     Comment: A light native player for YouTube Music
-    Exec: featherplay
+    Exec: featherplay %u
     Icon: dev.candygoogy.featherplay
     Terminal: false
     Categories: AudioVideo
     Keywords: music
+    MimeType: x-scheme-handler/featherplay
     StartupNotify: true
     StartupWMClass: dev.candygoogy.featherplay
-    X-AppImage-Version: 0.4.0
+    X-AppImage-Version: 0.14.2
   AppImageHub:
+    X-AppImage-UpdateInformation: gh-releases-zsync|candygoogy|featherplay|latest|featherplay-x86_64.AppImage.zsync
     X-AppImage-Signature: 'directory ''/home/runner/.gnupg'' created keybox ''/home/runner/.gnupg/pubring.kbx''
       created [don''t know]: invalid packet (ctb=0a) no signature found the signature
       could not be verified. Please remember that the signature file (.sig or .asc)
