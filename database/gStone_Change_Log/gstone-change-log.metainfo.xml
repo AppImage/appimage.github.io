@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>gstone-change-log</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-3.0-or-later</project_license>
+  <name>gStone Change Log</name>
+  <summary>Keep a dated log of changes on this computer</summary>
+  <description>
+    <p>gStone Change Log is a simple desktop log for Linux. You record what changed, and each entry is saved with the date and time. Entries stay on your own computer.</p>
+    <p>Features:</p>
+    <ul>
+      <li>Add, edit, search and export entries</li>
+      <li>Import from Linux logs, or watch a settings file</li>
+      <li>Back up now, a daily backup, and restore with a safety copy</li>
+      <li>A command-line tool for scripts on the same computer</li>
+      <li>Demo mode with made-up example entries</li>
+    </ul>
+  </description>
+  <launchable type="desktop-id">gstone-change-log.desktop</launchable>
+  <content_rating type="oars-1.1" />
+  <developer id="io.github.gstone-apps">
+    <name>gStone</name>
+  </developer>
+  <url type="homepage">https://gstone-apps.github.io/</url>
+  <url type="bugtracker">https://github.com/gstone-apps/gstone-changelog</url>
+  <screenshots>
+    <screenshot type="default">
+      <caption>The main window with demo entries</caption>
+      <image>https://raw.githubusercontent.com/gstone-apps/gstone-changelog/main/screenshots/demo-main.png</image>
+    </screenshot>
+  </screenshots>
+  <releases>
+    <release version="1.0.0" date="2027-01-02">
+      <description>
+        <p>First Home edition release. Local log, backup and restore, and an empty database on first run.</p>
+      </description>
+    </release>
+  </releases>
+</component>
